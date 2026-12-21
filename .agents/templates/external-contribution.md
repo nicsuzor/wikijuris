@@ -17,7 +17,7 @@ Integrates an externally authored contribution batch (Word, spreadsheet, video o
 ## Preconditions
 
 - Clean checkout of `nicsuzor/wikijuris` on `main` in sync with origin.
-- Guidelines path resolved from the repo's `CLAUDE.md` pointer; read in full at the working commit before touching content, SHA recorded. Don't edit `CLAUDE.md`.
+- Guidelines at `docs/agents/INSTRUCTIONS.md` (the `AGENTS.md` pointer); read in full at the working commit before touching content, SHA recorded. Don't edit either file.
 - `content/ausip/credits.md` and `content/cyberlaw/credits.md` reachable; pandoc, python-docx, openpyxl and the Jekyll build available.
 
 ## Ingestion
@@ -42,8 +42,8 @@ Raw files to `incoming/{batch_id}/` with a manifest (files, formats, contributor
 
 - Curate to `incoming/working/{batch_id}-{item_id}-curated.md`; non-integrated material to `-leftovers.md`, substantive leftovers drafted as issue text.
 - Work only on `contrib/{batch_id}-{topic}`, never `main`. Integrate into `content/ausip/` or `content/cyberlaw/`, update `credits.md`, commit per the source's Git Workflow section, and push `contrib/{batch_id}-{topic}` to GitHub (`origin`). Valid just-the-docs front matter; tables and cross-references render.
-- Move originals to `incoming/processed/{batch_id}/`; working ledgers and logs go in the PKB report or task record, never the repo or an interactive `scratch` folder; `incoming/working/` left with nothing from this batch.
+- Move originals to `incoming/processed/{batch_id}/`; working ledgers and logs go in the task record, never the repo or an interactive `scratch` folder; `incoming/working/` left with nothing from this batch.
 
 ## Output
 
-The pushed GitHub contribution branch with integrated content and credits, plus a PR description draft in the PKB task report for the editor (plain "check" not "gate"): attribution result, conformance list with the guidelines SHA, red-flag hits, fact-check counts, files changed, clean-up confirmation, leftover issue drafts. The PR, issues and merge are Nic's: this is a public repository and only he merges.
+The pushed GitHub contribution branch with integrated content and credits, plus a PR description draft in the task record for the editor (plain "check" not "gate"): attribution result, conformance list with the guidelines SHA, red-flag hits, fact-check counts, files changed, clean-up confirmation, leftover issue drafts. The PR, issues and merge are Nic's: this is a public repository and only he merges.
