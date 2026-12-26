@@ -153,12 +153,10 @@ In *Review Australia Pty Ltd v Innovative Lifestyle Investments Pty Ltd* (2008
 
 ## Infringement
 
-Infringement proceedings can be brought once the design is examined and a certificate of examination is issued.[^AUTOREPLACEDDAs733ENDREPLACE] The onus is on the registered owner to show infringement.[^AUTOREPLACEDDAs722ENDREPLACE] Infringement occurs when, without licence or authority:[^AUTOREPLACEDDAs71ENDREPLACE]
+Infringement proceedings can be brought once the design is examined and a certificate of examination is issued.[^AUTOREPLACEDDAs733ENDREPLACE] The onus is on the registered owner to show infringement. Infringement occurs when, without licence or authority:[^AUTOREPLACEDDAs71ENDREPLACE]
 
 
 [^AUTOREPLACEDDAs733ENDREPLACE]: _DA_ s 73(3)
-
-[^AUTOREPLACEDDAs722ENDREPLACE]: _DA_ s 72(2)
 
 [^AUTOREPLACEDDAs71ENDREPLACE]: _DA_ s 71
 
