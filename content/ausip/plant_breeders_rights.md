@@ -345,7 +345,7 @@ Specific clauses may relate to terminating the contract, costs and terms of use,
 
 ## Australian PBR Cases
 
-  * Unordered List Item_Sun World International Inc v Registrar, Plant Breeder’s Rights_ [1997] FCA 924;
+  * Unordered List Item_Sun World International Inc v Registrar, Plant Breeder’s Rights_ [[1998] FCA 1260](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1998/1260.html);
   * _Grain Pool of WA v The Commonwealth_ [2000] HCA 14;
   * _Cultivaust Pty Ltd v Grain Pool Pty Ltd_ [2005] FCAFC 223;
   * _Fleming’s Nurseries Pty Ltd v Sicliano_ [2006] FCA 757;
