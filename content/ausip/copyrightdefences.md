@@ -161,15 +161,15 @@ In other cases, it is deemed to be a fair dealing to reproduce only a "reasonabl
 
 [^AUTOREPLACEDCAs405ENDREPLACE]: _CA_ s 40(5)
 
-[^AUTOREPLACEDCAs102ENDREPLACE]: _CA_ s 10(2)
+[^AUTOREPLACEDCAs102ENDREPLACE]: _CA_ [ss 40(5) (table item 1) and 40(8)](https://www.austlii.edu.au/cgi-bin/viewdoc/au/legis/cth/consol_act/ca1968133/s40.html)
 
-[^AUTOREPLACEDCAs102ENDREPLACE]: _CA_ s 10(2)
+[^AUTOREPLACEDCAs102ENDREPLACE]: _CA_ [ss 40(5) (table item 1) and 40(8)](https://www.austlii.edu.au/cgi-bin/viewdoc/au/legis/cth/consol_act/ca1968133/s40.html)
 
 
 Where the reproduction is of part of a published literary work (other than a computer program or an electronic compilation such as a database) or a published dramatic work in electronic form, the reproduction contains a reasonable portion of the work if the number of words copied does not exceed, in total, 10% of the number of words in the work or, if the work is divided into chapters, the reproduction contains only the whole or part of a single chapter of the work, even though the number of words copied exceeds, in total, 10% of the number of words in the work[^AUTOREPLACEDCAs102AENDREPLACE]
 
 
-[^AUTOREPLACEDCAs102AENDREPLACE]: _CA_ s 10(2A)
+[^AUTOREPLACEDCAs102AENDREPLACE]: _CA_ [ss 40(5) (table item 2) and 40(8)](https://www.austlii.edu.au/cgi-bin/viewdoc/au/legis/cth/consol_act/ca1968133/s40.html)
 
 **Note**: These are deemed to be fair dealings, but are not exhaustive. It might be fair to reproduce quantitatively more in all the circumstances.
 
@@ -239,7 +239,7 @@ The fact that news coverage is interesting or may even be entertaining does not 
 News reported with humour may still fall within the ambit of the fair dealing provisions.[^AUTOREPLACEDTCNChannelNinePtyLtdvNetworkTenLtd200255IPR112at66perContiJandat98perHelyJENDREPLACE]
 
 
-[^AUTOREPLACEDTCNChannelNinePtyLtdvNetworkTenLtd200255IPR112at66perContiJandat98perHelyJENDREPLACE]: _TCN Channel Nine Pty Ltd v Network Ten Ltd_ (2002) 55 IPR 112 at [66] per Conti J and at [98] per Hely J
+[^AUTOREPLACEDTCNChannelNinePtyLtdvNetworkTenLtd200255IPR112at66perContiJandat98perHelyJENDREPLACE]: _TCN Channel Nine Pty Ltd v Network Ten Ltd_ [[2001] FCA 108](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2001/108.html) at [66] per Conti J; _TCN Channel Nine Pty Ltd v Network Ten Pty Ltd_ [[2002] FCAFC 146](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCAFC/2002/146.html); (2002) 55 IPR 112 at [98] per Hely J
 
 ### Disability Access
 
@@ -614,7 +614,7 @@ Payment under this licence is made to the Copyright Agency Limited (CA), which i
 There are ongoing issues within Australia regarding the available defences and exceptions under the _Copyright Act_.  Particularly, a number of review bodies, the Australian Law Reform Commission (ALRC) and the Australian Government Productivity Commission (PC),  have recommended that Australia adopt a fair use provision modelled off the US doctrine of fair use to replace our current fair dealing provisions.[^AUTOREPLACEDAustralianLawReformCommissionCopyrightandtheDigitalEconomyFinalReportMo1222014TheAustralianGovernmentProductivityCommissionIntellectualPropertyArrangementsFinalReport2016ENDREPLACE]
 
 
-[^AUTOREPLACEDAustralianLawReformCommissionCopyrightandtheDigitalEconomyFinalReportMo1222014TheAustralianGovernmentProductivityCommissionIntellectualPropertyArrangementsFinalReport2016ENDREPLACE]:  Australian Law Reform Commission, Copyright and the Digital Economy, Final Report Mo. 122 (2014); The Australian Government Productivity Commission, Intellectual Property Arrangements, Final Report (2016)
+[^AUTOREPLACEDAustralianLawReformCommissionCopyrightandtheDigitalEconomyFinalReportMo1222014TheAustralianGovernmentProductivityCommissionIntellectualPropertyArrangementsFinalReport2016ENDREPLACE]:  Australian Law Reform Commission, Copyright and the Digital Economy, Final Report No 122 (2014); The Australian Government Productivity Commission, Intellectual Property Arrangements, Final Report (2016)
 
 **Video overview by Nicolas Suzor on [Reform for Australian Copyright Defences and Exceptions](https://www.youtube.com/watch?v=Y7KIgHNkr6w&list=PLa0bKPnUKQrzsxtMxKxWy_Ed2KWNs-s0u&index=3).**  
 

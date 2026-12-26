@@ -60,7 +60,7 @@ There are a few categories of subject matter that are considered not patentable.
 [^AUTOREPLACEDPAs183ENDREPLACE]: _PA_ s 18(3)
 [^pa501a]: _PA_ s 50(1)(a)
 [^AUTOREPLACEDReLuminisPtyLtdFertilitiescentrumAB200462IPR420ENDREPLACE]: __Re Luminis Pty Ltd & Fertilitiescentrum AB__(2004) 62 IPR 420
-[^Wrigley]: See _WM Wrigley Jr Co v Cadbury Schweppes Pty Ltd_ (2005) 66 IRP 298 [315]
+[^Wrigley]: See _WM Wrigley Jr Co v Cadbury Schweppes Pty Ltd_ (2005) 66 IPR 298 [315]
 
 According to s 18 of the _Act_ (2): Human beings, and the biological processes for their generation, are not patentable inventions. This means that generally, methods of in vitro fertilisation are excluded from patentability.
 
@@ -93,7 +93,7 @@ In order to be a patentable invention, the invention must be a manner of manufac
 
 The meaning of manner of manufacture has been debated by the Australian High Court. In the case of _National Research Development Corporation v Commissioner of Patents_[^AUTOREPLACED1959102CLR252269ENDREPLACE] it was concluded that:
 
-[^AUTOREPLACED1959102CLR252269ENDREPLACE]:  (1959) 102 CLR 252, [269]
+[^AUTOREPLACED1959102CLR252269ENDREPLACE]:  (1959) 102 CLR 252, 269
 
 >the correct inquiry to determine manner of manufacture is 'not into the meaning of a word so much as the breadth of the concept which the law has developed by its consideration of the text and purpose of the _Statute of Monopolies_.
 
@@ -136,7 +136,7 @@ Held:  producing an improved curve image is commercially useful in the field of 
 </div>
 
 <div markdown="block" class="box  case">
-##### _CCOM Pty Ltd v Jiejing Pty Ltd_ [1994] FCA 902
+##### _CCOM Pty Ltd v Jiejing Pty Ltd_ [[1994] FCA 1168](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1994/1168.html); (1994) 51 FCR 260
 
 Facts: Chinese language word processor. Based on an algorithm. Involved using ordinary English keyboard but placing parts of common Chinese characters on keys.
 
@@ -171,7 +171,7 @@ Held: The Court held that the invention was patentable subject matter as there i
 </div>
 
 <div markdown="block" class="box  case">
-##### _Welcome Real-Time v Catuity_ (2001) FCA 445 (Heerey J)
+##### _Welcome Real-Time SA v Catuity Inc_ [[2001] FCA 445](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2001/445.html); (2001) 113 FCR 110 (Heerey J)
 
 Facts: Patent for a method of operating a customer loyalty scheme by configuring a smart card.
 
@@ -325,7 +325,7 @@ A patent must involve an inventive step. According to ss 18(1)(b)(ii) and 7(2) o
 
 [^Aktie]: Aktiebolaget Hässle v Alphapharm Pty Ltd (2002) 212 CLR 411, 426 [30]
 
-[^Meyers]: Meyers Taylor Pty Ltd v Vicarr Industries Ltd (1977) 137 CLR 28, 249 (Aicken J
+[^Meyers]: Meyers Taylor Pty Ltd v Vicarr Industries Ltd (1977) 137 CLR 228, 249 (Aickin J)
 
 **Video overview by Shiva Abassi  on [Inventive Step](https://www.youtube.com/watch?v=Pvi38hb98hY).**
 
@@ -368,7 +368,7 @@ The question of whether an invention makes a substantial contribution as claimed
 
 An invention must be 'useful' to be eligible for a patent.[^PA181C]
 Pursuant to s 18(1)(c) (which still apply post-Raising the Bar) an invention must operate as claimed or produce the claimed result if the steps are followed by a person skilled in the art.
-As a result of the Raising the Bar Amendments,  ss 18(1)(c) and 18(1A)(c) were added which inserted a new definition of 'useful' in s 7A.
+As a result of the Raising the Bar Amendments, s 7A was added, which inserted a new definition of 'useful' for ss 18(1)(c) and 18(1A)(c).
 
 7A Meaning of useful:
 
@@ -410,7 +410,7 @@ Pursuant to s 9 of the _Act_ the following acts are not considered to be secret 
 
 *	Any use of the invention by or on behalf of the Commonwealth, a State, or a Territory.
 
-There is a new 12 months grace period in respect of secret use.[^AUTOREPLACEDPAs9ENDREPLACE] The grace period provisions in s 24 apply to any secret use of the invention made within 12 months of filing a complete application (as opposed to a provisional application). In other words, secret use will be treated in the same way as public use as far as the grace period is concerned.
+There is a new 12 months grace period in respect of secret use.[^AUTOREPLACEDPAs9ENDREPLACE] The grace period in s 9(e) of the _Act_ and reg 1.6 of the _Patents Regulations 1991_ applies to any secret use of the invention made within 12 months of filing a complete application (as opposed to a provisional application). In other words, secret use will be treated in the same way as public use as far as the grace period is concerned.
 
 [^AUTOREPLACEDPAs9ENDREPLACE]: _PA_ s 9
 

@@ -41,7 +41,7 @@ Ownership, within s6 of the *Statute of Monopolies* traditionally referred to th
 There can be joint owners of a patent.[^AUTOREPLACEDs31ENDREPLACE] Joint owners take the patent as tenants in common[^AUTOREPLACEDs161aENDREPLACE] Each is entitled to work the invention without accounting to the others[^AUTOREPLACEDs161bENDREPLACE] However, all joint owners must consent to the grant of a licence or assignment of an interest. (s 16(1)(c))) The  Commissioner of Patents will be engaged to resolve instances of dispute between co-owners of a patent.[^AUTOREPLACEDs17ENDREPLACE]
 
 
-[^AUTOREPLACEDs31ENDREPLACE]: s 31
+[^AUTOREPLACEDs31ENDREPLACE]: ss 16, 63
 
 [^AUTOREPLACEDs161aENDREPLACE]: s 16(1)(a)
 
@@ -139,7 +139,7 @@ An exclusive licensee may commence infringement proceedings.[^AUTOREPLACEDs1201E
 An exclusive licensee means a licensee under a licence granted by the patentee and conferring on the licensee, or on the licensee and persons authorised by the licensee, the right to exploit the patented invention throughout the patent area to the exclusion of the patentee and all other persons.[^AUTOREPLACEDExparteBritishNylonSpinners1963109CLR336ENDREPLACE]
 
 
-[^AUTOREPLACEDExparteBritishNylonSpinners1963109CLR336ENDREPLACE]: *Ex parte British Nylon Spinners* (1963) 109 CLR 336
+[^AUTOREPLACEDExparteBritishNylonSpinners1963109CLR336ENDREPLACE]: Sch 1 (definition of 'exclusive licensee'). See also *Ex parte British Nylon Spinners* (1963) 109 CLR 336 (on the definition in the _Patents Act 1952_ (Cth))
 
 Multiple exclusive licenses for patents in respect of different uses of the invention are not permitted.[^AUTOREPLACEDBristolMyersSquibbCompanyvApotexPtyLtdNo52013FCA1114425439perYatesJENDREPLACE]
 
@@ -184,7 +184,7 @@ The pith and marrow refers to the 'essence and substance' of the invention.[^AUT
 [^Catnic]:  _Catnic Components Ltd v Hill & Smith Ltd_ [1982] RPC 183, 243; _Fresenius Medical Care Australia Pty Ltd v Gambro Pty Ltd_ (2005) 67 IPR 230, 245.
 
 <div markdown="block" class="box  case">
-##### _Catnic Components Ltd v Hill & Smith Ltd_ (No 1) (1982) RPC 183
+##### _Catnic Components Ltd v Hill & Smith Ltd_ (No 1) [1982] RPC 183
 
 Facts: Patent for steel lintels for use in spanning the spaces above window and door openings. Specification required a bar to “extend vertically”. Hill created a virtually identical invention that had a bar that extended upwards 6 degrees from being vertical. The device worked entirely in the same way as Catnic's invention. Created invention that worked in entirely same way as patentee’s invention but was 6 degrees from vertical.
 
@@ -213,7 +213,7 @@ Section 117 of the _Act_ outlines the doctrine of contributory infringement.
 
 The mere completion of supply of the patentable product amounts to infringement. It is immaterial whether the product is put to an infringing use.[^AUTOREPLACEDCollinsvNorthernTerritory2007161FCR54961FrenchJGenericHealthPtyLtdvOtsukaPharmaceuticalCoLtd2013296ALR50140ENDREPLACE]
 
-[^AUTOREPLACEDCollinsvNorthernTerritory2007161FCR54961FrenchJGenericHealthPtyLtdvOtsukaPharmaceuticalCoLtd2013296ALR50140ENDREPLACE]: _Collins v Northern Territory_ (2007) 161 FCR 549, [61] French J; _Generic Health Pty Ltd v Otsuka Pharmaceutical Co Ltd_ (2013) 296 ALR 50, [140]
+[^AUTOREPLACEDCollinsvNorthernTerritory2007161FCR54961FrenchJGenericHealthPtyLtdvOtsukaPharmaceuticalCoLtd2013296ALR50140ENDREPLACE]: _Collins v Northern Territory_ (2007) 161 FCR 549, [61] French J; _Generic Health Pty Ltd v Otsuka Pharmaceutical Co Ltd_ (2013) 296 ALR 50, [104]
 
 
 In *Apotex Pty Ltd v Sanofi-Aventis Australia Pty Ltd & Ors* [2013] HCA 50, this defence was raised but could not be made out.
@@ -322,7 +322,7 @@ In 1970 the _Patent Co-operation Treaty_ (_PCT_) was drafted. The _PCT_ was draf
 _The Agreement on Trade-Related Aspects of Intellectual Property Rights_ (_TRIPS_), which built upon the foundations of the _PCT_ was enacted to address the gap in the laws and the demands of modern technology and innovation, _TRIPS_ is administered by the World Trade Organisation (WTO) and seeks to facilitate international trade and promote stability in the global economy by setting minimum standards for IP. _TRIPS_ sought to further minimise the deviations between national patent laws. For instance in Australia, as a result of TRIPS, the term of patent protection was increased from 16 years to the international standard of 20 years.[^AUTOREPLACEDArticle12TRIPSENDREPLACE]
 
 
-[^AUTOREPLACEDArticle12TRIPSENDREPLACE]: Article 12 TRIPS
+[^AUTOREPLACEDArticle12TRIPSENDREPLACE]: Article 33 TRIPS
 
 TRIPS also set out the basic criteria for patentability. Pursuant to Article 27 Patentable subject matter is considered to be:
 

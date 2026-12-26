@@ -225,11 +225,11 @@ _TMA_ s 41(4) applies where the trade mark is to some extent adapted to distingu
 * (iii) Any other circumstances.[^AUTOREPLACED1999ATMO90ENDREPLACE]
 
 
-[^AUTOREPLACED1999ATMO90ENDREPLACE]: [1999] ATMO 90
+[^AUTOREPLACED1999ATMO90ENDREPLACE]: [[1999] ATMO 96](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ATMO/1999/96.html)
 
-In *Gazal Apparel Pty Ltd v Fine Lines Extraordinary Apparel Pty Ltd*,[^AUTOREPLACED1999ATMO90ENDREPLACE] it was held that the word combination 'Fineform' had some descriptive connotation, but it is not one most appropriate for normal description of the goods in question. When combined with the other relevant factors (evidence of sales, promotion, etc), the trade mark 'Fineform' for lingerie could be registered.
+In *Fine Lines Extraordinary Apparel Pty Ltd v Gazal Apparel Pty Ltd*,[^AUTOREPLACED1999ATMO90ENDREPLACE] it was held that the word combination 'Fineform' had some descriptive connotation, but it is not one most appropriate for normal description of the goods in question. When combined with the other relevant factors (evidence of sales, promotion, etc), the trade mark 'Fineform' for lingerie could be registered.
 
-[^AUTOREPLACED1999ATMO90ENDREPLACE]: [1999] ATMO 90
+[^AUTOREPLACED1999ATMO90ENDREPLACE]: [[1999] ATMO 96](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ATMO/1999/96.html)
 
 
 
@@ -291,7 +291,7 @@ In *Woolworths Limited v BP p.l.c.*,[^AUTOREPLACED2013ATMO61ENDREPLACE] Woolwort
 
 ### Contrary to Law and Scandalous Trade Marks
 
-A trade mark will be contrary to law if its use would violate another law,[^AUTOREPLACEDTMAs42bENDREPLACE] (such as defamation, copyright, or Australian Consumer Law, [Competition and Consumer Act (Cth) 2010](https://www.legislation.gov.au/Details/C2018C00437)) or if the trade mark is not allowed to be registered pursuant to law (e.g. Sydney Olympics, Melbourne Commonwealth Games, Australian Grand Prix). See, for example, *[Advantage Re-A-Car v Advantage Car Rental P/L](http://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2001/683.html)*.[^AUTOREPLACED2001FCA683ENDREPLACE] where the trade mark was refused because it would contravene the *Copyright Act 1968* (Cth), as it would give rise to copyright infringement of an artistic work.
+A trade mark will be contrary to law if its use would violate another law,[^AUTOREPLACEDTMAs42bENDREPLACE] (such as defamation, copyright, or Australian Consumer Law, [Competition and Consumer Act (Cth) 2010](https://www.legislation.gov.au/Details/C2018C00437)) or if the trade mark is not allowed to be registered pursuant to law (e.g. Sydney Olympics, Melbourne Commonwealth Games, Australian Grand Prix). See, for example, *[Advantage-Rent-A-Car Inc v Advantage Car Rental Pty Ltd](http://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2001/683.html)*.[^AUTOREPLACED2001FCA683ENDREPLACE] where the trade mark was refused because it would contravene the *Copyright Act 1968* (Cth), as it would give rise to copyright infringement of an artistic work.
 
 
 [^AUTOREPLACEDTMAs42bENDREPLACE]: _TMA_ s 42(b)
@@ -389,11 +389,11 @@ The case concerned coke bottle lollies, which used a similar shape that Coca-Col
 **Video overview by Laura O'Brien on the [Test of Substantial Identity](https://www.youtube.com/watch?v=KTluc6T23oY)**[^AUTOREPLACED1999FCAFC1020ENDREPLACE]
 
 
-[^AUTOREPLACED1999FCAFC1020ENDREPLACE]: [1999] FCAFC 1020
+[^AUTOREPLACED1999FCAFC1020ENDREPLACE]: [[1999] FCA 1020](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1999/1020.html)
 
-In *Woolworths v Register of Trade Marks*,[^AUTOREPLACED1999FCAFC1020ENDREPLACE] the 'Woolworths Metro' logo was held to be registrable, despite the fact that the word 'metro' was already registered. This is because when the logo, which included wavy lines, was compared to the word, they could not be said to be similar.
+In *Registrar of Trade Marks v Woolworths Ltd*,[^AUTOREPLACED1999FCAFC1020ENDREPLACE] the 'Woolworths Metro' logo was held to be registrable, despite the fact that the word 'metro' was already registered. This is because when the logo, which included wavy lines, was compared to the word, they could not be said to be similar.
 
-[^AUTOREPLACED1999FCAFC1020ENDREPLACE]: [1999] FCAFC 1020[^AUTOREPLACED2003FCA901ENDREPLACE]
+[^AUTOREPLACED1999FCAFC1020ENDREPLACE]: [[1999] FCA 1020](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1999/1020.html)[^AUTOREPLACED2003FCA901ENDREPLACE]
 
 
 [^AUTOREPLACED2003FCA901ENDREPLACE]: [2003] FCA 901
@@ -460,7 +460,7 @@ In *[Wingate Marketing v Levi Strauss](http://www.austlii.edu.au/cgi-bin/viewdoc
 
 [^AUTOREPLACED2000FCA1539ENDREPLACE]: [2000] FCA 1539 compared the applicants trade mark 'Hill of Grace' with the respondents' 'Hill of Gold' and concluded that there was no infringement. The judgement applied the common law test for deceptive similarity by considering the impression an ordinary person with ordinary recollection would derive from the marks. The case turned on the finding of a distinct character of the metaphorical connotations of the marks. Notably, the case established that evidence as to reputation of the initial mark was not relevant to proving infringement by deceptive similarity where the initial mark is not notoriously so ubiquitous that consumers must be familiar with it.[^AUTOREPLACEDDistinguishingWoolworthsvRegisterofTradeMarks1999FCAFC1020andCocaColaCovAllFectDistributorsLtd199996FCR107ENDREPLACE]
 
-[^AUTOREPLACEDDistinguishingWoolworthsvRegisterofTradeMarks1999FCAFC1020andCocaColaCovAllFectDistributorsLtd199996FCR107ENDREPLACE]: Distinguishing *Woolworths v Register of Trade Marks* [1999] FCAFC 1020 and *Coca Cola Co v All-Fect Distributors Ltd* (1999) 96 FCR 107
+[^AUTOREPLACEDDistinguishingWoolworthsvRegisterofTradeMarks1999FCAFC1020andCocaColaCovAllFectDistributorsLtd199996FCR107ENDREPLACE]: Distinguishing *Registrar of Trade Marks v Woolworths Ltd* [[1999] FCA 1020](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1999/1020.html) and *Coca Cola Co v All-Fect Distributors Ltd* (1999) 96 FCR 107
 
 
 

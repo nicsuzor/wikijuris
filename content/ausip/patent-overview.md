@@ -62,7 +62,7 @@ Not all pharmaceutical patent applications are automatically given the extension
 
 1. The claim must define a pharmaceutical substance per se or a substance produced by recombinant DNA technology. For a pharmaceutical substance per se, it must be must be disclosed and claimed, including compounds, active metabolites, a composition or a mixture of substances, and it must be unqualified by process, temporal or environmental components.[^LTS]
 
-[^LTS]: _LTS Lohmann Therapie-Systeme Gmbh & Co KH_ [2002]
+[^LTS]: _LTS Lohmann Therapie-Systeme GmbH & Co KG_ [[2002] APO 12](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/APO/2002/12.html)
 
 2. Must be included in the Australian Register for Therapeutic Goods (ARTG). A substance can be included in the ARTG if it is included in some way. The substance does not have to be explicitly named as an active ingredient to be considered ‘included’ and can be an impurity, which has been noted.
 
@@ -157,4 +157,4 @@ The Statute of Monopolies became the foundation for later developments in patent
 
 The notion of patent law, like many Australian laws comes from the Anglo-Saxton heritage of the UK. The letters patent was the first type of patent which was issued by the Crown. These letters patent provided the recipient with their rights to practice their trade or craft.
 
-The States and Territories enacted the first patent laws in Australia independently. It wasn’t until 1903 that a Commonwealth Act was enacted, _Patents Act 1903_ (Cth) This was enacted pursuant to the Constitution under s 51 (xviii). Since this time there have been a number of changes to the _Patents Act_. The current _Act_, which is in force, is a result of changing times in technology and innovation. Alongside the legislation is the _Patents Regulation 1991_ (Cth), which is positioned to compliment the _Act_.
+The States and Territories enacted the first patent laws in Australia independently. It wasn’t until 1903 that a Commonwealth Act was enacted, _Patents Act 1903_ (Cth) This was enacted pursuant to the Constitution under s 51 (xviii). Since this time there have been a number of changes to the _Patents Act_. The current _Act_, which is in force, is a result of changing times in technology and innovation. Alongside the legislation is the _Patents Regulations 1991_ (Cth), which is positioned to compliment the _Act_.

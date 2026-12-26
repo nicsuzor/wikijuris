@@ -23,8 +23,8 @@ The origins of trade mark law can be traced back to medieval times when traders 
 
 In Australia, there are a number sources of trade mark law including:
 
-1. [Trade Mark Act 1995 (Cth)](https://www.legislation.gov.au/Details/C2019C00085);
-2. [Trade Mark Regulations 1995 (Cth)](https://www.legislation.gov.au/Details/F2018C00773);
+1. [Trade Marks Act 1995 (Cth)](https://www.legislation.gov.au/Details/C2019C00085);
+2. [Trade Marks Regulations 1995 (Cth)](https://www.legislation.gov.au/Details/F2018C00773);
 3. International law and treaties; and
 4. The common law tort of passing off.
 
@@ -55,7 +55,7 @@ The process of registering trade marks involves seven steps.
 3.	Acceptance/Rejection: The Trade Mark Office either accepts or rejects the trade mark;
 4.	Opposition: The Trade Mark Office advertises the trade mark for two months, during which time any third party can object to the trade mark;
 5.	Registration: If no oppositions are lodged, or after oppositions are successfully overcome, the trade mark is registered;
-6.	Renewal: A trade mark is valid for 10 years, and must be renewed every 10 years to remain on foot under s 75 _TMA_;
+6.	Renewal: A trade mark is valid for 10 years under s 72(3) _TMA_, and must be renewed every 10 years to remain on foot under s 75 _TMA_;
 7.	Amendment/Cancellation: Once a trade mark is registered, it can be amended or cancelled on application of interested third parties or the registrar. The onus is on the party seeking the amendment or cancellation.
 
 The process of registering domestic and international applications for trade marks will be discussed in the following chapter.
@@ -148,7 +148,7 @@ There are four types of trade marks which can be registered:
 
 ## Non-Traditional Trade Marks
 
-Trade marks come in many different forms. Section 7 of the TMA defines "sign" to include any letter, word, name, signature, numeral, device, brand, heading, label, ticket, aspect of packaging, shape, colour, sound or scent, or any combination of those.
+Trade marks come in many different forms. Section 6 of the TMA defines "sign" to include any letter, word, name, signature, numeral, device, brand, heading, label, ticket, aspect of packaging, shape, colour, sound or scent, or any combination of those.
 
 ### Aspect of Packaging, Shape
 

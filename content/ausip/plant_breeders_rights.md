@@ -51,10 +51,10 @@ While there is some flexibility in TRIPs over how to ‘effectively’ protect p
 
 ## Territory and Duration
 
-PBR are territorial in nature, and varieties need to be registered in the country in which protection is sought. The duration of PBR is generally 25 years for trees and vines and 20 years for all other plants[^AUTOREPLACEDArt9UPOV1991ENDREPLACE].
+PBR are territorial in nature, and varieties need to be registered in the country in which protection is sought. The duration of PBR is generally 25 years for trees and vines and 20 years for all other plants[^upov_art19].
 
 
-[^AUTOREPLACEDArt9UPOV1991ENDREPLACE]: Art. 9, UPOV 1991
+[^upov_art19]: [Art. 19](https://www.austlii.edu.au/cgi-bin/viewdoc/au/other/dfat/treaties/ATS/2000/6.html), UPOV 1991
 
 ## A Very Brief History of Plant Breeders’ Rights
 
@@ -225,7 +225,7 @@ Table:
 
 
 [^AUTOREPLACEDs434PBRActENDREPLACE]: s 43(4), _PBR Act_
-|Has not been exploited or has been only recently exploited| See s 43(1)(5) and (6) of the _PBR Act_ for the definitions, but generally this means that the variety has not been sold in Australia more than one year before the date of lodging the application; or outside of Australia: more than six years before that date (for trees and vines) or more than four years before that date (in all other cases).|
+|Has not been exploited or has been only recently exploited| See s 43(1)(e), (5) and (6) of the _PBR Act_ for the definitions, but generally this means that the variety has not been sold in Australia more than one year before the date of lodging the application; or outside of Australia: more than six years before that date (for trees and vines) or more than four years before that date (in all other cases).|
 
 In addition to the above criteria, a new plant variety has to be named in accordance with s 27 of the _PBR Act_.
 
@@ -277,7 +277,7 @@ Section 17 of the _PBR Act_ sets out that in certain (limited) circumstances the
 [^AUTOREPLACEDs171eENDREPLACE]: s 17(1)(e
 
 
-Therefore, in certain circumstances, growers can save propagating material to sow in following years. There has been some doubt about the practical effect of the farm-saved seed exception after the Federal Court’s decision of _Cultivaust v Grain Pool Pty Ltd_[^AUTOREPLACED2005FCAFC223ENDREPLACE].
+Therefore, in certain circumstances, growers can save propagating material to sow in following years. There has been some doubt about the practical effect of the farm-saved seed exception after the Full Federal Court’s decision of _Cultivaust v Grain Pool Pty Ltd_[^AUTOREPLACED2005FCAFC223ENDREPLACE].
 
 
 [^AUTOREPLACED2005FCAFC223ENDREPLACE]: [2005] FCAFC 223
@@ -293,7 +293,7 @@ Another important feature of PBR are essentially derived varieties (EDVs). In sh
 Before recent changes, a declaration of EDV could only be made if there was an application for or grant of a PBR in respect of the alleged EDV. In other words, the only way a PBR rights holder can seek redress for EDV was if the later variety is registered for PBR. Now, however, the Intellectual Property Laws Amendment (Productivity Commission Response Part 1 and Other Measures) Act 2018 (Cth) has amended the PBR Act so that an EDV declaration can be made in respect of a non-PBR plant varieties[^AUTOREPLACEDs40PBRActENDREPLACE].
 
 
-[^AUTOREPLACEDs40PBRActENDREPLACE]: s 40, _PBR Act_
+[^AUTOREPLACEDs40PBRActENDREPLACE]: [ss 41A–41F](https://www.legislation.gov.au/C2004A04783/latest/text), _PBR Act_
 
 ## Patents, Names and Licences
 
@@ -345,10 +345,10 @@ Specific clauses may relate to terminating the contract, costs and terms of use,
 
 ## Australian PBR Cases
 
-  * Unordered List Item_Sun World International Inc v Registrar, Plant Breeder’s Rights_ [1997] FCA 924;
+  * Unordered List Item_Sun World International Inc v Registrar, Plant Breeder’s Rights_ [[1998] FCA 1260](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1998/1260.html);
   * _Grain Pool of WA v The Commonwealth_ [2000] HCA 14;
   * _Cultivaust Pty Ltd v Grain Pool Pty Ltd_ [2005] FCAFC 223;
-  * _Fleming’s Nurseries Pty Ltd v Sicliano_ [2006] FCA 757;
+  * _Fleming’s Nurseries Pty Ltd v Siciliano_ [2006] FCA 757;
   * _Fleming’s Nurseries Pty Ltd v Hannaford_ [2008] FCA 591;
   * _Elders Rural Services Australia Limited v Registrar of Plant Breeder’s Rights_ [2012] FCAFC 14;
   * _Buchanan Turf Supplies Pty Ltd v Registrar of Trade Marks_ [2015] FCA 756.

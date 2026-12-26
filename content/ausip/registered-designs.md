@@ -24,7 +24,7 @@ For designers to get protection, a design must be registered before any manufact
 </div>
 
 <div markdown="block" class="box warning">
-**The _Designs Act 2003 (Cth)_ was recently amended.** The Designs Amendment (Advisory Council on Intellectual Property Response) Act 2020 received Royal Assent on 10 September 2021. It introduce a 12-month grace period, which means designers will no longer lose their ability to protect their products if they do not register before they commence production or publish their plans. The amending Act also removed the option for designers to publish a design without registration. 
+**The _Designs Act 2003 (Cth)_ was recently amended.** The Designs Amendment (Advisory Council on Intellectual Property Response) Act 2021 received Royal Assent on 10 September 2021. It introduce a 12-month grace period, which means designers will no longer lose their ability to protect their products if they do not register before they commence production or publish their plans. The amending Act also removed the option for designers to publish a design without registration. 
 </div>
 
 
@@ -77,9 +77,9 @@ There must be regard to:
 The owner of a design is entitled to apply for its registration.[^AUTOREPLACEDDAs13ENDREPLACE] A design application may be in respect of more than one design.[^AUTOREPLACEDDAs21ENDREPLACE] Registration occurs without substantive examination - only the formal requirements are checked.[^AUTOREPLACEDDAss2439and40ENDREPLACE]
 
 
-[^AUTOREPLACEDDAs13ENDREPLACE]: _DA_ s 13
+[^AUTOREPLACEDDAs13ENDREPLACE]: _DA_ ss 13 and 21(1)
 
-[^AUTOREPLACEDDAs21ENDREPLACE]: _DA_ s 21
+[^AUTOREPLACEDDAs21ENDREPLACE]: _DA_ s 22
 
 [^AUTOREPLACEDDAss2439and40ENDREPLACE]: _DA_ ss 24, 39 and 40
 
@@ -153,12 +153,10 @@ In *Review Australia Pty Ltd v Innovative Lifestyle Investments Pty Ltd* (2008
 
 ## Infringement
 
-Infringement proceedings can be brought once the design is examined and a certificate of examination is issued.[^AUTOREPLACEDDAs733ENDREPLACE] The onus is on the registered owner to show infringement.[^AUTOREPLACEDDAs722ENDREPLACE] Infringement occurs when, without licence or authority:[^AUTOREPLACEDDAs71ENDREPLACE]
+Infringement proceedings can be brought once the design is examined and a certificate of examination is issued.[^AUTOREPLACEDDAs733ENDREPLACE] The onus is on the registered owner to show infringement. Infringement occurs when, without licence or authority:[^AUTOREPLACEDDAs71ENDREPLACE]
 
 
 [^AUTOREPLACEDDAs733ENDREPLACE]: _DA_ s 73(3)
-
-[^AUTOREPLACEDDAs722ENDREPLACE]: _DA_ s 72(2)
 
 [^AUTOREPLACEDDAs71ENDREPLACE]: _DA_ s 71
 
@@ -207,7 +205,7 @@ Reproduction of an artistic work is an infringement.[^AUTOREPLACEDCAs31ENDREPLAC
 2D <-> 3D reproduction of an artistic work is an infringement.[^AUTOREPLACEDCAs21ENDREPLACE]  Artistic work includes paintings etc; buildings and models; and works of artistic craftsmanship.  Reproduction of works of artistic craftsmanship is also an infringement (3D to 3D).
 
 
-[^AUTOREPLACEDCAs21ENDREPLACE]: _CA_ s 21
+[^AUTOREPLACEDCAs21ENDREPLACE]: _CA_ s 21(3)
 
 **Application on a 3D object**
 
@@ -249,7 +247,7 @@ Corresponding design “means visual features of shape or configuration which, w
 
 
 <div markdown="block" class="box  case">
-##### _Coogi v Hysport_ (1998) 157 ALR 247
+##### _Coogi v Hysport_ [[1998] FCA 1059](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1998/1059.html); (1998) 86 FCR 154
 
 The first production run of a knitted fabric was a work of artistic craftsmanship.  Produced by refining a mechanical process in line with aesthetic decisions. Could show reproduction of a substantial part of the fabric by showing that another fabric had “the essential 'look'” of the original. Objective similarity not made out on the facts.
 
@@ -275,7 +273,7 @@ It is not an infringement of copyright in an artistic work to reproduce if repro
 
 
 <div markdown="block" class="box  case">
-##### _Burge v Swarbrick_ (2007) HCA 17
+##### _Burge v Swarbrick_ [[2007] HCA 17](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/2007/17.html)
 
 Naval architect hand-built life size prototype ('plug') for fibreglass moulds. Held - not a work of artistic craftsmanship. Matters of visual and aesthetic appeal were secondary to function. Therefore s 77 removed copyright protection.
 

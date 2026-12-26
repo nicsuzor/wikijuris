@@ -53,7 +53,7 @@ Each of these elements will be considered in turn.
 This element is based on a requirement of secrecy. Should the information enter the public domain, the quality of confidence is lost. It is sufficient for relative secrecy[^AUTOREPLACEDGeevDayENDREPLACE], total secrecy is not required.
 
 
-[^AUTOREPLACEDGeevDayENDREPLACE]: Gee v Day
+[^AUTOREPLACEDGeevDayENDREPLACE]: _G v Day_ [1982] 1 NSWLR 24
 
 Information can be disclosed if recipient is under an obligation of confidence (usually a Non-Disclosure Agreement or NDA).
 
@@ -73,7 +73,7 @@ Have regard to:
 </div>
 
 <div markdown="block" class="box  case">
-##### _Argyll v Argyll_ [1967] Ch 30
+##### _Argyll v Argyll_ [1967] Ch 302
 
 
 
@@ -93,7 +93,7 @@ Leaked information was embarrassing to Cth Government. Once the information was 
 
 </div>
 <div markdown="block" class="box  case">
-##### _AG v Guardian (No 2) (Spycatcher)_
+##### _Attorney-General v Guardian Newspapers Ltd (No 2)_ [[1988] UKHL 6](https://www.bailii.org/uk/cases/UKHL/1988/6.html); [1990] 1 AC 109 and _Attorney-General (UK) v Heinemann Publishers Australia Pty Ltd_ [[1988] HCA 25](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/1988/25.html); (1988) 165 CLR 30 (Spycatcher)
 
   * Former MI5 agent moved to Tasmania to escape UK law and write a book revealing some MI5 secrets.
   * British could not enforce UK legislation here.
@@ -124,7 +124,7 @@ This cases asked whether a reasonable person in the position of the recipient wo
 </div>
 
 <div markdown="block" class="box  case">
-##### _AG v Guardian (No 2) (Spycatcher)_
+##### _Attorney-General v Guardian Newspapers Ltd (No 2)_ [[1988] UKHL 6](https://www.bailii.org/uk/cases/UKHL/1988/6.html); [1990] 1 AC 109 (Spycatcher)
 
 Duty not limited to relationships:
 > "also to include certain situations, beloved of law teachers, where an obviously confidential document is wafted by an electric fan out of a window into a crowded street, or when an obviously confidential document, such as a private diary, is dropped in a public place, and is then picked up by a passer-by” (Lord Goff, in obiter)
@@ -169,7 +169,7 @@ There are three main reasons that may be evoked under a just cause or excuse def
 
 
 <div markdown="block" class="box  case">
-##### _Corrs Pavey Whiting and Byrne v Collector of Customs_ (Vic) (1987) 10 IPR 53
+##### _Corrs Pavey Whiting and Byrne v Collector of Customs_ (Vic) [[1987] FCA 266](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1987/266.html); (1987) 10 IPR 53
 
 
 The applicant represented patentee; sought documents under FOI relating to importation of patented drug.
@@ -180,7 +180,7 @@ Gummow J, dissenting, discussed the existence public interest test, suggesting t
 </div>
 
 <div markdown="block" class="box  case">
-##### _Naomi Campbell v Mirror News_ (2004)
+##### _Campbell v MGN Ltd_ [[2004] UKHL 22](https://www.bailii.org/uk/cases/UKHL/2004/22.html); [2004] 2 AC 457
 
 Campbell's attendance at Narcotics Anonymous may have had the necessary degree of confidentiality (doubted on appeal).
 Confidence was lost by Campbell's deliberate courting of the media and an anti-drug reputation. (Public interest test).
