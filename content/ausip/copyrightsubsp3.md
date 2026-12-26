@@ -520,7 +520,7 @@ In Australia, a compilation will be protected by copyright as an original litera
 
 **Major Cases**
 <div markdown="block" class="box  case">
-#####  _Feist Publications Inc v Rural Telephone Service Co Inc._ (US)
+#####  _Feist Publications Inc v Rural Telephone Service Co Inc._, 499 US 340 (1991) (US)
 
 US position: original works must possess "some minimal degree of creativity"
 
