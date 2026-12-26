@@ -55,7 +55,7 @@ The process of registering trade marks involves seven steps.
 3.	Acceptance/Rejection: The Trade Mark Office either accepts or rejects the trade mark;
 4.	Opposition: The Trade Mark Office advertises the trade mark for two months, during which time any third party can object to the trade mark;
 5.	Registration: If no oppositions are lodged, or after oppositions are successfully overcome, the trade mark is registered;
-6.	Renewal: A trade mark is valid for 10 years, and must be renewed every 10 years to remain on foot under s 75 _TMA_;
+6.	Renewal: A trade mark is valid for 10 years under s 72(3) _TMA_, and must be renewed every 10 years to remain on foot under s 75 _TMA_;
 7.	Amendment/Cancellation: Once a trade mark is registered, it can be amended or cancelled on application of interested third parties or the registrar. The onus is on the party seeking the amendment or cancellation.
 
 The process of registering domestic and international applications for trade marks will be discussed in the following chapter.
