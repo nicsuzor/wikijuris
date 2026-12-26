@@ -196,7 +196,7 @@ The estate of John Huston successfully sought an injunction against a French tel
 
 </div>
 <div markdown="block" class="box  case">
-##### _Snow v The Eaton Centre Limited_ (1988) 70 CPR (2d) 105
+##### _Snow v The Eaton Centre Limited_ (1982) 70 CPR (2d) 105
 
 A Canadian shopping centre had bought a sculpture of 60 flying geese from the plaintiff. When the shopping centre tied Christmas ribbons around the necks of the geese, Snow applied for an injunction.
 The Ontario High Court ordered that the ribbons be removed, holding that the treatment of the sculpture was prejudicial to Snow's honour or reputation.
