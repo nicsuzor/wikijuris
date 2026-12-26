@@ -410,7 +410,7 @@ Pursuant to s 9 of the _Act_ the following acts are not considered to be secret 
 
 *	Any use of the invention by or on behalf of the Commonwealth, a State, or a Territory.
 
-There is a new 12 months grace period in respect of secret use.[^AUTOREPLACEDPAs9ENDREPLACE] The grace period provisions in s 24 apply to any secret use of the invention made within 12 months of filing a complete application (as opposed to a provisional application). In other words, secret use will be treated in the same way as public use as far as the grace period is concerned.
+There is a new 12 months grace period in respect of secret use.[^AUTOREPLACEDPAs9ENDREPLACE] The grace period in s 9(e) of the _Act_ and reg 1.6 of the _Patents Regulations 1991_ applies to any secret use of the invention made within 12 months of filing a complete application (as opposed to a provisional application). In other words, secret use will be treated in the same way as public use as far as the grace period is concerned.
 
 [^AUTOREPLACEDPAs9ENDREPLACE]: _PA_ s 9
 
