@@ -33,7 +33,7 @@ The duration of Crown copyright is 50 years.
 The Copyright Law Review Committee (CLRC) recommended the abolition of special privileges for the Crown in their report, *Crown Copyright* (2005), but the Australian Government did not implement these recommendations.
 
 
-##### Copyright Agency Limited v State of NSW [2007] FCAC 80
+##### Copyright Agency Limited v State of NSW [[2007] FCAFC 80](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCAFC/2007/80.html)
 
 The Copyright Tribunal heard a claim by the Copyright Agency Limited (CAL), whose members include surveyors, for orders under ss 183(5) and 183(A) of the Copyright Act 1968 (Cth) in respect of a number of surveyors' plans and the State of New South Wales' 'dealings' in respect of them. Following the determination of the Tribunal, questions of law were referred to the Full Federal Court.
 
