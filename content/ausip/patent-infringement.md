@@ -322,7 +322,7 @@ In 1970 the _Patent Co-operation Treaty_ (_PCT_) was drafted. The _PCT_ was draf
 _The Agreement on Trade-Related Aspects of Intellectual Property Rights_ (_TRIPS_), which built upon the foundations of the _PCT_ was enacted to address the gap in the laws and the demands of modern technology and innovation, _TRIPS_ is administered by the World Trade Organisation (WTO) and seeks to facilitate international trade and promote stability in the global economy by setting minimum standards for IP. _TRIPS_ sought to further minimise the deviations between national patent laws. For instance in Australia, as a result of TRIPS, the term of patent protection was increased from 16 years to the international standard of 20 years.[^AUTOREPLACEDArticle12TRIPSENDREPLACE]
 
 
-[^AUTOREPLACEDArticle12TRIPSENDREPLACE]: Article 12 TRIPS
+[^AUTOREPLACEDArticle12TRIPSENDREPLACE]: Article 33 TRIPS
 
 TRIPS also set out the basic criteria for patentability. Pursuant to Article 27 Patentable subject matter is considered to be:
 
