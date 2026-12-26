@@ -62,7 +62,7 @@ Not all pharmaceutical patent applications are automatically given the extension
 
 1. The claim must define a pharmaceutical substance per se or a substance produced by recombinant DNA technology. For a pharmaceutical substance per se, it must be must be disclosed and claimed, including compounds, active metabolites, a composition or a mixture of substances, and it must be unqualified by process, temporal or environmental components.[^LTS]
 
-[^LTS]: _LTS Lohmann Therapie-Systeme Gmbh & Co KH_ [2002]
+[^LTS]: _LTS Lohmann Therapie-Systeme GmbH & Co KG_ [[2002] APO 12](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/APO/2002/12.html)
 
 2. Must be included in the Australian Register for Therapeutic Goods (ARTG). A substance can be included in the ARTG if it is included in some way. The substance does not have to be explicitly named as an active ingredient to be considered ‘included’ and can be an impurity, which has been noted.
 
