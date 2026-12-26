@@ -77,9 +77,9 @@ There must be regard to:
 The owner of a design is entitled to apply for its registration.[^AUTOREPLACEDDAs13ENDREPLACE] A design application may be in respect of more than one design.[^AUTOREPLACEDDAs21ENDREPLACE] Registration occurs without substantive examination - only the formal requirements are checked.[^AUTOREPLACEDDAss2439and40ENDREPLACE]
 
 
-[^AUTOREPLACEDDAs13ENDREPLACE]: _DA_ s 13
+[^AUTOREPLACEDDAs13ENDREPLACE]: _DA_ ss 13 and 21(1)
 
-[^AUTOREPLACEDDAs21ENDREPLACE]: _DA_ s 21
+[^AUTOREPLACEDDAs21ENDREPLACE]: _DA_ s 22
 
 [^AUTOREPLACEDDAss2439and40ENDREPLACE]: _DA_ ss 24, 39 and 40
 
