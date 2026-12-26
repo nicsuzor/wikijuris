@@ -257,7 +257,7 @@ The Copyright Law Review Committee (CLRC) recommended the abolition of special p
 <div markdown="block" class="box  case">
 ##### _Copyright Agency Limited v State of NSW_ [[2007] FCAFC 80](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCAFC/2007/80.html)
 
-In the case of [Copyright Agency Limited v State of NSW](http://classic.austlii.edu.au/au/cases/cth/FCAFC/2007/80.html) the Copyright Tribunal heard a claim by the Copyright Agency Limited (CAL), whose members include surveyors, for orders under ss 183(5) and 183(A) of the _Copyright Act 1968_ (Cth) in respect of a number of surveyors' plans and the State of New South Wales' 'dealings' in respect of them. Following the determination of the Tribunal, questions of law were referred to the Full Federal Court.
+In the case of [Copyright Agency Limited v State of NSW](http://classic.austlii.edu.au/au/cases/cth/FCAFC/2007/80.html) the Copyright Tribunal heard a claim by the Copyright Agency Limited (CAL), whose members include surveyors, for orders under ss 183(5) and 183A of the _Copyright Act 1968_ (Cth) in respect of a number of surveyors' plans and the State of New South Wales' 'dealings' in respect of them. Following the determination of the Tribunal, questions of law were referred to the Full Federal Court.
 
 Held, that the New South Wales Government did not own copyright in the surveyors' plans. The court stressed that, when considering the issue of Crown copyright, it is important to understand the relevant legislation under which the works are created and its history.
 
