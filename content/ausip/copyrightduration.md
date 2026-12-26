@@ -64,8 +64,9 @@ As of January 1, 2019 copyright in unpublished literary, dramatic, and musical w
 
 Works that have not been made public will be protected by copyright for the same period as works that have been made public. Works that have not been made public will generally be protected for 70 years from the year in which the author dies. However, if a dramatic, musical or literary work (other than a computer program), or an engraving, is first made public before 1 January 2019 and the author died before the work was first made public, it will be protected by copyright for 70 years after the year in which the work was first made public. Similarly, if a dramatic, musical or literary work (other than a computer program), or an engraving, was not made public before 1 January 2019 and the author died before 1 January 1948, copyright will have expired.
 
-The copyright term for films and sound recordings, and copyright material owned by international organisations that have not been made public was also amended. In addition, the copyright term for works, sound recordings and films owned by a government were standardised. Unpublished material is no longer in perpetual copyright.[^AUTOREPLACEDCAs93ENDREPLACE]
+The copyright term for films and sound recordings, and copyright material owned by international organisations that have not been made public was also amended. In addition, the copyright term for works, sound recordings and films owned by a government were standardised.[^cas180] Unpublished material is no longer in perpetual copyright.[^AUTOREPLACEDCAs93ENDREPLACE]
 
+[^cas180]: _CA_ [s 180](https://www.austlii.edu.au/cgi-bin/viewdoc/au/legis/cth/consol_act/ca1968133/s180.html)
 
 For copyright material first made public before 1 January 2019 the copyright continues to subsist until 70 years after the calendar year in which the copyright material was first made public if the material was first made public before 1 January 2019.
 
