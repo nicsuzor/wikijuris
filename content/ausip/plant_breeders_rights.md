@@ -293,7 +293,7 @@ Another important feature of PBR are essentially derived varieties (EDVs). In sh
 Before recent changes, a declaration of EDV could only be made if there was an application for or grant of a PBR in respect of the alleged EDV. In other words, the only way a PBR rights holder can seek redress for EDV was if the later variety is registered for PBR. Now, however, the Intellectual Property Laws Amendment (Productivity Commission Response Part 1 and Other Measures) Act 2018 (Cth) has amended the PBR Act so that an EDV declaration can be made in respect of a non-PBR plant varieties[^AUTOREPLACEDs40PBRActENDREPLACE].
 
 
-[^AUTOREPLACEDs40PBRActENDREPLACE]: s 40, _PBR Act_
+[^AUTOREPLACEDs40PBRActENDREPLACE]: [ss 41A–41F](https://www.legislation.gov.au/C2004A04783/latest/text), _PBR Act_
 
 ## Patents, Names and Licences
 
