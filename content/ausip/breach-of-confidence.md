@@ -73,7 +73,7 @@ Have regard to:
 </div>
 
 <div markdown="block" class="box  case">
-##### _Argyll v Argyll_ [1967] Ch 30
+##### _Argyll v Argyll_ [1967] Ch 302
 
 
 
