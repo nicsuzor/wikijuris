@@ -148,7 +148,7 @@ Moral rights cannot be assigned. Even after the economic components of copyright
 
 As the moral rights are relatively new, no significant body of case law has been developed in Australia.
 
-Moral rights are loosely derived from the French system of droit moral. The French authorities are not directly relevant, but may serve as an illustration of the types of treatments which may be found to be derogatory in Australia.[^AUTOREPLACED2012FMCA2ENDREPLACE]
+Moral rights are loosely derived from the French system of droit moral. The French authorities are not directly relevant, but may serve as an illustration of the types of treatments which may be found to be derogatory in Australia.
 
 
 [^AUTOREPLACED2012FMCA2ENDREPLACE]: [2012] FMCA 2
@@ -163,12 +163,12 @@ The Federal Magistrates Court held that the new recording infringed Perez's righ
         - It created a false association that Perez had endorsed or deliberately associated himself with Fernandez; and
         - It caused Perez “anger and distress” (a subjective factor) and the false association was likely to be concerning for similar artists, who go to great lengths to control the people they are associated with (an objective factor).
     - It was also likely to be prejudicial to an audience who were more familiar with Perez's work, because it mocked Perez and sought to promote Fernandez at Perez's expense.
-Fernandez's use was not reasonable in the circumstances.[^AUTOREPLACED199671FCR37CarminaBuranacase1997FCA531ENDREPLACE]
+Fernandez's use was not reasonable in the circumstances.[^AUTOREPLACED2012FMCA2ENDREPLACE]
 
 
 [^AUTOREPLACED199671FCR37CarminaBuranacase1997FCA531ENDREPLACE]:  (1996) 71 FCR 37 (Carmina Burana case), [1997] FCA 531
 
-The case of [Schott Musik International Gmbh v Colossal Records Australia](http://classic.austlii.edu.au/au/cases/cth/FCA/1997/531.html) involved a a techno remix of a classical musical work and questioned whether this remix ‘debased’ the original. Before the introduction of moral rights, Section 55(2) previously prevented a recording artist from obtaining a statutory licence to record a musical work if the adaptation 'debases' the original work.
+The case of [Schott Musik International Gmbh v Colossal Records Australia](http://classic.austlii.edu.au/au/cases/cth/FCA/1997/531.html)[^AUTOREPLACED199671FCR37CarminaBuranacase1997FCA531ENDREPLACE] involved a a techno remix of a classical musical work and questioned whether this remix ‘debased’ the original. Before the introduction of moral rights, Section 55(2) previously prevented a recording artist from obtaining a statutory licence to record a musical work if the adaptation 'debases' the original work.
 
 The Federal Court held that a wide approach should be taken, taking into account the broad spectrum of community tastes and values.
 At first instance, Tamberlin J considered that “[t]he term 'debase' calls for a value judgment based on a significant lowering in integrity, value, esteem or quality of the work.”
