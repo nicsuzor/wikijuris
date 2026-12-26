@@ -174,9 +174,9 @@ Below is a brief timeline of the developments of copyright law in Australia from
 
 [^NOTTAGE]: _Nottage v Jackson_ (1883) 11 QBD 627
 
-[^VP479]: _Victoria Park Racing & Recreation Grounds Co Ltd v Taylor_ (1937) 58 CLR 479, [479]
+[^VP479]: _Victoria Park Racing & Recreation Grounds Co Ltd v Taylor_ (1937) 58 CLR 479
 
-[^VP]:  (1937) 58 CLR 479
+[^VP]:  (1937) 58 CLR 479 (Latham CJ)
 
 ## A Practical Structure for Approaching Copyright Questions
 
