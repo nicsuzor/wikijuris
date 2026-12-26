@@ -51,10 +51,10 @@ While there is some flexibility in TRIPs over how to ‘effectively’ protect p
 
 ## Territory and Duration
 
-PBR are territorial in nature, and varieties need to be registered in the country in which protection is sought. The duration of PBR is generally 25 years for trees and vines and 20 years for all other plants[^AUTOREPLACEDArt9UPOV1991ENDREPLACE].
+PBR are territorial in nature, and varieties need to be registered in the country in which protection is sought. The duration of PBR is generally 25 years for trees and vines and 20 years for all other plants[^upov_art19].
 
 
-[^AUTOREPLACEDArt9UPOV1991ENDREPLACE]: Art. 9, UPOV 1991
+[^upov_art19]: [Art. 19](https://www.austlii.edu.au/cgi-bin/viewdoc/au/other/dfat/treaties/ATS/2000/6.html), UPOV 1991
 
 ## A Very Brief History of Plant Breeders’ Rights
 
