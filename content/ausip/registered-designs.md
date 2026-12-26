@@ -273,7 +273,7 @@ It is not an infringement of copyright in an artistic work to reproduce if repro
 
 
 <div markdown="block" class="box  case">
-##### _Burge v Swarbrick_ (2007) HCA 17
+##### _Burge v Swarbrick_ [[2007] HCA 17](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/2007/17.html)
 
 Naval architect hand-built life size prototype ('plug') for fibreglass moulds. Held - not a work of artistic craftsmanship. Matters of visual and aesthetic appeal were secondary to function. Therefore s 77 removed copyright protection.
 
