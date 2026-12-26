@@ -645,7 +645,7 @@ There is still some uncertainty as to what degree of "independent intellectual e
 
 * "The level of intellectual effort necessary to produce an original literary work is not required to rise to the level of “creativity" or “inventiveness”. In determining whether a literary work is original, the focus of consideration is not upon creativity or novelty, but upon the origin of the work in some intellectual effort of the author.” (Keane CJ, [58])
 
-#####  _Fairfax Media Publications v Reeds International Books_  (2010) 189 FCR 109
+#####  _Fairfax Media Publications v Reed International Books_  (2010) 189 FCR 109
 
 Fairfax, publisher of the Australian Financial Review, alleged that Reed had infringed copyright by copying AFR headlines as part of its media monitoring service.
 
