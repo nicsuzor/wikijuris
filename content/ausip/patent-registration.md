@@ -93,7 +93,7 @@ In order to be a patentable invention, the invention must be a manner of manufac
 
 The meaning of manner of manufacture has been debated by the Australian High Court. In the case of _National Research Development Corporation v Commissioner of Patents_[^AUTOREPLACED1959102CLR252269ENDREPLACE] it was concluded that:
 
-[^AUTOREPLACED1959102CLR252269ENDREPLACE]:  (1959) 102 CLR 252, [269]
+[^AUTOREPLACED1959102CLR252269ENDREPLACE]:  (1959) 102 CLR 252, 269
 
 >the correct inquiry to determine manner of manufacture is 'not into the meaning of a word so much as the breadth of the concept which the law has developed by its consideration of the text and purpose of the _Statute of Monopolies_.
 
