@@ -69,7 +69,7 @@ Where a creator is working under a contract of employment, the rule is that the 
 In determining whether the work is created in the course of employment, it can be helpful to ask: "Whether on the one hand the employee is employed as part of the business and his work is an integral part of the business, or whether his work is not integrated into the business but is only accessory to it, or, […] the work is done by him in business on his own account."[^AUTOREPLACEDMrDiljeetTitusvMrAlfredAAdebare1302006DLT130DelhiHighCourtENDREPLACE]
 
 
-[^AUTOREPLACEDMrDiljeetTitusvMrAlfredAAdebare1302006DLT130DelhiHighCourtENDREPLACE]: _Mr Diljeet Titus v Mr. Alfred A Adebare_ 130 (2006) DLT 130 (Delhi High Court)
+[^AUTOREPLACEDMrDiljeetTitusvMrAlfredAAdebare1302006DLT130DelhiHighCourtENDREPLACE]: _Beloff v Pressdram Ltd_ [1973] 1 All ER 241, 250 (Ungoed-Thomas J), quoted in _Redrock Holdings Pty Ltd v Hinkley_ [[2001] VSC 91](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/vic/VSC/2001/91.html), [20]
 
 <div markdown="block" class="box  case">
 ##### Beloff v Pressdram Ltd[^AUTOREPLACED1973FSR33ENDREPLACE]
