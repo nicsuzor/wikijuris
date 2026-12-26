@@ -138,7 +138,7 @@ Over the next 10 years the Stationers repeatedly advocated bills to re-authorise
 
 _Statute of Anne 1709_ was passed in 1710.  This was the first statute to regulate copyright through the government and courts, rather than through private parties. One of the foundations of this statute was the prescribed copyright term of 14 years, with a provision for renewal for a similar term, during which only the author (and the printers they chose to license their works) could publish the author's creations. Following this, the copyright in the works would expire, with the material falling into the public domain. The _Statute of Anne_ remained in force until the _Copyright Act 1842_ replaced it. The statute was an influence on copyright law in several other nations, including the United States, and even in the 21st century is considered to support the utilitarian justification for copyright law.
 
-In 1828, the UK enacted the _Australian Court Act 1828_ (UK) which in effect caused all the Acts (that were in force at the time) in the UK to be enforced within Australia. The UK copyright law was among these laws.
+In 1828, the UK enacted the _Australian Courts Act 1828_ (UK) which in effect caused all the Acts (that were in force at the time) in the UK to be enforced within Australia. The UK copyright law was among these laws.
 
 Throughout the early 1900’s Australia had two copyright acts, the _Copyright Act 1905_ (Cth), which was the first copyright statute and the _Copyright Act 1912_ (Cth), this was the second copyright statute which repealed all other related legislation and adopted the _Copyright Act 1911_ (UK).
 
@@ -158,7 +158,7 @@ Below is a brief timeline of the developments of copyright law in Australia from
 | 1557 | Stationers Company | A guild was given a monopoly over printing and distributing books. This was a royal decree.|
 | 1643 | The Licensing Order | The Ordinance for the Regulating of Printing also known as the Licensing Order of 1643 instituted pre-publication censorship upon Parliamentary England. |
 | 1709 | The _Statute of Anne_ | The _Statute of Anne_ was the first statute to regulate copyright (by the government and courts), as opposed to private parties. |
-| 1828 | _Australian Court Act 1828_ (UK) | The UK statues were received into Australian colonies.|  
+| 1828 | _Australian Courts Act 1828_ (UK) | The UK statues were received into Australian colonies.|  
 | 1883 | Ownership in copyright | As a result of changes to copyright law to include photographs the question of who was the owner of the copyright in the photograph and under what circumstances became an issue for the court to decide. [^NOTTAGE]|
 | 1886 | The _Berne Convention_ | _The Berne Convention for the Protection of Literary and Artistic Works_ is agreed, following a campaign by French writer Victor Hugo. The aim is to give creators the right to control and receive payment for their creative works on an international level.|
 | 1901 | The _Australian Constitution_ | Australia became a nation. |
