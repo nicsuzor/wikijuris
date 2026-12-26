@@ -174,7 +174,7 @@ For recordings of live performances, the sound recording is owned jointly by the
 Pursuant to s 97, where a person commissions a sound recording for valuable consideration, then the person who commissioned the recording is the copyright owner, subject to any agreement to the contrary.[^AUTOREPLACEDCAENDREPLACE]
 
 
-[^AUTOREPLACEDCAENDREPLACE]: _CA_
+[^AUTOREPLACEDCAENDREPLACE]: _CA_ [s 97(3)](https://www.austlii.edu.au/cgi-bin/viewdoc/au/legis/cth/consol_act/ca1968133/s97.html)
 
 
 
