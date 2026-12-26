@@ -239,7 +239,7 @@ The fact that news coverage is interesting or may even be entertaining does not 
 News reported with humour may still fall within the ambit of the fair dealing provisions.[^AUTOREPLACEDTCNChannelNinePtyLtdvNetworkTenLtd200255IPR112at66perContiJandat98perHelyJENDREPLACE]
 
 
-[^AUTOREPLACEDTCNChannelNinePtyLtdvNetworkTenLtd200255IPR112at66perContiJandat98perHelyJENDREPLACE]: _TCN Channel Nine Pty Ltd v Network Ten Ltd_ (2002) 55 IPR 112 at [66] per Conti J and at [98] per Hely J
+[^AUTOREPLACEDTCNChannelNinePtyLtdvNetworkTenLtd200255IPR112at66perContiJandat98perHelyJENDREPLACE]: _TCN Channel Nine Pty Ltd v Network Ten Ltd_ [[2001] FCA 108](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2001/108.html) at [66] per Conti J; _TCN Channel Nine Pty Ltd v Network Ten Pty Ltd_ [[2002] FCAFC 146](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCAFC/2002/146.html); (2002) 55 IPR 112 at [98] per Hely J
 
 ### Disability Access
 
