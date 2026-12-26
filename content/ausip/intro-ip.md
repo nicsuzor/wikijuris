@@ -109,8 +109,8 @@ In addition to the four main categories of IP discussed above, there are also a 
 |-------|------|------|
 | Copyright | to copy and distribute creative works and productions | _Copyright Act 1968_ (Cth)|
 | Trade marks | to use words and symbols to identify your goods and services in trade | _Trade Marks Act 1995_ (Cth) |
-| Patents | to commercially exploit an invention | _Patent Act 1990_ (Cth) |
-| Design | to apply a shape or pattern to a creation | _Design Act 2003_ (Cth) |
+| Patents | to commercially exploit an invention | _Patents Act 1990_ (Cth) |
+| Design | to apply a shape or pattern to a creation | _Designs Act 2003_ (Cth) |
 | Plant Breeders' Rights | to commercialise and control new plant materials | _Plant Breeder's Rights Act 1994_ (Cth) |
 | Circuit designs | to copy, exploit, and create circuitry in accordance with the layout | _Circuit Layouts Act 1989_ (Cth) |
 | Geographical Indicators | | _Trade Marks Act 1995_ (Cth)_ _Wine Australia Act 2013_ (Cth)|
