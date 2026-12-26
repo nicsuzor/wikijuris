@@ -355,7 +355,7 @@ Authority suggests misrepresentation must continue up until the point of sale an
 
 [^Cadbury]: *Cadbury Schweppes*
 
-[^Bridgestock]: Lockhart J in *Bridge Stockbrokers v Bridges* (1984) 5 IPR 81
+[^Bridgestock]: Lockhart J in *Bridge Stockbrokers v Bridges* (1984) 4 FCR 460
 
 
 ### Proving Misrepresentation
