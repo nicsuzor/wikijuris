@@ -148,7 +148,7 @@ There are four types of trade marks which can be registered:
 
 ## Non-Traditional Trade Marks
 
-Trade marks come in many different forms. Section 7 of the TMA defines "sign" to include any letter, word, name, signature, numeral, device, brand, heading, label, ticket, aspect of packaging, shape, colour, sound or scent, or any combination of those.
+Trade marks come in many different forms. Section 6 of the TMA defines "sign" to include any letter, word, name, signature, numeral, device, brand, heading, label, ticket, aspect of packaging, shape, colour, sound or scent, or any combination of those.
 
 ### Aspect of Packaging, Shape
 
