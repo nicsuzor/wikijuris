@@ -49,7 +49,7 @@ Since the requirements of the _AUSFTA_ were introduced, the duration of copyrigh
 
 [^AUTOREPLACEDCAs95ENDREPLACE]: _CA_ s 95
 
-[^AUTOREPLACEDCAs96CthENDREPLACE]:  _CA_ s 96 Cth
+[^AUTOREPLACEDCAs96CthENDREPLACE]: _CA_ s 96
 
 
 
