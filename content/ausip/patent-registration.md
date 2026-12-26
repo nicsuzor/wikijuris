@@ -136,7 +136,7 @@ Held:  producing an improved curve image is commercially useful in the field of 
 </div>
 
 <div markdown="block" class="box  case">
-##### _CCOM Pty Ltd v Jiejing Pty Ltd_ [1994] FCA 902
+##### _CCOM Pty Ltd v Jiejing Pty Ltd_ [[1994] FCA 1168](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1994/1168.html); (1994) 51 FCR 260
 
 Facts: Chinese language word processor. Based on an algorithm. Involved using ordinary English keyboard but placing parts of common Chinese characters on keys.
 
