@@ -20,7 +20,7 @@ grand_parent: Australian IP Law
 The _Copyright Act_ provides that a copyright owner may bring an action for infringement of the copyright.[^AUTOREPLACEDCAs1151ENDREPLACE]
 
 
-[^AUTOREPLACEDCAs1151ENDREPLACE]: _CA_ s 115)(1)
+[^AUTOREPLACEDCAs1151ENDREPLACE]: _CA_ s 115(1)
 
 There are a number of remedies available to copyright owners which include civil remedies such as injunctions and damages[^AUTOREPLACEDCAs1152ENDREPLACE] and remedies available through criminal proceedings. These remedies will be discussed in detail in this chapter.
 
@@ -42,7 +42,7 @@ The _Act_ is not exhaustive of available remedies, and that indeed any remedy wh
 An injunction is one of the most common remedies and may either be an interlocutory injunction or a final injunction. An injunction is an equitable remedy which seeks to prevent a person from doing a particular thing or demands a person to do a particular thing.[^AUTOREPLACEDCAs1152ENDREPLACE]
 
 
-[^AUTOREPLACEDCAs1152ENDREPLACE]: _CA_ s 115(2
+[^AUTOREPLACEDCAs1152ENDREPLACE]: _CA_ s 115(2)
 
 An interim injunction (or interlocutory) is granted in a situation where the person seeking the injunction can establish that there is a question which needs to be tried by the court.[^AUTOREPLACEDCastlemaineTooheysLtdvSouthAustralia1986161CLR148ENDREPLACE]
 
