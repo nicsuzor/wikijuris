@@ -180,7 +180,7 @@ Gummow J, dissenting, discussed the existence public interest test, suggesting t
 </div>
 
 <div markdown="block" class="box  case">
-##### _Naomi Campbell v Mirror News_ (2004)
+##### _Campbell v MGN Ltd_ [[2004] UKHL 22](https://www.bailii.org/uk/cases/UKHL/2004/22.html); [2004] 2 AC 457
 
 Campbell's attendance at Narcotics Anonymous may have had the necessary degree of confidentiality (doubted on appeal).
 Confidence was lost by Campbell's deliberate courting of the media and an anti-drug reputation. (Public interest test).
