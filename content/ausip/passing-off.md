@@ -416,7 +416,7 @@ Tamberlin J in *Twentieth Century Fox v South Australian Brewing*:
 There are two main remedies available for an action in passing off. These are injunctions and damages. In instances involving fraud, an account of profits may be sought. Further, where there is evidence of fraud exemplary damages may be sought.[^Hogan]
 
 
-[^Hogan]: Hogan v Koala Dundee Pty Ltd* [1988] FCA 333, *Pacific Dunlop Ltd v Hogan* [1989] FCA 185 and *Irvine v Talksport* Ltd [2002] EWHC 367 (Cth)
+[^Hogan]: Hogan v Koala Dundee Pty Ltd* [1988] FCA 333, *Pacific Dunlop Ltd v Hogan* [1989] FCA 185 and *Irvine v Talksport* Ltd [2002] EWHC 367 (Ch)
 
 ## Defences
 
