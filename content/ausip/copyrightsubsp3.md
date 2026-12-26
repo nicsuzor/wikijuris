@@ -242,7 +242,7 @@ Databases are also protected as literary works. However, court cases have impose
 
 These additional requirements are imposed because often data compilations consist of pure facts or information compiled in a logical order. The law considers that pure facts and information (most data) should be free for the public to use, unless there is an extra layer of creativity that goes into their compilation and organisation.
 
-In the case of [Computer Edge Pty Ltd v Apple Computer Inc](http://classic.austlii.edu.au/au/journals/ANZCompuLawJl/1984/13.html), it was held that programs in object code (as opposed to source code) were not literary works.
+In the case of _Computer Edge Pty Ltd v Apple Computer Inc_ [[1986] HCA 19](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/1986/19.html); (1986) 161 CLR 171, it was held that programs in object code (as opposed to source code) were not literary works.
 
 This case was pre the 1984 amendments to the _Act_. These amendments provided that copyright subsists regardless of the code, language or notation used.
 
