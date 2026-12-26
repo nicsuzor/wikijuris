@@ -184,7 +184,7 @@ The pith and marrow refers to the 'essence and substance' of the invention.[^AUT
 [^Catnic]:  _Catnic Components Ltd v Hill & Smith Ltd_ [1982] RPC 183, 243; _Fresenius Medical Care Australia Pty Ltd v Gambro Pty Ltd_ (2005) 67 IPR 230, 245.
 
 <div markdown="block" class="box  case">
-##### _Catnic Components Ltd v Hill & Smith Ltd_ (No 1) (1982) RPC 183
+##### _Catnic Components Ltd v Hill & Smith Ltd_ (No 1) [1982] RPC 183
 
 Facts: Patent for steel lintels for use in spanning the spaces above window and door openings. Specification required a bar to “extend vertically”. Hill created a virtually identical invention that had a bar that extended upwards 6 degrees from being vertical. The device worked entirely in the same way as Catnic's invention. Created invention that worked in entirely same way as patentee’s invention but was 6 degrees from vertical.
 
