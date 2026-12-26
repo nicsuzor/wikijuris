@@ -169,7 +169,7 @@ Below is a brief timeline of the developments of copyright law in Australia from
 | 1968 | _Copyright Act 1968_ (Cth) | The _British Copyright Act 1911_ continued to apply in Australia until the _Copyright Act 1968_ (Cth) came into force on 1 May 1969.|
 | 1994 | _Trade Related Aspects of Intellectual Property Rights_ (_TRIPS_) | The _TRIPS_ agreement entered into force which prescribed minimum standards for intellectual property, including copyright law. |  
 | 2004 | _Australia-United States Free Trade Agreement_ (_AUSFTA_) [[2005] ATS 1](https://www.austlii.edu.au/cgi-bin/viewdoc/au/other/dfat/treaties/ATS/2005/1.html) | Under the IP terms of this Agreement, Australia agreed to extend its copyright term from the life of the author plus 50 years to the life of the author plus 70 years.|  
-| 2017 | The _Copyright (Disabilities and Other Measures) Act_ 2017 | This _Act_ was passed on 15 June 2017. One of the primary aims of the _Act_ was to align Australia'a copyright law with the Marrakech Treaty.|  
+| 2017 | The _Copyright Amendment (Disability Access and Other Measures) Act 2017_ (Cth) | This _Act_ was passed on 15 June 2017. One of the primary aims of the _Act_ was to align Australia's copyright law with the Marrakesh Treaty.|  
 
 
 [^NOTTAGE]: _Nottage v Jackson_ (1883) 11 QBD 627
