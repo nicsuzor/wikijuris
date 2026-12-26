@@ -40,7 +40,7 @@ We are writing a collaborative textbook about IP and Internet Law.
 5. For any material not incorporated, save in `./incoming/working/$NAME-leftover.md` and, if necessary, raise a github issue to draw editor's attention to it.
 6. ALWAYS Git commit with descriptive message documenting your changes
 7. Archive original document by moving original file to `./processed`
-8. Create pull request if required
+8. Create a pull request (see Git Workflow below)
 
 ### B. Reviewing Pull Requests
 1. Review changed files for compliance with editorial guidelines
@@ -181,7 +181,7 @@ Create issues for:
 
 ### Pull Requests
 
-- **When**: For major changes affecting multiple files/chapters
+- **When**: For every change, however small. Everything goes through the full pull request process: commit to a branch, never directly to `main`, and do not merge a pull request without the repository owner's approval.
 - **Title**: Clear description of changes
 - **Body**: Include:
   - Summary of changes
