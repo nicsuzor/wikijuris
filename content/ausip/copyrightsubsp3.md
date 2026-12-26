@@ -186,7 +186,7 @@ Held, although the name was original, it was not sufficiently substantial for co
 ##### _Francis, Day & Hunter Ltd v Twentieth Century Fox Corp_[^AUTOREPLACEDUKPC68ENDREPLACE]
 
 
-[^AUTOREPLACEDUKPC68ENDREPLACE]: UKPC 68
+[^AUTOREPLACEDUKPC68ENDREPLACE]: [[1939] UKPC 68](https://www.bailii.org/uk/cases/UKPC/1939/1939_68.html); [1940] AC 112
 
 Francis, Day and Hunter had released a song titled "The Man Who Broke the Bank at Monte Carlo". Years later, 20th Century Fox put out a movie by the same title, but had no other connections to the song. Francis sued for copyright infringement.
 
