@@ -66,7 +66,7 @@ Often the licence is inside the box the software comes in – Shrinkwrap license
 
 Gratuitous licences may be revoked at any time.[^Trumpet]
 
-[^Trumpet]: _Trumpet Winsock v Ozemail_ [1996] 560 FCA 1
+[^Trumpet]: _Trumpet Software Pty Ltd v OzEmail Pty Ltd_ [[1996] FCA 560](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1996/560.html)
 
 
 ### Implied licenses
