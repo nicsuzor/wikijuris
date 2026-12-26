@@ -325,7 +325,7 @@ A patent must involve an inventive step. According to ss 18(1)(b)(ii) and 7(2) o
 
 [^Aktie]: Aktiebolaget Hässle v Alphapharm Pty Ltd (2002) 212 CLR 411, 426 [30]
 
-[^Meyers]: Meyers Taylor Pty Ltd v Vicarr Industries Ltd (1977) 137 CLR 28, 249 (Aicken J
+[^Meyers]: Meyers Taylor Pty Ltd v Vicarr Industries Ltd (1977) 137 CLR 228, 249 (Aickin J)
 
 **Video overview by Shiva Abassi  on [Inventive Step](https://www.youtube.com/watch?v=Pvi38hb98hY).**
 
