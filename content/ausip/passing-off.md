@@ -330,7 +330,7 @@ The Full Federal Court in *Sydneywide Distributors Pty Ltd v Red Bull Australia 
 
 In determining intent to defraud the conduct of the defendant must be viewed as a whole - consideration cannot be given to words or acts which in isolation would be likely to mislead if those words or acts, when put into context, were not capable of misleading. [^Parkdale] In *Parkdale* the defendant's furniture closely resembled that of the plaintiff in a way that suggested deliberate copying. However, because the defendant adequately labelled their furniture so as to show the true origin of the goods, there was no passing off.
 
-[^Parkdale]: *Parkdale Custom Built Furniture Pty Ltd v Puxo Pty Ltd* (1982) 149 CLR 19
+[^Parkdale]: *Parkdale Custom Built Furniture Pty Ltd v Puxu Pty Ltd* (1982) 149 CLR 191
 
 
 Whether or not there has been deception or likely deception is tested against a group of relevant persons, which is generally the class of potential customers likely to be affected by or exposed to the conduct. It is necessary that a significant segment of the relevant class would be deceived. [^Parkdale]
