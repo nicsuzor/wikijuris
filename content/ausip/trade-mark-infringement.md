@@ -385,7 +385,7 @@ If trade mark infringement under _TMA_ s 120(1), (2) or (3) is claimed, the defe
 
 * That the trade mark is not substantially identical with or deceptively similar to the registered trade mark;
 
-* That there has been no use as a trade mark – E.g. *The Panadol Case*, *TShell v Esso*;  
+* That there has been no use as a trade mark – E.g. *The Panadol Case*, *Shell v Esso*;  
 
 * A defence to infringement found in s 122 of the _TMA_;  
 
