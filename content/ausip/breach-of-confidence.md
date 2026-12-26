@@ -169,7 +169,7 @@ There are three main reasons that may be evoked under a just cause or excuse def
 
 
 <div markdown="block" class="box  case">
-##### _Corrs Pavey Whiting and Byrne v Collector of Customs_ (Vic) (1987) 10 IPR 53
+##### _Corrs Pavey Whiting and Byrne v Collector of Customs_ (Vic) [[1987] FCA 266](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1987/266.html); (1987) 10 IPR 53
 
 
 The applicant represented patentee; sought documents under FOI relating to importation of patented drug.
