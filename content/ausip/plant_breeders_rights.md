@@ -225,7 +225,7 @@ Table:
 
 
 [^AUTOREPLACEDs434PBRActENDREPLACE]: s 43(4), _PBR Act_
-|Has not been exploited or has been only recently exploited| See s 43(1)(5) and (6) of the _PBR Act_ for the definitions, but generally this means that the variety has not been sold in Australia more than one year before the date of lodging the application; or outside of Australia: more than six years before that date (for trees and vines) or more than four years before that date (in all other cases).|
+|Has not been exploited or has been only recently exploited| See s 43(1)(e), (5) and (6) of the _PBR Act_ for the definitions, but generally this means that the variety has not been sold in Australia more than one year before the date of lodging the application; or outside of Australia: more than six years before that date (for trees and vines) or more than four years before that date (in all other cases).|
 
 In addition to the above criteria, a new plant variety has to be named in accordance with s 27 of the _PBR Act_.
 
