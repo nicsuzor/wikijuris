@@ -205,7 +205,7 @@ Reproduction of an artistic work is an infringement.[^AUTOREPLACEDCAs31ENDREPLAC
 2D <-> 3D reproduction of an artistic work is an infringement.[^AUTOREPLACEDCAs21ENDREPLACE]  Artistic work includes paintings etc; buildings and models; and works of artistic craftsmanship.  Reproduction of works of artistic craftsmanship is also an infringement (3D to 3D).
 
 
-[^AUTOREPLACEDCAs21ENDREPLACE]: _CA_ s 21
+[^AUTOREPLACEDCAs21ENDREPLACE]: _CA_ s 21(3)
 
 **Application on a 3D object**
 
