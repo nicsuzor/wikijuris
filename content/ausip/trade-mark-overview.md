@@ -23,8 +23,8 @@ The origins of trade mark law can be traced back to medieval times when traders 
 
 In Australia, there are a number sources of trade mark law including:
 
-1. [Trade Mark Act 1995 (Cth)](https://www.legislation.gov.au/Details/C2019C00085);
-2. [Trade Mark Regulations 1995 (Cth)](https://www.legislation.gov.au/Details/F2018C00773);
+1. [Trade Marks Act 1995 (Cth)](https://www.legislation.gov.au/Details/C2019C00085);
+2. [Trade Marks Regulations 1995 (Cth)](https://www.legislation.gov.au/Details/F2018C00773);
 3. International law and treaties; and
 4. The common law tort of passing off.
 
