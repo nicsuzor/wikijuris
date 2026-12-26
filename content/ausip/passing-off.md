@@ -518,7 +518,7 @@ The defendant’s use of the image of two well-known ballroom dancers on a recor
 </div>
 
 <div markdown="block" class="box  case">
-##### _Gary Honey v Australian Airlines Ltd and House of Tabor Inc_ [1988] FCA 177
+##### _Gary Honey v Australian Airlines Ltd and House of Tabor Inc_ [1989] FCA 177
 Northrop J said:
 
 >"The groups and members of groups receiving the poster would have been aware that the poster was but one of many published and distributed by Australian Airlines depicting sporting activities in which, mainly, the persons whose photographs appeared were non-celebrities. On a true analysis, the poster should be described as promoting excellence in sport and the desirability of participating in sport".
