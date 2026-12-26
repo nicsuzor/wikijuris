@@ -150,7 +150,7 @@ Held, where a person communicates an idea to an author and the author clothes th
 Joint authors take ownership as tenants in common – each has title to sue and can sue each other.[^AUTOREPLACEDPriorvSheldonENDREPLACE]
 
 
-[^AUTOREPLACEDPriorvSheldonENDREPLACE]: _Prior v Sheldon_
+[^AUTOREPLACEDPriorvSheldonENDREPLACE]: _Prior v Sheldon_ [[2000] FCA 438](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2000/438.html)
 
 
 **Video overview by Olivia Wright on [Tenants in Common and Copyright](https://www.youtube.com/watch?v=SuR0HoFVO2Y).**
