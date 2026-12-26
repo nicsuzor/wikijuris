@@ -53,7 +53,7 @@ Each of these elements will be considered in turn.
 This element is based on a requirement of secrecy. Should the information enter the public domain, the quality of confidence is lost. It is sufficient for relative secrecy[^AUTOREPLACEDGeevDayENDREPLACE], total secrecy is not required.
 
 
-[^AUTOREPLACEDGeevDayENDREPLACE]: Gee v Day
+[^AUTOREPLACEDGeevDayENDREPLACE]: _G v Day_ [1982] 1 NSWLR 24
 
 Information can be disclosed if recipient is under an obligation of confidence (usually a Non-Disclosure Agreement or NDA).
 
