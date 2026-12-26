@@ -277,7 +277,7 @@ Section 17 of the _PBR Act_ sets out that in certain (limited) circumstances the
 [^AUTOREPLACEDs171eENDREPLACE]: s 17(1)(e
 
 
-Therefore, in certain circumstances, growers can save propagating material to sow in following years. There has been some doubt about the practical effect of the farm-saved seed exception after the Federal Court’s decision of _Cultivaust v Grain Pool Pty Ltd_[^AUTOREPLACED2005FCAFC223ENDREPLACE].
+Therefore, in certain circumstances, growers can save propagating material to sow in following years. There has been some doubt about the practical effect of the farm-saved seed exception after the Full Federal Court’s decision of _Cultivaust v Grain Pool Pty Ltd_[^AUTOREPLACED2005FCAFC223ENDREPLACE].
 
 
 [^AUTOREPLACED2005FCAFC223ENDREPLACE]: [2005] FCAFC 223
