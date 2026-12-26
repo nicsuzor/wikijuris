@@ -348,7 +348,7 @@ Specific clauses may relate to terminating the contract, costs and terms of use,
   * Unordered List Item_Sun World International Inc v Registrar, Plant Breeder’s Rights_ [[1998] FCA 1260](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1998/1260.html);
   * _Grain Pool of WA v The Commonwealth_ [2000] HCA 14;
   * _Cultivaust Pty Ltd v Grain Pool Pty Ltd_ [2005] FCAFC 223;
-  * _Fleming’s Nurseries Pty Ltd v Sicliano_ [2006] FCA 757;
+  * _Fleming’s Nurseries Pty Ltd v Siciliano_ [2006] FCA 757;
   * _Fleming’s Nurseries Pty Ltd v Hannaford_ [2008] FCA 591;
   * _Elders Rural Services Australia Limited v Registrar of Plant Breeder’s Rights_ [2012] FCAFC 14;
   * _Buchanan Turf Supplies Pty Ltd v Registrar of Trade Marks_ [2015] FCA 756.
