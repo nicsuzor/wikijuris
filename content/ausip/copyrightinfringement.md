@@ -562,12 +562,12 @@ There is an exclusive right to enter into a commercial rental arrangement, but i
 * a literary, musical or dramatic work reproduced in sound recording;[^AUTOREPLACEDCAs31cENDREPLACE] and
 
 
-[^AUTOREPLACEDCAs31cENDREPLACE]: _CA_ s 31(c)
+[^AUTOREPLACEDCAs31cENDREPLACE]: _CA_ s 31(1)(c)
 
 * a computer program.[^AUTOREPLACEDCAs31dENDREPLACE]
 
 
-[^AUTOREPLACEDCAs31dENDREPLACE]: _CA_ s 31(d)
+[^AUTOREPLACEDCAs31dENDREPLACE]: _CA_ s 31(1)(d)
 
 
 ### Importation of Infringing Articles
