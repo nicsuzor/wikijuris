@@ -343,7 +343,7 @@ Drawing is defined as including "a diagram, map, chart or plan".[^AUTOREPLACEDCA
 
 [^AUTOREPLACEDCAs101ENDREPLACE]: _CA_ s 10(1)
 
-[^AUTOREPLACEDAncherMortlockMurraryWoolleyPtyLtdvHookerHomesPtyLtdENDREPLACE]: _Ancher, Mortlock, Murrary & Woolley Pty Ltd v Hooker Homes Pty Ltd_
+[^AUTOREPLACEDAncherMortlockMurraryWoolleyPtyLtdvHookerHomesPtyLtdENDREPLACE]: _Ancher, Mortlock, Murray & Woolley Pty Ltd v Hooker Homes Pty Ltd_ [1971] 2 NSWLR 278
 
 
 #### Copyright in Sculptures
