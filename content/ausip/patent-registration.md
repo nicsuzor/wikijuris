@@ -60,7 +60,7 @@ There are a few categories of subject matter that are considered not patentable.
 [^AUTOREPLACEDPAs183ENDREPLACE]: _PA_ s 18(3)
 [^pa501a]: _PA_ s 50(1)(a)
 [^AUTOREPLACEDReLuminisPtyLtdFertilitiescentrumAB200462IPR420ENDREPLACE]: __Re Luminis Pty Ltd & Fertilitiescentrum AB__(2004) 62 IPR 420
-[^Wrigley]: See _WM Wrigley Jr Co v Cadbury Schweppes Pty Ltd_ (2005) 66 IRP 298 [315]
+[^Wrigley]: See _WM Wrigley Jr Co v Cadbury Schweppes Pty Ltd_ (2005) 66 IPR 298 [315]
 
 According to s 18 of the _Act_ (2): Human beings, and the biological processes for their generation, are not patentable inventions. This means that generally, methods of in vitro fertilisation are excluded from patentability.
 
