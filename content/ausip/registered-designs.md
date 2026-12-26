@@ -247,7 +247,7 @@ Corresponding design “means visual features of shape or configuration which, w
 
 
 <div markdown="block" class="box  case">
-##### _Coogi v Hysport_ (1998) 157 ALR 247
+##### _Coogi v Hysport_ [[1998] FCA 1059](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1998/1059.html); (1998) 86 FCR 154
 
 The first production run of a knitted fabric was a work of artistic craftsmanship.  Produced by refining a mechanical process in line with aesthetic decisions. Could show reproduction of a substantial part of the fabric by showing that another fabric had “the essential 'look'” of the original. Objective similarity not made out on the facts.
 
