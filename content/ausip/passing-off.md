@@ -179,7 +179,7 @@ The reputation must be established in the jurisdiction, but note that there is n
 
 
 <div markdown="block" class="box  case">
-##### _Con Agra Inc v McCain Goods (Aust) Pty Ltd_ [1992] FCA 159
+##### _ConAgra Inc v McCain Foods (Aust) Pty Ltd_ [1992] FCA 159
 
 Facts: McCain copied the name “Healthy Choice” from a product seen in US.
 
