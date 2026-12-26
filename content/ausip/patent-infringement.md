@@ -139,7 +139,7 @@ An exclusive licensee may commence infringement proceedings.[^AUTOREPLACEDs1201E
 An exclusive licensee means a licensee under a licence granted by the patentee and conferring on the licensee, or on the licensee and persons authorised by the licensee, the right to exploit the patented invention throughout the patent area to the exclusion of the patentee and all other persons.[^AUTOREPLACEDExparteBritishNylonSpinners1963109CLR336ENDREPLACE]
 
 
-[^AUTOREPLACEDExparteBritishNylonSpinners1963109CLR336ENDREPLACE]: *Ex parte British Nylon Spinners* (1963) 109 CLR 336
+[^AUTOREPLACEDExparteBritishNylonSpinners1963109CLR336ENDREPLACE]: Sch 1 (definition of 'exclusive licensee'). See also *Ex parte British Nylon Spinners* (1963) 109 CLR 336 (on the definition in the _Patents Act 1952_ (Cth))
 
 Multiple exclusive licenses for patents in respect of different uses of the invention are not permitted.[^AUTOREPLACEDBristolMyersSquibbCompanyvApotexPtyLtdNo52013FCA1114425439perYatesJENDREPLACE]
 
