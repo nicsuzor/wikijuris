@@ -152,7 +152,7 @@ For example in *Reckitt & Colman*, the court accepted that the shape of a lemon 
 
 
 <div markdown="block" class="box  case">
-##### _Advocaat Case: Erven Warnink v J Townsend & Sons_ [1979] AC 731
+##### _Advocaat Case: Erven Warnink v J Townend & Sons_ [1979] AC 731
 
 Facts:  Plaintiff and other Dutch companies manufactured and marketed 'advocaat' in the UK for some time (Dutch standards required brandewijn, egg yolks, sugar). Substantial reputation and goodwill. Defendants marketed 'Keeling's Old English Advocaat' (egg powder and sherry). Not able to be mistaken for the Dutch product.
 
