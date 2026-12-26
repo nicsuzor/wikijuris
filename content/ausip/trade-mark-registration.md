@@ -225,11 +225,11 @@ _TMA_ s 41(4) applies where the trade mark is to some extent adapted to distingu
 * (iii) Any other circumstances.[^AUTOREPLACED1999ATMO90ENDREPLACE]
 
 
-[^AUTOREPLACED1999ATMO90ENDREPLACE]: [1999] ATMO 90
+[^AUTOREPLACED1999ATMO90ENDREPLACE]: [[1999] ATMO 96](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ATMO/1999/96.html)
 
-In *Gazal Apparel Pty Ltd v Fine Lines Extraordinary Apparel Pty Ltd*,[^AUTOREPLACED1999ATMO90ENDREPLACE] it was held that the word combination 'Fineform' had some descriptive connotation, but it is not one most appropriate for normal description of the goods in question. When combined with the other relevant factors (evidence of sales, promotion, etc), the trade mark 'Fineform' for lingerie could be registered.
+In *Fine Lines Extraordinary Apparel Pty Ltd v Gazal Apparel Pty Ltd*,[^AUTOREPLACED1999ATMO90ENDREPLACE] it was held that the word combination 'Fineform' had some descriptive connotation, but it is not one most appropriate for normal description of the goods in question. When combined with the other relevant factors (evidence of sales, promotion, etc), the trade mark 'Fineform' for lingerie could be registered.
 
-[^AUTOREPLACED1999ATMO90ENDREPLACE]: [1999] ATMO 90
+[^AUTOREPLACED1999ATMO90ENDREPLACE]: [[1999] ATMO 96](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ATMO/1999/96.html)
 
 
 
