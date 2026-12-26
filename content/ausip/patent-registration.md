@@ -368,7 +368,7 @@ The question of whether an invention makes a substantial contribution as claimed
 
 An invention must be 'useful' to be eligible for a patent.[^PA181C]
 Pursuant to s 18(1)(c) (which still apply post-Raising the Bar) an invention must operate as claimed or produce the claimed result if the steps are followed by a person skilled in the art.
-As a result of the Raising the Bar Amendments,  ss 18(1)(c) and 18(1A)(c) were added which inserted a new definition of 'useful' in s 7A.
+As a result of the Raising the Bar Amendments, s 7A was added, which inserted a new definition of 'useful' for ss 18(1)(c) and 18(1A)(c).
 
 7A Meaning of useful:
 
