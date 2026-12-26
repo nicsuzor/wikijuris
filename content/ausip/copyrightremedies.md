@@ -273,7 +273,7 @@ Regulations may provide for a scheme of infringement notices (on-the-spot fines)
 
 [^AUTOREPLACEDCAs133BENDREPLACE]: _CA_ s 133B
 
-Regulations in Part 6A of the _Copyright Regulations 1969_ set up an infringement notice and forfeiture scheme.
+Regulations in Part 8 of the [_Copyright Regulations 2017_ (Cth)](https://www.legislation.gov.au/F2017L01649/latest/text) set up an infringement notice and forfeiture scheme.
 
 So far, we have seen little use of infringement notices by police in Australia.
 
