@@ -399,11 +399,11 @@ Pursuant to s 87 of the _Act_ television and sound broadcasts are protected. Thi
 
 </div>
 <div markdown="block" class="box  case">
-##### *Network Ten Pty Ltd v TCN Channel Nine Pty Ltd ("The Panel")* [2002] FCAFC 146
+##### *Network Ten Pty Ltd v TCN Channel Nine Pty Ltd ("The Panel")* [2004] HCA 14
 
-In the case of [Network Ten Pty Ltd v TCN Channel Nine Pty Ltd](http://classic.austlii.edu.au/au/cases/cth/FCAFC/2002/146.html) Ten’s show broadcast clips taken from other networks.  Nine sued under right to re-broadcast.
+In the case of [Network Ten Pty Ltd v TCN Channel Nine Pty Ltd](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/2004/14.html) Ten’s show broadcast clips taken from other networks.  Nine sued under right to re-broadcast.
 
-The Full Federal Court held that any unauthorised rebroadcasting of a broadcast would be an infringement of copyright (subject to any defence of fair dealing that Ten might have had).
+The [Full Federal Court](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCAFC/2002/146.html) held that any unauthorised rebroadcasting of a broadcast would be an infringement of copyright (subject to any defence of fair dealing that Ten might have had).
 
 The case was appealed to the High Court. It was held that copyright is only infringed if you rebroadcast the program, or a substantial part of the program.  Otherwise broadcast makers would get much more protection than other copyright owners.
 
