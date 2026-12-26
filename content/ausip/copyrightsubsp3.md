@@ -120,7 +120,7 @@ Examples of literary works include:
 * A racing programme;[^AUTOREPLACEDMandervOBrien1934SASR87ENDREPLACE]
 
 
-[^AUTOREPLACEDMandervOBrien1934SASR87ENDREPLACE]: _Mander v O’Brien_ (1934) SASR 87
+[^AUTOREPLACEDMandervOBrien1934SASR87ENDREPLACE]: _Mander v O’Brien_ [1934] SASR 87
 
 * Chronological lists of football matches;[^AUTOREPLACEDFootballLeagueLtdvLittlewoodsPoolsLtd1959Ch637ENDREPLACE]
 
