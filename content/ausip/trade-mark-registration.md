@@ -389,11 +389,11 @@ The case concerned coke bottle lollies, which used a similar shape that Coca-Col
 **Video overview by Laura O'Brien on the [Test of Substantial Identity](https://www.youtube.com/watch?v=KTluc6T23oY)**[^AUTOREPLACED1999FCAFC1020ENDREPLACE]
 
 
-[^AUTOREPLACED1999FCAFC1020ENDREPLACE]: [1999] FCAFC 1020
+[^AUTOREPLACED1999FCAFC1020ENDREPLACE]: [[1999] FCA 1020](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1999/1020.html)
 
 In *Woolworths v Register of Trade Marks*,[^AUTOREPLACED1999FCAFC1020ENDREPLACE] the 'Woolworths Metro' logo was held to be registrable, despite the fact that the word 'metro' was already registered. This is because when the logo, which included wavy lines, was compared to the word, they could not be said to be similar.
 
-[^AUTOREPLACED1999FCAFC1020ENDREPLACE]: [1999] FCAFC 1020[^AUTOREPLACED2003FCA901ENDREPLACE]
+[^AUTOREPLACED1999FCAFC1020ENDREPLACE]: [[1999] FCA 1020](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1999/1020.html)[^AUTOREPLACED2003FCA901ENDREPLACE]
 
 
 [^AUTOREPLACED2003FCA901ENDREPLACE]: [2003] FCA 901
@@ -460,7 +460,7 @@ In *[Wingate Marketing v Levi Strauss](http://www.austlii.edu.au/cgi-bin/viewdoc
 
 [^AUTOREPLACED2000FCA1539ENDREPLACE]: [2000] FCA 1539 compared the applicants trade mark 'Hill of Grace' with the respondents' 'Hill of Gold' and concluded that there was no infringement. The judgement applied the common law test for deceptive similarity by considering the impression an ordinary person with ordinary recollection would derive from the marks. The case turned on the finding of a distinct character of the metaphorical connotations of the marks. Notably, the case established that evidence as to reputation of the initial mark was not relevant to proving infringement by deceptive similarity where the initial mark is not notoriously so ubiquitous that consumers must be familiar with it.[^AUTOREPLACEDDistinguishingWoolworthsvRegisterofTradeMarks1999FCAFC1020andCocaColaCovAllFectDistributorsLtd199996FCR107ENDREPLACE]
 
-[^AUTOREPLACEDDistinguishingWoolworthsvRegisterofTradeMarks1999FCAFC1020andCocaColaCovAllFectDistributorsLtd199996FCR107ENDREPLACE]: Distinguishing *Woolworths v Register of Trade Marks* [1999] FCAFC 1020 and *Coca Cola Co v All-Fect Distributors Ltd* (1999) 96 FCR 107
+[^AUTOREPLACEDDistinguishingWoolworthsvRegisterofTradeMarks1999FCAFC1020andCocaColaCovAllFectDistributorsLtd199996FCR107ENDREPLACE]: Distinguishing *Woolworths v Register of Trade Marks* [[1999] FCA 1020](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1999/1020.html) and *Coca Cola Co v All-Fect Distributors Ltd* (1999) 96 FCR 107
 
 
 
