@@ -93,7 +93,7 @@ Leaked information was embarrassing to Cth Government. Once the information was 
 
 </div>
 <div markdown="block" class="box  case">
-##### _AG v Guardian (No 2) (Spycatcher)_
+##### _Attorney-General v Guardian Newspapers Ltd (No 2)_ [[1988] UKHL 6](https://www.bailii.org/uk/cases/UKHL/1988/6.html); [1990] 1 AC 109 and _Attorney-General (UK) v Heinemann Publishers Australia Pty Ltd_ [[1988] HCA 25](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/1988/25.html); (1988) 165 CLR 30 (Spycatcher)
 
   * Former MI5 agent moved to Tasmania to escape UK law and write a book revealing some MI5 secrets.
   * British could not enforce UK legislation here.
@@ -124,7 +124,7 @@ This cases asked whether a reasonable person in the position of the recipient wo
 </div>
 
 <div markdown="block" class="box  case">
-##### _AG v Guardian (No 2) (Spycatcher)_
+##### _Attorney-General v Guardian Newspapers Ltd (No 2)_ [[1988] UKHL 6](https://www.bailii.org/uk/cases/UKHL/1988/6.html); [1990] 1 AC 109 (Spycatcher)
 
 Duty not limited to relationships:
 > "also to include certain situations, beloved of law teachers, where an obviously confidential document is wafted by an electric fan out of a window into a crowded street, or when an obviously confidential document, such as a private diary, is dropped in a public place, and is then picked up by a passer-by” (Lord Goff, in obiter)
