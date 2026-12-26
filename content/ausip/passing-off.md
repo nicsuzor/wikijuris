@@ -527,7 +527,7 @@ Northrop J said:
 <div markdown="block" class="box  case">
 ##### Talmax Pty Ltd v Telstra Corporation Ltd_ [1997] 2 Qd R 444
 
-An advertisement (including an article) promoting the Telecom Australian Open Swimming Championships and which featured a picture of Kieran Perkins suggested to the ordinary reader that he was endorsing Telecom products/services or had consented to the article and that he was a member of the Telecom Dolphins, which he was not.
+An advertisement (including an article) promoting the Telecom Australian Open Swimming Championships and which featured a picture of Kieren Perkins suggested to the ordinary reader that he was endorsing Telecom products/services or had consented to the article and that he was a member of the Telecom Dolphins, which he was not.
 
 </div>
 <div markdown="block" class="box  case">
