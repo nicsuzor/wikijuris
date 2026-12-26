@@ -513,7 +513,7 @@ In Australia, a compilation will be protected by copyright as an original litera
 
 * *Football League Ltd v Littlewoods Pools Ltd* [1959] Ch 637: Held, copyright did subsist in the chronological list of matches of the football league, having regard to the skill and labour involved.
 
-* *Kalamazoo (Aust.) Pty Ltd v Compact Business Systems Pty Ltd*: Held, copyright subsisted in compilations of blank accounting forms.
+* *Kalamazoo (Aust.) Pty Ltd v Compact Business Systems Pty Ltd* [[1985] QSC 223](https://www.queenslandjudgments.com.au/caselaw/qsc/1985/223); [1990] 1 Qd R 231: Held, copyright subsisted in compilations of blank accounting forms.
 
 * *Primary Health Care Limited v Commissioner of Taxation* [2010] FCA 419: Held, the minimal effort required for a doctor to write consultation notes was sufficient to demonstrate "a continuous narrative showing independent intellectual effort expended in expression" and therefore constitute an original literary work. Health summaries and prescriptions, however, only contained names of medications, dosage and standard directions, and the list of previous illnesses and procedures. These did not qualify as original literary works "embodying independent intellectual effort directed towards expression."
 
