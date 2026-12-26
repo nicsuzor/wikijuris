@@ -158,7 +158,7 @@ An infringement may be indirect.[^AUTOREPLACEDLEDBuildersPtyLtdvEagleHomes1999FC
 
 [^AUTOREPLACEDLEDBuildersPtyLtdvEagleHomes1999FCA584ENDREPLACE]: _LED Builders Pty Ltd v Eagle Homes_ [1999] FCA 584
 
-[^AUTOREPLACEDBarretPropertyGroupPtyLtdvDennisFamilyHomesPtyLtd201191IPR1ENDREPLACE]: _Barret Property Group Pty Ltd v Dennis Family Homes Pty Ltd_ (2011) 91 IPR 1
+[^AUTOREPLACEDBarretPropertyGroupPtyLtdvDennisFamilyHomesPtyLtd201191IPR1ENDREPLACE]: _Barrett Property Group Pty Ltd v Dennis Family Homes Pty Ltd_ [[2011] FCA 246](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2011/246.html); (2011) 91 IPR 1
 
 
 This will not always be the case, because causal links may be established indirectly. Copyright could exist in the artistic work of a dress design drawing. A person may infringe this copyright without access to the artistic work. The could do so by copying the dress fashioned from the design drawing.[^AUTOREPLACEDBurkeMargotBurkeLtdvSpicersDressDesigns1936Ch400ENDREPLACE]
