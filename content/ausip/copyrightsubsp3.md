@@ -296,7 +296,7 @@ It was held that the repetitive elements alone did not constitute a dramatic wor
 </div>
 
 <div markdown="block" class="box  case">
-##### Nine Network Australia Pty Ltd v ABC [1999]48 IPR 333
+##### Nine Network Australia Pty Ltd v ABC [1999] FCA 1864
 
 
 In the case of [Nine Network Australia Pty v ABC](http://classic.austlii.edu.au/au/cases/cth/FCA/1999/1864.html), the Nine Network had paid $450,000 towards the Council of the City of Sydney’s fireworks display to welcome the new millennium.  The Nine Network tried to restrain the ABC from broadcasting in Australia anything featuring the fireworks, the procession of lanterns on Sydney Harbour and decorations on the Harbour Bridge.
