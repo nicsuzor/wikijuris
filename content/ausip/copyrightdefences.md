@@ -161,15 +161,15 @@ In other cases, it is deemed to be a fair dealing to reproduce only a "reasonabl
 
 [^AUTOREPLACEDCAs405ENDREPLACE]: _CA_ s 40(5)
 
-[^AUTOREPLACEDCAs102ENDREPLACE]: _CA_ s 10(2)
+[^AUTOREPLACEDCAs102ENDREPLACE]: _CA_ [ss 40(5) (table item 1) and 40(8)](https://www.austlii.edu.au/cgi-bin/viewdoc/au/legis/cth/consol_act/ca1968133/s40.html)
 
-[^AUTOREPLACEDCAs102ENDREPLACE]: _CA_ s 10(2)
+[^AUTOREPLACEDCAs102ENDREPLACE]: _CA_ [ss 40(5) (table item 1) and 40(8)](https://www.austlii.edu.au/cgi-bin/viewdoc/au/legis/cth/consol_act/ca1968133/s40.html)
 
 
 Where the reproduction is of part of a published literary work (other than a computer program or an electronic compilation such as a database) or a published dramatic work in electronic form, the reproduction contains a reasonable portion of the work if the number of words copied does not exceed, in total, 10% of the number of words in the work or, if the work is divided into chapters, the reproduction contains only the whole or part of a single chapter of the work, even though the number of words copied exceeds, in total, 10% of the number of words in the work[^AUTOREPLACEDCAs102AENDREPLACE]
 
 
-[^AUTOREPLACEDCAs102AENDREPLACE]: _CA_ s 10(2A)
+[^AUTOREPLACEDCAs102AENDREPLACE]: _CA_ [ss 40(5) (table item 2) and 40(8)](https://www.austlii.edu.au/cgi-bin/viewdoc/au/legis/cth/consol_act/ca1968133/s40.html)
 
 **Note**: These are deemed to be fair dealings, but are not exhaustive. It might be fair to reproduce quantitatively more in all the circumstances.
 
