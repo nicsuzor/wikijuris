@@ -509,7 +509,7 @@ In Australia, a compilation will be protected by copyright as an original litera
 
 * *Ladbroke (Football) Ltd v William Hill (Football) Ltd* [1964] 1 WLR 273: Held, football coupons attracted copyright, even though none of the component parts were original.
 
-* *G.A. Cramp & Sons Pty Ltd v Frank Smythson Ltd*: Held, the selection and publication of seven tables of commonplace information in diaries did not attract copyright – the pieces of information were common knowledge and did not involve a sufficient degree of skill and labour by the publisher.
+* *G.A. Cramp & Sons Ltd v Frank Smythson Ltd* [1944] AC 329: Held, the selection and publication of seven tables of commonplace information in diaries did not attract copyright – the pieces of information were common knowledge and did not involve a sufficient degree of skill and labour by the publisher.
 
 * *Football League Ltd v Littlewoods Pools Ltd* [1959] Ch 637: Held, copyright did subsist in the chronological list of matches of the football league, having regard to the skill and labour involved.
 
