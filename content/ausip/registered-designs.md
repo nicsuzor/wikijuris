@@ -24,7 +24,7 @@ For designers to get protection, a design must be registered before any manufact
 </div>
 
 <div markdown="block" class="box warning">
-**The _Designs Act 2003 (Cth)_ was recently amended.** The Designs Amendment (Advisory Council on Intellectual Property Response) Act 2020 received Royal Assent on 10 September 2021. It introduce a 12-month grace period, which means designers will no longer lose their ability to protect their products if they do not register before they commence production or publish their plans. The amending Act also removed the option for designers to publish a design without registration. 
+**The _Designs Act 2003 (Cth)_ was recently amended.** The Designs Amendment (Advisory Council on Intellectual Property Response) Act 2021 received Royal Assent on 10 September 2021. It introduce a 12-month grace period, which means designers will no longer lose their ability to protect their products if they do not register before they commence production or publish their plans. The amending Act also removed the option for designers to publish a design without registration. 
 </div>
 
 
