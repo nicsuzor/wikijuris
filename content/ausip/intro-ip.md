@@ -212,10 +212,10 @@ Intellectual property was not always central to international trade. As technolo
 | 1995 | _World Trade Organization_ (_WTO_)| The _WTO_ comes into effect on 1 January 1995, replacing the _GATT_ system. This is widely regarded as the most profound institutional reform of the world trading system since the _GATT_ was established.|
 | 1995 | _TRIPS_ | The _Agreement on Trade-Related Aspects of Intellectual Property Rights_ (_TRIPS_) is an international legal agreement between all the member nations of the _WTO_. It sets down minimum standards for the protection of intellectual property.|
 | 2001 | The Doha Declaration | The Doha Development Round commences in 2001. The Doha Declaration on the _TRIPS_ Agreement and Public Health is adopted by the WTO Ministerial Conference on 14 November 2001.|
-| 2004/2005 | _Australia-US Free Trade Agreement_ (_AUSFTA_)| On 18 May 2004, the [_Australia – United States Free Trade Agreement_ (_AUSFTA_)](https://www.dfat.gov.au/trade/agreements/in-force/ausfta/australia-united-states-fta) (`[2005] ATS 1`) is signed. This is a preferential trade agreement between Australia and the United States modelled on the _North American Free Trade Agreement_ (_NAFTA_). The Agreement came into effect on 1 January 2005.|
-| 2018 | _Comprehensive and Progressive Agreement for Trans-Pacific Partnership_ (_CPTPP_) | Following the US withdrawal from the original 12-party _TPP_ negotiations in January 2017, Australia and ten other countries signed the [_CPTPP_](https://www.dfat.gov.au/trade/agreements/in-force/cptpp/comprehensive-and-progressive-agreement-for-trans-pacific-partnership) (`[2018] ATS 23`) on 8 March 2018, suspending contested TPP IP term and enforcement extensions. It entered into force for Australia on 30 December 2018.|
-| 2022 | _Regional Comprehensive Economic Partnership_ (_RCEP_) | Entered into force for Australia on 1 January 2022 (`[2022] ATS 1`), establishing a 15-party regional framework whose Chapter 11 covers copyright, trade marks, designs, patents, plant varieties, genetic resources, and traditional knowledge.|
-| 2023 | _Australia–United Kingdom Free Trade Agreement_ (_A-UKFTA_) | Entered into force on 31 May 2023 (`[2023] ATS 1`), locking in life-plus-70 copyright terms, reciprocal artist resale royalties, traditional knowledge cooperation, and reasonable-efforts commitments toward Hague design accession.|
+| 2004/2005 | _Australia-US Free Trade Agreement_ (_AUSFTA_)| On 18 May 2004, the [_Australia – United States Free Trade Agreement_ (_AUSFTA_)](https://www.dfat.gov.au/trade/agreements/in-force/ausfta/australia-united-states-fta) ([2005] ATS 1) is signed. This is a preferential trade agreement between Australia and the United States modelled on the _North American Free Trade Agreement_ (_NAFTA_). The Agreement came into effect on 1 January 2005.|
+| 2018 | _Comprehensive and Progressive Agreement for Trans-Pacific Partnership_ (_CPTPP_) | Following the US withdrawal from the original 12-party _TPP_ negotiations in January 2017, Australia and ten other countries signed the [_CPTPP_](https://www.dfat.gov.au/trade/agreements/in-force/cptpp/comprehensive-and-progressive-agreement-for-trans-pacific-partnership) ([2018] ATS 23) on 8 March 2018, suspending contested TPP IP term and enforcement extensions. It entered into force for Australia on 30 December 2018.|
+| 2022 | _Regional Comprehensive Economic Partnership_ (_RCEP_) | Entered into force for Australia on 1 January 2022 ([2022] ATS 1), establishing a 15-party regional framework whose Chapter 11 covers copyright, trade marks, designs, patents, plant varieties, genetic resources, and traditional knowledge.|
+| 2023 | _Australia–United Kingdom Free Trade Agreement_ (_A-UKFTA_) | Entered into force on 31 May 2023 ([2023] ATS 1), locking in life-plus-70 copyright terms, reciprocal artist resale royalties, traditional knowledge cooperation, and reasonable-efforts commitments toward Hague design accession.|
 | 2024 | _WIPO GRATK Treaty_ & _Riyadh Design Law Treaty_ | WIPO member states adopted two new multilateral instruments: the [_WIPO Treaty on Intellectual Property, Genetic Resources and Associated Traditional Knowledge_](https://www.wipo.int/treaties/en/ip/gratk/) (24 May 2024), introducing patent disclosure duties, and the [_Riyadh Design Law Treaty_](https://www.wipo.int/edocs/mdocs/sct/en/dlt_dc/dlt_dc_26.pdf) (22 November 2024, not yet in force), standardising design formalities and a 12-month grace period.|
 | 2025 | _Australia–UAE Comprehensive Economic Partnership Agreement_ (_UAE-CEPA_) | Entered into force on 1 October 2025, pairing Chapter 14 IP commitments with Australia's first free trade agreement First Nations chapter supporting Indigenous cultural and IP cooperation.|
 
@@ -225,7 +225,7 @@ Intellectual property law has been relatively harmonised worldwide. There are a 
 
 Australia has also entered into bilateral and regional trade agreements containing intellectual property or digital-trade commitments to ensure compatible standards with trading partners. Active agreements include:
 
-- [_Australia–United States Free Trade Agreement_ (_AUSFTA_)](https://www.dfat.gov.au/trade/agreements/in-force/ausfta/australia-united-states-fta) (`[2005] ATS 1`)
+- [_Australia–United States Free Trade Agreement_ (_AUSFTA_)](https://www.dfat.gov.au/trade/agreements/in-force/ausfta/australia-united-states-fta) ([2005] ATS 1)
 
 - _Korea–Australia Free Trade Agreement_ (_KAFTA_)
 
@@ -233,7 +233,7 @@ Australia has also entered into bilateral and regional trade agreements containi
 
 - _China–Australia Free Trade Agreement_ (_ChAFTA_)
 
-- [_Comprehensive and Progressive Agreement for Trans-Pacific Partnership_ (_CPTPP_)](https://www.dfat.gov.au/trade/agreements/in-force/cptpp/comprehensive-and-progressive-agreement-for-trans-pacific-partnership) (`[2018] ATS 23`)
+- [_Comprehensive and Progressive Agreement for Trans-Pacific Partnership_ (_CPTPP_)](https://www.dfat.gov.au/trade/agreements/in-force/cptpp/comprehensive-and-progressive-agreement-for-trans-pacific-partnership) ([2018] ATS 23)
 
 - [_Australia–Hong Kong Free Trade Agreement_ (_A-HKFTA_)](https://www.dfat.gov.au/trade/agreements/in-force/a-hkfta/a-hkfta-text/Pages/a-hkfta-chapter-14-intellectual-property) (Chapter 14 IP, in force 17 January 2020)
 
@@ -241,13 +241,13 @@ Australia has also entered into bilateral and regional trade agreements containi
 
 - [_Indonesia–Australia Comprehensive Economic Partnership Agreement_ (_IA-CEPA_)](https://www.dfat.gov.au/trade/agreements/in-force/iacepa/iacepa-text/iacepa-chapter-14-investment) (Chapter 14 Investment covering IP assets, in force 5 July 2020)
 
-- [_Australia–Singapore Digital Economy Agreement_](https://www.dfat.gov.au/sites/default/files/australia-singapore-digital-economy-agreement.pdf) (`[2020] ATNIF 11`, Article 28 source-code protection, in force 8 December 2020)
+- [_Australia–Singapore Digital Economy Agreement_](https://www.dfat.gov.au/sites/default/files/australia-singapore-digital-economy-agreement.pdf) ([2020] ATNIF 11, Article 28 source-code protection, in force 8 December 2020)
 
-- [_Regional Comprehensive Economic Partnership_ (_RCEP_)](https://www.dfat.gov.au/trade/agreements/in-force/rcep/news) (`[2022] ATS 1`, Chapter 11 IP, in force 1 January 2022)
+- [_Regional Comprehensive Economic Partnership_ (_RCEP_)](https://www.dfat.gov.au/trade/agreements/in-force/rcep/news) ([2022] ATS 1, Chapter 11 IP, in force 1 January 2022)
 
 - [_Australia–India Economic Cooperation and Trade Agreement_ (_AI-ECTA_)](https://www.dfat.gov.au/trade/agreements/in-force/australia-india-ecta) (in force 29 December 2022)
 
-- [_Australia–United Kingdom Free Trade Agreement_ (_A-UKFTA_)](https://www.dfat.gov.au/trade/agreements/in-force/aukfta/official-text/australia-uk-fta-chapter-15-intellectual-property) (`[2023] ATS 1`, Chapter 15 IP, in force 31 May 2023)
+- [_Australia–United Kingdom Free Trade Agreement_ (_A-UKFTA_)](https://www.dfat.gov.au/trade/agreements/in-force/aukfta/official-text/australia-uk-fta-chapter-15-intellectual-property) ([2023] ATS 1, Chapter 15 IP, in force 31 May 2023)
 
 - [_AANZFTA Upgrade (Second Protocol)_](https://www.dfat.gov.au/news/aanzfta-upgrade-enters-force) (in force 21 April 2025)
 
