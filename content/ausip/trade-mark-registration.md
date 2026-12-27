@@ -386,17 +386,11 @@ The case concerned coke bottle lollies, which used a similar shape that Coca-Col
 
 
 
-**Video overview by Laura O'Brien on the [Test of Substantial Identity](https://www.youtube.com/watch?v=KTluc6T23oY)**[^AUTOREPLACED1999FCAFC1020ENDREPLACE]
-
-
-[^AUTOREPLACED1999FCAFC1020ENDREPLACE]: [[1999] FCA 1020](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1999/1020.html)
+**Video overview by Laura O'Brien on the [Test of Substantial Identity](https://www.youtube.com/watch?v=KTluc6T23oY)**
 
 In *Registrar of Trade Marks v Woolworths Ltd*,[^AUTOREPLACED1999FCAFC1020ENDREPLACE] the 'Woolworths Metro' logo was held to be registrable, despite the fact that the word 'metro' was already registered. This is because when the logo, which included wavy lines, was compared to the word, they could not be said to be similar.
 
-[^AUTOREPLACED1999FCAFC1020ENDREPLACE]: [[1999] FCA 1020](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1999/1020.html)[^AUTOREPLACED2003FCA901ENDREPLACE]
-
-
-[^AUTOREPLACED2003FCA901ENDREPLACE]: [2003] FCA 901
+[^AUTOREPLACED1999FCAFC1020ENDREPLACE]: [[1999] FCA 1020](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1999/1020.html)
 
 In *[Torpedoes Sportswear Pty Limited v Thorpedo Enterprises Pty Limited](http://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2003/901.html)*,[^AUTOREPLACED2003FCA901ENDREPLACE] Torpedoes Sportswear owned two trade marks for 'Paradise Legends Torpedoes' word and 'Torpedoes' logo. It opposed the registration of 'Thorpedo' for sportswear.
 
