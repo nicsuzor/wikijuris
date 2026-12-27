@@ -239,9 +239,6 @@ The mere completion of supply of the product amounts to infringement. It is imma
 
 Note that on appeal from *Collins v Northern Territory* (2007) 161 FCR 549, the High Court in *Northern Territory v Collins* [2008] HCA 49 set aside the Full Federal Court's orders, holding that cypress pine timber was a "staple commercial product" under s 117(2)(b) and that licensing its taking did not constitute infringing supply under s 117(1).[^nt-collins-2008]
 
-The comparative proposition attributed above to Bennett J regarding *Generic Health Pty Ltd v Otsuka Pharmaceutical Co Ltd* remains flagged for editorial confirmation against the primary judgment reasons.
-{: .note}
-
 Section 117 creates a distinct statutory form of indirect infringement rather than a defence. In *Apotex Pty Ltd v Sanofi-Aventis Australia Pty Ltd* [2013] HCA 50, the High Court held that while methods of medical treatment can be patentable inventions, Apotex's supply of generic leflunomide registered on the Australian Register of Therapeutic Goods with approved product information indicating treatment of psoriatic and rheumatoid arthritis—and expressly excluding non-arthritic psoriasis—did not infringe Sanofi's method claim for treating psoriasis under s 117(1) or s 117(2)(c).[^apotex-sanofi-2013]
 
 [^nt-collins-2008]: *Northern Territory v Collins* [2008] HCA 49; (2008) 235 CLR 619.
