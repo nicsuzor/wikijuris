@@ -14,7 +14,7 @@ nav_order: 70
 {:toc}
 
 
-Unlike the _Copyright Act 1968_ (Cth) and _Patents Acts 1990_ (Cth), the _Trade Marks Act_ 1995 (Cth) does not contain a provision which makes liable those who authorise others to infringe a trade mark. Should the _Trade Marks Act 1995_ (Cth) be amended to include an express statutory provision extending liability for infringement to those who authorise infringement of registered trade marks? Some agitation of the issues has been seen in UK and US courts.
+Unlike the _Copyright Act 1968_ (Cth) and _Patents Act 1990_ (Cth), the [_Trade Marks Act 1995_ (Cth)](https://www.legislation.gov.au/C2004A04969/latest/text) does not contain a provision making liable those who authorise others to infringe a trade mark (s 20(1) defines the owner's exclusive right to use and authorise use rather than creating a general authorisation tort). Should the _Trade Marks Act 1995_ (Cth) be amended to include an express statutory provision extending liability for infringement to those who authorise infringement of registered trade marks? For the general Australian position on direct s 120 trade mark infringement, online platforms, and joint tortfeasorship, see [Australian IP Law: Trade Mark Infringement & Defences](/ausip/trade-mark-infringement/). Some agitation of the issues has been seen in UK and US courts.
 
 ## UK Developments
 
@@ -39,13 +39,13 @@ In 2014, Justice Arnold of the UK High Court presided over a trial between luxur
 
 </div>
 
-The Australian statutory landscape is similar to that in the UK. The _Copyright Act 1968_ (Cth) s115A provides for blocking injunctions against online service providers who facilitate copyright infringement. However, the Australian _Trade Marks Act 1995_ (Cth) is silent on the issue. The UK plaintiffs, in the absence of a statutory provision in the UK _Trade Marks Act 1994_ (Cth), plead for the court to exercise its inherent equitable jurisdiction to issue an injunction. It is interesting to note that Australian courts also have such powers -- for example _Federal Court of Australia Act 1977_ (Cth) s23\. Justice Arnold decided that the High Court had jurisdiction to issue blocking orders forcing ISPS to block access to websites that were dealing in counterfeit goods. Similar to the outcome in a copyright case, Arnold J ordered that the ISPs bear the costs of implementation.
+The Australian statutory landscape is similar to that in the UK. The [_Copyright Act 1968_ (Cth) s 115A](https://www.legislation.gov.au/C1968A00063/latest/text) provides for blocking injunctions against online service providers who facilitate copyright infringement (see [Copyright Safe Harbours](../intermediaries_safe_harbours/) and [Australian IP Law: Copyright Remedies](/ausip/copyrightremedies/)). However, the Australian _Trade Marks Act 1995_ (Cth) is silent on the issue. The UK plaintiffs, in the absence of a statutory provision in the UK [_Trade Marks Act 1994_](https://www.legislation.gov.uk/ukpga/1994/26/contents) (UK), pleaded for the court to exercise its inherent equitable jurisdiction to issue an injunction. Australian courts also hold general statutory and equitable injunctive powers—for example [_Federal Court of Australia Act 1977_ (Cth) s 23](https://www.legislation.gov.au/C2004A01615/latest/text). Justice Arnold decided that the High Court had jurisdiction to issue blocking orders forcing ISPs to block access to websites that were dealing in counterfeit goods. Similar to the outcome in a copyright case, Arnold J ordered that the ISPs bear the costs of implementation.
 
-The ISPs appealed to the Court of Appeal of England and Wales. The court upheld Arnold J's decision at _Cartier International AG and others v British Sky Broadcasting Ltd and Others [2016] EWCA Civ 658._ Lord Justice Kitchin in the _Cartier_ (appeal) had the following to say about the problems facing trade mark owners:
+The ISPs appealed to the Court of Appeal of England and Wales. The court upheld Arnold J's decision at _Cartier International AG v British Sky Broadcasting Ltd_ [2016] EWCA Civ 658. Lord Justice Kitchin in the _Cartier_ (appeal) had the following to say about the problems facing trade mark owners:
 
 <div markdown="block"  class="box case">
 
-#####  _Cartier International AG and others v British Sky Broadcasting Ltd and Others [2016] EWCA Civ 658._
+#####  _Cartier International AG v British Sky Broadcasting Ltd_ [2016] EWCA Civ 658
 
 [10] Unfortunately and as is well known, luxury goods attract the attention of counterfeiters and Richemont and other such producers suffer significant losses each year as a result of the international trade in counterfeit goods. In 2014 the European Commission published its _Report on EU Customs Enforcement of Intellectual Property Rights: Results at the EU Border_ in which it stated that in 2012 the customs authorities at the external borders of the EU seized over 39.9 million counterfeit articles with a market value of almost 900 million, and that the authorities in the UK seized more articles than the authorities in any other Member State. In 2011 Frontier Economics Ltd published a report entitled _Estimating the Global Economic and Social Impacts of Counterfeiting and Piracy_ in which it estimated that the value of internationally traded counterfeit and pirated goods would increase to US\$960 billion by 2015.
 
@@ -70,7 +70,7 @@ The Productivity Commission has recently expressed concerns similar to Lord Kitc
 
 <div markdown="block" class="box warning">
 
-Do you think the Australian _Trade Marks Act 1995_ (Cth) should be amended to include intermediary liability provisions similar to s115A of the _Copyright Act 1968_ (Cth)?
+Do you think the Australian _Trade Marks Act 1995_ (Cth) should be amended to include intermediary blocking provisions similar to s 115A of the _Copyright Act 1968_ (Cth)?
 
 Do you think an Australian plaintiff will plead to the court's inherent jurisdiction for an injunction to order ISPs to block counterfeit websites?
 
@@ -104,13 +104,13 @@ Thus the question was whether GoDaddy exhibit a bad faith intent to profit?
 
 ## Liability for misleading keyword advertising
 
-Advertisers who use brands have sometimes been held liable for misleading and deceptive conduct, passing off, and trade mark infringement. For direct liability for keyword advertising, see:
+Advertisers who use brands as search keywords have sometimes been held liable for misleading and deceptive conduct, passing off, and trade mark infringement. For the broader Australian framework on passing off, Australian Consumer Law s 18, and online trade mark infringement, see [Australian IP Law: Passing Off](/ausip/passing-off/) and [Trade Mark Infringement & Defences](/ausip/trade-mark-infringement/). For direct liability for keyword advertising, see:
 
-* Veda Advantage Ltd v Malouf Group Enterprises Pty Ltd (2016) 241 FCR 161; facts plus trade mark infringement at 126-128; s18 ACL at 234 (who is the reasonable member); on what is a misleading misrepresentation 242-244 and [251]-[254].
+* _Veda Advantage Ltd v Malouf Group Enterprises Pty Ltd_ (2016) 241 FCR 161; facts plus trade mark infringement at [126]–[128]; s 18 ACL at [234] (who is the reasonable member); on what is a misleading representation [242]–[244] and [251]–[254].
 
-* Australian Competition and Consumer Commission v Trading Post Australia Pty  (2011) 197 FCR 498 per Nicholas J Legal principles s31 – 38 FACTS in relation to Kloster Ford advertisement [85 88]; Analysis at [94] – [100] , only in relation to Representation A and B [118] – [130]. Note that these findings were not overturned on appeal.
+* _Australian Competition and Consumer Commission v Trading Post Australia Pty Ltd_ (2011) 197 FCR 498 per Nicholas J: legal principles [31]–[38]; facts in relation to Kloster Ford advertisement [85]–[88]; analysis at [94]–[100], and in relation to Representations A and B [118]–[130]. Note that these findings were not overturned on appeal.
 
-In _Google, Inc v ACCC_ (2013) [249 CLR 435](http://www.austlii.edu.au/au/cases/cth/HCA/2013/1.html) the High Court held that Google was not liable when it created a system to enable third parties to create advertisements that were reproduced on Google’s search results pages. The High Court was clear in finding that Google did not ‘endorse’ advertisements submitted by third parties and published on its own web pages, on the basis that the content of the material was wholly determined by the  advertiser  and  published  automatically  by  Google.  Google  ‘did  not  itself engage in misleading or deceptive conduct, or endorse or adopt the representations which it displayed on behalf of advertisers’ (at [73] (French CJ, Crennan and Kiefel JJ)). Liability for misleading and deceptive conduct is strict, but requires actual wrongful conduct on the part of the defendant that is likely to mislead or deceive — there is no separate secondary head of liability. Whether Google knew that the content was misleading was irrelevant.
+In _Google Inc v ACCC_ [[2013] HCA 1; (2013) 249 CLR 435](https://www.hcourt.gov.au/sites/default/files/eresources/2013/HCA/1.pdf) the High Court held that Google was not liable when it created a system to enable third parties to create advertisements that were reproduced on Google’s search results pages. The High Court was clear in finding that Google did not ‘endorse’ advertisements submitted by third parties and published on its own web pages, on the basis that the content of the material was wholly determined by the advertiser and published automatically by Google. Google ‘did not itself engage in misleading or deceptive conduct, or endorse or adopt the representations which it displayed on behalf of advertisers’ (at [73] (French CJ, Crennan and Kiefel JJ)). Liability for misleading and deceptive conduct is strict, but requires actual wrongful conduct on the part of the defendant that is likely to mislead or deceive — there is no separate secondary head of liability. Whether Google knew that the content was misleading was irrelevant.
 
 For further reading, see:
 
@@ -120,9 +120,9 @@ For further reading, see:
 
 * On misleading statements in trade and commerce on Facebook: _Madden v Seafolly Pty Ltd_ [2014] FCAFC 30
 
-* On s18 ACL in relation to social media marketing / cyber influencers: Lynden Griggs and Aviva Freilich, 'Influencers, Instagurus, and Enablers: Using Accessorial Liability to Establish a Norm of Behaviour in Relation to Disguised Viral Marketing' (2017) 25 Australian Journal of Competition and Consumer Law 113
+* On s 18 ACL in relation to social media marketing / cyber influencers: Lynden Griggs and Aviva Freilich, 'Influencers, Instagurus, and Enablers: Using Accessorial Liability to Establish a Norm of Behaviour in Relation to Disguised Viral Marketing' (2017) 25 Australian Journal of Competition and Consumer Law 113
 
-* Amanda Scardamaglia, ‘Misleading and Deceptive Conduct in Australia: Google Inc v Australian Competition and Consumer Commission [2013] HCA1’ (2013) 35(11) European Intellectual Property Review 707
+* Amanda Scardamaglia, ‘Misleading and Deceptive Conduct in Australia: Google Inc v Australian Competition and Consumer Commission [2013] HCA 1’ (2013) 35(11) European Intellectual Property Review 707
 
 * Althaf Marsoof, ‘Serving the Goals of Trademark Owners Through the Australian Consumer Law: A Reflection on Google Inc v ACCC’, (2015) 23 Australian Journal of Competition and Consumer Law 244  
 
