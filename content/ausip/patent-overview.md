@@ -38,7 +38,7 @@ Section 2A of the _PA_ (inserted by the _Intellectual Property Laws Amendment (P
 
 ### Patent Administration and Trans-Tasman Patent Attorneys
 
-IP Australia administers the patent system under the _PA_, including maintaining the Register and conducting preliminary searches and opinions (`s 43A`), substantive examination (`ss 44–45`), and revocation of acceptance where appropriate (`s 50A`). Under Chapter 20 of the _PA_, patent attorneys are registered and regulated under the trans-Tasman regime with New Zealand (`s 198`), with merits review of registration refusals by the Designated Manager and specified decisions of the Commissioner lying to the Administrative Review Tribunal (`s 224`). Schedule 1 Part 2 of the _Regulatory Reform Omnibus Act 2026_ (Cth) (commencing 19 September 2026) amended `ss 198(4A)`, `198(9A)`, and `228(2)(r)` to permit distinct re-registration rules and close a loophole affecting formerly registered patent attorneys.[^rro2026]
+IP Australia administers the patent system under the _PA_, including maintaining the Register and conducting preliminary searches and opinions (s 43A), substantive examination (ss 44–45), and revocation of acceptance where appropriate (s 50A). Under Chapter 20 of the _PA_, patent attorneys are registered and regulated under the trans-Tasman regime with New Zealand (s 198), with merits review of registration refusals by the Designated Manager and specified decisions of the Commissioner lying to the Administrative Review Tribunal (s 224). Schedule 1 Part 2 of the _Regulatory Reform Omnibus Act 2026_ (Cth) (commencing 19 September 2026) amended ss 198(4A), 198(9A), and 228(2)(r) to permit distinct re-registration rules and close a loophole affecting formerly registered patent attorneys.[^rro2026]
 
 [^rro2026]: _Patents Act 1990_ (Cth) ss 198(4A), 198(9A), 224, 228(2)(r); _Regulatory Reform Omnibus Act 2026_ (Cth) sch 1 pt 2.
 
@@ -68,7 +68,7 @@ Australian patent law historically provided for two types of patents: a **standa
 ## Standard Patents
 A standard patent requires an inventive step.
 An inventive step means that the invention is not an obvious thing to do for someone with knowledge and experience in the technological field of the invention. The invention must differ from existing technology.
-A standard patent will only be granted after a period of examination to ensure the patent meets the legislative requirements (`ss 44–45`, `61`), including preliminary search and opinion powers (`s 43A`) and power to revoke acceptance prior to grant (`s 50A`). This process can take from six months to several years depending on the technology and examination requests.
+A standard patent will only be granted after a period of examination to ensure the patent meets the legislative requirements (ss 44–45, 61), including preliminary search and opinion powers (s 43A) and power to revoke acceptance prior to grant (s 50A). This process can take from six months to several years depending on the technology and examination requests.
 The period of protection afforded by a standard patent is 20 years from the date of the patent (or up to 25 years for eligible pharmaceutical patents).[^pa67]
 
 [^pa67]: _Patents Act 1990_ (Cth) s 67.
@@ -101,7 +101,7 @@ Not all pharmaceutical patents qualify for an extension, and the extension is no
 [^pa70_3b]: _Patents Act 1990_ (Cth) s 70(3)(b).
 [^pa70_4]: _Patents Act 1990_ (Cth) s 70(4).
 
-There are specific limits on the patentee's exclusive rights during the extended term of the patent. Under s 78, the patent is not infringed if a person exploits the pharmaceutical substance for a purpose other than therapeutic use (`s 78(a)`), or if a person exploits any form of the invention other than the pharmaceutical substance per se or recombinant-DNA pharmaceutical substance (`s 78(b)`).[^pa78]
+There are specific limits on the patentee's exclusive rights during the extended term of the patent. Under s 78, the patent is not infringed if a person exploits the pharmaceutical substance for a purpose other than therapeutic use (s 78(a)), or if a person exploits any form of the invention other than the pharmaceutical substance per se or recombinant-DNA pharmaceutical substance (s 78(b)).[^pa78]
 
 [^pa78]: _Patents Act 1990_ (Cth) s 78(a)–(b).
 
@@ -128,13 +128,13 @@ For current official guidance on patent types, see [IP Australia's overview of p
 
 | Feature | Standard Patent | Innovation Patent (Phased Out 26 August 2021) |
 | :--- | :--- | :--- |
-| Availability | Available for new applications (`PA s 29`). | Closed to new filings with a patent date on or after 26 August 2021 (`PA s 52(3)`), except divisionals or conversions from earlier applications. |
-| Threshold requirement | New, useful, and involves an inventive step (`PA s 18(1)`). | New, useful, and involves an innovative step (`PA s 18(1A)`). |
-| Claims and contents | Title, description, any number of claims, drawings (if applicable), and abstract. | Title, description, up to five claims, drawings (if applicable), and abstract (`PA s 40(2)(c)`). |
-| Grant requirement | Granted after substantive examination shows compliance with the _PA_ (`ss 44–45, 61`). | Granted after passing a formalities check (`PA s 52`). |
-| Examination and enforceability | Mandatory substantive examination before grant (requested by applicant or directed by Commissioner). | Examination optional after grant; must be substantively examined and certified (`PA s 101E`) before enforcement (`s 120(1A)`). |
-| Publication | Open to public inspection 18 months from earliest priority date (`s 54(3)`, `reg 4.2(3)`) and notice of acceptance published (`s 49(5)`). | Published at grant and again upon certification. |
-| Maximum term | Up to 20 years from date of the patent (up to 25 years for eligible pharmaceuticals under `ss 70–79A`), subject to renewal fees (`s 67`). | Up to 8 years from date of the patent (`s 68`), expiring at the latest on 25 August 2029, subject to renewal fees. |
+| Availability | Available for new applications (PA s 29). | Closed to new filings with a patent date on or after 26 August 2021 (PA s 52(3)), except divisionals or conversions from earlier applications. |
+| Threshold requirement | New, useful, and involves an inventive step (PA s 18(1)). | New, useful, and involves an innovative step (PA s 18(1A)). |
+| Claims and contents | Title, description, any number of claims, drawings (if applicable), and abstract. | Title, description, up to five claims, drawings (if applicable), and abstract (PA s 40(2)(c)). |
+| Grant requirement | Granted after substantive examination shows compliance with the _PA_ (ss 44–45, 61). | Granted after passing a formalities check (PA s 52). |
+| Examination and enforceability | Mandatory substantive examination before grant (requested by applicant or directed by Commissioner). | Examination optional after grant; must be substantively examined and certified (PA s 101E) before enforcement (s 120(1A)). |
+| Publication | Open to public inspection 18 months from earliest priority date (s 54(3), reg 4.2(3)) and notice of acceptance published (s 49(5)). | Published at grant and again upon certification. |
+| Maximum term | Up to 20 years from date of the patent (up to 25 years for eligible pharmaceuticals under ss 70–79A), subject to renewal fees (s 67). | Up to 8 years from date of the patent (s 68), expiring at the latest on 25 August 2029, subject to renewal fees. |
 
 Duration of protection for both types of patents is measured from the date of the patent, which is ordinarily the date the complete specification is filed.[^pa65]
 
