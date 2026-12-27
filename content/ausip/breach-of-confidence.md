@@ -180,7 +180,7 @@ While equity commonly looks to detriment—such as:
 
 The defence of justification may be used to defend the disclosure. Information can be disclosed where there is just cause or excuse.
 
-There are three main reasons that may be evoked under a just cause or excuse defence. These are an argument in support of iniquity, a disclosure of wrongdoing or for public safety of community (strongest approach) or, to balance the public interest. Australian courts have treated a broad general defence on the basis of balancing the public interest cautiously—confining the iniquity exception to disclosures of serious crimes, civil wrongs, or misdeeds to a recipient with a real and direct interest in redressing them, rather than endorsing an open-ended balancing test as in the United Kingdom.[^ami_fairfax] Statutory whistleblower protections also operate alongside equity; for example, `s 10` of the *Public Interest Disclosure Act 2013* (Cth) shields qualifying public-interest disclosures from civil, criminal, administrative, and contractual liability.[^pid_2013]
+There are three main reasons that may be evoked under a just cause or excuse defence. These are an argument in support of iniquity, a disclosure of wrongdoing or for public safety of community (strongest approach) or, to balance the public interest. Australian courts have treated a broad general defence on the basis of balancing the public interest cautiously—confining the iniquity exception to disclosures of serious crimes, civil wrongs, or misdeeds to a recipient with a real and direct interest in redressing them, rather than endorsing an open-ended balancing test as in the United Kingdom.[^ami_fairfax] Statutory whistleblower protections also operate alongside equity; for example, s 10 of the *Public Interest Disclosure Act 2013* (Cth) shields qualifying public-interest disclosures from civil, criminal, administrative, and contractual liability.[^pid_2013]
 
 [^ami_fairfax]: *AMI Australia Holdings Pty Ltd v Fairfax Media Publications Pty Ltd* [2010] NSWSC 1395 (<https://www.caselaw.nsw.gov.au/decision/54a009653004262463ca58dd>); see also *AB v Australian Broadcasting Corporation* [2026] NSWSC 767.
 
@@ -221,7 +221,7 @@ An equitable obligation of confidence endures only so long as the information re
 
 ### Employees During and After Employment
 
-During employment, employees owe implied duties of fidelity as well as statutory duties under `s 183(1)` of the *Corporations Act 2001* (Cth) prohibiting improper use of information obtained through their position to gain an advantage or cause detriment. Former employees who extract confidential client lists, contractor databases, pricing, or operational tools during employment to launch a competing business breach both contract and equity (*Smartways Logistics Holdings Pty Ltd v O'Sullivan* [2020] NSWSC 189).[^smartways_2020]
+During employment, employees owe implied duties of fidelity as well as statutory duties under s 183(1) of the *Corporations Act 2001* (Cth) prohibiting improper use of information obtained through their position to gain an advantage or cause detriment. Former employees who extract confidential client lists, contractor databases, pricing, or operational tools during employment to launch a competing business breach both contract and equity (*Smartways Logistics Holdings Pty Ltd v O'Sullivan* [2020] NSWSC 189).[^smartways_2020]
 
 After employment ends, however, equity distinguishes between protectable trade secrets and an employee's accumulated general know-how and skill: absent an enforceable express restraint of trade, equity will not prevent a former employee from using general know-how acquired during employment (*Del Casale v Artedomus (Aust) Pty Ltd* [2007] NSWCA 172).[^delcasale_2007] Where a former confidant misuses confidential information to obtain an unfair commercial head start, courts may grant time-limited "springboard" injunctive relief to neutralise that advantage. Maintaining confidentiality before filing is also essential for patent protection, since prior public disclosure or secret commercial use can defeat novelty under the *Patents Act 1990* (Cth).
 
@@ -239,15 +239,15 @@ At the international level, Article 39 of the *TRIPS Agreement* (incorporating A
 
 ## Breach of Confidence and the Statutory Privacy Tort
 
-Since 10 June 2025, Schedule 2 to the *Privacy Act 1988* (Cth) (inserted by the *Privacy and Other Legislation Amendment Act 2024* (Cth)) establishes an independent federal cause of action in tort for serious invasions of privacy.[^privacy_sch2] Under Schedule 2 `cl 7`, an individual has a claim—actionable without proof of damage (`cl 7(2)`)—where:
+Since 10 June 2025, Schedule 2 to the *Privacy Act 1988* (Cth) (inserted by the *Privacy and Other Legislation Amendment Act 2024* (Cth)) establishes an independent federal cause of action in tort for serious invasions of privacy.[^privacy_sch2] Under Schedule 2 cl 7, an individual has a claim—actionable without proof of damage (cl 7(2))—where:
 
-1. the defendant invaded the plaintiff's privacy by intruding upon seclusion or misusing information relating to the plaintiff (`cl 7(1)(a)`);
-2. a person in the plaintiff's position would have had a reasonable expectation of privacy (`cl 7(1)(b)`);
-3. the invasion was intentional or reckless (`cl 7(1)(c)`);
-4. the invasion was serious (`cl 7(1)(d)`); and
-5. the public interest in the plaintiff's privacy outweighed any countervailing public interest, including freedom of expression or freedom of the media (`cl 7(1)(e)`, `(3)`).
+1. the defendant invaded the plaintiff's privacy by intruding upon seclusion or misusing information relating to the plaintiff (cl 7(1)(a));
+2. a person in the plaintiff's position would have had a reasonable expectation of privacy (cl 7(1)(b));
+3. the invasion was intentional or reckless (cl 7(1)(c));
+4. the invasion was serious (cl 7(1)(d)); and
+5. the public interest in the plaintiff's privacy outweighed any countervailing public interest, including freedom of expression or freedom of the media (cl 7(1)(e), (3)).
 
-Schedule 2 authorises damages (including exemplary damages in exceptional cases and emotional distress damages under `cl 11`) alongside tailored remedies such as an account of profits, injunctions, apology, correction, destruction or delivery up of material, and declarations (`cl 12`). Early decisions have applied the statutory tort alongside or in the alternative to equitable breach of confidence to grant urgent interlocutory restraints and takedown orders (*Kurraba Group Pty Ltd v Williams* [2025] NSWDC 396; *Michael Williams v VE (a pseudonym)* [2026] NSWSC 1516).[^privacy_cases]
+Schedule 2 authorises damages (including exemplary damages in exceptional cases and emotional distress damages under cl 11) alongside tailored remedies such as an account of profits, injunctions, apology, correction, destruction or delivery up of material, and declarations (cl 12). Early decisions have applied the statutory tort alongside or in the alternative to equitable breach of confidence to grant urgent interlocutory restraints and takedown orders (*Kurraba Group Pty Ltd v Williams* [2025] NSWDC 396; *Michael Williams v VE (a pseudonym)* [2026] NSWSC 1516).[^privacy_cases]
 
 Unlike the statutory privacy tort, equitable breach of confidence turns on unconscionability and relationships of confidence rather than a standalone right against physical intrusion or public-interest balancing, and generally requires information not already in the public domain—meaning material scraped from the open internet typically falls outside confidence, as discussed in [Artificial Intelligence](/cyberlaw/artificial_intelligence/#available-causes-of-action). Similarly, the High Court has confirmed that trespass or an invalid search warrant does not by itself justify a mandatory injunction to destroy or restrain use of seized or covertly recorded material absent an actionable right such as breach of confidence or statutory privacy (*Smethurst v Commissioner of Police* [2020] HCA 14; *Farm Transparency International Ltd v New South Wales* [2022] HCA 23).[^hca_privacy_line]
 
