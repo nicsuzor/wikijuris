@@ -18,13 +18,13 @@ In this Chapter, we will focus on the liability of online intermediaries for the
 
 **Video Overview by [Kylie Pappalardo](https://www.youtube.com/watch?v=qIIVG11mF5s)**
 
-Sections [36(1)](http://www.austlii.edu.au/au/legis/cth/consol_act/ca1968133/s36.html) and [101(1)](http://www.austlii.edu.au/au/legis/cth/consol_act/ca1968133/s101.html) of the Copyright Act 1968 provide that copyright is infringed “by a person who, not being the owner of the copyright, and without the licence of the owner of the copyright, does in Australia, **or authorizes the doing in Australia of**, any act comprised in copyright”.
+Sections [36(1) and 101(1)](https://www.legislation.gov.au/C1968A00063/latest/text) of the _Copyright Act 1968_ (Cth) provide that copyright is infringed “by a person who, not being the owner of the copyright, and without the licence of the owner of the copyright, does in Australia, **or authorizes the doing in Australia of**, any act comprised in copyright”.
 
-It is this idea of authorising someone else to commit copyright infringement that is at the heart of intermediary liability for copyright infringement in Australia. This is the part of the copyright law that potentially applies to ISPs, website hosts, and other internet intermediaries. This doctrine is called “authorisation liability”.
+It is this idea of authorising someone else to commit copyright infringement that is at the heart of intermediary liability for copyright infringement in Australia. This is the part of the copyright law that potentially applies to ISPs, website hosts, and other internet intermediaries. This doctrine is called “authorisation liability”. For general and non-ISP authorisation principles—including commissioning independent software development under s 36(1A) in _[Real Estate Tool Box Pty Ltd v Campaigntrack Pty Ltd](https://www.hcourt.gov.au/sites/default/files/eresources/2023/HCA/38.pdf)_ [2023] HCA 38—see [Australian IP Law: Copyright Infringement](/ausip/copyrightinfringement/); this chapter examines the ISP and peer-to-peer intermediary case studies in detail.
 
 ### University of New South Wales v Moorhouse
 
-One of the leading authorisation case in Australia is _[University of New South Wales v Moorhouse](http://www.austlii.edu.au/cgi-bin/sinodisp/au/cases/cth/HCA/1975/26.html?stem=0&synonyms=0&query=University%20Moorhouse)_ (1975) 133 CLR 1 (“Moorhouse”). It provides the modern foundation for the authorisation doctrine in Australia.
+One of the leading authorisation case in Australia is _[University of New South Wales v Moorhouse](https://www.austlii.edu.au/cgi-bin/sinodisp/au/cases/cth/HCA/1975/26.html?stem=0&synonyms=0&query=University%20Moorhouse)_ (1975) 133 CLR 1 (“Moorhouse”). It provides the modern foundation for the authorisation doctrine in Australia.
 
 In that case, the Australian Copyright Council arranged for a graduate of the University of New South Wales (UNSW) to photocopy an infringing portion of a book by Frank Moorhouse entitled, The Americans, Baby, on a photocopier in the UNSW library. It then brought a test case against UNSW, claiming that UNSW had authorised the infringing reproduction by making photocopying machines available in its library without exercising supervision over how the machines were used and without displaying proper notices as to copyright exceptions and limitations. The High Court unanimously held that UNSW was liable for authorising infringement.
 
@@ -37,7 +37,7 @@ Two separate bases for finding authorisation were advanced:
 In the ensuing years, the most influential judgment proved to be that of Justice Gibbs. In particular, His Honour’s statement: [^AUTOREPLACEDUniversityofNewSouthWalesvMoorhousehttpwwwaustliieduaucgibinsinodispaucasescthHCA197526htmlstem0synonyms0queryUniversity20Moorhouse19756ALR193200GibbsJAUTOREPLACED]
 
 
-[^AUTOREPLACEDUniversityofNewSouthWalesvMoorhousehttpwwwaustliieduaucgibinsinodispaucasescthHCA197526htmlstem0synonyms0queryUniversity20Moorhouse19756ALR193200GibbsJAUTOREPLACED]: University of New South Wales v Moorhouse [(1975) 133 CLR 1](http://www.austlii.edu.au/cgi-bin/sinodisp/au/cases/cth/HCA/1975/26.html?stem=0&synonyms=0&query=University%20Moorhouse); (1975) 6 ALR 193, 200 (Gibbs J).
+[^AUTOREPLACEDUniversityofNewSouthWalesvMoorhousehttpwwwaustliieduaucgibinsinodispaucasescthHCA197526htmlstem0synonyms0queryUniversity20Moorhouse19756ALR193200GibbsJAUTOREPLACED]: University of New South Wales v Moorhouse [(1975) 133 CLR 1](https://www.austlii.edu.au/cgi-bin/sinodisp/au/cases/cth/HCA/1975/26.html?stem=0&synonyms=0&query=University%20Moorhouse); (1975) 6 ALR 193, 200 (Gibbs J).
 
 
 > It seems to me… that a person who has under his control the means by which an infringement of copyright may be committed – such as a photocopying machine – and who makes it available to other persons, knowing, or having reason to suspect, that it is likely to be used for the purpose of committing an infringement, and omitting to take reasonable steps to limit its use to legitimate purposes, would authorize any infringement that resulted from its use.
@@ -68,12 +68,12 @@ In the year 2000, the Copyright Amendment (Digital Agenda) Act inserted the foll
 This subsection was designed to codify the principles set out in Justice Gibb’s statement in Moorhouse, extracted above. The legislative amendments were intended to promote certainty within the law for the communication and IT industries that provided online access to copyright material.[^AUTOREPLACEDCopyrightAmendmentDigitalAgendaAct2000Cths3TheParliamentoftheCommonwealthofAustraliaHouseofRepresentativesCopyrightAmendmentDigitalAgendaBill1999ExplanatoryMemorandumOutlinehttpwwwcomlawgovauDetailsC2004B00540Explanatory20MemorandumTextAUTOREPLACED]
 
 
-[^AUTOREPLACEDCopyrightAmendmentDigitalAgendaAct2000Cths3TheParliamentoftheCommonwealthofAustraliaHouseofRepresentativesCopyrightAmendmentDigitalAgendaBill1999ExplanatoryMemorandumOutlinehttpwwwcomlawgovauDetailsC2004B00540Explanatory20MemorandumTextAUTOREPLACED]: Copyright Amendment (Digital Agenda) Act 2000 (Cth), s. 3; The Parliament of the Commonwealth of Australia, House of Representatives, Copyright Amendment (Digital Agenda) Bill 1999, Explanatory Memorandum, Outline, http://www.comlaw.gov.au/Details/C2004B00540/Explanatory%20Memorandum/Text.
+[^AUTOREPLACEDCopyrightAmendmentDigitalAgendaAct2000Cths3TheParliamentoftheCommonwealthofAustraliaHouseofRepresentativesCopyrightAmendmentDigitalAgendaBill1999ExplanatoryMemorandumOutlinehttpwwwcomlawgovauDetailsC2004B00540Explanatory20MemorandumTextAUTOREPLACED]: Copyright Amendment (Digital Agenda) Act 2000 (Cth), s 3; Parliament of the Commonwealth of Australia, House of Representatives, Copyright Amendment (Digital Agenda) Bill 1999, Explanatory Memorandum, Outline, https://www.legislation.gov.au/C2004B00540/latest/details.
 
 
 ### Mere Conduits
 
-It is also useful to be aware of sections [39B](http://www.austlii.edu.au/au/legis/cth/consol_act/ca1968133/s39b.html) and [112E](http://www.austlii.edu.au/au/legis/cth/consol_act/ca1968133/s112e.html) of the _Copyright Act 1968_ (Cth). These are known as the 'mere conduit' provision. They ensure that “A person (including a carrier or carriage service provider) who provides facilities for making, or facilitating the making of, a communication is not taken to have authorised any infringement of copyright ... merely because another person uses the facilities so provided to do something the right to do which is included in the copyright.” So, an important question for our purposes is when an online intermediary will be held to do more than 'merely' provide facilities.
+It is also useful to be aware of sections [39B and 112E](https://www.legislation.gov.au/C1968A00063/latest/text) of the _Copyright Act 1968_ (Cth). These are known as the 'mere conduit' provision. They ensure that “A person (including a carrier or carriage service provider) who provides facilities for making, or facilitating the making of, a communication is not taken to have authorised any infringement of copyright ... merely because another person uses the facilities so provided to do something the right to do which is included in the copyright.” So, an important question for our purposes is when an online intermediary will be held to do more than 'merely' provide facilities.
 
 # The Digital Agenda Cases
 
@@ -128,7 +128,7 @@ The appellants attempted to rely on the s 112E exception to the s 101(1). Howeve
 
 # The Intervening Years: BitTorrent
 
-**Video Overviews of BitTorrent by [Lindsay Mengel](https://www.youtube.com/watch?v=o2Lxvx8PzJ0)** and **[Jordan Bell](https://www.youtube.com/watch?v=MMnsBJeb0IQ)**
+**Video Overview of BitTorrent by [Lindsay Mengel](https://www.youtube.com/watch?v=o2Lxvx8PzJ0)** *(Jordan Bell overview video unavailable)*
 
 Technology developers responded to the legal requirement that no central party should oversee, control, or even know about infringing filesharing. Most relevantly, Bram Cohen developed the BitTorrent filesharing protocol. BitTorrent still relied on a central index  'tracker', but trackers could easily be set up by any interested party. An uploader ('seed') of content creates a small index file that lists all of the pieces of the content and lists the address of the tracker, which coordinates the swarm. The seed begins to distribute pieces of the content to computers in the swarm. Each peer downloading the content (usually) simultaneously makes the pieces it receives available to other clients in the swarm.
 
@@ -149,7 +149,7 @@ The protocol and the clients that implement it also are general-purpose with sub
 
 **Video Overview of Roadshow Films v iiNet by [Kylie Pappalardo](https://www.youtube.com/watch?v=FeQqRwQVoi4)**
 
-[_Roadshow v iiNet_ [2012] HCA 16](http://www.austlii.edu.au/au/cases/cth/HCA/2012/16.html) involved an appeal from the Full Federal Court of Australia on the issue of whether iiNet, an ISP, authorised its customers’ infringing acts of communicating films owned by the appellants over a BitTorrent file sharing system.
+[_Roadshow v iiNet_ [2012] HCA 16](https://www.hcourt.gov.au/sites/default/files/eresources/2012/HCA/16.pdf); (2012) 248 CLR 42 involved an appeal from the Full Federal Court of Australia on the issue of whether iiNet, an ISP, authorised its customers’ infringing acts of communicating films owned by the appellants over a BitTorrent file sharing system.
 
 The Full Federal Court had found for iiNet (Jagott J dissenting) on the issue of authorisation, but all members of the Full Court had found that iiNet was not entitled to the benefit of the safe harbour provisions in the Copyright Act. iiNet did not appeal the findings in relation to the safe harbour provisions.
 
@@ -245,7 +245,7 @@ In the Dallas Buyers Club judgment, Justice Perram followed the approach taken b
 
 Later in the series of Dallas Buyers Club decisions,[^AUTOREPLACEDDallasBuyersClubviiNetNo42015FCA838httpwwwaustliieduaucgibinsinodispaucasescthFCA2015838htmlstem0synonyms0querydallas20buyers20clubnocontext1AUTOREPLACED] Dallas Buyers Club LLC submitted to the court a number of draft correspondence to be sent to relevant account holders.
 
-[^AUTOREPLACEDDallasBuyersClubviiNetNo42015FCA838httpwwwaustliieduaucgibinsinodispaucasescthFCA2015838htmlstem0synonyms0querydallas20buyers20clubnocontext1AUTOREPLACED]: Dallas Buyers Club v iiNet (No 4) [[2015] FCA 838](http://www.austlii.edu.au/cgi-bin/sinodisp/au/cases/cth/FCA/2015/838.html?stem=0&synonyms=0&query=dallas%20buyers%20club&nocontext=1)
+[^AUTOREPLACEDDallasBuyersClubviiNetNo42015FCA838httpwwwaustliieduaucgibinsinodispaucasescthFCA2015838htmlstem0synonyms0querydallas20buyers20clubnocontext1AUTOREPLACED]: Dallas Buyers Club v iiNet (No 4) [[2015] FCA 838](https://www.austlii.edu.au/cgi-bin/sinodisp/au/cases/cth/FCA/2015/838.html?stem=0&synonyms=0&query=dallas%20buyers%20club&nocontext=1)
 
 Justice Perram identified some differences in the legal context of the English and Canadian decisions he had referred to earlier in proceedings. He pointed out that Australian law obliged him to try to accommodate the competing rights of account holders to privacy and the copyright owners right to sue for infringement to the best of his ability, rather than to apply a proportionality approach taken in the overseas jurisdictions. To do this, it was necessary to consider whether the proposed use of the information accords with the purpose of FCR r 7.22. Of particular focus was subrule (1)(a), which is the requirement that the prospective applicant has a right to obtain relief against a prospective respondent. To determine whether this right existed, an inquiry into whether the monetary demands contained in DBC’s proposed correspondence could plausibly be sued for was undertaken by the Court.
 
@@ -260,6 +260,8 @@ With respect to the damages claimed under (c), Perram J was critical of DBC’s 
 The Court would have allowed recovery of damages under (a) and (d). The Court refused to lift a stay on the order for preliminary disclosure unless an undertaking was made by DBC to only use the account holders’ identities and contact details for demands under those heads. Due to the fact that DBC has no physical presence in Australia, and as such could not be punished for contempt if they failed to honour such an undertaking, the Court set a bond of $600,000 before any information regarding account holder identities were to be provided.
 
 DBC failed to provide a letter limited to the heads of damage under (a) and (d) by the date set by the court, and consequently this action was terminated. The result was that DBC was not provided access to account holder details in this case.
+
+For preliminary discovery and pre-trial remedies in Australian copyright law, see also [Australian IP Law: Copyright Remedies](/ausip/copyrightremedies/).
 
 </div>
 
@@ -394,13 +396,13 @@ In De Garis v Neville Jeffress Pidler Pty Ltd (1990) 18 IPR 292, the respondent,
 
 **Video Overview on NRL v Optus by [Andrew Dawson](https://www.youtube.com/watch?v=p37z_7di9Nc)**
 
-In NRL v Singtel Optus, NRL owned copyright in broadcasts of sporting fixtures displayed by Optus’ “TV Now” subscription service. The TV Now service copied and stored a television broadcast selected by a subscriber, after the subscriber clicked the “record” button on the subscriber’s Optus compatible device, to be played back at other times (“time-shifting” – minimum delay of 2 minutes). NRL alleged copyright infringement as their television broadcast copied included film and sound recording. The issue to be decided was who the maker of the recording was. HELD, Optus’s role in capturing the broadcast and then in embodying its images and sounds in the hard disk is so pervasive that, even though entirely automated, it cannot be disregarded when the “person” who does the act of copying is to be identified. Without the effort of both parties, the recording could not be made and thus both parties are liable. Optus cannot rely on the “private and domestic use” defence of s 111 as “there is nothing in the language, or the provenance, of s 111 to suggest that it was intended to cover commercial copying on behalf of individuals.”See Federal Court summary,[^AUTOREPLACEDhttpwwwafrcomrw20092014AFR20120201Photos25b9aa844c9011e186ca960b8e9ad70e_optuspdfAUTOREPLACED] and appeal.[^AUTOREPLACEDFullFederalCourtjudgementhttpwwwafrcomrw20092014AFR20120427Photos861c3906900011e189e302af79055de5_NRL20and20AFL20v20SingTel20Optus20FINALpdfAUTOREPLACED]
+In NRL v Singtel Optus, NRL owned copyright in broadcasts of sporting fixtures displayed by Optus’ “TV Now” subscription service. The TV Now service copied and stored a television broadcast selected by a subscriber, after the subscriber clicked the “record” button on the subscriber’s Optus compatible device, to be played back at other times (“time-shifting” – minimum delay of 2 minutes). NRL alleged copyright infringement as their television broadcast copied included film and sound recording. The issue to be decided was who the maker of the recording was. HELD, Optus’s role in capturing the broadcast and then in embodying its images and sounds in the hard disk is so pervasive that, even though entirely automated, it cannot be disregarded when the “person” who does the act of copying is to be identified. Without the effort of both parties, the recording could not be made and thus both parties are liable. Optus cannot rely on the “private and domestic use” defence of s 111 as “there is nothing in the language, or the provenance, of s 111 to suggest that it was intended to cover commercial copying on behalf of individuals.” See the first-instance decision[^optus_fca] and appeal.[^optus_fcafc]
 
 
-[^AUTOREPLACEDhttpwwwafrcomrw20092014AFR20120201Photos25b9aa844c9011e186ca960b8e9ad70e_optuspdfAUTOREPLACED]: http://www.afr.com/rw/2009-2014/AFR/2012/02/01/Photos/25b9aa84-4c90-11e1-86ca-960b8e9ad70e_optus.pdf
+[^optus_fca]: _Singtel Optus Pty Ltd v National Rugby League Investments Pty Ltd (No 2)_ [2012] FCA 34.
 
 
-[^AUTOREPLACEDFullFederalCourtjudgementhttpwwwafrcomrw20092014AFR20120427Photos861c3906900011e189e302af79055de5_NRL20and20AFL20v20SingTel20Optus20FINALpdfAUTOREPLACED]: Full Federal Court judgement, http://www.afr.com/rw/2009-2014/AFR/2012/04/27/Photos/861c3906-9000-11e1-89e3-02af79055de5_NRL%20and%20AFL%20v%20SingTel%20Optus%20FINAL.pdf
+[^optus_fcafc]: _National Rugby League Investments Pty Limited v Singtel Optus Pty Ltd_ [2012] FCAFC 59.
 
 
 
@@ -439,40 +441,27 @@ Relevant to the court’s finding was that the library had an access policy whic
 
 Article 15 (previously known as draft Article 11) provides a new copyright rules to allow news websites to be remunerated for their work when displayed or promoted on large commercial platforms, such as Facebook or Google. This does not affect private or non-commercial users. It is designed to increase compensation to the publishers of news articles.
 
-Because the link tax is yet to implemented by countries of the EU, it remains to be seen how states will deal with the ambiguities and potential adverse effects of Article 15. For instance, each platform will only be permitted to present a very short extract of the news article without breaching copyright, however it is at the country’s discretion to determine what constitutes a “very short extract”. This link tax will also have a major potential impact on small news websites that may see less traffic as a result. Exceptions do exist to this link tax, such as individual words, copyright expiry dates and hyperlinks.
+Following the transposition deadline of 7 June 2021 under [Directive (EU) 2019/790](https://eur-lex.europa.eu/eli/dir/2019/790/oj),[^dsm_transposition] EU Member States have implemented Article 15 in varying national forms, though questions remain over how broadly exceptions for 'very short extracts' apply and how remuneration arrangements affect smaller news publishers.
+
+[^dsm_transposition]: Directive (EU) 2019/790 of the European Parliament and of the Council of 17 April 2019 on copyright and related rights in the Digital Single Market, art 29.
 
 
 ## Beyond ISPs: Intermediary Liability for Software and Hardware Facilitators
 
-The liability of technological intermediaries in copyright law has historically centred around Internet Service providers (ISPs). However, the rapid developments in software and hardware technologies raises the potential liability of various non-ISP intermediaries, such as those who develop hardware devices such as mod-chips.
+The liability of technological intermediaries in copyright law has historically centred around internet service providers (ISPs). However, software tools and hardware devices such as mod chips raise separate anti-circumvention issues under Australia's technological protection measure (TPM) regime. For the general Australian statutory treatment of TPMs, see [Australian IP Law: Copyright Infringement](/ausip/copyrightinfringement/).
 
-### Hardware Developers as Intermediaries: Mod Chips
+### Hardware and Software Facilitators: Mod Chips and Access-Control TPMs
 
-**Editor's note:** Need to check whether this would be better as a link to the IP text.
+Many gaming consoles and digital distribution systems embed technological protection measures (TPMs) to control access to, or copying of, copyright material. Mod chips and circumvention software are designed to bypass these controls.
 
-Many gaming consoles are embedded with a technology called digital rights management (DRM). DRM is a form of encodement that controls and restricts who can access copyrighted material and how many copies can be made. This system is designed according to the copyright owner's authorisation. Mod chips are small hardware devices designed to bypass these DRM systems, allowing users to access copyrighted material they wouldn't normally have access to. The design and capabilities of mod chips essentially strips devices of their DRM systems, which is often utilised by those wishing to infringe copyright and distribute pirated games.
+Under repealed s 116A of the _Copyright Act 1968_ (Cth), Australian law protected only TPMs designed to prevent or inhibit copyright infringement. In _[Stevens v Kabushiki Kaisha Sony Computer Entertainment](https://www.hcourt.gov.au/sites/default/files/eresources/2005/HCA/58.pdf)_ [2005] HCA 58; (2005) 224 CLR 193, the High Court held that PlayStation boot-ROM checks fell outside repealed s 116A because they controlled access to play games rather than directly preventing copyright copying.
 
-Initially, mod chips were marketed for legitimate purposes, such as allowing users access to non-region-specific games or legally imported titles that weren't yet available in their country. However, the widespread commercial success of mod chips is arguably due to their ability to bypass copyright protections, raising concerns about their legality under copyright law. According to section 116A of the _Copyright Act 1968_ (Cth), the primary function of a device determines its legality. If its main purpose is to facilitate copyright infringement, it is likely to be classified as an illegal circumvention device.
+That narrow definition was replaced from 1 January 2007 by the _Copyright Amendment Act 2006_ (Cth), which implemented Australia's obligations under the Australia–United States Free Trade Agreement (AUSFTA) by repealing s 116A and enacting Part V Div 2A Subdiv A (ss 116AK–116AQ, civil actions) and Part V Div 5 Subdiv E (ss 132APA–132APE, criminal offences).[^tpm_act] Under s 10(1) of the _Copyright Act 1968_ (Cth), both copy-control TPMs and 'access control technological protection measures' are now protected. Civil liability attaches to circumventing an access-control TPM (s 116AN), manufacturing, importing, distributing, offering, or providing a circumvention device (s 116AO), and providing or offering a circumvention service (s 116AP), alongside parallel criminal offences (ss 132APC–132APE).
 
-Despite being illegal in America and most European countries, mod chips remain prima facie legal in Australia. This discrepancy is rooted in the way different jurisdictions define technological protection measures (TPMs) and the corresponding classification of mod chips as circumvention devices. A comparison of case law from Australia and Canada offers insight into how different jurisdictions approach this issue.
+Accordingly, mod chips and circumvention tools are **not** generally lawful in Australia where they bypass protected access-control or copy-control measures. However, s 10(1) retains an important statutory carve-out: a measure is excluded from the TPM and access-control TPM definitions to the extent that, for a cinematograph film or computer program (including a computer game), it controls geographic market segmentation by preventing playback in Australia of a non-infringing copy acquired outside Australia (or, for a program embedded in a machine or device, restricts the use of other goods or services). Circumventing a protected TPM may also fall within narrow statutory and regulatory exceptions, including interoperability, encryption research, security testing, libraries, archives, educational institutions, disability access, and law enforcement under ss 116AN(2)–(9) and the _Copyright Regulations 2017_ (Cth) reg 40.[^tpm_regs]
 
-### Comparative Case Law: Australia vs. Canada
-
-#### _Stevens v Kabushiki Kaisha Sony Computer Entertainment_ (Australia)
-
-In the Australian case of _Stevens v Kabushiki Kaisha Sony Computer Entertainment_, Stevens sold and installed mod chips designed to circumvent Sony's DRM. Sony argued that this violated section 116A of the Copyright Act, which prohibits distributing circumvention devices. The High Court, however, ruled that Sony's DRM did not qualify as a TPM under the Copyright Act. This ruling was based on the court's interpretation that DRM's primary function was to control access to copyrighted material, rather than to prevent copyright infringement. Since the DRM was not considered a TPM, Stevens's use of mod chips to bypass it did not violate the law. The court's decision highlights the narrow interpretation of what qualifies as a TPM under Australian law.
-
-#### _Nintendo v Go Cyber Shopping Ltd._ (Canada)
-
-In the Canadian case _Nintendo v Go Cyber Shopping Ltd._, the court reached a different conclusion. Nintendo sued a company that sold mod chips allowing users to play pirated games on Nintendo consoles. The Canadian court ruled that Nintendo's DRM did qualify as a TPM, and therefore, the sale of mod chips constituted a violation of Canadian copyright laws. The key difference between the Canadian and Australian rulings lies in how each jurisdiction interprets the concept of a TPM.
-
-### Narrow Definition of a TPM
-
-In Australia, the narrow definition of a TPM, which focuses on whether the primary purpose of the measure is to prevent copyright infringement, leads to more permissive outcomes regarding mod chips. In Canada, the broader interpretation of a TPM, which includes access control mechanisms like DRM, results in a stricter legal stance against the sale and use of mod chips.
-
-### Future Directions
-
-Following the Australia--United States Free Trade Agreement (AUSFTA), which introduces a broader definition of TPMs through its reference to "effective technological measures" (ETMs) in Article 17.4.7, there has been pressure to expand the definition of TPM in Australia. However, the narrow standard that emphasises preventing infringement remains in force. In 2015, the Attorney General rejected recommendations to amend the _Copyright Amendment (Online Infringement) Bill_ to outlaw mod chips that bypass region coding. Instead, the Bill only outlawed mod chips whose sole purpose is to overcome anti-piracy technology. This legislative decision highlights Australia's continued divergence from other countries' stricter approaches, reaffirming its focus on the primary intent of these devices when considering intermediary liability.
+[^tpm_act]: _[Copyright Act 1968](https://www.legislation.gov.au/C1968A00063/latest/text)_ (Cth) ss 10(1), 116AK–116AQ, 132APA–132APE.
+[^tpm_regs]: _[Copyright Regulations 2017](https://www.legislation.gov.au/F2017L01649/latest/text)_ (Cth) reg 40.
 
 ## AI and Copyright
 
@@ -502,7 +491,7 @@ Where a human being uses an AI tool or program to create or enhance the creation
 
 ### Copyright infringement litigation
 
-Generative artificial intelligence collects information from a variety of sources to train its model, which has consequently led to frequent occurrences of GenAI being trained on copyrighted works. This has led to much litigation surrounding copyright infringement, as exemplified by US cases such as [Image Generator Litigation](https://imagegeneratorlitigation.com/) and [Github Copilot litigation](https://githubcopilotlitigation.com/).
+Generative artificial intelligence collects information from a variety of sources to train its model, which has consequently led to frequent occurrences of GenAI being trained on copyrighted works. This has led to much litigation surrounding copyright infringement, as exemplified by US cases such as [Image Generator Litigation](https://imagegeneratorlitigation.com/) and [Github Copilot litigation](https://githubcopilotlitigation.com/). For further analysis of AI, training exceptions, and authorship, see [Artificial Intelligence](../artificial_intelligence/), [Australian IP Law: Copyright Background](/ausip/copyrightbackground/), and [Copyright Defences](/ausip/copyrightdefences/).
 
 [^1]: *Copyright Act 1968* (Cth), s. 10.
 
@@ -542,7 +531,7 @@ The model has been followed elsewhere; Canada enacted the _Online News Act_ in 2
 
 Two criticisms recur. The first is distributional: the benefits are said to accrue disproportionately to large established publishers, which are best placed to negotiate, rather than to the smaller and independent outlets whose sustainability was part of the rationale. The second is transparency: because the agreements are commercial and confidential, neither the amounts nor the conditions attached to them are public, which makes it difficult to assess whether the scheme has in fact supported public interest journalism.[^nmbc_transparency]
 
-[^nmbc_dpi]: Australian Competition and Consumer Commission, _Digital Platforms Inquiry — Final Report_ (Report, 26 July 2019) <https://www.accc.gov.au/publications/digital-platforms-inquiry-final-report>.
+[^nmbc_dpi]: Australian Competition and Consumer Commission, _Digital Platforms Inquiry — Final Report_ (Report, 26 July 2019) <https://www.accc.gov.au/about-us/publications/digital-platforms-inquiry-final-report>.
 
 [^nmbc_act]: _Treasury Laws Amendment (News Media and Digital Platforms Mandatory Bargaining Code) Act 2021_ (Cth), inserting _Competition and Consumer Act 2010_ (Cth) pt IVBA.
 
