@@ -297,7 +297,7 @@ Examples of criminal provisions:
 [^AUTOREPLACEDCAs132AOENDREPLACE]: _CA_ s 132AO
 
 
-Following the _Copyright Amendment Act 2006_ (Cth), most copyright offences are structured into three tiers: indictable, summary, and strict liability offences relating to commercial copyright piracy. Under the *Crimes Act 1914* (Cth) s 4AA and the [_Crimes (Amount of a Penalty Unit) Instrument 2026_](https://www.legislation.gov.au/F2026N00424/latest/text) (Cth), one Commonwealth penalty unit equals $364 for offences committed on or after 1 July 2026 (and corporations may be fined up to five times the maximum natural-person fine under *Crimes Act 1914* s 4B(3)).[^penalty_unit_2026]
+Following the _Copyright Amendment Act 2006_ (Cth), most copyright offences are structured into three tiers: indictable, summary, and strict liability offences relating to commercial-scale copyright infringement. Under the *Crimes Act 1914* (Cth) s 4AA and the [_Crimes (Amount of a Penalty Unit) Instrument 2026_](https://www.legislation.gov.au/F2026N00424/latest/text) (Cth), one Commonwealth penalty unit equals $364 for offences committed on or after 1 July 2026 (and corporations may be fined up to five times the maximum natural-person fine under *Crimes Act 1914* s 4B(3)).[^penalty_unit_2026]
 
 [^penalty_unit_2026]: *Crimes Act 1914* (Cth) ss 4AA, 4B(3); [_Crimes (Amount of a Penalty Unit) Instrument 2026_](https://www.legislation.gov.au/F2026N00424/latest/text) (Cth) s 5
 
