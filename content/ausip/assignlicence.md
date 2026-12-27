@@ -54,7 +54,7 @@ A license is a permission to use copyright material in ways that would otherwise
 **Video overview by Kylie Pappalardo on [Copyright Licences](https://www.youtube.com/watch?v=nJ7mRfcNZQI).**
 
 
-An exclusive licence is "a licence in writing, signed by or on behalf of the owner or prospective owner of copyright, authorising the licensee, to the exclusion of all other persons, to do an act that … the owner of the copyright would, but for the licence, have the exclusive right to do".[^CA_10_1] Under s 119, an exclusive licensee has concurrent rights of action and remedies for infringement (under ss 115, 115A, and 116) except against the copyright owner; whether an exclusive licensee has power to grant sublicences depends on the terms of the licence rather than s 119 itself.[^CA_119]
+An exclusive licence is "a licence in writing, signed by or on behalf of the owner or prospective owner of copyright, authorising the licensee, to the exclusion of all other persons, to do an act that … the owner of the copyright would, but for the licence, have the exclusive right to do".[^CA_10_1] Under s 119, an exclusive licensee has rights of action and remedies for infringement (concurrently with the copyright owner under ss 115 and 115A under s 119(a), and in place of the owner for conversion or detention under s 116 under s 119(b)–(c)) except against the copyright owner; whether an exclusive licensee has power to grant sublicences depends on the terms of the licence rather than s 119 itself.[^CA_119]
 
 [^CA_10_1]: _CA_ [s 10(1)](https://www.legislation.gov.au/C1968A00063/latest/text).
 
