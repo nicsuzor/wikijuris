@@ -19,10 +19,10 @@ grand_parent: Australian IP Law
 
 In this section, you will learn when copyright subsists in various types of material.
 
-Copyright protection in the _Copyright Act 1968_ (Cth), (_CA_) is split between original works (Part III) and "subject matter other than works" (Part IV). Original works include literary, dramatic, musical or artistic works. Subject matter other than works includes sound recordings, films, broadcasts and published editions.[^AUTOREPLACEDCAs10ENDREPLACE]
+Copyright protection in the _Copyright Act 1968_ (Cth), (_CA_) is split between original works (Part III) and "subject matter other than works" (Part IV). Original works include literary, dramatic, musical or artistic works. Subject matter other than works includes sound recordings, films, broadcasts and published editions.[^ca_s10]
 
 
-[^AUTOREPLACEDCAs10ENDREPLACE]: _CA_ s 10
+[^ca_s10]: _CA_ s 10
 
 For copyright to subsist in a Part III original "work", the conditions in s 32 must be satisfied including:
 
@@ -38,13 +38,11 @@ Each of these conditions will be discussed in this chapter.
 
 ## Material Form
 
-An idea becomes a work when it is "first reduced to writing or to some other material form".[^AUTOREPLACEDCAs221ENDREPLACE] The term "writing" means a mode of representing or reproducing words, figures or symbols in a visible form, and “written" has a corresponding meaning.[^AUTOREPLACEDCAs101ENDREPLACE] The term "material form", in relation to a work or an adaptation of a work, includes any form (whether visible or not), of storage of the work or adaptation, or a substantial part of the work or adaptation, (whether or not the work or adaptation, or a substantial part of the work or adaptation, can be reproduced). Material form includes writing in any tangible medium, analogue or digital storage on any electronic or other medium.[^AUTOREPLACEDSeeStarMicronicsPtyLtdvFiveStarComputersPtyLtdhttpclassicaustliieduauaucasescthFCA1990387html199018IPR225ENDREPLACE][^AUTOREPLACEDCAs101ENDREPLACE] Material form does not include ephemeral manifestations, projections, speech or live music.
+An idea becomes a work when it is "first reduced to writing or to some other material form".[^AUTOREPLACEDCAs221ENDREPLACE] The term "writing" means a mode of representing or reproducing words, figures or symbols in a visible form, and “written" has a corresponding meaning.[^ca_s10_1] The term "material form", in relation to a work or an adaptation of a work, includes any form (whether visible or not), of storage of the work or adaptation, or a substantial part of the work or adaptation, (whether or not the work or adaptation, or a substantial part of the work or adaptation, can be reproduced). Material form includes writing in any tangible medium, analogue or digital storage on any electronic or other medium.[^AUTOREPLACEDSeeStarMicronicsPtyLtdvFiveStarComputersPtyLtdhttpclassicaustliieduauaucasescthFCA1990387html199018IPR225ENDREPLACE][^ca_s10_1] Material form does not include ephemeral manifestations, projections, speech or live music.
 
 [^AUTOREPLACEDCAs221ENDREPLACE]: _CA_ s 22(1)
 
-[^AUTOREPLACEDCAs101ENDREPLACE]: _CA_ s 10(1)
-
-[^AUTOREPLACEDCAs101ENDREPLACE]: _CA_ s 10(1)
+[^ca_s10_1]: _CA_ s 10(1)
 
 [^AUTOREPLACEDSeeStarMicronicsPtyLtdvFiveStarComputersPtyLtdhttpclassicaustliieduauaucasescthFCA1990387html199018IPR225ENDREPLACE]: See _[Star Micronics Pty Ltd v Five Star Computers Pty Ltd](http://classic.austlii.edu.au/au/cases/cth/FCA/1990/387.html)_ (1990) 18 IPR 225
 
@@ -89,10 +87,7 @@ Each of these types of works will be considered below.
 
 ### Literary Work
 
-A literary work includes tables and compilations, expressed in words, figures or symbols (whether or not in a visible form), and computer programs or compilations of computer programs.[^AUTOREPLACEDCAs10ENDREPLACE]
-
-
-[^AUTOREPLACEDCAs10ENDREPLACE]: _CA_ s 10
+A literary work includes tables and compilations, expressed in words, figures or symbols (whether or not in a visible form), and computer programs or compilations of computer programs.[^ca_s10]
 
 A literary work is a work which is expressed in print or writing, irrespective of whether the quality or style is high.
 
@@ -164,31 +159,29 @@ There was already a reputation in the book written by Frank Harris entitled, "My
 
 [^AUTOREPLACED1980FCA159ENDREPLACE]: [1980] FCA 159
 
-In the case of [McWilliam’s Wines Pty Ltd v McDonald’s System of Australia Pty Ltd](http://classic.austlii.edu.au/au/cases/cth/FCA/1980/159.html) a wine company brought out a wine called "Big Mac". McDonalds claimed that this was a breach of s 52 of the _Trade Practices Act_ (the law preceding the Australian Consumer Law). McDonald's argued that people would be misled into thinking that the wine had some connection with McDonalds. The court held that there was no breach. McWilliam’s conduct might confuse people but this was not the same as being misled under the _Trade Practices Act_.[^AUTOREPLACEDAccordingtoAustralianConsumerLawss1819ENDREPLACE]
+In the case of [McWilliam’s Wines Pty Ltd v McDonald’s System of Australia Pty Ltd](http://classic.austlii.edu.au/au/cases/cth/FCA/1980/159.html) a wine company brought out a wine called "Big Mac". McDonalds claimed that this was a breach of s 52 of the _Trade Practices Act_ (the law preceding the Australian Consumer Law). McDonald's argued that people would be misled into thinking that the wine had some connection with McDonalds. The court held that there was no breach. McWilliam’s conduct might confuse people but this was not the same as being misled under the _Trade Practices Act_.[^acl_s18]
 
 
-[^AUTOREPLACEDAccordingtoAustralianConsumerLawss1819ENDREPLACE]: According to Australian Consumer Law ss 18, 19
+[^acl_s18]: See now [*Competition and Consumer Act 2010* (Cth)](https://www.legislation.gov.au/C2004A00109/latest/text) sch 2 (Australian Consumer Law) s 18 (prohibiting misleading or deceptive conduct; s 19 contains the information-provider exemption).
 </div>
 
 <div markdown="block" class="box  case">
 
 ##### Exxon Corporation v Exxon Insurance Consultants International Ltd [1982] Ch. 119
 
-[^AUTOREPLACED1982Ch119ENDREPLACE]: [1982] Ch. 119
-
-
 The oil company adopted the name "Exxon" after considerable research and expense.  The defendant company, with no connection, adopted the name.  Exxon sought an injunction.
 
-Held, although the name was original, it was not sufficiently substantial for copyright to subsist in the name.
+Held, although the name was original, it was not sufficiently substantial for copyright to subsist in the name.[^exxon_1982]
+
+[^exxon_1982]: [1982] Ch. 119
 </div>
 
 <div markdown="block" class="box  case">
-##### _Francis, Day & Hunter Ltd v Twentieth Century Fox Corp_[^AUTOREPLACEDUKPC68ENDREPLACE]
+##### _Francis, Day & Hunter Ltd v Twentieth Century Fox Corp_
 
+Francis, Day and Hunter had released a song titled "The Man Who Broke the Bank at Monte Carlo". Years later, 20th Century Fox put out a movie by the same title, but had no other connections to the song. Francis sued for copyright infringement.[^francis_day_1939]
 
-[^AUTOREPLACEDUKPC68ENDREPLACE]: [[1939] UKPC 68](https://www.bailii.org/uk/cases/UKPC/1939/1939_68.html); [1940] AC 112
-
-Francis, Day and Hunter had released a song titled "The Man Who Broke the Bank at Monte Carlo". Years later, 20th Century Fox put out a movie by the same title, but had no other connections to the song. Francis sued for copyright infringement.
+[^francis_day_1939]: [[1939] UKPC 68](https://www.bailii.org/uk/cases/UKPC/1939/1939_68.html); [1940] AC 112
 
 Held, a name alone cannot possess copyright unless it is sufficiently original and distinctive. "To break the bank" is a hackneyed expression, and Monte Carlo is or was the most obvious place at which that achievement or accident might take place.
 </div>
@@ -196,11 +189,9 @@ Held, a name alone cannot possess copyright unless it is sufficiently original a
 <div markdown="block" class="box  case">
 ##### Fairfax Media Publications v Reed International Books [2010] FCA 984
 
+In the case of [Fairfax Media v Reed International Books](http://classic.austlii.edu.au/au/cases/cth/FCA/2010/984.html)[^fairfax_2010], Fairfax, (the publisher of the Australian Financial Review) alleged that Reed had infringed copyright by copying AFR headlines as part of its media monitoring service. The question was whether headlines were "original literary works".[^AUTOREPLACED2010189FCR109ENDREPLACE]
 
-[^AUTOREPLACED2010FCA984ENDREPLACE]: [2010] FCA 984
-
-In the case of [Fairfax Media v Reed International Books](http://classic.austlii.edu.au/au/cases/cth/FCA/2010/984.html), Fairfax, (the publisher of the Australian Financial Review) alleged that Reed had infringed copyright by copying AFR headlines as part of its media monitoring service. The question was whether headlines were "original literary works".[^AUTOREPLACED2010189FCR109ENDREPLACE]
-
+[^fairfax_2010]: [2010] FCA 984
 
 [^AUTOREPLACED2010189FCR109ENDREPLACE]:  (2010) 189 FCR 109
 
@@ -233,7 +224,7 @@ Computer programs (software) and databases are classified and protected as “li
 
 [^AUTOREPLACEDSeethedefinitionsofliteraryworkandcomputerprogramins10oftheCopyrightAct1968ENDREPLACE]: See the definitions of "literary work" and "computer program" in s 10 of the _Copyright Act 1968_
 
-The definition of “literary works” includes “a table, or compilation, expressed in words, figures or symbols (whether or not in visible form) and a computer program or compilation of computer programs.” The law further defines a “computer program” as a set of instructions expressed in any language or code that causes “a device having digital information capabilities to perform a particular function.” Thus, the source code and object code of a computer program will be protected under copyright as a literary work. This gives a software developer the same rights as a creator of any other creative work.
+The definition of “literary works” includes “a table, or compilation, expressed in words, figures or symbols (whether or not in visible form) and a computer program or compilation of computer programs.” Under the current definition in s 10(1) of the [_Copyright Act 1968_ (Cth)](https://www.legislation.gov.au/C1968A00063/latest/text) (substituted by the *Copyright Amendment (Digital Agenda) Act 2000* (Cth), replacing earlier 1984 wording), a “computer program” is defined as “a set of statements or instructions to be used directly or indirectly in a computer in order to bring about a certain result.” Thus, the source code and object code of a computer program are protected under copyright as a literary work. This gives a software developer the same rights as a creator of any other creative work. Internationally, trade commitments such as Article 28 of the [*Australia–Singapore Digital Economy Agreement*](https://www.dfat.gov.au/sites/default/files/australia-singapore-digital-economy-agreement.pdf) (`[2020] ATNIF 11`) also prohibit requiring the transfer of or access to software source code as a condition of importing, distributing, selling, or using software (subject to regulatory and judicial exceptions).
 
 Databases are also protected as literary works. However, court cases have imposed some additional requirements for databases and data compilations. For a database to be protected under copyright, it has to satisfy two requirements:
 
@@ -262,19 +253,16 @@ It was held that the defendant had infringed copyright in the "Autocad" by repro
 <div markdown="block" class="box  case">
 ##### Data Access Corp v Powerflex Services Pty Ltd [1999] HCA 49
 
+In the High Court case of [Data Access Corp v Powerflex Services Pty Ltd](http://classic.austlii.edu.au/au/cases/cth/HCA/1999/49.html)[^data_access_1999], Data Access had copyright in a computer program "Dataflex", used by programmers to develop databases. Dr Bennett created a program compatible with “Dataflex”, which was sold by Powerflex Services in competition with “Dataflex”. He did not have access to the “Dataflex” source code, nor did he seek to decompile their program.
 
-[^AUTOREPLACED1999HCA49ENDREPLACE]: [1999] HCA 49
-
-In the Hight Court case of [Data Access Corp v Powerflex Services Pty Ltd](http://classic.austlii.edu.au/au/cases/cth/HCA/1999/49.html) Data Access had copyright in a computer program "Dataflex", used by programmers to develop databases. Dr Bennett created a program compatible with “Dataflex”, which was sold by Powerflex Services in competition with “Dataflex”. He did not have access to the “Dataflex” source code, nor did he seek to decompile their program.
+[^data_access_1999]: [1999] HCA 49
 
 It was held that there was no infringement of copyright except for the use of a compression table which merely reduced computer storage space. Observing a program and developing a similar program without copying the source code or decompiling the program will not infringe copyright.
 </div>
 
 ### Dramatic Work
 
-Dramatic work includes choreographic shows, scenarios or scripts for a cinematograph films.[^AUTOREPLACEDCAs101ENDREPLACE] Dramatic work does not include a cinematograph film this form of expression is distinct from the scenario or script for a cinematograph film.
-
-[^AUTOREPLACEDCAs101ENDREPLACE]: _CA_ s 10(1)
+Dramatic work includes choreographic shows, scenarios or scripts for a cinematograph films.[^ca_s10_1] Dramatic work does not include a cinematograph film this form of expression is distinct from the scenario or script for a cinematograph film.
 
 
 Copyright in a film is the subject of a separate copyright in Part IV.
@@ -320,9 +308,9 @@ Lyrics to musical works are also covered under "literary works".
 
 ### Artistic Work
 
-Artistic work includes paintings, sculptures, drawings, engravings or photographs, buildings or a models of a buildings[^AUTOREPLACEDCAs101ENDREPLACE] The artistic quality of the work is not a consideration, copyright will subsist in these creations regardless of quality. Artistic work also includes artistic craftsmanship. The definition of artistic works does not apply to a circuit layout within the meaning of the *Circuit Layouts Act 1989* (Cth).
+Under s 10(1), "artistic work" is defined exhaustively to mean paintings, sculptures, drawings, engravings or photographs, buildings or models of buildings, or works of artistic craftsmanship.[^ca_s10_1] The artistic quality of a painting, sculpture, drawing, engraving, photograph, building, or model is not a consideration; copyright subsists in these creations regardless of artistic quality. The definition of artistic work does not apply to a circuit layout within the meaning of the [*Circuit Layouts Act 1989* (Cth)](https://www.legislation.gov.au/C2004A03776/latest/text). Integrated circuit layouts—representations fixed in any material form of the three-dimensional location of active and passive elements and interconnections making up an integrated circuit—instead receive separate *sui generis* statutory protection under that Act rather than Part III artistic or literary copyright.[^circuit_layouts]
 
-[^AUTOREPLACEDCAs101ENDREPLACE]: _CA_ s 10(1)
+[^circuit_layouts]: *Circuit Layouts Act 1989* (Cth) s 5 (definition of "circuit layout").
 
 
 **Copyright in Paintings**
@@ -338,20 +326,14 @@ Held, although there was no statutory definition of "painting", it is a word in 
 
 #### Copyright in Drawings
 
-Drawing is defined as including "a diagram, map, chart or plan".[^AUTOREPLACEDCAs101ENDREPLACE] Architects' plans are considered artistic works.[^AUTOREPLACEDAncherMortlockMurraryWoolleyPtyLtdvHookerHomesPtyLtdENDREPLACE]
-
-
-[^AUTOREPLACEDCAs101ENDREPLACE]: _CA_ s 10(1)
+Drawing is defined as including "a diagram, map, chart or plan".[^ca_s10_1] Architects' plans are considered artistic works.[^AUTOREPLACEDAncherMortlockMurraryWoolleyPtyLtdvHookerHomesPtyLtdENDREPLACE]
 
 [^AUTOREPLACEDAncherMortlockMurraryWoolleyPtyLtdvHookerHomesPtyLtdENDREPLACE]: _Ancher, Mortlock, Murray & Woolley Pty Ltd v Hooker Homes Pty Ltd_ [1971] 2 NSWLR 278
 
 
 #### Copyright in Sculptures
 
-'Sculpture' includes a cast or model made for purposes of sculpture.[^AUTOREPLACEDCAs101ENDREPLACE]
-
-
-[^AUTOREPLACEDCAs101ENDREPLACE]: _CA_ s 10(1)
+'Sculpture' includes a cast or model made for purposes of sculpture.[^ca_s10_1]
 
 <div markdown="block" class="box  case">
 #####  _Metix v Maughan_[1997] FSR 718
@@ -366,10 +348,7 @@ Held: Industrial moulds to make twin cartridges like double-barrelled syringes w
 
 #### Copyright in Buildings
 
-Building includes a structure of any kind.[^AUTOREPLACEDCAs101ENDREPLACE]
-
-
-[^AUTOREPLACEDCAs101ENDREPLACE]: _CA_ s 10(1)
+Building includes a structure of any kind.[^ca_s10_1]
 
 <div markdown="block" class="box  case">
 #####  _Half Court Tennis Pty Ltd v Seymour_  (1980) 53 FLR 240
@@ -387,11 +366,13 @@ The plug and mould used for the manufacture of precast fibreglass swimming pool 
 
 #### Copyright in Works of Artistic Craftsmanship
 
-The term "artistic craftsmanship" is not defined in the _Act_. This is the only category of protection for 3D objects apart from buildings and models. A work of artistic craftsmanship includes articles made by crafts-people, such as jewellery, metalwork, and pottery.
+The term "artistic craftsmanship" is not defined in the _Act_. Alongside sculptures (and engravings), buildings, and models of buildings, it protects three-dimensional objects and can include articles made by craftspeople, such as jewellery, metalwork, and pottery (and receives an exemption from the industrial-design overlap in s 77).
 
-The traditional test is whether the author in making the article had the main object of creating an article which will have a substantial appeal to the aesthetic tastes of those who observe them.
+In *Burge v Swarbrick*, the High Court rejected any test controlled by the author's subjective intention or aesthetic aspirations.[^burge_obj] Instead, whether a work is one of artistic craftsmanship is an objective determination by the court turning on the extent to which the work's artistic expression in its form is unconstrained by functional or utilitarian considerations.[^burge_obj]
 
-The two elements (artistic and craftsmanship) must be united in the same person.[^AUTOREPLACEDBurkeMargotBurkeLtdvSpicersDressDesigns1936Ch400ENDREPLACE]
+[^burge_obj]: [_Burge v Swarbrick_ [2007] HCA 17; (2007) 232 CLR 336](https://www.hcourt.gov.au/sites/default/files/eresources/2007/HCA/17.pdf), [63], [73], [83].
+
+While older English authority held that the artistic and craftsmanship elements must be united in the same person,[^AUTOREPLACEDBurkeMargotBurkeLtdvSpicersDressDesigns1936Ch400ENDREPLACE] later Australian authority recognises that a work of artistic craftsmanship need not be handmade or created by a single individual, provided the statutory phrase is satisfied as a composite whole (see *Coogi* and *Burge* below).
 
 
 [^AUTOREPLACEDBurkeMargotBurkeLtdvSpicersDressDesigns1936Ch400ENDREPLACE]: _Burke & Margot Burke Ltd v Spicers Dress Designs_ [1936] Ch 400
@@ -444,7 +425,7 @@ But: "The level of aesthetic appeal required for a work of artistic craftsmanshi
 <div markdown="block" class="box  case">
 #####  _Burge v Swarbrick_ [2007] HCA 17
 
-The case of [Burge v Swarbrick](http://classic.austlii.edu.au/au/cases/cth/HCA/2007/17.html) considered the copyright/design overlap.
+The case of [Burge v Swarbrick](https://www.hcourt.gov.au/sites/default/files/eresources/2007/HCA/17.pdf) considered the copyright/design overlap.
 
 Here, the creator of a yacht design sued for copyright infringement. The creator would only be able to assert copyright if the hull or the 'plug' (a hand-crafted full scale model) used to create the yacht was a 'work of artistic craftsmanship'
 
@@ -467,7 +448,9 @@ The designer in this case was motivated by engineering imperatives, and was not 
 
 ## Originality
 
-In copyright, the term "originality" does not mean "novel" or new. Instead, "original" means to originate from the author, in the sense that it is the result of his or her skill, labour or judgment, and is not copied from another author. It is possible that two authors will independently produce a similar work both attracting copyright, and neither infringing copyright.
+In copyright, the term "originality" does not mean "novel" or new, nor does it require literary merit or inventiveness. Instead, under the general test articulated by the High Court in [*IceTV Pty Limited v Nine Network Australia Pty Limited*](https://www.hcourt.gov.au/sites/default/files/eresources/2009/HCA/14.pdf), "original" means that the work originates with an author (or joint authors), is not copied from another work, and reflects some independent intellectual effort directed to the particular form of expression (rather than mere labour and expense).[^icetv_orig] It is possible that two authors will independently produce a similar work both attracting copyright, and neither infringing copyright.
+
+[^icetv_orig]: *IceTV Pty Limited v Nine Network Australia Pty Limited* [2009] HCA 14; (2009) 239 CLR 458, [33], [48], [52].
 
 **Video overview by Kylie Pappalardo on [Originality](https://www.youtube.com/watch?v=52-IJvRzNq8&list=PLL6gyWv948RU57yYR5ruBZ9tF7pZ_aEra&index=3).**
 
@@ -503,7 +486,7 @@ Legal terms and conditions are less likely to be original.
 
 ### Compilations and Databases
 
-In Australia, a compilation will be protected by copyright as an original literary work if it has been produced by the application of independent intellectual effort by the author. This effort may involve the exercise of skill, judgment, knowledge, creativity or labour in selecting, presenting or arranging the information.
+Although *IceTV* and *Telstra v Phone Directories* (discussed below) arose out of disputes over compilations and directories, they establish the general standard of originality across all Part III works in Australia: a work must originate from identified human authors through the exercise of independent intellectual effort directed to the particular form of expression. This effort may involve selecting, presenting, or arranging information, rather than merely expending labour or money to collect facts.
 
 **Basic Case Law Overview**
 
@@ -528,8 +511,10 @@ The Supreme Court found that a compilation, even one composed purely of non-copy
 
 Held, a "white pages" telephone book, an alphabetical listing of all telephone subscribers in a certain area, did not reach the required threshold of originality in order to qualify for copyright protection.
 
-Feist was not followed in Australia.
+While the Full Federal Court in *Desktop Marketing* (below) initially declined to follow *Feist*'s "minimal degree of creativity" standard in favour of a broader "sweat of the brow" approach, the High Court in *IceTV* later cautioned against *Desktop Marketing*'s emphasis on labour and expense per se, confirming that Australian copyright law requires independent intellectual effort directed to the particular form of expression.[^icetv_feist]
 </div>
+
+[^icetv_feist]: *IceTV Pty Limited v Nine Network Australia Pty Limited* [2009] HCA 14; (2009) 239 CLR 458, [48], [52], [187]–[188].
 
 ##### Desktop Marketing Systems Pty Ltd v Telstra Corp Ltd [2002] FCAFC 112
 
@@ -549,6 +534,7 @@ Full Federal Court held that a compilation would attract copyright protection if
 
 * It required the investment of substantial labour or expense in collecting the material included in the compilation (the "sweat of the brow" approach).
 
+*(Note: following *IceTV* [2009] HCA 14, this second "sweat of the brow" limb—relying on labour or expense alone without independent intellectual effort directed to the form of expression—can no longer be relied upon as good law.)*
 
 Clearly Telstra incurred significant labour and expense in collecting, verifying, and collating the directories. The Full Court considered that this labour interest ("sweat of the brow") ought to be protected against misappropriation.
 
@@ -559,7 +545,7 @@ Clearly Telstra incurred significant labour and expense in collecting, verifying
 #####  _IceTV Pty Limited v Nine Network Australia Pty Limited_  (2009) 239 CLR 458
 
 
-In the case of [IceTV Pty Limited v Nine Network Australia Pty Limited](http://classic.austlii.edu.au/au/cases/cth/HCA/2009/14.html) Channel 9 created a Weekly Schedule of television programmes to be broadcast each week. They alleged that each Weekly Schedule was a compilation, and therefore a literary work under the _Copyright Act_, and that IceTV had infringed copyright by taking part of the time and title information from the Aggregated Guides (guides produced by third party Aggregators, authorised by Nine and to whom Nine provides the Weekly Schedule) and including it in their own (electronic) guide, the "IceGuide".
+In the case of [IceTV Pty Limited v Nine Network Australia Pty Limited](https://www.hcourt.gov.au/sites/default/files/eresources/2009/HCA/14.pdf) Channel 9 created a Weekly Schedule of television programmes to be broadcast each week. They alleged that each Weekly Schedule was a compilation, and therefore a literary work under the _Copyright Act_, and that IceTV had infringed copyright by taking part of the time and title information from the Aggregated Guides (guides produced by third party Aggregators, authorised by Nine and to whom Nine provides the Weekly Schedule) and including it in their own (electronic) guide, the "IceGuide".
 
 
 The Weekly Schedule consisted of a spreadsheet with the details of dates, titles, start and finish times of television programs ("time and title information"); additional details such as episode titles, episode numbers, currency information, program formats, classification, etc; and short synopses of the TV programs.
@@ -663,20 +649,17 @@ Following IceTV, it is important to identify an author and the independent intel
 
 ### Unpublished Works
 
-For unpublished works, the author must be a qualified person at the time it was made.[^AUTOREPLACEDCAs321ENDREPLACE]
+For unpublished works, the author must be a qualified person at the time it was made.[^ca_s32_1]
 
 
-[^AUTOREPLACEDCAs321ENDREPLACE]: _CA_ s 32(1)
+[^ca_s32_1]: _CA_ s 32(1)
 
-* If the making of the work extends over a period, the author must be a qualified person for a substantial part of that period[^AUTOREPLACEDCAs321ENDREPLACE]
+* If the making of the work extends over a period, the author must be a qualified person for a substantial part of that period.[^ca_s32_1]
 
-
-[^AUTOREPLACEDCAs321ENDREPLACE]: _CA_ s 32(1)
-
-* A qualified person is an Australian citizen, an Australian protected person, or a person resident in Australia.[^AUTOREPLACEDCAs324ENDREPLACE]
+* A qualified person is an Australian citizen or a person resident in Australia.[^ca_s32_4]
 
 
-[^AUTOREPLACEDCAs324ENDREPLACE]: _CA_ s 32(4)
+[^ca_s32_4]: _CA_ s 32(4)
 
 ### Published Works
 
@@ -685,11 +668,8 @@ In terms of published works, the work must meet a specific criteria.[^AUTOREPLAC
 
 [^AUTOREPLACEDCAs322ENDREPLACE]: _CA_ s 32(2)
 
-The work must be first published in Australia or the author must be a qualified person when the work was first published. A qualified person is an Australian citizen or a person resident in Australia,[^AUTOREPLACEDCAs324ENDREPLACE]
-
-
-[^AUTOREPLACEDCAs324ENDREPLACE]: _CA_ s 32(4)
-A work is deemed to have been published if reproductions have been supplied to the public.[^AUTOREPLACEDCAs291aENDREPLACE]
+The work must be first published in Australia or the author must be a qualified person when the work was first published. A qualified person is an Australian citizen or a person resident in Australia.[^ca_s32_4]
+A work is deemed to have been published if reproductions have been supplied to the public.[^AUTOREPLACEDCAs291aENDREPLACE] (For copyright duration rules taking effect from 1 January 2019, s 29A also defines when a work or other subject matter is "made public"; see [Copyright Duration](/ausip/copyrightduration/).)
 
 
 [^AUTOREPLACEDCAs291aENDREPLACE]: _CA_ s 29(1)(a)
@@ -697,10 +677,10 @@ A work is deemed to have been published if reproductions have been supplied to t
 
 ### International Reciprocity (Principle of National Treatment)
 
-In practice, works first published internationally will be treated in the same way as Australian works. This applies only to countries who are a signatory to the _Berne Convention_, (Berne Convention countries).[^AUTOREPLACEDCopyrightInternationalProtectionRegulations1969reg4ENDREPLACE]
+In practice, works first published internationally are treated in the same way as Australian works where they have the required connection with a country prescribed under reg 4 of the [*Copyright (International Protection) Regulations 1969* (Cth)](https://www.legislation.gov.au/F1996B01583/latest/text) (consolidated as at 1 January 2026), which extends protection across Berne Convention, Rome Convention, Universal Copyright Convention, WCT, WPPT, and WTO member countries.[^cipr_reg4]
 
 
-[^AUTOREPLACEDCopyrightInternationalProtectionRegulations1969reg4ENDREPLACE]: _Copyright (International Protection) Regulations 1969_ reg 4
+[^cipr_reg4]: _Copyright (International Protection) Regulations 1969_ (Cth) reg 4 (amended in 2022, 2024, and 2025 to extend reciprocal sound recording protection).
 
 
 **Video overview by Samuel Roach on [Principles of reciprocity in the Berne Convention](https://www.youtube.com/watch?v=rOoGsqCXCrs).**
