@@ -110,4 +110,5 @@ There are four conditions that can be applied to a Creative Commons license.
 A statutory licence involves the copyright owner making the copyright work available for use (to a specific audience) without requiring permission. The copyright owner is then entitled to be compensated for the use of their work.
 
 In December 2017 the statutory licensing scheme in Australia was simplified. The previous educational statutory licences in Parts VA and VB of the _Copyright Act 1968_ (Cth) was replaced by one simplified statutory licence. [^CA113NU] The statutory licence will be discussed in more detail in the Chapter on Copyright Limitations and Exceptions.
+
 [^CA113NU]: _CA_ ss 113N - 113U
