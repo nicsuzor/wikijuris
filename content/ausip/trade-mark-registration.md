@@ -27,7 +27,7 @@ The first stage is completing the application, which is filed with IP Australia 
 [^AUTOREPLACEDTMAs27ENDREPLACE]: _TMA_ s 27
 
 
-The second stage of the process is the examination. The examiner reviews the application and determines whether there are any reasons why the trade mark should not be registered (if an applicant requests a hearing during examination, the acceptance deadline is paused under reg 4.12 _TMR_ as amended in 2025).[^tmr_2025] There are a number of reasons a trade mark may not be registered. These will be discussed below in this chapter.
+The second stage of the process is the examination. The examiner reviews the application and determines whether there are any reasons why the trade mark should not be registered (if an applicant requests a hearing during examination, the Registrar may defer acceptance under reg 4.13(2)(ca) _TMR_ until the hearing request is withdrawn or the application is accepted or rejected under reg 4.14(3)(ga), with that deferment period excluded from the acceptance deadline under reg 4.12(2), as amended in 2025).[^tmr_2025] There are a number of reasons a trade mark may not be registered. These will be discussed below in this chapter.
 
 The third stage involves the outcome of the application; the decision. The application will be either accepted or rejected. If the application is accepted, the trade mark is then published for opposition.
 
