@@ -154,7 +154,7 @@ Trade marks come in many different forms. Section 6 of the TMA defines "sign" to
 
 An aspect of packaging or part of a product may constitute a trade mark. For example, in *Re Application by Hamish Robertson*,[^AUTOREPLACED199813IPR69ENDREPLACE] the crest on the neck of a bottle of alcohol was capable of being registered as a trade mark, as it was very unusual and quite distinctive.
 
-[^AUTOREPLACED199813IPR69ENDREPLACE]:  (1998) 13 IPR 69
+[^AUTOREPLACED199813IPR69ENDREPLACE]:  (1988) 13 IPR 69
 
 A shape may include the entirety of the goods. If the shape of the goods is not essential and is separate from the function of the goods, the shape can be registered as a trade mark. However, a shape cannot be registered if it is entirely functional.[^AUTOREPLACEDKoninklijkePhilipsElectronicsNVvRemingtonProductsAustraliaPtyLtd1999FCA816ENDREPLACE]
 
