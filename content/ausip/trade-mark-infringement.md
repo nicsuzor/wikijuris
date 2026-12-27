@@ -350,7 +350,7 @@ A similar provision applies to services (section 123). A person who uses a regis
 
 ### Prior Use
 
-If a person has used a sign that is deceptively similar or substantially identical to the registered trade mark and they have been using concurrently for a period, at least before the filing date of the trade mark application, then they wont be infringing.[^AUTOREPLACEDTMAs124ENDREPLACE] This is equivalent to _TMA_ s 44(4) honest concurrent use provisions.
+If a person has used a sign that is deceptively similar or substantially identical to the registered trade mark and they have been using concurrently for a period, at least before the filing date of the trade mark application, then they wont be infringing.[^AUTOREPLACEDTMAs124ENDREPLACE] This is comparable to the prior continuous use provision in _TMA_ s 44(4), which applies to applications for registration.
 
 [^AUTOREPLACEDTMAs124ENDREPLACE]: _TMA_ s 124
 
