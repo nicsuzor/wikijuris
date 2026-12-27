@@ -170,6 +170,10 @@ Quotes within examples should be nested in a separate IAL block:
   - `Fix: Update GDPR references to current regulation`
   - `Edit: Clarify copyright fair use examples (contributor: J.Smith)`
 
+### Working Write-ups
+
+No use saving markdown files in random places. Working write-ups, such as reviews, open points and notes on fixes, go on GitHub, either as issues or as comments on the pull request, not into saved markdown files.
+
 ### GitHub Issues
 
 Create issues for:
