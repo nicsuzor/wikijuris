@@ -63,19 +63,22 @@ The exclusive rights of copyright holders are set out in the table below:
 
 | Part III Works | Reproduce | Publish | Perform in Public | Communicate to the public (generally electronic, s 10(1)) | Adapt (defined s 10) |
 |-----|-----|-----|-----|-----|-----|
-| Literary works | s 31(1)(a) | s 31(1)(a)| s 31(1)(a)| s 31(1)(a)| s 31(1)(a)|
-| Dramatic works | s 31(1)(a) | s 31(1)(a)| s 31(1)(a)| s 31(1)(a)| s 31(1)(a)|
-| Musical works | s 31(1)(a) | s 31(1)(a)| s 31(1)(a)| s 31(1)(a)| s 31(1)(a)|
-| Artistic works | s 31(1)(b) | s 31(1)(b)|  | s 31(1)(b)| |
+| Literary works | s 31(1)(a)(i) | s 31(1)(a)(ii) | s 31(1)(a)(iii) | s 31(1)(a)(iv) | s 31(1)(a)(vi) |
+| Dramatic works | s 31(1)(a)(i) | s 31(1)(a)(ii) | s 31(1)(a)(iii) | s 31(1)(a)(iv) | s 31(1)(a)(vi) |
+| Musical works | s 31(1)(a)(i) | s 31(1)(a)(ii) | s 31(1)(a)(iii) | s 31(1)(a)(iv) | s 31(1)(a)(vi) |
+| Artistic works | s 31(1)(b)(i) | s 31(1)(b)(ii) |  | s 31(1)(b)(iii) | |
 
-| Part IV Subject Matter (other than works) | Copy | Play in public || Communicate | Commercial rentals | |
-|-----|-----|-----|-----|-----|-----|
-| Sound recordings | s 85 | Heard in public: s 85 || Communicate the recording to the public: s 85 | Right to enter into: s 85 |
-| Cinematograph films | s 86 | Seen/heard in public: s 86 || Communicate the film to the public s 86 | |
-| Broadcasts | make a film or sound recording of the broadcast, or a copy of such a film or recording: s 87 ||| Communicate or rebroadcast to the public: s 87 | |
-| Published editions | Facsimiled copy: s 88 | | | | |
+*(For literary, dramatic and musical works, s 31(1)(a)(vii) also grants the exclusive right to do any of the acts in subparagraphs (i)–(iv) in relation to an adaptation of the work.)*
 
-* See ss 31(1)(c) and (d) and 31(4)-(7) for specific rights for commercial rental arrangements for Part III works. The exclusive rights of copyright owners are outlined in the below table.
+| Part IV Subject Matter (other than works) | Copy | Play in public | Communicate | Commercial rentals |
+|-----|-----|-----|-----|-----|
+| Sound recordings | Make a copy: s 85(1)(a) | Cause to be heard in public: s 85(1)(b) | Communicate the recording to the public: s 85(1)(c) | Enter into commercial rental arrangement: s 85(1)(d) |
+| Cinematograph films | Make a copy: s 86(a) | Cause to be seen or heard in public: s 86(b) | Communicate the film to the public: s 86(c) | |
+| Broadcasts | Make a film or sound recording of the broadcast, or a copy of such a film or recording: s 87(a)–(b) | | Re-broadcast or communicate to the public: s 87(c) | |
+| Published editions | Facsimile copy: s 88 | | | |
+
+* See ss 31(1)(c) and (d) and 31(3)–(7) for specific exclusive rights for commercial rental arrangements for Part III works.
+* Copyright is also infringed by authorising another person to do an act comprised in the copyright without the owner's licence (ss 13(2), 36(1A), 101(1A)): see [Authorisation](#authorisation) below and [Intermediary Liability for Copyright Infringement](/cyberlaw/intermediaries_copyright/).
 
 Unauthorised use of the copyright owner's work may amount to infringement.
 
@@ -139,10 +142,11 @@ Unlike infringement under Part IV, reproduction does not require direct copying,
 
 #### Deemed Reproductions
 
-A literary, dramatic or musical work is deemed to have been reproduced in a material form if a sound recording or film is made of the work[^AUTOREPLACEDCAs211ENDREPLACE] Copyright in an artistic work in two-dimensional form will be infringed by its reproduction in a three dimensional form and vice versa.[^AUTOREPLACEDCAs213ENDREPLACE] The simpler and more commonplace the design is, the more closely the defendant’s plans must follow the plaintiff’s.[^AUTOREPLACEDDixonInvestmentsPtyLtdvHall1990FCA477ENDREPLACE]
+A literary, dramatic or musical work is deemed to have been reproduced in a material form if a sound recording or film is made of the work.[^AUTOREPLACEDCAs211ENDREPLACE] A work is also taken to have been reproduced if it is converted into or from a digital or other electronic machine-readable form (including first digitisation), and a computer program is taken to have been reproduced if object code is derived from source code or source code is derived from object code.[^ca_s21_digital] Copyright in an artistic work in two-dimensional form will be infringed by its reproduction in a three dimensional form and vice versa.[^AUTOREPLACEDCAs213ENDREPLACE] The simpler and more commonplace the design is, the more closely the defendant’s plans must follow the plaintiff’s.[^AUTOREPLACEDDixonInvestmentsPtyLtdvHall1990FCA477ENDREPLACE]
 
 
 [^AUTOREPLACEDCAs211ENDREPLACE]: _CA_ s 21(1)
+[^ca_s21_digital]: _CA_ s 21(1A), (5)
 [^AUTOREPLACEDCAs213ENDREPLACE]: _CA_ s 21(3)
 [^AUTOREPLACEDDixonInvestmentsPtyLtdvHall1990FCA477ENDREPLACE]: _Dixon Investments Pty Ltd v Hall_ [1990] FCA 477
 
@@ -161,7 +165,7 @@ An infringement may be indirect.[^AUTOREPLACEDLEDBuildersPtyLtdvEagleHomes1999FC
 [^AUTOREPLACEDBarretPropertyGroupPtyLtdvDennisFamilyHomesPtyLtd201191IPR1ENDREPLACE]: _Barrett Property Group Pty Ltd v Dennis Family Homes Pty Ltd_ [[2011] FCA 246](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2011/246.html); (2011) 91 IPR 1
 
 
-This will not always be the case, because causal links may be established indirectly. Copyright could exist in the artistic work of a dress design drawing. A person may infringe this copyright without access to the artistic work. The could do so by copying the dress fashioned from the design drawing.[^AUTOREPLACEDBurkeMargotBurkeLtdvSpicersDressDesigns1936Ch400ENDREPLACE]
+This will not always be the case, because causal links may be established indirectly. Copyright could exist in the artistic work of a dress design drawing. A person may infringe this copyright without access to the artistic work. They could do so by copying the dress fashioned from the design drawing.[^AUTOREPLACEDBurkeMargotBurkeLtdvSpicersDressDesigns1936Ch400ENDREPLACE]
 
 
 [^AUTOREPLACEDBurkeMargotBurkeLtdvSpicersDressDesigns1936Ch400ENDREPLACE]: _Burke & Margot Burke Ltd v Spicers Dress Designs_ [1936] Ch 400
@@ -171,12 +175,11 @@ Subconscious copying is sufficient provided there is evidence of copying.[^AUTOR
 
 [^AUTOREPLACEDFrancisDayHuntervBron1963Ch587perWillmerJENDREPLACE]: _Francis Day & Hunter v. Bron_ [1963] Ch 587 per Willmer J
 
-##### Francis Day & Hunter v. Bron[^AUTOREPLACED1963Ch587ENDREPLACE]
+##### *Francis Day & Hunter v Bron*
 
+In _Francis Day & Hunter v. Bron_,[^francis_day_1963] the plaintiff sued alleging the defendant infringed copyright in a musical work.
 
-[^AUTOREPLACED1963Ch587ENDREPLACE]: [1963] Ch 587
-
-In the case of _Francis Day & Hunter v. Bron_ the plaintiff sued alleging the defendant’s infringed copyright in a musical work.
+[^francis_day_1963]: [1963] Ch 587
 * As a question of law, it is possible to infringe by subconscious copying.
 * Held, similarities probably coincidental, and there was no evidence that the defendant had copied or heard the song. The Plaintiff was unable to infer that there was sufficient knowledge and memory for conscious or subconscious copying.
 
@@ -217,13 +220,13 @@ It was held that there was no infringement of the script or dramatic works.
 
 The court found that:
 
->"A comparison between the series of "dramatic" events comprising both advertisements results in the same outcome. ... The common concepts or themes feature a memorable character ("Mr Goggomobil"), an unusual and distinctive motor vehicle (a Goggomobil), the use of the telephone to help solve an obscure problem in relation to that vehicle and the telling of that story in a humorous manner. However, those resemblances relate to the ideas and concepts copied rather than to their expression**, and are not sufficient to constitute the "reproduction" of a substantial part of the first Goggomobil advertisement. Plainly, the first Shannons advertisement conjures up the first Goggomobil advertisement and its ideas and concepts but does not reproduce a substantial part of the substance or expression of the "dramatic" events comprising that advertisement. Put another way, there has been an "evoking or conjuring up of recollection" of the first Telstra advertisement, but there has not been a taking of a "substantial portion of the applicant's work by the respondent[s]".
+>"A comparison between the series of "dramatic" events comprising both advertisements results in the same outcome. ... The common concepts or themes feature a memorable character ("Mr Goggomobil"), an unusual and distinctive motor vehicle (a Goggomobil), the use of the telephone to help solve an obscure problem in relation to that vehicle and the telling of that story in a humorous manner. However, those resemblances relate to the ideas and concepts copied rather than to their expression, and are not sufficient to constitute the "reproduction" of a substantial part of the first Goggomobil advertisement. Plainly, the first Shannons advertisement conjures up the first Goggomobil advertisement and its ideas and concepts but does not reproduce a substantial part of the substance or expression of the "dramatic" events comprising that advertisement. Put another way, there has been an "evoking or conjuring up of recollection" of the first Telstra advertisement, but there has not been a taking of a "substantial portion of the applicant's work by the respondent[s]".
 
 
 
 </div>
 <div markdown="block" class="box  case">
-##### *Baigent v Random House Group Ltd* [2007] All ER (D) 456 (Mar
+##### *Baigent v Random House Group Ltd* [[2007] EWCA Civ 247](https://caselaw.nationalarchives.gov.uk/ewca/civ/2007/247)
 
 Authors and publishers of "The Holy Blood and the Holy Grail" alleged that Dan Brown had copied the “central theme” of the book in “The Da Vinci Code”. The “central theme” was argued to be a series of claims including that Jesus was of royal blood and Mary Magdalene carried his child.
 
@@ -235,7 +238,7 @@ It was held that Brown had taken ideas, but not expression from HBHG. Therefore,
 
 In the case of [EMI Songs Australia Pty Ltd v Larrikin Music Publishing Pty Ltd](http://classic.austlii.edu.au/au/cases/cth/FCAFC/2011/47.html) it was held that the flute riff in Men at Work's song "Down Under" reproduced two bars of the old song “Kookaburra sits in the old gum tree”
 
->"There are limited features of similarity between Kookaburra and Down Under in terms of key, harmony, tempo and rhythm. Kookaburra was written in a major key. The relevant bars in the Impugned Recordings appear as part of an overall work in a minor key. The harmony in Kookaburra arises both from its character as a round, and the implied harmonies suggested by casting its melody in a specific key. The versions of Down Under in the Impugned Recordings have a highly distinctive harmony, arising from the voice of Mr Hay, singing very different lyrics, and the mix of instruments. While, as a result, the bars in question in the Impugned Recordings may, in some sense, sound different from Kookaburra, the melody is nevertheless clearly recognisable. Dr Ford described the change in underlying harmony as “a bit like shining a different light" on the relevant melodic phrase. Although, as the primary judge observed, that might differentiate the listener’s impressions of the same notes in the two works, I do not consider that it meaningfully detracts from the objective similarity between the works”. ([90])
+>"There are limited features of similarity between Kookaburra and Down Under in terms of key, harmony, tempo and rhythm. Kookaburra was written in a major key. The relevant bars in the Impugned Recordings appear as part of an overall work in a minor key. The harmony in Kookaburra arises both from its character as a round, and the implied harmonies suggested by casting its melody in a specific key. The versions of Down Under in the Impugned Recordings have a highly distinctive harmony, arising from the voice of Mr Hay, singing very different lyrics, and the mix of instruments. While, as a result, the bars in question in the Impugned Recordings may, in some sense, sound different from Kookaburra, the melody is nevertheless clearly recognisable. Dr Ford described the change in underlying harmony as “a bit like shining a different light” on the relevant melodic phrase. Although, as the primary judge observed, that might differentiate the listener’s impressions of the same notes in the two works, I do not consider that it meaningfully detracts from the objective similarity between the works”. ([90])
 
 
 </div>
@@ -274,15 +277,16 @@ There is an exclusive right to communicate the work to the public.[^AUTOREPLACED
 [^AUTOREPLACEDCAss311aivands311biiiENDREPLACE]: _CA_ ss 31(1)(a)(iv) and s 31(1)(b)(iii)
 
 
-"Communicate" is defined as meaning to “make available online or electronically transmit (whether over a path, or a combination of paths, provided by a material substance or otherwise) a work or other subject-matter”.[^AUTOREPLACEDCAs101ENDREPLACE] Communication other than broadcast is taken to have been made by the person responsible for determining the content of the communication.[^AUTOREPLACEDCAs226ENDREPLACE]
+"Communicate" is defined as meaning to “make available online or electronically transmit (whether over a path, or a combination of paths, provided by a material substance or otherwise) a work or other subject-matter”.[^AUTOREPLACEDCAs101ENDREPLACE] Communication other than broadcast is taken to have been made by the person responsible for determining the content of the communication.[^AUTOREPLACEDCAs226ENDREPLACE] A user does not determine the content of a communication merely by taking steps that are necessary to gain access to, or make use of, the material online.[^ca_s22_6a]
 
 
 [^AUTOREPLACEDCAs101ENDREPLACE]: _CA_ s 10(1)
 
 [^AUTOREPLACEDCAs226ENDREPLACE]: _CA_ s 22(6)
 
+[^ca_s22_6a]: _CA_ s 22(6A)
 
-This right includes cable transmissions and making available of copyright material online. For example, uploading material onto the Internet.
+This right includes cable transmissions and making available of copyright material online, such as uploading material to the Internet. Temporary technical reproductions or copies made in the course of a non-infringing communication or automated proxy caching are covered by statutory exceptions (ss 43A, 43B, 111A, 111B, 200AAA); see [Copyright Limitations and Exceptions](/ausip/copyrightdefences/).
 
 ### Infringement - Make an Adaptation of the Work
 
@@ -306,7 +310,7 @@ Where Part IV copyright is concerned, direct infringement is a much more restric
 
 [^AUTOREPLACEDCBSRecordsAustraliaLtdvTelmakTeleproductsAustPtyLtd19879IPR440ENDREPLACE]: _CBS Records Australia Ltd v Telmak Teleproducts (Aust) Pty Ltd_ (1987) 9 IPR 440
 
-**Video overview by Kylie Pappalardo  [Direct infringement of Part IV subject matter](https://www.youtube.com/watch?v=o6pxhU0nyVg&index=5&list=PLa0bKPnUKQrw1CBByMd8vjV-wK53r3qos).**
+**Video overview by Kylie Pappalardo on [Direct infringement of Part IV subject matter](https://www.youtube.com/watch?v=o6pxhU0nyVg&index=5&list=PLa0bKPnUKQrw1CBByMd8vjV-wK53r3qos).**
 
 
 {: .help }
@@ -325,21 +329,18 @@ Sound recordings are protected under s 85 of the _Act_. This section affords the
 
 * communicate the record to the public; and
 
-* enter into commercial rental agreements.[^AUTOREPLACEDCAs85ENDREPLACE]
+* enter into commercial rental agreements.[^ca_s85]
 
 
-[^AUTOREPLACEDCAs85ENDREPLACE]: _CA_ s 85
+[^ca_s85]: _CA_ s 85
 
 
-This is one of the few right that allows the owner to control rental agreements (the other is computer programs).
+This is one of the few rights that allows the owner to control commercial rental arrangements (the other applies to computer programs and to literary, dramatic or musical works reproduced in a sound recording).
 
-This right allows owners to control the renting of music CDs but not films.
-
-
-Exclusive right to make a copy of the recording:[^AUTOREPLACEDCAs85ENDREPLACE]
+Unlike films, sound recordings (and the underlying literary, dramatic or musical works reproduced in them) carry a commercial rental right, subject to statutory qualifications.
 
 
-[^AUTOREPLACEDCAs85ENDREPLACE]: _CA_ s 85
+Exclusive right to make a copy of the recording:[^ca_s85]
 
 "Copy" means “a record embodying a sound recording …”.[^AUTOREPLACEDCAs103cENDREPLACE]
 
@@ -375,7 +376,7 @@ Australian Video Retailers Association Ltd v Warner Home Video Pty Ltd[^AUTOREPL
 
 [^AUTOREPLACED2001FCA1719ENDREPLACE]: [2001] FCA 1719
 
-In the case of [Australian Video Retailers Association Ltd v Warner Video Pty Ltd](http://classic.austlii.edu.au/au/cases/cth/FCA/2001/1719.html) Warner Home Video argued that DVD movies are also computer programs. They argued this because there are no commercial rental right in films, but there are in computer programs,[^AUTOREPLACEDSeeCAs30AENDREPLACE]
+In the case of [Australian Video Retailers Association Ltd v Warner Home Video Pty Ltd](http://classic.austlii.edu.au/au/cases/cth/FCA/2001/1719.html) Warner Home Video argued that DVD movies are also computer programs. They argued this because there are no commercial rental right in films, but there are in computer programs.[^AUTOREPLACEDSeeCAs30AENDREPLACE]
 
 
 [^AUTOREPLACEDSeeCAs30AENDREPLACE]: See _CA_ s 30A
@@ -397,11 +398,10 @@ Pursuant to s 87 of the _Act_ television and sound broadcasts are protected. Thi
 
 * re-broadcast or communicate to the public.
 
-</div>
 <div markdown="block" class="box  case">
 ##### *Network Ten Pty Ltd v TCN Channel Nine Pty Ltd ("The Panel")* [2004] HCA 14
 
-In the case of [Network Ten Pty Ltd v TCN Channel Nine Pty Ltd](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/2004/14.html) Ten’s show broadcast clips taken from other networks.  Nine sued under right to re-broadcast.
+In the case of [Network Ten Pty Ltd v TCN Channel Nine Pty Ltd](https://www.hcourt.gov.au/sites/default/files/eresources/2004/HCA/14.pdf) Ten’s show broadcast clips taken from other networks.  Nine sued under right to re-broadcast.
 
 The [Full Federal Court](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCAFC/2002/146.html) held that any unauthorised rebroadcasting of a broadcast would be an infringement of copyright (subject to any defence of fair dealing that Ten might have had).
 
@@ -425,6 +425,21 @@ The appellants owned the majority of Australian newspapers and a significant pro
 It was held that the newspaper and magazine owners had rights to published editions, but that infringement must copy a substantial part of the published edition as a whole. More relevant when the aim of copying is to utilise the "typography, layout or presentation of the published edition". As the intention was to copy the articles (which are owned by the authors), and not the presentation, there was no infringement.
 
 </div>
+
+### Commercial Rental Arrangements
+
+Unlike indirect infringement, entering into a commercial rental arrangement is a direct exclusive right of the copyright owner, limited to:
+
+* a sound recording;[^ca_s85]
+* a literary (other than a computer program), musical or dramatic work reproduced in a sound recording;[^ca_s31_1c] and
+* a computer program.[^ca_s31_1d]
+
+[^ca_s31_1c]: _CA_ s 31(1)(c)
+[^ca_s31_1d]: _CA_ s 31(1)(d)
+
+This exclusive right is subject to statutory qualifications in s 31(3)–(7), including that it does not apply to a computer program unless the computer program is the essential object of the rental.[^ca_s31_5]
+
+[^ca_s31_5]: _CA_ s 31(5)
 
 ## Substantial Part
 
@@ -454,22 +469,22 @@ Quality is the most important factor, not quantity:
 Substantial part is assessed in respect to the work as a whole[^Ladbroke] and by reference to originality of the part taken.[^IceTV]
 
 
-[^IceTV]: _ IceTV Pty Limited v Nine Network Australia Pty Limited_ [2009] HCA 14
+[^IceTV]: _IceTV Pty Limited v Nine Network Australia Pty Limited_ [2009] HCA 14
 
 
 <div markdown="block" class="box  case">
 
 ##### *IceTV Pty Limited v Nine Network Australia Pty Limited* [2009] HCA 14 (22 April 2009)
 
-In the High Court Case of [IceTV Pty Limited v Nine Network Australia Pty Limited](http://classic.austlii.edu.au/au/cases/cth/HCA/2009/14.html) Channel 9 created a Weekly Schedule of television programmes to be broadcast each week. They alleged that each Weekly Schedule was a compilation, and therefore a literary work under the* Copyright Act 1968*, and that IceTV had infringed copyright by taking part of the time and title information from the Aggregated Guides (guides produced by third party Aggregators, authorised by Nine and to whom Nine provides the Weekly Schedule) and including it in their own (electronic) guide, the "IceGuide". Nine alleged that this constituted a reproduction of a substantial part of the copyright work. IceTV denied that they had reproduced in a material form a substantial part of any Weekly Schedule and denied that reproduction from any Aggregated Guide was a reproduction of any Weekly Schedule.
+In the High Court Case of [IceTV Pty Limited v Nine Network Australia Pty Limited](https://www.hcourt.gov.au/sites/default/files/eresources/2009/HCA/14.pdf) Channel 9 created a Weekly Schedule of television programmes to be broadcast each week. They alleged that each Weekly Schedule was a compilation, and therefore a literary work under the *Copyright Act 1968*, and that IceTV had infringed copyright by taking part of the time and title information from the Aggregated Guides (guides produced by third party Aggregators, authorised by Nine and to whom Nine provides the Weekly Schedule) and including it in their own (electronic) guide, the "IceGuide". Nine alleged that this constituted a reproduction of a substantial part of the copyright work. IceTV denied that they had reproduced in a material form a substantial part of any Weekly Schedule and denied that reproduction from any Aggregated Guide was a reproduction of any Weekly Schedule.
 
-"... in order to assess whether material copied is a substantial part of an original literary work, it is necessary to consider not only the extent of what is copied:** the quality of what is copied is critical**". (French CJ, Crennan and Kiefel JJ)
+"... in order to assess whether material copied is a substantial part of an original literary work, it is necessary to consider not only the extent of what is copied: **the quality of what is copied is critical**". (French CJ, Crennan and Kiefel JJ)
 
 It was held that there is no infringement when unprotected facts are taken, or when expression whose form is dictated by the facts is copied.
 
 Time and title information lacked the requisite originality: "… the expression of the time and title information, in respect of each programme, is not a form of expression which requires particular mental effort or exertion. The way in which the information can be conveyed is very limited. Expressing a title of a programme to be broadcast merely requires knowledge of the title, generally bestowed by the producer of the programme rather than by a broadcaster of it. Expressing the time at which a programme is broadcast, for public consumption, can only practically be done in words or figures relating to a 12 or 24-hour time cycle for a day". (French CJ, Crennan and Kiefel JJ)
 
->"in assessing the quality of the time and title information, as components of the Weekly Schedule, baldly stated matters of fact or intention are inseparable from and co-extensive with their expression. It is difficult to discern the expression of thought in statements of which programmes will be broadcast and when this will occur. If the facts be divorced from the other elements constituting the compilation in suit, as is the case with the use by IceTV of the time and title information, then it is difficult to treat the IceGuide as the reproduction of a substantial part of the Weekly Schedule in the qualitative sense required by the case law". ( Gummow, Hayne, Heydon JJ)
+>"in assessing the quality of the time and title information, as components of the Weekly Schedule, baldly stated matters of fact or intention are inseparable from and co-extensive with their expression. It is difficult to discern the expression of thought in statements of which programmes will be broadcast and when this will occur. If the facts be divorced from the other elements constituting the compilation in suit, as is the case with the use by IceTV of the time and title information, then it is difficult to treat the IceGuide as the reproduction of a substantial part of the Weekly Schedule in the qualitative sense required by the case law". (Gummow, Hayne, Heydon JJ)
 
 
 </div>
@@ -491,9 +506,9 @@ Because substantiality is a question of fact, there is no precise test. A number
 Examples:
 
 
-[^Panel2005FCAFC]: *TCN Channel Nine Pty Limited v Network Ten Pty Limited (No 2)* [2005] FCAFC 53
-
 The Inaugural Allan Border Medal Dinner: Ten copied 10 seconds of the programme.[^Panel2005FCAFC]
+
+[^Panel2005FCAFC]: *TCN Channel Nine Pty Limited v Network Ten Pty Limited (No 2)* [2005] FCAFC 53
 
 >"The programme centred upon the dinner and presentation of the inaugural Allan Border Medal for the Australian cricket player of the year. The extract was of Glen McGrath’s reaction to the announcement that he was the winner of the award, his displayed emotion and the congratulations from his surrounding team mates. The cameras were trained on the winner to capture that moment. The cameras then followed Mr McGrath as he moved towards the stage. The excerpt was plainly a material and important part of the programme. The evidence of Mr Burns was that the announcement of Glen McGrath as the Australian cricketer of the year was 'the highlight of the dinner'". (Finkelstein J)
 >
@@ -533,13 +548,94 @@ The piece taken was qualitatively important to the original – it could be desc
 
 </div>
 
+## Authorisation
+
+Under the _Copyright Act 1968_ (Cth), every exclusive right of a copyright owner includes the exclusive right to authorise another person to do that act,[^ca_authorisation] and copyright is infringed by a person who, without the owner's licence, authorises the doing in Australia of any act comprised in the copyright.[^ca_auth_infringe]
+
+[^ca_authorisation]: _CA_ s 13(2)
+[^ca_auth_infringe]: _CA_ ss 36(1), 101(1)
+
+In determining whether a person has authorised an infringement of copyright in a work or Part IV subject matter, a court must take into account at least three statutory factors:[^ca_auth_factors]
+
+1. the extent (if any) of the person's power to prevent the doing of the act concerned;
+2. the nature of any relationship existing between the person and the person who did the act concerned; and
+3. whether the person took any reasonable steps to prevent or avoid the doing of the act, including whether the person complied with any relevant industry codes of practice.
+
+[^ca_auth_factors]: _CA_ ss 36(1A), 101(1A)
+
+Mere provision of communications facilities does not by itself constitute authorisation: a person (including a carrier or carriage service provider) who provides facilities for making, or facilitating the making of, a communication is not taken to have authorised an infringement merely because another person uses those facilities to infringe copyright.[^ca_mere_conduit]
+
+[^ca_mere_conduit]: _CA_ ss 39B, 112E
+
+In the context of internet service providers and peer-to-peer file sharing, the High Court unanimously held in [_Roadshow Films Pty Ltd v iiNet Ltd_](https://www.hcourt.gov.au/sites/default/files/eresources/2012/HCA/16.pdf) [2012] HCA 16; (2012) 248 CLR 42 that an internet service provider did not authorise its subscribers' BitTorrent infringements under s 101(1) and s 101(1A) by taking no action in response to rightsholders' infringement notices. The provider had no direct technical power to prevent subscribers from using the BitTorrent system short of terminating their internet connections, and its inaction did not amount to sanctioning or countenancing the infringements. Detailed case studies on internet intermediaries and peer-to-peer file sharing are covered in [Intermediary Liability for Copyright Infringement](/cyberlaw/intermediaries_copyright/).
+
+Outside the telecommunications context, authorisation liability frequently arises when businesses commission third parties or independent contractors to develop software or creative works.
+
+{: .example }
+> **_Real Estate Tool Box Pty Ltd v Campaigntrack Pty Ltd_ [[2023] HCA 38](https://www.hcourt.gov.au/sites/default/files/eresources/2023/HCA/38.pdf)**
+>
+> A real estate marketing group commissioned an independent software developer to build a competing web-to-print marketing system, instructing the developer not to infringe any third party's copyright. Without the commissioning parties' knowledge, the developer copied source code and database structures from an existing system ("DreamDesk").
+>
+> The High Court unanimously overturned the Full Federal Court and held that the commissioning parties had not authorised the developer's or end users' infringements under s 36(1A). They had expressly forbidden infringement, neither knew nor suspected that copying had occurred, and had no commercial stake in copying third-party code. Nor did they become liable for authorisation by failing to take further investigative steps immediately upon receiving a cease-and-desist letter, where their surrounding conduct demonstrated no indifference or sanctioning of infringement.
+
+## Safe Harbours
+
+While authorisation principles govern whether an intermediary is liable, Part V Division 2AA of the _Copyright Act 1968_ (Cth) (ss 116AA–116AJ) limits the remedies available against qualifying service providers for copyright infringements occurring in the course of four categories of online activities:[^ca_safe_harbours]
+
+* **Category A (s 116AC)**: transmitting, routing or providing connections for copyright material (including intermediate and transient storage);
+* **Category B (s 116AD)**: automatic caching of copyright material in response to a user action without manual selection;
+* **Category C (s 116AE)**: storing copyright material on a system or network at the direction of a user; and
+* **Category D (s 116AF)**: referring users to an online location using information location tools or technology.
+
+[^ca_safe_harbours]: _CA_ Part V Div 2AA (ss 116AA–116AJ)
+
+Safe harbour eligibility was originally limited to carriage service providers. Under the _Copyright Amendment (Service Providers) Act 2018_ (Cth), s 116ABA expanded the definition of "service provider" to also include disability-assisting organisations, public or parliamentary libraries, archives, key cultural institutions, and educational institutions.[^ca_s116aba]
+
+[^ca_s116aba]: _CA_ s 116ABA, inserted by _Copyright Amendment (Service Providers) Act 2018_ (Cth)
+
+Safe harbour protection does not determine whether copyright has been infringed (s 116AA(2)). Instead, if a service provider satisfies the statutory conditions in s 116AH(1) (including adopting and reasonably implementing a repeat-infringer termination policy, complying with relevant industry code provisions on standard technical measures, and—for Categories B, C and D—acting expeditiously upon prescribed notices or awareness under Part 6 and Schedule 2 of the [_Copyright Regulations 2017_ (Cth)](https://www.legislation.gov.au/F2017L01649/latest/text)), a court must not award damages, an account of profits, additional damages, or other monetary relief (s 116AG(2)). Available relief is restricted to specified non-monetary orders such as disabling access, removing material, or terminating an account (s 116AG(3)–(4)). For detailed analysis of safe harbour conditions, notice-and-takedown procedures, and comparative intermediary rules, see [Copyright Safe Harbours](/cyberlaw/intermediaries_safe_harbours/).
+
+Separately from safe harbours, copyright owners may apply to the Federal Court under s 115A for injunctions requiring carriage service providers to disable access to overseas online locations whose primary purpose or primary effect is infringing or facilitating infringement, and requiring non-excluded online search engine providers to de-index those locations; see [Site-Blocking Injunctions](/ausip/copyrightremedies/) and [Copyright Safe Harbours](/cyberlaw/intermediaries_safe_harbours/).
+
+## Technological Protection Measures
+
+Australian copyright law protects technological protection measures (TPMs) used by copyright owners and exclusive licensees to control access to or copying of works and other subject matter. Under repealed s 116A, the High Court held in [_Stevens v Kabushiki Kaisha Sony Computer Entertainment_](https://www.hcourt.gov.au/sites/default/files/eresources/2005/HCA/58.pdf) [2005] HCA 58; (2005) 224 CLR 193 that PlayStation console boot-ROM checks reading access codes on CD-ROMs were not a TPM because they controlled access to play games rather than preventing or inhibiting acts of copyright infringement.
+
+Following _Stevens v Sony_, the _Copyright Amendment Act 2006_ (Cth) enacted a comprehensive TPM regime in Part V Division 2A Subdivision A (ss 116AK–116AQ) and corresponding criminal offences in Part V Division 5 Subdivision E (ss 132APA–132APE).[^ca_tpm]
+
+[^ca_tpm]: _CA_ ss 10(1), 116AK–116AQ, 132APA–132APE
+
+Section 10(1) now defines a "technological protection measure" to encompass both:
+
+1. an **access control technological protection measure** (a device, product, technology or component used by or with the permission of the owner or exclusive licensee in connection with the exercise of copyright that, in its normal operation, controls access to the work or subject matter); and
+2. a device, product, technology or component that, in its normal operation, prevents, inhibits or restricts the doing of an act comprised in the copyright.
+
+Crucially, s 10(1) excludes from both definitions measures that control geographic market segmentation (such as DVD or game region coding) by preventing playback in Australia of a non-infringing copy acquired outside Australia, as well as measures embodied in computer programs within machines or devices that restrict the use of other goods or services in relation to that machine or device.
+
+Civil actions lie against a person who knowingly or negligently circumvents an access control TPM (s 116AN(1)), manufactures, imports, distributes, offers, provides or communicates a circumvention device for a TPM (s 116AO(1)), or provides or offers a circumvention service for a TPM (s 116AP(1)). Parallel criminal offences apply where conduct is engaged in with the intention of obtaining a commercial advantage or profit, or where commercial dealings or large-scale circumvention affect copyright owners prejudicially (ss 132APC–132APE). Civil and criminal liability are subject to statutory exceptions—including permission, computer program interoperability, encryption research, computer security testing, online privacy protection, law enforcement and national security, and acquisition decisions by libraries, archives and educational institutions (s 116AN(2)–(8))—together with prescribed non-infringing acts under s 116AN(9)(c) and reg 40 of the [_Copyright Regulations 2017_ (Cth)](https://www.legislation.gov.au/F2017L01649/latest/text) (such as disability access, educational flexible dealing under s 200AB(3) for non-game works, library/archive exceptions, and repairing malfunctioning TPMs or damaged host products). See also [Intermediary Liability for Copyright Infringement](/cyberlaw/intermediaries_copyright/).
+
+## Rights Management Information and Encoded Broadcasts
+
+Part V Division 2A Subdivision B (ss 116B–116D) protects electronic rights management information (RMI)—such as digital metadata identifying a work, its author or copyright owner, or licence terms.[^ca_rmi] An owner or exclusive licensee may bring a civil action (for an injunction, damages or an account of profits, and additional damages under s 116D) against a person who, without permission and knowing or ought reasonably to know it will induce, enable, facilitate or conceal copyright infringement:
+
+* removes or alters electronic RMI relating to a work or other subject matter (s 116B);
+* distributes to the public, imports for distribution, or communicates a copy from which electronic RMI has been removed or altered without permission (s 116C); or
+* distributes or imports for distribution electronic RMI that has been removed or altered without permission (s 116CA).
+
+In civil actions under ss 116B–116CA, the defendant's requisite knowledge is presumed unless proved otherwise, subject to a law enforcement and national security exception (s 116CB). Corresponding indictable, summary and strict liability offences exist in ss 132AQ–132AS.
+
+Separately, Part VAA (ss 135AL–135AU) provides civil remedies and criminal offences against the unauthorised manufacture, commercial dealing, online supply, or commercial use of broadcast decoding devices ("unauthorised decoders"), as well as causing unauthorised access to encrypted subscription, commercial or national broadcasts.[^ca_encoded]
+
+[^ca_rmi]: _CA_ ss 116B–116D, 132AQ–132AS
+[^ca_encoded]: _CA_ Part VAA (ss 135AL–135AU)
+
 ## Indirect Infringement
 
-The main forms of indirect infringement involve infringing copies. These include importing for the purposes of trade without the license of the copyright owner;[^AUTOREPLACEDCAss37and102ENDREPLACE] selling or hiring out or otherwise made the subject of trade;[^AUTOREPLACEDCAss38and103ENDREPLACE] and renting.
+The main forms of indirect infringement involve infringing copies. These include importing for the purposes of trade without the license of the copyright owner,[^ca_ss37_102] and selling, hiring out or otherwise trading in infringing copies.[^ca_ss38_103] (As explained under [Commercial Rental Arrangements](#commercial-rental-arrangements) above, entering into a commercial rental arrangement is a direct exclusive right under ss 31(1)(c)–(d) and 85(1)(d) rather than indirect infringement.)
 
-[^AUTOREPLACEDCAss37and102ENDREPLACE]: _CA_ ss 37 and 102
+[^ca_ss37_102]: _CA_ ss 37 and 102
 
-[^AUTOREPLACEDCAss38and103ENDREPLACE]: _CA_ ss 38 and 103
+[^ca_ss38_103]: _CA_ ss 38 and 103
 
 
 **Video overview by Kylie Pappalardo on [Indirect Infringement of Copyright](https://www.youtube.com/watch?v=7NJZYUKQ4MI&index=7&list=PLa0bKPnUKQrw1CBByMd8vjV-wK53r3qos).**
@@ -550,32 +646,9 @@ As a general rule it is necessary to establish that a defendant knew or ought to
 
 [^AUTOREPLACEDRabenFootwearPtyLtdvPolygramRecordsInc1997FCA370ENDREPLACE]: _Raben Footwear Pty Ltd v Polygram Records Inc_ [1997] FCA 370
 
-### Entry into Commercial Rental Arrangement
-
-There is an exclusive right to enter into a commercial rental arrangement, but is limited to:
-
-* a sound recording (for example, a CD or tape);[^AUTOREPLACEDCAs851dENDREPLACE]
-
-
-[^AUTOREPLACEDCAs851dENDREPLACE]: _CA_ s 85(1)(d)
-
-* a literary, musical or dramatic work reproduced in sound recording;[^AUTOREPLACEDCAs31cENDREPLACE] and
-
-
-[^AUTOREPLACEDCAs31cENDREPLACE]: _CA_ s 31(1)(c)
-
-* a computer program.[^AUTOREPLACEDCAs31dENDREPLACE]
-
-
-[^AUTOREPLACEDCAs31dENDREPLACE]: _CA_ s 31(1)(d)
-
-
 ### Importation of Infringing Articles
 
-It is an infringement of copyright in any work in which copyright subsists to import an article into Australia for sale, hire or other commercial purpose, without the license of the copyright owner. This is on the basis that the importer knew, or ought reasonably to have known, that if the article had been made by the importer in Australia, it would have constituted an infringement of copyright.[^AUTOREPLACEDCAss37and102ENDREPLACE]
-
-
-[^AUTOREPLACEDCAss37and102ENDREPLACE]: _CA_ ss 37 and 102
+It is an infringement of copyright in any work in which copyright subsists to import an article into Australia for sale, hire or other commercial purpose, without the license of the copyright owner. This is on the basis that the importer knew, or ought reasonably to have known, that if the article had been made by the importer in Australia, it would have constituted an infringement of copyright.[^ca_ss37_102]
 
 
 <div markdown="block" class="box  case">
@@ -593,12 +666,12 @@ Parallel importation is where an overseas supplier who has legally acquired copi
 
 **Video overview by Jordan Gregory on [Section 44C and Parallel Importation](https://www.youtube.com/watch?v=5NtqSfnjTxc).**
 
-However, parallel importation of books is now allowed in certain circumstances.[^AUTOREPLACEDCAss44Aand112AENDREPLACE] These circumstances include:
+However, parallel importation of books is permitted in certain circumstances (introduced in 1991).[^AUTOREPLACEDCAss44Aand112AENDREPLACE] These circumstances include:
 
 [^AUTOREPLACEDCAss44Aand112AENDREPLACE]: _CA_ ss 44A and 112A
 
 
-* When book is first published outside Australia and not published in Australia within 30 days;
+* When a book is first published outside Australia and not published in Australia within 30 days;
 
 * Where the copyright owner is unable to meet an order for supply of the book within 90 days;
 
@@ -606,29 +679,33 @@ However, parallel importation of books is now allowed in certain circumstances.[
 
 * An order for multiple copies from a non-profit library.
 
-* Note also that there have been other relaxations on parallel importation:
+Other statutory relaxations allow the parallel importation of legitimate copies:
 
-    * Labels – provisions of the Copyright Amendment Act (No. 1) 1998 (Cth) now prevent an overseas copyright owner controlling the distribution of goods in Australia by reliance on copyright in, for example, the label on a product.[^AUTOREPLACEDCAs44CENDREPLACE]
+* **Labels and packaging (ss 10(1), 10AD, 44C, 112C)**: Provisions inserted by the _Copyright Amendment Act (No. 1) 1998_ (Cth) (commencing on 30 January 2000, 18 months after the 30 July 1998 commencement) prevent an overseas copyright owner from controlling the distribution of goods in Australia by relying on copyright in a "non-infringing accessory" such as a label, packaging or written instruction.[^AUTOREPLACEDCAs44CENDREPLACE]
 
-        * See definition of "accessory" and “non-infringing accessory”.[^AUTOREPLACEDs101ENDREPLACE]
+    * See the definitions of "accessory" (ss 10(1), 10AD) and "non-infringing accessory" (s 10(1)).[^AUTOREPLACEDs101ENDREPLACE]
 
 
 [^AUTOREPLACEDCAs44CENDREPLACE]: _CA_ s 44C
 
 [^AUTOREPLACEDs101ENDREPLACE]: s 10(1)
 
-* New provisions came into operation 18 months after 30 July 1998 – that is 1 February 2000.
-
-    * Sound recordings – the _Copyright Amendment Act (No. 2) 1998_ effectively removed the restriction on the parallel importation of legitimate "sound recordings" as from 30 July 1998.[^AUTOREPLACEDCAss44Dand112DENDREPLACE]
+* **Sound recordings (ss 44D, 112D)**: The _Copyright Amendment Act (No. 2) 1998_ (Cth) removed the restriction on parallel importation of legitimate sound recordings from 30 July 1998.[^AUTOREPLACEDCAss44Dand112DENDREPLACE]
 
 
 [^AUTOREPLACEDCAss44Dand112DENDREPLACE]: _CA_ ss 44D and 112D
 
-* Amendments dealing with the seizure of imported copies of copyright material make it easier for copyright owners to use the Notice of Objection scheme and are consistent with the Trade Marks Notice of Objection scheme under the Trade Marks Amendment Act 2006.
+* **Computer programs and electronic literary or music items (ss 44E, 44F, 112DA)**: The _Copyright Amendment (Parallel Importation) Act 2003_ (Cth) removed parallel importation restrictions for legitimate copies of computer programs (s 44E), electronic books and periodicals (ss 44F, 112DA), and electronic sheet music (ss 44F, 112DA).[^ca_parallel_2003]
+
+[^ca_parallel_2003]: _CA_ ss 44E, 44F, 112DA
+
+* **Customs seizure (Part V Div 7, ss 134B–135AK)**: Overhauled by the _Intellectual Property Laws Amendment (Raising the Bar) Act 2012_ (Cth), Part V Division 7 allows a copyright owner to lodge a Notice of Objection and security undertaking with the Australian Border Force (s 135), empowering the Comptroller-General of Customs to seize suspected infringing commercial imports; seized copies are automatically forfeited unless the importer lodges a claim for release within the prescribed claim period (ss 135AEA–135AEB).[^ca_customs]
+
+[^ca_customs]: _CA_ ss 134B–135AK; see [Australian Border Force IP Notice of Objection Guidance](https://www.abf.gov.au/help-and-support-subsite/Pages/notices/intellectual-property.aspx)
 
 
 <div markdown="block" class="box  case">
-##### *Interstate Parcel Express Co Pty Ltd v Time-Life International (Nederlands) B.V.*
+##### *Interstate Parcel Express Co Pty Ltd v Time-Life International (Nederlands) B.V.* [1977] HCA 52; (1977) 138 CLR 534
 
 Time Inc., which owned copyright in Australia and US, granted to Time-Life an exclusive license to distribute the books in countries outside US and Canada.  Rather than buy from Time-Life Angus and Robertson imported copies cheaply from the US.  Time-Life sought an injunction to restrain sale of the books.
 
@@ -638,10 +715,7 @@ Held, infringement by importation.
 
 ### Sale of Infringing Articles
 
-Copyright in a work is infringed by a person who sells or hires an article if the person knew, or ought reasonably to have known, that the making of the article constituted an infringement of the copyright or, in the case of an imported article, would, if the article had been made in Australia by the importer, have constituted such an infringement.[^AUTOREPLACEDCAss38and103ENDREPLACE]
-
-
-[^AUTOREPLACEDCAss38and103ENDREPLACE]: _CA_ ss 38 and 103
+Copyright in a work is infringed by a person who sells or hires an article if the person knew, or ought reasonably to have known, that the making of the article constituted an infringement of the copyright or, in the case of an imported article, would, if the article had been made in Australia by the importer, have constituted such an infringement.[^ca_ss38_103]
 
 
 <div markdown="block" class="box  case">
