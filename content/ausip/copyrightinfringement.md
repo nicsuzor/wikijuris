@@ -610,11 +610,10 @@ However, parallel importation of books is now allowed in certain circumstances.[
 
     * Labels – provisions of the Copyright Amendment Act (No. 1) 1998 (Cth) now prevent an overseas copyright owner controlling the distribution of goods in Australia by reliance on copyright in, for example, the label on a product.[^AUTOREPLACEDCAs44CENDREPLACE]
 
-
-[^AUTOREPLACEDCAs44CENDREPLACE]: _CA_ s 44C
-
         * See definition of "accessory" and “non-infringing accessory”.[^AUTOREPLACEDs101ENDREPLACE]
 
+
+[^AUTOREPLACEDCAs44CENDREPLACE]: _CA_ s 44C
 
 [^AUTOREPLACEDs101ENDREPLACE]: s 10(1)
 
