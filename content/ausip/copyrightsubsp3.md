@@ -372,7 +372,7 @@ Building includes a structure of any kind.[^AUTOREPLACEDCAs101ENDREPLACE]
 [^AUTOREPLACEDCAs101ENDREPLACE]: _CA_ s 10(1)
 
 <div markdown="block" class="box  case">
-#####  _Half Court Tennis Pty Ltd v Seymour_  (1980) FLR 240
+#####  _Half Court Tennis Pty Ltd v Seymour_  (1980) 53 FLR 240
 
 Held, a half-tennis court was a building.
 </div>
