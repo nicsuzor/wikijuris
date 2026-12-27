@@ -21,14 +21,14 @@ Copyright law does not permit unauthorized use of copyrighted works. However, ow
 
 To fall within a fair dealing exception, the dealing must be fair and must be for one of the following statutory purposes:
 
-* Research or study (`ss 40, 103C`)
-* Criticism or review (`ss 41, 103A`)
-* Parody or satire (`ss 41A, 103AA`)
-* Reporting news (`ss 42, 103B`)
-* Enabling access to copyright material by a person with a disability (`s 113E`)
-* Giving professional advice by a legal practitioner, registered patent attorney, or registered trade marks attorney in relation to a Part III work (`s 43(2)`).
+* Research or study (ss 40, 103C)
+* Criticism or review (ss 41, 103A)
+* Parody or satire (ss 41A, 103AA)
+* Reporting news (ss 42, 103B)
+* Enabling access to copyright material by a person with a disability (s 113E)
+* Giving professional advice by a legal practitioner, registered patent attorney, or registered trade marks attorney in relation to a Part III work (s 43(2)).
 
-In addition, the _Copyright Act 1968_ (Cth) provides specific royalty-free exceptions (such as judicial proceedings under `ss 43(1)` and `104(a)`, professional advice on Part IV subject matter under `s 104(b)–(c)`, disability-assisting organisations under `s 113F`, libraries, archives and key cultural institutions under `ss 113G–113M`, flexible dealing under `s 200AB`, temporary technical reproductions, private copying, and computer program exceptions), statutory licences (`Part IVA Div 4`), and a limited-remedies scheme for orphan works (`Part V Div 2AAA`).
+In addition, the _Copyright Act 1968_ (Cth) provides specific royalty-free exceptions (such as judicial proceedings under ss 43(1) and 104(a), professional advice on Part IV subject matter under s 104(b)–(c), disability-assisting organisations under s 113F, libraries, archives and key cultural institutions under ss 113G–113M, flexible dealing under s 200AB, temporary technical reproductions, private copying, and computer program exceptions), statutory licences (Part IVA Div 4), and a limited-remedies scheme for orphan works (Part V Div 2AAA).
 
 
 ## Limitations, exceptions, or users' rights?
@@ -52,7 +52,7 @@ Each of these will be discussed below.
 
 ## Fair Dealing
 
-The _Copyright Act 1968_ (Cth) has statutory defences, situations in which the use of copyright works will not amount to copyright infringement. These are known as the fair dealing provisions. A fair dealing with a Part III work or adaptation, or with a Part IV audio-visual item (that is, a sound recording, cinematograph film, sound broadcast or television broadcast), does not infringe copyright if done for one (or more) of the purposes outlined in the table below. Section 113E (disability access) applies to all copyright material, whereas the Part IV fair dealing provisions in `ss 103A–103C` do not extend to published editions (`s 88`).
+The _Copyright Act 1968_ (Cth) has statutory defences, situations in which the use of copyright works will not amount to copyright infringement. These are known as the fair dealing provisions. A fair dealing with a Part III work or adaptation, or with a Part IV audio-visual item (that is, a sound recording, cinematograph film, sound broadcast or television broadcast), does not infringe copyright if done for one (or more) of the purposes outlined in the table below. Section 113E (disability access) applies to all copyright material, whereas the Part IV fair dealing provisions in ss 103A–103C do not extend to published editions (s 88).
 
 | Fair Dealing Purpose | Subject Matter | Section of the Act |
 |------|------|-------|
@@ -63,9 +63,9 @@ The _Copyright Act 1968_ (Cth) has statutory defences, situations in which the u
 | Access by persons with a disability | All copyright material | Section 113E |
 | Giving professional legal, patent or trade mark advice | Part III works | Section 43(2) |
 
-*(Note: Use by organisations assisting persons with a disability under `s 113F`, preservation and research uses by libraries, archives and key cultural institutions under `ss 113G–113M`, acts for judicial proceedings under `ss 43(1)` and `104(a)`, and professional advice in relation to Part IV subject matter under `s 104(b)–(c)` are specific statutory exceptions rather than fair dealing exceptions, and are addressed separately below.)*
+*(Note: Use by organisations assisting persons with a disability under s 113F, preservation and research uses by libraries, archives and key cultural institutions under ss 113G–113M, acts for judicial proceedings under ss 43(1) and 104(a), and professional advice in relation to Part IV subject matter under s 104(b)–(c) are specific statutory exceptions rather than fair dealing exceptions, and are addressed separately below.)*
 
-The fair dealing provisions intend to mark out areas of free use of copyright materials. These provisions are in the public interest and provide a complete defence to an infringement action. These defences are commonly referred to as exceptions but are more accurately conceptualised as establishing limits to the scope of the bundle of exclusive rights. Under Australian law, fair dealing provisions are confined to the six statutory purposes set out above (with `s 43(2)` limited to Part III works and `ss 103A–103C` limited to audio-visual items rather than published editions). They permit royalty-free use of a substantial part or the whole of the work or subject matter without the authorisation of the copyright owner, provided the dealing is fair.
+The fair dealing provisions intend to mark out areas of free use of copyright materials. These provisions are in the public interest and provide a complete defence to an infringement action. These defences are commonly referred to as exceptions but are more accurately conceptualised as establishing limits to the scope of the bundle of exclusive rights. Under Australian law, fair dealing provisions are confined to the six statutory purposes set out above (with s 43(2) limited to Part III works and ss 103A–103C limited to audio-visual items rather than published editions). They permit royalty-free use of a substantial part or the whole of the work or subject matter without the authorisation of the copyright owner, provided the dealing is fair.
 
 {: .help }
 > Video unavailable. Please help by creating a new video on The Difference Between Fair Use and Fair Dealing.
@@ -152,7 +152,7 @@ The _Act_ provides more specific guidelines on the reproduction of literary, dra
 
 [^AUTOREPLACEDCAs403ENDREPLACE]: _CA_ s 40(3)
 
-* This deemed fair dealing rule for a periodical article does not apply if another article in the publication is also reproduced for the purpose of different research or a different course of study (in which case fairness must be assessed under `s 40(2)`).[^AUTOREPLACEDCAs404ENDREPLACE]
+* This deemed fair dealing rule for a periodical article does not apply if another article in the publication is also reproduced for the purpose of different research or a different course of study (in which case fairness must be assessed under s 40(2)).[^AUTOREPLACEDCAs404ENDREPLACE]
 
 
 [^AUTOREPLACEDCAs404ENDREPLACE]: _CA_ s 40(4)
@@ -244,7 +244,7 @@ News reported with humour may still fall within the ambit of the fair dealing pr
 
 In December 2017 Australia's copyright laws were amended to reflect our international obligations under the [Marrakesh Treaty to Facilitate Access to Published Works for Persons Who Are Blind, Visually Impaired or Otherwise Print Disabled](https://www.wipo.int/publications/en/details.jsp?id=382&plang=EN).
 
-The disability access provisions (enacted by the [_Copyright Amendment (Disability Access and Other Measures) Act 2017_ (Cth)](https://www.legislation.gov.au/C2017A00049/latest/details)) promote more equitable access to copyright material through two distinct mechanisms: a fair dealing exception for access by persons with a disability (`s 113E`), and a specific non-fair-dealing exception for organisations assisting persons with a disability (`s 113F`).[^AUTOREPLACEDCAss113Eand113FENDREPLACE]
+The disability access provisions (enacted by the [_Copyright Amendment (Disability Access and Other Measures) Act 2017_ (Cth)](https://www.legislation.gov.au/C2017A00049/latest/details)) promote more equitable access to copyright material through two distinct mechanisms: a fair dealing exception for access by persons with a disability (s 113E), and a specific non-fair-dealing exception for organisations assisting persons with a disability (s 113F).[^AUTOREPLACEDCAss113Eand113FENDREPLACE]
 
 
 [^AUTOREPLACEDCAss113Eand113FENDREPLACE]: _CA_ ss 113E and 113F
@@ -455,7 +455,7 @@ The _Act_ permits the reproduction of video cassettes that are owned, into an el
 
 [^AUTOREPLACEDCAs110AAENDREPLACE]: _CA_ s 110AA
 
-*(Back-up copying of computer programs is governed separately by `s 47C` under [Computer Software](#computer-software) below, rather than private format shifting.)*
+*(Back-up copying of computer programs is governed separately by s 47C under [Computer Software](#computer-software) below, rather than private format shifting.)*
 
 The limits to the format-shifting exceptions are:
 
@@ -522,7 +522,7 @@ The owner or licensee of a computer program does not infringe copyright by makin
 
 [^AUTOREPLACEDCAs47B3ENDREPLACE]: _CA_ s 47B(3)
 
-* for use in lieu of the original copy, or if the original copy is lost, destroyed or rendered unusable (applicable to computer programs protected as literary works, subject to exclusions where the original copy is infringing, designed so copies cannot be made without modification, or the licence has expired; `s 47C` does not extend to cinematograph film or other non-program elements in video games).[^ca_s47c]
+* for use in lieu of the original copy, or if the original copy is lost, destroyed or rendered unusable (applicable to computer programs protected as literary works, subject to exclusions where the original copy is infringing, designed so copies cannot be made without modification, or the licence has expired; s 47C does not extend to cinematograph film or other non-program elements in video games).[^ca_s47c]
 
 
 [^ca_s47c]: _CA_ s 47C
@@ -542,32 +542,32 @@ The owner or licensee of a computer program does not infringe copyright by makin
 
 [^AUTOREPLACEDCAs47FENDREPLACE]: _CA_ s 47F
 
-* Note that agreements excluding or limiting `s 47B(3)` or `ss 47C–47F` have no effect (whereas `s 47B(1)–(2)` remains subject to express licence terms).[^AUTOREPLACEDCAs47HENDREPLACE]
+* Note that agreements excluding or limiting s 47B(3) or ss 47C–47F have no effect (whereas s 47B(1)–(2) remains subject to express licence terms).[^AUTOREPLACEDCAs47HENDREPLACE]
 
 
 [^AUTOREPLACEDCAs47HENDREPLACE]: _CA_ s 47H
 
 ### Libraries, Archives, and Key Cultural Institutions
 
-Part IVA Division 3 (`ss 113G–113M`, enacted in 2017 and updated for archival bodies in 2026) establishes specific royalty-free exceptions for public and parliamentary libraries, archives, and key cultural institutions—distinct from fair dealing.[^ca_libraries] An authorised officer of a qualifying library or archives may use copyright material in the collection for preservation (`s 113H`), research carried out at that or another library or archives (`s 113J`), or collection administration (`s 113K`). Key cultural institutions (public bodies with a statutory function to develop and maintain collections, or prescribed institutions under `s 113L`) have an additional specific preservation exception for material of historical or cultural significance to Australia (`s 113M`). Electronic preservation or research copies made available on site require reasonable steps to prevent user infringement.
+Part IVA Division 3 (ss 113G–113M, enacted in 2017 and updated for archival bodies in 2026) establishes specific royalty-free exceptions for public and parliamentary libraries, archives, and key cultural institutions—distinct from fair dealing.[^ca_libraries] An authorised officer of a qualifying library or archives may use copyright material in the collection for preservation (s 113H), research carried out at that or another library or archives (s 113J), or collection administration (s 113K). Key cultural institutions (public bodies with a statutory function to develop and maintain collections, or prescribed institutions under s 113L) have an additional specific preservation exception for material of historical or cultural significance to Australia (s 113M). Electronic preservation or research copies made available on site require reasonable steps to prevent user infringement.
 
 [^ca_libraries]: _CA_ ss 113G–113M
 
 ### Flexible Dealing (s 200AB)
 
-Section 200AB provides a residual specific exception—narrower than open-ended US fair use—for non-commercial uses by libraries or archives (`s 200AB(2)`) and educational institutions (`s 200AB(3)`).[^ca_s200ab] A use is non-infringing only if it satisfies the international three-step test in `s 200AB(1)`:
+Section 200AB provides a residual specific exception—narrower than open-ended US fair use—for non-commercial uses by libraries or archives (s 200AB(2)) and educational institutions (s 200AB(3)).[^ca_s200ab] A use is non-infringing only if it satisfies the international three-step test in s 200AB(1):
 
 1. the circumstances amount to a special case;
 2. the use does not conflict with a normal exploitation of the work or other subject matter; and
 3. the use does not unreasonably prejudice the copyright owner's legitimate interests.
 
-Under `s 200AB(6)`, this exception is residual and does not apply if another exception in the _Act_ covers the use (though `s 113P` educational statutory licensing does not displace `s 200AB` under `s 200AB(6AA)`).
+Under s 200AB(6), this exception is residual and does not apply if another exception in the _Act_ covers the use (though s 113P educational statutory licensing does not displace s 200AB under s 200AB(6AA)).
 
 [^ca_s200ab]: _CA_ s 200AB
 
 ### Temporary Reproductions
 
-Sections 43A and 111A exempt temporary reproductions of works or adaptations (`s 43A`) and temporary copies of audio-visual items (`s 111A`) made as part of the technical process of making or receiving a non-infringing communication (such as internet routing and caching).[^ca_temp_comm] Similarly, `ss 43B` and `111B` exempt temporary reproductions or copies incidentally made as a necessary part of a technical process of using a non-infringing copy.[^ca_temp_use] None of these exceptions apply where the underlying communication or copy is infringing. See also [Artificial Intelligence](/cyberlaw/artificial_intelligence/) on how temporary reproduction exceptions interact with AI training and caching.
+Sections 43A and 111A exempt temporary reproductions of works or adaptations (s 43A) and temporary copies of audio-visual items (s 111A) made as part of the technical process of making or receiving a non-infringing communication (such as internet routing and caching).[^ca_temp_comm] Similarly, ss 43B and 111B exempt temporary reproductions or copies incidentally made as a necessary part of a technical process of using a non-infringing copy.[^ca_temp_use] None of these exceptions apply where the underlying communication or copy is infringing. See also [Artificial Intelligence](/cyberlaw/artificial_intelligence/) on how temporary reproduction exceptions interact with AI training and caching.
 
 [^ca_temp_comm]: _CA_ ss 43A, 111A
 [^ca_temp_use]: _CA_ ss 43B, 111B
@@ -576,7 +576,7 @@ Sections 43A and 111A exempt temporary reproductions of works or adaptations (`s
 
 Other specific, royalty-free exceptions include:
 
-The performance of a literary, dramatic or musical work or playing a sound recording or film in the course of non-profit educational instruction will not infringe copyright where the audience is limited to persons taking part in the instruction or directly connected with the place of instruction.[^AUTOREPLACEDCAs28ENDREPLACE] Under amendments made by Schedule 2 of the [_Copyright Amendment Act 2026_ (Cth)](https://www.legislation.gov.au/C2026A00029/asmade/text) (commencing 2 April 2026), `s 28(8)–(10)` extends this exception beyond physical classrooms to remote and hybrid instruction conducted using technology—provided remote participants take part at the same or substantially the same time as the instruction is given—and treats parents, guardians, or others assisting an instructor or student as taking part in the instruction. Similarly, the public performance of a literary, dramatic or musical work or an adaptation of such a work, by the use of reception equipment or a record, at a "premises where people reside or sleep, as part of the amenities provided exclusively for residents or inmates of the premises or for those residents or inmates and their guests" will not be infringing.[^AUTOREPLACEDCAs46seealsos1061inrespectofsoundrecordingsENDREPLACE]
+The performance of a literary, dramatic or musical work or playing a sound recording or film in the course of non-profit educational instruction will not infringe copyright where the audience is limited to persons taking part in the instruction or directly connected with the place of instruction.[^AUTOREPLACEDCAs28ENDREPLACE] Under amendments made by Schedule 2 of the [_Copyright Amendment Act 2026_ (Cth)](https://www.legislation.gov.au/C2026A00029/asmade/text) (commencing 2 April 2026), s 28(8)–(10) extends this exception beyond physical classrooms to remote and hybrid instruction conducted using technology—provided remote participants take part at the same or substantially the same time as the instruction is given—and treats parents, guardians, or others assisting an instructor or student as taking part in the instruction. Similarly, the public performance of a literary, dramatic or musical work or an adaptation of such a work, by the use of reception equipment or a record, at a "premises where people reside or sleep, as part of the amenities provided exclusively for residents or inmates of the premises or for those residents or inmates and their guests" will not be infringing.[^AUTOREPLACEDCAs46seealsos1061inrespectofsoundrecordingsENDREPLACE]
 
 
 [^AUTOREPLACEDCAs28ENDREPLACE]: _CA_ s 28
@@ -609,14 +609,14 @@ Where there is copyright in a building, copyright is not infringed by reconstruc
 
 ## Statutory Licenses
 
-Part IVA Division 4 of the _Copyright Act 1968_ (Cth) (`s 113P`) provides a unified statutory licence regulating copying and communication of copyright material by educational institutions (see also [Assigning and Licensing Copyright](/ausip/assignlicence/)).[^ca_s113p]
+Part IVA Division 4 of the _Copyright Act 1968_ (Cth) (s 113P) provides a unified statutory licence regulating copying and communication of copyright material by educational institutions (see also [Assigning and Licensing Copyright](/ausip/assignlicence/)).[^ca_s113p]
 
-The statutory licence allows educational institutions to copy and communicate works and broadcasts for educational purposes, provided a remuneration notice is in force under `s 113Q` and equitable remuneration is paid to a declared collecting society:
+The statutory licence allows educational institutions to copy and communicate works and broadcasts for educational purposes, provided a remuneration notice is in force under s 113Q and equitable remuneration is paid to a declared collecting society:
 
-* **Broadcasts (`s 113P(2)`)**: Permits educational institutions to copy and communicate television and radio broadcasts (and works, sound recordings or films included in them). Equitable remuneration is administered by **Screenrights**, the declared collecting society for broadcasts.
-* **Works (`s 113P(1)`)**: Permits educational institutions to copy and communicate literary, dramatic, musical and artistic works (excluding computer programs, compilations of computer programs, works included in a broadcast, and motor vehicle service and repair scheme information under Part IVE of the *Competition and Consumer Act 2010* (Cth)). Equitable remuneration is administered by **Copyright Agency**, the declared collecting society for works (for example, through sector-wide remuneration agreements with Australian universities and schools through 2026).[^ca_edu_agreements]
+* **Broadcasts (s 113P(2))**: Permits educational institutions to copy and communicate television and radio broadcasts (and works, sound recordings or films included in them). Equitable remuneration is administered by **Screenrights**, the declared collecting society for broadcasts.
+* **Works (s 113P(1))**: Permits educational institutions to copy and communicate literary, dramatic, musical and artistic works (excluding computer programs, compilations of computer programs, works included in a broadcast, and motor vehicle service and repair scheme information under Part IVE of the *Competition and Consumer Act 2010* (Cth)). Equitable remuneration is administered by **Copyright Agency**, the declared collecting society for works (for example, through sector-wide remuneration agreements with Australian universities and schools through 2026).[^ca_edu_agreements]
 
-Under amendments inserted by Schedule 1 of the [_Copyright Amendment Act 2026_ (Cth)](https://www.legislation.gov.au/C2026A00029/asmade/text), copying or communicating material covered by a diligent-search orphan works notice under `s 116AAE(6)` is excluded from `s 113P` statutory remuneration (`s 113Q(2A)–(2D)`), bringing those uses within the orphan works limited-remedies scheme in Part V Division 2AAA (see [Remedies for Infringement of Copyright](/ausip/copyrightremedies/)).
+Under amendments inserted by Schedule 1 of the [_Copyright Amendment Act 2026_ (Cth)](https://www.legislation.gov.au/C2026A00029/asmade/text), copying or communicating material covered by a diligent-search orphan works notice under s 116AAE(6) is excluded from s 113P statutory remuneration (s 113Q(2A)–(2D)), bringing those uses within the orphan works limited-remedies scheme in Part V Division 2AAA (see [Remedies for Infringement of Copyright](/ausip/copyrightremedies/)).
 
 [^ca_s113p]: _CA_ ss 113P, 113Q(2A)–(2D)
 [^ca_edu_agreements]: See [Copyright Agency and Universities Australia agreement](https://www.copyright.com.au/2023/02/copyright-agency-and-university-sector-reach-agreement-on-copyright-licence-fees/)
@@ -652,7 +652,7 @@ Both the ALRC and the PC proposed that the fair use exception was advantageous a
 
 [^AUTOREPLACEDPappalardoKylieAufderheidePatriciaStevensJessicaSuzorNicolas2017ImaginationforegoneAqualitativestudyofthereusepracticesofAustraliancreatorsENDREPLACE]: Pappalardo, Kylie, Aufderheide, Patricia, Stevens, Jessica, & Suzor, Nicolas (2017) Imagination foregone: A qualitative study of the reuse practices of Australian creators
 
-Australian copyright law instead relies on a combination of purpose-specific fair dealing provisions (`ss 40–42, 43(2), 103A–103C, 113E`) and a complex array of specific royalty-free exceptions (such as private copying and format-shifting provisions under `ss 43C, 47J, 109A, 110AA, 111`). The US approach to fair use simplifies these tests and leaves it open to the courts to come up with jurisprudence for when uses will be considered to be fair. Whilst there are some concerns that a judicial based approach (such as the one in the US) may be more unpredictable, empirical evidence suggests that this claim is unfounded.[^AUTOREPLACEDSeePSamuelsonUnbundlingFairUses200977FordhamLawReview2537ENDREPLACE]
+Australian copyright law instead relies on a combination of purpose-specific fair dealing provisions (ss 40–42, 43(2), 103A–103C, 113E) and a complex array of specific royalty-free exceptions (such as private copying and format-shifting provisions under ss 43C, 47J, 109A, 110AA, 111). The US approach to fair use simplifies these tests and leaves it open to the courts to come up with jurisprudence for when uses will be considered to be fair. Whilst there are some concerns that a judicial based approach (such as the one in the US) may be more unpredictable, empirical evidence suggests that this claim is unfounded.[^AUTOREPLACEDSeePSamuelsonUnbundlingFairUses200977FordhamLawReview2537ENDREPLACE]
 
 
 [^AUTOREPLACEDSeePSamuelsonUnbundlingFairUses200977FordhamLawReview2537ENDREPLACE]: See P Samuelson, 'Unbundling Fair Uses' 2009 77 Fordham Law Review 2537
@@ -665,7 +665,7 @@ On the other hand, there is a strong social justice component to copyright law. 
 
 In the analogue world, it was never an infringement to read a book or to share a book with a friend. These were in the analogue world, important limits to the monopolies of copyright owners. In the digital world, these acts become infringements. They are reproductions of communications of copyright works. This means that the structure of the balance between rights holders and consumers has once again been shifted. The arguments consumer groups make is that the use is required to restore some of that balance. The argument that the copyright owners make is that the correct balance has also been shifted in the other direction by making infringement much easier and therefore copyright should not be weakened any further and in fact it should be strengthened in order to enable return on investment.
 
-Australia has not enacted an open-ended fair use exception. Instead, following the 2021 Copyright Access Reforms exposure draft consultations, Parliament enacted targeted amendments in the [_Copyright Amendment Act 2026_ (Cth)](https://www.legislation.gov.au/C2026A00029/asmade/text) introducing the Part V Division 2AAA orphan works limited-remedies scheme and expanding `s 28` to remote and hybrid educational instruction.
+Australia has not enacted an open-ended fair use exception. Instead, following the 2021 Copyright Access Reforms exposure draft consultations, Parliament enacted targeted amendments in the [_Copyright Amendment Act 2026_ (Cth)](https://www.legislation.gov.au/C2026A00029/asmade/text) introducing the Part V Division 2AAA orphan works limited-remedies scheme and expanding s 28 to remote and hybrid educational instruction.
 
 Debate over copyright exceptions has also sharpened around artificial intelligence (AI) training. In October 2025, the Australian Government ruled out introducing a text and data mining exception for AI training and directed the Copyright and Artificial Intelligence Reference Group (CAIRG) to examine voluntary licensing models, legal certainty for AI-generated outputs, and small-claims enforcement options. In December 2025, Productivity Commission Inquiry Report No. 111 (*Harnessing Data and Digital Technology*, Recommendation 2.1) concluded that amending copyright exceptions for AI was premature and recommended a three-year period of monitoring licensing markets, creator incomes, and overseas fair-use litigation before considering legislative reform.[^pc_111_2025] See [Artificial Intelligence](/cyberlaw/artificial_intelligence/) for further analysis of AI training and copyright policy.
 
