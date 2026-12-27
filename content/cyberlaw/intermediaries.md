@@ -102,7 +102,7 @@ So far as online intermediaries are concerned, plaintiffs will try to argue that
   * What does “control” look like and how much is needed to ground liability?
   * Which acts “contribute” to the risk of harm in the online environment and what role must an intermediary play before we compel them to act against their users?
 
-To put this into context, think again of the example of online copyright infringement. Different intermediaries play different roles in copyright infringement. ISPs provide access to the internet over which people download. Other intermediaries provide file-sharing software or websites that enable sharing. Search engines help people to find infringing websites. How do we decide when one intermediary is “contributing” to infringement and another is not?  This is what we will be exploring throughout this module on intermediary regulation.
+To put this into context, think again of the example of online copyright infringement. Different intermediaries play different roles in copyright infringement. ISPs provide access to the internet over which people download. Other intermediaries provide file-sharing software or websites that enable sharing. Search engines help people to find infringing websites. How do we decide when one intermediary is “contributing” to infringement and another is not? This is what we will be exploring throughout this module on intermediary regulation. For the general statutory framework of copyright authorisation under the _Copyright Act 1968_ (Cth), see [Australian IP Law: Copyright Infringement](/ausip/copyrightinfringement/).
 
 ## The Trade-Offs Between Efficiency, Liberty, Innovation, and User Rights
 
