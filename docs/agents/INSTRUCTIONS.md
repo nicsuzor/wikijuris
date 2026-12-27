@@ -40,7 +40,7 @@ We are writing a collaborative textbook about IP and Internet Law.
 5. For any material not incorporated, save in `./incoming/working/$NAME-leftover.md` and, if necessary, raise a github issue to draw editor's attention to it.
 6. ALWAYS Git commit with descriptive message documenting your changes
 7. Archive original document by moving original file to `./processed`
-8. Create pull request if required
+8. Push the branch and create a pull request (see `Git Workflow` below and [external contribution integration](../../.agents/templates/wf-wikijuris-external-contribution-integration.md))
 
 ### B. Reviewing Pull Requests
 1. Review changed files for compliance with editorial guidelines
@@ -55,6 +55,9 @@ We are writing a collaborative textbook about IP and Internet Law.
 3. Implement fixes or create comprehensive response
 4. Reference issue number in commits/PRs
 5. Close issue with explanation of resolution
+
+### D. Periodic Multi-Chapter Legal Updates
+1. Follow the draft update workflow in [.agents/templates/wf-wikijuris-periodic-update.md](../../.agents/templates/wf-wikijuris-periodic-update.md) using a shared staging branch (`<year>-update`), disjoint per-chapter PRs into staging, non-drafter verification with blind 1-in-10 control sampling, and one final PR to `main` (`main == deployed`).
 
 
 ## Editorial Guidelines
@@ -170,6 +173,10 @@ Quotes within examples should be nested in a separate IAL block:
   - `Fix: Update GDPR references to current regulation`
   - `Edit: Clarify copyright fair use examples (contributor: J.Smith)`
 
+### Working Write-ups
+
+Working write-ups—such as reviews, source verification summaries, open points, and fix notes—belong on GitHub as scrubbed issues or pull request comments rather than stray Markdown files in the repository. Exclude private paths, internal task or tracking identifiers, and AI co-author trailers from public commits, issues, and PRs.
+
 ### GitHub Issues
 
 Create issues for:
@@ -181,13 +188,20 @@ Create issues for:
 
 ### Pull Requests
 
-- **When**: For major changes affecting multiple files/chapters
+- **When**: For every change, however small. Everything goes through a full pull request process: commit to a working or staging branch, never commit directly to `main`, and never merge into `main` without the repository owner's approval.
 - **Title**: Clear description of changes
 - **Body**: Include:
   - Summary of changes
   - Rationale
   - Any issues addressed
-  - Required reviewer attention points
+  - Required reviewer attention points (flagged subsections, indirect citations, open issues)
+
+### Branches, Staging, and Deployment (`main == deployed`)
+
+- **`main` is the live deployed textbook (`wikijuris.net`)**. Merging into `main` is the go-live decision and expects immediate production deployment (`bundle exec jekyll build` followed by `wrangler deploy -e wiki`).
+- **One unified pre-merge gate**: Because `main` equals deployed, every editorial, citation, build, link, footnote, privacy-scrub, and optional beta-preview check completes on the working or staging branch *before* merging to `main`—never treat merging to `main` and deploying live as separate review stages or assume it is safe to merge unreviewed work into `main`.
+- **Beta previews**: Staging or feature branches may be previewed to `beta.wikijuris.net` (public) with `wrangler deploy -e dev` after passing local build checks and privacy scrubbing.
+- **Multi-chapter staging**: Merge reviewed per-chapter pull requests into one staging branch (e.g. `<year>-update`), remove any temporary working files, run full-book build and link checks on staging, and open one final pull request from `<year>-update` into `main` for owner merge-and-deploy sign-off.
 
 
 ## When in Doubt
