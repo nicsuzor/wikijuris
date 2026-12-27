@@ -286,7 +286,7 @@ There is an exclusive right to communicate the work to the public.[^AUTOREPLACED
 
 [^ca_s22_6a]: _CA_ s 22(6A)
 
-This right includes cable transmissions and making available of copyright material online, such as uploading material to the Internet. Temporary technical reproductions or copies made in the course of a non-infringing communication or automated proxy caching are covered by statutory exceptions (`ss 43A, 43B, 111A, 111B, 200AAA`); see [Copyright Limitations and Exceptions](/ausip/copyrightdefences/).
+This right includes cable transmissions and making available of copyright material online, such as uploading material to the Internet. Temporary technical reproductions or copies made in the course of a non-infringing communication or automated proxy caching are covered by statutory exceptions (ss 43A, 43B, 111A, 111B, 200AAA); see [Copyright Limitations and Exceptions](/ausip/copyrightdefences/).
 
 ### Infringement - Make an Adaptation of the Work
 
@@ -574,34 +574,34 @@ Outside the telecommunications context, authorisation liability frequently arise
 {: .example }
 > **_Real Estate Tool Box Pty Ltd v Campaigntrack Pty Ltd_ [[2023] HCA 38](https://www.hcourt.gov.au/sites/default/files/eresources/2023/HCA/38.pdf)**
 >
-> A real estate marketing group commissioned an independent software developer to build a competing web-to-print marketing system, instructing the developer not to infringe any third party's copyright. Without the commissioning parties' knowledge, the developer copied source code and database structures from an existing system (`DreamDesk`).
+> A real estate marketing group commissioned an independent software developer to build a competing web-to-print marketing system, instructing the developer not to infringe any third party's copyright. Without the commissioning parties' knowledge, the developer copied source code and database structures from an existing system ("DreamDesk").
 >
 > The High Court unanimously overturned the Full Federal Court and held that the commissioning parties had not authorised the developer's or end users' infringements under s 36(1A). They had expressly forbidden infringement, neither knew nor suspected that copying had occurred, and had no commercial stake in copying third-party code. Nor did they become liable for authorisation by failing to take further investigative steps immediately upon receiving a cease-and-desist letter, where their surrounding conduct demonstrated no indifference or sanctioning of infringement.
 
 ## Safe Harbours
 
-While authorisation principles govern whether an intermediary is liable, Part V Division 2AA of the _Copyright Act 1968_ (Cth) (`ss 116AA–116AJ`) limits the remedies available against qualifying service providers for copyright infringements occurring in the course of four categories of online activities:[^ca_safe_harbours]
+While authorisation principles govern whether an intermediary is liable, Part V Division 2AA of the _Copyright Act 1968_ (Cth) (ss 116AA–116AJ) limits the remedies available against qualifying service providers for copyright infringements occurring in the course of four categories of online activities:[^ca_safe_harbours]
 
-* **Category A (`s 116AC`)**: transmitting, routing or providing connections for copyright material (including intermediate and transient storage);
-* **Category B (`s 116AD`)**: automatic caching of copyright material in response to a user action without manual selection;
-* **Category C (`s 116AE`)**: storing copyright material on a system or network at the direction of a user; and
-* **Category D (`s 116AF`)**: referring users to an online location using information location tools or technology.
+* **Category A (s 116AC)**: transmitting, routing or providing connections for copyright material (including intermediate and transient storage);
+* **Category B (s 116AD)**: automatic caching of copyright material in response to a user action without manual selection;
+* **Category C (s 116AE)**: storing copyright material on a system or network at the direction of a user; and
+* **Category D (s 116AF)**: referring users to an online location using information location tools or technology.
 
 [^ca_safe_harbours]: _CA_ Part V Div 2AA (ss 116AA–116AJ)
 
-Safe harbour eligibility was originally limited to carriage service providers. Under the _Copyright Amendment (Service Providers) Act 2018_ (Cth), `s 116ABA` expanded the definition of "service provider" to also include disability-assisting organisations, public or parliamentary libraries, archives, key cultural institutions, and educational institutions.[^ca_s116aba]
+Safe harbour eligibility was originally limited to carriage service providers. Under the _Copyright Amendment (Service Providers) Act 2018_ (Cth), s 116ABA expanded the definition of "service provider" to also include disability-assisting organisations, public or parliamentary libraries, archives, key cultural institutions, and educational institutions.[^ca_s116aba]
 
 [^ca_s116aba]: _CA_ s 116ABA, inserted by _Copyright Amendment (Service Providers) Act 2018_ (Cth)
 
-Safe harbour protection does not determine whether copyright has been infringed (`s 116AA(2)`). Instead, if a service provider satisfies the statutory conditions in `s 116AH(1)` (including adopting and reasonably implementing a repeat-infringer termination policy, complying with relevant industry code provisions on standard technical measures, and—for Categories B, C and D—acting expeditiously upon prescribed notices or awareness under Part 6 and Schedule 2 of the [_Copyright Regulations 2017_ (Cth)](https://www.legislation.gov.au/F2017L01649/latest/text)), a court must not award damages, an account of profits, additional damages, or other monetary relief (`s 116AG(2)`). Available relief is restricted to specified non-monetary orders such as disabling access, removing material, or terminating an account (`s 116AG(3)–(4)`). For detailed analysis of safe harbour conditions, notice-and-takedown procedures, and comparative intermediary rules, see [Copyright Safe Harbours](/cyberlaw/intermediaries_safe_harbours/).
+Safe harbour protection does not determine whether copyright has been infringed (s 116AA(2)). Instead, if a service provider satisfies the statutory conditions in s 116AH(1) (including adopting and reasonably implementing a repeat-infringer termination policy, complying with relevant industry code provisions on standard technical measures, and—for Categories B, C and D—acting expeditiously upon prescribed notices or awareness under Part 6 and Schedule 2 of the [_Copyright Regulations 2017_ (Cth)](https://www.legislation.gov.au/F2017L01649/latest/text)), a court must not award damages, an account of profits, additional damages, or other monetary relief (s 116AG(2)). Available relief is restricted to specified non-monetary orders such as disabling access, removing material, or terminating an account (s 116AG(3)–(4)). For detailed analysis of safe harbour conditions, notice-and-takedown procedures, and comparative intermediary rules, see [Copyright Safe Harbours](/cyberlaw/intermediaries_safe_harbours/).
 
-Separately from safe harbours, copyright owners may apply to the Federal Court under `s 115A` for injunctions requiring carriage service providers to disable access to overseas online locations whose primary purpose or primary effect is infringing or facilitating infringement, and requiring non-excluded online search engine providers to de-index those locations; see [Site-Blocking Injunctions](/ausip/copyrightremedies/) and [Copyright Safe Harbours](/cyberlaw/intermediaries_safe_harbours/).
+Separately from safe harbours, copyright owners may apply to the Federal Court under s 115A for injunctions requiring carriage service providers to disable access to overseas online locations whose primary purpose or primary effect is infringing or facilitating infringement, and requiring non-excluded online search engine providers to de-index those locations; see [Site-Blocking Injunctions](/ausip/copyrightremedies/) and [Copyright Safe Harbours](/cyberlaw/intermediaries_safe_harbours/).
 
 ## Technological Protection Measures
 
-Australian copyright law protects technological protection measures (TPMs) used by copyright owners and exclusive licensees to control access to or copying of works and other subject matter. Under repealed `s 116A`, the High Court held in [_Stevens v Kabushiki Kaisha Sony Computer Entertainment_](https://www.hcourt.gov.au/sites/default/files/eresources/2005/HCA/58.pdf) [2005] HCA 58; (2005) 224 CLR 193 that PlayStation console boot-ROM checks reading access codes on CD-ROMs were not a TPM because they controlled access to play games rather than preventing or inhibiting acts of copyright infringement.
+Australian copyright law protects technological protection measures (TPMs) used by copyright owners and exclusive licensees to control access to or copying of works and other subject matter. Under repealed s 116A, the High Court held in [_Stevens v Kabushiki Kaisha Sony Computer Entertainment_](https://www.hcourt.gov.au/sites/default/files/eresources/2005/HCA/58.pdf) [2005] HCA 58; (2005) 224 CLR 193 that PlayStation console boot-ROM checks reading access codes on CD-ROMs were not a TPM because they controlled access to play games rather than preventing or inhibiting acts of copyright infringement.
 
-Following _Stevens v Sony_, the _Copyright Amendment Act 2006_ (Cth) enacted a comprehensive TPM regime in Part V Division 2A Subdivision A (`ss 116AK–116AQ`) and corresponding criminal offences in Part V Division 5 Subdivision E (`ss 132APA–132APE`).[^ca_tpm]
+Following _Stevens v Sony_, the _Copyright Amendment Act 2006_ (Cth) enacted a comprehensive TPM regime in Part V Division 2A Subdivision A (ss 116AK–116AQ) and corresponding criminal offences in Part V Division 5 Subdivision E (ss 132APA–132APE).[^ca_tpm]
 
 [^ca_tpm]: _CA_ ss 10(1), 116AK–116AQ, 132APA–132APE
 
@@ -610,21 +610,21 @@ Section 10(1) now defines a "technological protection measure" to encompass both
 1. an **access control technological protection measure** (a device, product, technology or component used by or with the permission of the owner or exclusive licensee in connection with the exercise of copyright that, in its normal operation, controls access to the work or subject matter); and
 2. a device, product, technology or component that, in its normal operation, prevents, inhibits or restricts the doing of an act comprised in the copyright.
 
-Crucially, `s 10(1)` excludes from both definitions measures that control geographic market segmentation (such as DVD or game region coding) by preventing playback in Australia of a non-infringing copy acquired outside Australia, as well as measures embodied in computer programs within machines or devices that restrict the use of other goods or services in relation to that machine or device.
+Crucially, s 10(1) excludes from both definitions measures that control geographic market segmentation (such as DVD or game region coding) by preventing playback in Australia of a non-infringing copy acquired outside Australia, as well as measures embodied in computer programs within machines or devices that restrict the use of other goods or services in relation to that machine or device.
 
-Civil actions lie against a person who knowingly or negligently circumvents an access control TPM (`s 116AN(1)`), manufactures, imports, distributes, offers, provides or communicates a circumvention device for a TPM (`s 116AO(1)`), or provides or offers a circumvention service for a TPM (`s 116AP(1)`). Parallel criminal offences apply where conduct is engaged in with the intention of obtaining a commercial advantage or profit, or where commercial dealings or large-scale circumvention affect copyright owners prejudicially (`ss 132APC–132APE`). Civil and criminal liability are subject to statutory exceptions—including permission, computer program interoperability, encryption research, computer security testing, online privacy protection, law enforcement and national security, and acquisition decisions by libraries, archives and educational institutions (`s 116AN(2)–(8)`)—together with prescribed non-infringing acts under `s 116AN(9)(c)` and reg 40 of the [_Copyright Regulations 2017_ (Cth)](https://www.legislation.gov.au/F2017L01649/latest/text) (such as disability access, educational flexible dealing under `s 200AB(3)` for non-game works, library/archive exceptions, and repairing malfunctioning TPMs or damaged host products). See also [Intermediary Liability for Copyright Infringement](/cyberlaw/intermediaries_copyright/).
+Civil actions lie against a person who knowingly or negligently circumvents an access control TPM (s 116AN(1)), manufactures, imports, distributes, offers, provides or communicates a circumvention device for a TPM (s 116AO(1)), or provides or offers a circumvention service for a TPM (s 116AP(1)). Parallel criminal offences apply where conduct is engaged in with the intention of obtaining a commercial advantage or profit, or where commercial dealings or large-scale circumvention affect copyright owners prejudicially (ss 132APC–132APE). Civil and criminal liability are subject to statutory exceptions—including permission, computer program interoperability, encryption research, computer security testing, online privacy protection, law enforcement and national security, and acquisition decisions by libraries, archives and educational institutions (s 116AN(2)–(8))—together with prescribed non-infringing acts under s 116AN(9)(c) and reg 40 of the [_Copyright Regulations 2017_ (Cth)](https://www.legislation.gov.au/F2017L01649/latest/text) (such as disability access, educational flexible dealing under s 200AB(3) for non-game works, library/archive exceptions, and repairing malfunctioning TPMs or damaged host products). See also [Intermediary Liability for Copyright Infringement](/cyberlaw/intermediaries_copyright/).
 
 ## Rights Management Information and Encoded Broadcasts
 
-Part V Division 2A Subdivision B (`ss 116B–116D`) protects electronic rights management information (RMI)—such as digital metadata identifying a work, its author or copyright owner, or licence terms.[^ca_rmi] An owner or exclusive licensee may bring a civil action (for an injunction, damages or an account of profits, and additional damages under `s 116D`) against a person who, without permission and knowing or ought reasonably to know it will induce, enable, facilitate or conceal copyright infringement:
+Part V Division 2A Subdivision B (ss 116B–116D) protects electronic rights management information (RMI)—such as digital metadata identifying a work, its author or copyright owner, or licence terms.[^ca_rmi] An owner or exclusive licensee may bring a civil action (for an injunction, damages or an account of profits, and additional damages under s 116D) against a person who, without permission and knowing or ought reasonably to know it will induce, enable, facilitate or conceal copyright infringement:
 
-* removes or alters electronic RMI relating to a work or other subject matter (`s 116B`);
-* distributes to the public, imports for distribution, or communicates a copy from which electronic RMI has been removed or altered without permission (`s 116C`); or
-* distributes or imports for distribution electronic RMI that has been removed or altered without permission (`s 116CA`).
+* removes or alters electronic RMI relating to a work or other subject matter (s 116B);
+* distributes to the public, imports for distribution, or communicates a copy from which electronic RMI has been removed or altered without permission (s 116C); or
+* distributes or imports for distribution electronic RMI that has been removed or altered without permission (s 116CA).
 
-In civil actions under `ss 116B–116CA`, the defendant's requisite knowledge is presumed unless proved otherwise, subject to a law enforcement and national security exception (`s 116CB`). Corresponding indictable, summary and strict liability offences exist in `ss 132AQ–132AS`.
+In civil actions under ss 116B–116CA, the defendant's requisite knowledge is presumed unless proved otherwise, subject to a law enforcement and national security exception (s 116CB). Corresponding indictable, summary and strict liability offences exist in ss 132AQ–132AS.
 
-Separately, Part VAA (`ss 135AL–135AU`) provides civil remedies and criminal offences against the unauthorised manufacture, commercial dealing, online supply, or commercial use of broadcast decoding devices ("unauthorised decoders"), as well as causing unauthorised access to encrypted subscription, commercial or national broadcasts.[^ca_encoded]
+Separately, Part VAA (ss 135AL–135AU) provides civil remedies and criminal offences against the unauthorised manufacture, commercial dealing, online supply, or commercial use of broadcast decoding devices ("unauthorised decoders"), as well as causing unauthorised access to encrypted subscription, commercial or national broadcasts.[^ca_encoded]
 
 [^ca_rmi]: _CA_ ss 116B–116D, 132AQ–132AS
 [^ca_encoded]: _CA_ Part VAA (ss 135AL–135AU)
@@ -681,25 +681,25 @@ However, parallel importation of books is permitted in certain circumstances (in
 
 Other statutory relaxations allow the parallel importation of legitimate copies:
 
-* **Labels and packaging (`ss 10(1), 10AD, 44C, 112C`)**: Provisions inserted by the _Copyright Amendment Act (No. 1) 1998_ (Cth) (commencing on 30 January 2000, 18 months after the 30 July 1998 commencement) prevent an overseas copyright owner from controlling the distribution of goods in Australia by relying on copyright in a "non-infringing accessory" such as a label, packaging or written instruction.[^AUTOREPLACEDCAs44CENDREPLACE]
+* **Labels and packaging (ss 10(1), 10AD, 44C, 112C)**: Provisions inserted by the _Copyright Amendment Act (No. 1) 1998_ (Cth) (commencing on 30 January 2000, 18 months after the 30 July 1998 commencement) prevent an overseas copyright owner from controlling the distribution of goods in Australia by relying on copyright in a "non-infringing accessory" such as a label, packaging or written instruction.[^AUTOREPLACEDCAs44CENDREPLACE]
 
-    * See the definitions of "accessory" (`ss 10(1), 10AD`) and "non-infringing accessory" (`s 10(1)`).[^AUTOREPLACEDs101ENDREPLACE]
+    * See the definitions of "accessory" (ss 10(1), 10AD) and "non-infringing accessory" (s 10(1)).[^AUTOREPLACEDs101ENDREPLACE]
 
 
 [^AUTOREPLACEDCAs44CENDREPLACE]: _CA_ s 44C
 
 [^AUTOREPLACEDs101ENDREPLACE]: s 10(1)
 
-* **Sound recordings (`ss 44D, 112D`)**: The _Copyright Amendment Act (No. 2) 1998_ (Cth) removed the restriction on parallel importation of legitimate sound recordings from 30 July 1998.[^AUTOREPLACEDCAss44Dand112DENDREPLACE]
+* **Sound recordings (ss 44D, 112D)**: The _Copyright Amendment Act (No. 2) 1998_ (Cth) removed the restriction on parallel importation of legitimate sound recordings from 30 July 1998.[^AUTOREPLACEDCAss44Dand112DENDREPLACE]
 
 
 [^AUTOREPLACEDCAss44Dand112DENDREPLACE]: _CA_ ss 44D and 112D
 
-* **Computer programs and electronic literary or music items (`ss 44E, 44F, 112DA`)**: The _Copyright Amendment (Parallel Importation) Act 2003_ (Cth) removed parallel importation restrictions for legitimate copies of computer programs (`s 44E`), electronic books and periodicals (`ss 44F, 112DA`), and electronic sheet music (`ss 44F, 112DA`).[^ca_parallel_2003]
+* **Computer programs and electronic literary or music items (ss 44E, 44F, 112DA)**: The _Copyright Amendment (Parallel Importation) Act 2003_ (Cth) removed parallel importation restrictions for legitimate copies of computer programs (s 44E), electronic books and periodicals (ss 44F, 112DA), and electronic sheet music (ss 44F, 112DA).[^ca_parallel_2003]
 
 [^ca_parallel_2003]: _CA_ ss 44E, 44F, 112DA
 
-* **Customs seizure (`Part V Div 7, ss 134B–135AK`)**: Overhauled by the _Intellectual Property Laws Amendment (Raising the Bar) Act 2012_ (Cth), Part V Division 7 allows a copyright owner to lodge a Notice of Objection and security undertaking with the Australian Border Force (`s 135`), empowering the Comptroller-General of Customs to seize suspected infringing commercial imports; seized copies are automatically forfeited unless the importer lodges a claim for release within the prescribed claim period (`ss 135AEA–135AEB`).[^ca_customs]
+* **Customs seizure (Part V Div 7, ss 134B–135AK)**: Overhauled by the _Intellectual Property Laws Amendment (Raising the Bar) Act 2012_ (Cth), Part V Division 7 allows a copyright owner to lodge a Notice of Objection and security undertaking with the Australian Border Force (s 135), empowering the Comptroller-General of Customs to seize suspected infringing commercial imports; seized copies are automatically forfeited unless the importer lodges a claim for release within the prescribed claim period (ss 135AEA–135AEB).[^ca_customs]
 
 [^ca_customs]: _CA_ ss 134B–135AK; see [Australian Border Force IP Notice of Objection Guidance](https://www.abf.gov.au/help-and-support-subsite/Pages/notices/intellectual-property.aspx)
 
