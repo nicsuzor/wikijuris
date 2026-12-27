@@ -15,37 +15,27 @@ parent: Governing the Internet
 
 ## Chapter Overview
 
-This Chapter introduces you to the concept of jurisdiction in the internet context. It starts by explaining the differences between jurisdiction in the narrow sense, which generally refers to the power and authority of a court to hear and decide on a matter, and in the broad sense, which encompasses the separate yet related issues of choice of law, choice of forum, and recognition and enforcement.[^AUTOREPLACEDBrianFitzgeraldetal_InternetandEcommerceLawBusinessandPolicy_ThomsonReutersProfessionalAustraliaLimited201157ffAUTOREPLACED] This Chapter explains the different types of jurisdiction, including personal, subject matter and in rem, as well as choice of law, choice of forum, and recognition and enforcement in turn. It concludes with a short case study.
+This Chapter introduces you to the concept of jurisdiction in the internet context. It starts by explaining the differences between jurisdiction in the narrow sense, which generally refers to the power and authority of a court to hear and decide on a matter, and in the broad sense, which encompasses the separate yet related issues of choice of law, choice of forum, and recognition and enforcement.[^fitzgerald_57] This Chapter explains the different types of jurisdiction, including personal, subject matter and in rem, as well as choice of law, choice of forum, and recognition and enforcement in turn. It concludes with a short case study.
 
-[^AUTOREPLACEDBrianFitzgeraldetal_InternetandEcommerceLawBusinessandPolicy_ThomsonReutersProfessionalAustraliaLimited201157ffAUTOREPLACED]: Brian Fitzgerald et al, _Internet and E-commerce Law, Business and Policy_ (Thomson Reuters (Professional) Australia Limited, 2011) 57 ff
+[^fitzgerald_57]: Brian Fitzgerald et al, _Internet and E-commerce Law, Business and Policy_ (Thomson Reuters (Professional) Australia Limited, 2011) 57 ff
 
 
 
 ## What Is Jurisdiction?
 
-The application of rules of jurisdiction to the internet is a challenging issue for courts around the globe. Western democratic understandings of jurisdiction have evolved in relation to the geographical boundaries of countries.[^AUTOREPLACEDBrianFitzgeraldetal_InternetandEcommerceLawBusinessandPolicy_ThomsonReutersProfessionalAustraliaLimited201157ffAUTOREPLACED] Western democracies assert **[sovereign](https://www.youtube.com/watch?v=VMC9u7PZZCo)** power, which is based on the will of their people, to govern persons and things within their territory free from external interference. A nation state's jurisdiction does not usually extend beyond its geographical boundaries.[^AUTOREPLACEDCyberLawCentreInternetJurisdictionWhatIsJurisdictionwwwcyberlawcentreorggenl203212Jurisdictionv1pptxAUTOREPLACED] However, now that people routinely use the internet and other emerging technologies to interact across jurisdictional boundaries, courts have been grappling with complex legal questions of which state may and should properly exercise jurisdiction over parties to online activities.
+The application of rules of jurisdiction to the internet is a challenging issue for courts around the globe. Western democratic understandings of jurisdiction have evolved in relation to the geographical boundaries of countries.[^fitzgerald_57] Western democracies assert **[sovereign](https://www.youtube.com/watch?v=VMC9u7PZZCo)** power, which is based on the will of their people, to govern persons and things within their territory free from external interference. A nation state's jurisdiction does not usually extend beyond its geographical boundaries.[^clc_jurisdiction] However, now that people routinely use the internet and other emerging technologies to interact across jurisdictional boundaries, courts have been grappling with complex legal questions of which state may and should properly exercise jurisdiction over parties to online activities.
 
-[^AUTOREPLACEDBrianFitzgeraldetal_InternetandEcommerceLawBusinessandPolicy_ThomsonReutersProfessionalAustraliaLimited201157ffAUTOREPLACED]: Brian Fitzgerald et al, _Internet and E-commerce Law, Business and Policy_ (Thomson Reuters (Professional) Australia Limited, 2011) 57 ff
-
-
-
-[^AUTOREPLACEDCyberLawCentreInternetJurisdictionWhatIsJurisdictionwwwcyberlawcentreorggenl203212Jurisdictionv1pptxAUTOREPLACED]: Cyber Law Centre, 'Internet Jurisdiction - What Is Jurisdiction?' www.cyberlawcentre.org/genl2032/12Jurisdiction-v1.pptx
+[^clc_jurisdiction]: Cyber Law Centre, 'Internet Jurisdiction - What Is Jurisdiction?' www.cyberlawcentre.org/genl2032/12Jurisdiction-v1.pptx
 
 
 
-_In the strict sense,_ jurisdiction "refers to the authority of a court to decide a matter",[^AUTOREPLACEDBrianFitzgeraldetal_InternetandEcommerceLawBusinessandPolicy_ThomsonReutersProfessionalAustraliaLimited201158AUTOREPLACED] which is determined solely by application of the principles of jurisdiction.[^AUTOREPLACED_JohnPfeifferPtyLtdvRogerson_2000HCA36at25AUTOREPLACED] A court can competently adjudicate on a matter if it has both subject matter jurisdiction and personal jurisdiction. If a court hears and decides on a matter, without proper jurisdiction, the judgment is generally unenforceable and could be quashed.[^AUTOREPLACEDCyberLawCentreInternetJurisdictionWhatIsJurisdictionwwwcyberlawcentreorggenl203212Jurisdictionv1pptxAUTOREPLACED] _In the broad sense,_ jurisdiction also encompasses the related, but separate, issues of: (1) choice of law, (2) choice of forum and (3) recognition and enforcement of foreign judgments.[^AUTOREPLACEDBrianFitzgeraldetal_InternetandEcommerceLawBusinessandPolicy_ThomsonReutersProfessionalAustraliaLimited201158AUTOREPLACED] The broad conception of jurisdiction is often referred to as private international law. We will expand on the concept of jurisdiction as well as choice of law, choice of forum and recognition and enforcement below.
+_In the strict sense,_ jurisdiction "refers to the authority of a court to decide a matter",[^fitzgerald_58] which is determined solely by application of the principles of jurisdiction.[^AUTOREPLACED_JohnPfeifferPtyLtdvRogerson_2000HCA36at25AUTOREPLACED] A court can competently adjudicate on a matter if it has both subject matter jurisdiction and personal jurisdiction. If a court hears and decides on a matter, without proper jurisdiction, the judgment is generally unenforceable and could be quashed.[^clc_jurisdiction] _In the broad sense,_ jurisdiction also encompasses the related, but separate, issues of: (1) choice of law, (2) choice of forum and (3) recognition and enforcement of foreign judgments.[^fitzgerald_58] The broad conception of jurisdiction is often referred to as private international law. We will expand on the concept of jurisdiction as well as choice of law, choice of forum and recognition and enforcement below.
 
-[^AUTOREPLACEDBrianFitzgeraldetal_InternetandEcommerceLawBusinessandPolicy_ThomsonReutersProfessionalAustraliaLimited201158AUTOREPLACED]: Brian Fitzgerald et al, _Internet and E-commerce Law, Business and Policy_ (Thomson Reuters (Professional) Australia Limited, 2011) 58
+[^fitzgerald_58]: Brian Fitzgerald et al, _Internet and E-commerce Law, Business and Policy_ (Thomson Reuters (Professional) Australia Limited, 2011) 58
 
 
 
 [^AUTOREPLACED_JohnPfeifferPtyLtdvRogerson_2000HCA36at25AUTOREPLACED]: _John Pfeiffer Pty Ltd v Rogerson_ [2000] HCA 36 at [25]
-
-
-[^AUTOREPLACEDCyberLawCentreInternetJurisdictionWhatIsJurisdictionwwwcyberlawcentreorggenl203212Jurisdictionv1pptxAUTOREPLACED]: Cyber Law Centre, 'Internet Jurisdiction - What Is Jurisdiction?' www.cyberlawcentre.org/genl2032/12Jurisdiction-v1.pptx
-
-
-[^AUTOREPLACEDBrianFitzgeraldetal_InternetandEcommerceLawBusinessandPolicy_ThomsonReutersProfessionalAustraliaLimited201158AUTOREPLACED]: Brian Fitzgerald et al, _Internet and E-commerce Law, Business and Policy_ (Thomson Reuters (Professional) Australia Limited, 2011) 58
 
 
 
@@ -60,13 +50,13 @@ Generally, for a court to have personal jurisdiction over a defendant, the court
 
 ## Subject Matter Jurisdiction
 
-Subject matter jurisdiction refers to the subject matter or types of actions that a court may hear and decide on. Courts are often limited with respect to the type of matter that they can hear as well as the amount in dispute. In Queensland, for instance, a money dispute of a value up to $150,000 can be resolved in the Magistrates Court,[^AUTOREPLACEDQueenslandCourtsMoneyDisputesunder150000httpswwwcourtsqldgovaugoingtocourtmoneydisputesmoneydisputesupto150000AUTOREPLACED]. At the national level, the Federal Circuit Court of Australia has exclusive jurisdiction to hear and determine civil disputes concerning copyright, designs, trade marks and plant breeder's rights, among other subject matter.[^AUTOREPLACEDFederalCircuitCourtofAustraliaIntellectualPropertyhttpwwwfederalcircuitcourtgovauwpswcmconnectfccwebgflintellectualpropertyAUTOREPLACED]
+Subject matter jurisdiction refers to the subject matter or types of actions that a court may hear and decide on. Courts are often limited with respect to the type of matter that they can hear as well as the amount in dispute. In Queensland, for instance, a money dispute of a value up to $150,000 can be resolved in the Magistrates Court.[^AUTOREPLACEDQueenslandCourtsMoneyDisputesunder150000httpswwwcourtsqldgovaugoingtocourtmoneydisputesmoneydisputesupto150000AUTOREPLACED] At the national level, following the merger of the former Federal Circuit Court and Family Court on 1 September 2021 under the _Federal Circuit and Family Court of Australia Act 2021_ (Cth), the **Federal Court of Australia** and the **Federal Circuit and Family Court of Australia (Division 2)** exercise **concurrent** original civil jurisdiction over copyright, trade marks, designs, and plant breeder's rights (with Division 2 also holding associated jurisdiction under s 134 of that Act), whereas patent proceedings sit in the Federal Court and State and Territory Supreme Courts.[^fcfcoa_ip] For a broader overview of federal IP courts and enforcement, see [Australian IP Law: Introduction to Intellectual Property](/ausip/intro-ip/).
 
 
 [^AUTOREPLACEDQueenslandCourtsMoneyDisputesunder150000httpswwwcourtsqldgovaugoingtocourtmoneydisputesmoneydisputesupto150000AUTOREPLACED]: Queensland Courts, 'Money Disputes under $150,000' https://www.courts.qld.gov.au/going-to-court/money-disputes/money-disputes-up-to-150000
 
 
-[^AUTOREPLACEDFederalCircuitCourtofAustraliaIntellectualPropertyhttpwwwfederalcircuitcourtgovauwpswcmconnectfccwebgflintellectualpropertyAUTOREPLACED]: Federal Circuit Court of Australia, 'Intellectual Property' http://www.federalcircuitcourt.gov.au/wps/wcm/connect/fccweb/gfl/intellectual-property
+[^fcfcoa_ip]: [_Federal Circuit and Family Court of Australia Act 2021_](https://www.legislation.gov.au/C2021A00012/latest/text) (Cth) s 134; [_Copyright Act 1968_](https://www.legislation.gov.au/C1968A00063/latest/text) (Cth) s 131D; [_Trade Marks Act 1995_](https://www.legislation.gov.au/C2004A04969/latest/text) (Cth) ss 190, 191A; [_Designs Act 2003_](https://www.legislation.gov.au/C2004A01232/latest/text) (Cth) s 83A; [_Plant Breeder's Rights Act 1994_](https://www.legislation.gov.au/C2004A04783/latest/text) (Cth) s 56A; [_Patents Act 1990_](https://www.legislation.gov.au/C2004A04014/latest/text) (Cth) s 154; [_FCFCOA (Division 2) (General Federal Law) Rules 2025_](https://www.legislation.gov.au/F2025L00913/latest/text) pt 30; FCFCOA, [Practice Direction GENFED-IP](https://www.fcfcoa.gov.au/gfl/pd/genfed-ip) and [Intellectual Property: Overview](https://www.fcfcoa.gov.au/gfl/ip-overview).
 
 
 
@@ -115,7 +105,7 @@ The general _lex loci delicti_ rule is that courts have jurisdiction over the di
 
 ### Intellectual Property Law
 
-IP rights are territorial. Australian courts have jurisdiction only over IP rights granted in Australia and infringed in Australia.
+IP rights are territorial. Australian courts have jurisdiction only over IP rights granted in Australia and infringed in Australia. For Australian IP doctrine on online trade mark targeting, passing off, and domain names, see [Australian IP Law: Introduction to Intellectual Property](/ausip/intro-ip/), [Trade Mark Infringement & Defences](/ausip/trade-mark-infringement/), [Passing Off](/ausip/passing-off/), and [Regulating the Domain Name System](../dns/).
 
 **_Ward Group Pty Ltd v Brodie & Stone plc._ (2005) 143 FCR 479**
 
