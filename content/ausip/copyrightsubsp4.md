@@ -50,12 +50,10 @@ Copyright in Part IV subject matter is "in addition to, and independent of" any 
 
 ## Sound Recordings
 
-Copyright in sound recordings subsists by virtue of s 89 of the _Copyright Act_. "Sound recording" is defined in s 10 as "the aggregate of the sounds embodied in a record".[^AUTOREPLACEDCAs10ENDREPLACE] "Record", in turn, is defined to mean "a disc, tape, paper or other device in which sounds are embodied".[^AUTOREPLACEDCAs10ENDREPLACE] This definition is designed to be technology neutral and covers CDs, DVDs, electronic files etc.
+Copyright in sound recordings subsists by virtue of s 89 of the _Copyright Act_. "Sound recording" is defined in s 10 as "the aggregate of the sounds embodied in a record".[^ca_s10] "Record", in turn, is defined to include "a disc, tape, paper, electronic file or other device in which sounds are embodied".[^ca_s10] This definition is designed to be technology neutral and covers CDs, DVDs, electronic files, and other storage media. Under the [*Copyright (International Protection) Regulations 1969* (Cth)](https://www.legislation.gov.au/F1996B01583/latest/text) (consolidated as at 1 January 2026, incorporating 2022, 2024, and 2025 amendments), reciprocal protection—including secondary broadcast and public performance rights—also extends to sound recordings connected with prescribed foreign treaty countries.
 
 
-[^AUTOREPLACEDCAs10ENDREPLACE]: _CA_ s 10
-
-[^AUTOREPLACEDCAs10ENDREPLACE]: _CA_ s 10
+[^ca_s10]: _CA_ s 10
 
 
 
@@ -63,15 +61,15 @@ Copyright in sound recordings subsists by virtue of s 89 of the _Copyright Act_.
 
 Section 90 of the _Act_ provides for the subsistence of copyright in cinematograph films.
 
-"Cinematograph films" is defined in s 10 to mean:
+"Cinematograph film" is defined in s 10 to mean:
 
-“the aggregate of the visual images embodied in an article or thing so as to be capable by the use of that article or thing:
-
-(a) of being shown as a moving picture; or
-
-(b) of being embodied in another article or thing by the use of which it can be so shown;
-
-This includes the aggregate of the sounds embodied in a sound track associated with such visual images".[^AUTOREPLACEDs101ENDREPLACE]
+> "the aggregate of the visual images embodied in an article or thing so as to be capable by the use of that article or thing:
+>
+> (a) of being shown as a moving picture; or
+>
+> (b) of being embodied in another article or thing by the use of which it can be so shown;
+>
+> and includes the aggregate of the sounds embodied in a sound-track associated with such visual images".[^AUTOREPLACEDs101ENDREPLACE]
 
 
 [^AUTOREPLACEDs101ENDREPLACE]: s 10(1)
@@ -111,7 +109,7 @@ There are three relevant definitions in s 10 of the _Act_:
 
 * "Television broadcast" means "visual images broadcast by way of television, together with any sounds broadcast for reception along with those images".
 
-* "Sound broadcast" means "a broadcast otherwise than as part of a television broadcast".
+* "Sound broadcast" means "sounds broadcast otherwise than as part of a television broadcast".
 
 A key aspect of the concept of broadcasting, which is apparent in the definition of "broadcast", is that it is "to the public".
 
@@ -129,7 +127,7 @@ It was held that music on hold played to individual callers was considered to be
 
 
 
-In the High Court of Australia case of [Network Ten Pty Ltd v TCN Channel Nine Pty Ltd](http://classic.austlii.edu.au/au/cases/cth/HCA/2004/14.html)[^AUTOREPLACED2004218CLR273ENDREPLACE] Network Ten had a variety show called The Panel, which broadcast clips taken from other networks. A panel of commentators then provided (often humorous) commentary on the clips. The Panel used several short clips taken from Channel Nine. Nine sued under right to rebroadcast.
+In the High Court of Australia case of [Network Ten Pty Ltd v TCN Channel Nine Pty Ltd](https://www.hcourt.gov.au/sites/default/files/eresources/2004/HCA/14.pdf)[^AUTOREPLACED2004218CLR273ENDREPLACE] Network Ten had a variety show called The Panel, which broadcast clips taken from other networks. A panel of commentators then provided (often humorous) commentary on the clips. The Panel used several short clips taken from Channel Nine. Nine sued under right to rebroadcast.
 
 The Full Federal Court held that any unauthorised rebroadcasting of a broadcast would be an infringement of copyright (subject to any defence of fair dealing that Ten might have had).
 
@@ -157,7 +155,7 @@ Section 92 of the _Copyright Act_ provides that "copyright subsists in a publish
 
 The published edition copyright protects the layout and formatting of printed pages. For example, the precise layout and formatting of newspaper pages will attract separate copyright protection than the underlying literary and artistic works forming the actual newspaper articles.
 
-This type of protection was only introduced with the _Copyright Act 1968_, as such, there is no copyright protection afforded to published editions of books published before 1968.[^AUTOREPLACEDCAs224ENDREPLACE]
+This type of protection was only introduced with the _Copyright Act 1968_, and accordingly, there is no copyright protection afforded to published editions where first publication took place before 1 May 1969 (the commencement of the _Act_).[^AUTOREPLACEDCAs224ENDREPLACE]
 
 
 [^AUTOREPLACEDCAs224ENDREPLACE]: _CA_ s 224
