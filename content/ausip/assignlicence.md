@@ -31,14 +31,18 @@ Section 196(1) of the _Copyright Act 1968_ provides that: "Copyright is personal
 
 Section 197 provides that future copyright can be assigned. Future copyright refers to a copyright interest that will come into existence at a future time or at a future event. Where a future copyright interest is assigned, copyright will vest in the assignee when the work comes into existence (for example, copyright in a yet unwritten book).
 
-For example, when musicians become members of the Australasian Performing Rights Association (APRA), they grant an assignment to APRA the performance rights in all their present and future musical works. This enables APRA to collect performing rights licence fees on the musicians' behalf.
+For example, when musicians become members of the Australasian Performing Right Association (APRA), they assign to APRA the performing rights in all their present and future musical works. This enables APRA to collect performing rights licence fees on the musicians' behalf.
 
-An assignment __must be in writing__ and signed by the assignor to be effective.[^CA196_3]
+An assignment __must be in writing__ and signed by or on behalf of the assignor to be effective.[^CA196_3]
 
 
 [^CA196_3]: _CA_ s 196(3)
 
-When copyright is assigned, the assignee acquires full rights with respect to the copyright interest assigned - for example, they may licence the interest, assign it to someone else, or sue another person for copyright infringement. The assignor retains no special rights in relation to the work and may even be sued for infringement by the assignee.
+When copyright is assigned, the assignee acquires full rights with respect to the copyright interest assigned - for example, they may licence the interest, assign it to someone else, or sue another person for copyright infringement. While the assignor retains no economic rights in the assigned copyright interest (and may even be sued for infringement by the assignee), the author retains non-assignable moral rights under Part IX of the _Act_.[^ca_moral_nonassign] For example, when the Commonwealth acquired copyright in the Aboriginal Flag from its creator Harold Thomas in January 2022 and granted a free public licence, Harold Thomas retained his moral rights over the flag.[^aboriginal_flag_assign]
+
+[^ca_moral_nonassign]: _CA_ s 195AN(3). See [Moral Rights](/ausip/moralrights/).
+
+[^aboriginal_flag_assign]: Australian Government, [Free use of Aboriginal Flag secured for all Australians](https://www.indigenous.gov.au/news/free-use-aboriginal-flag-secured-all-australians) (25 January 2022).
 
 
 
@@ -50,12 +54,11 @@ A license is a permission to use copyright material in ways that would otherwise
 **Video overview by Kylie Pappalardo on [Copyright Licences](https://www.youtube.com/watch?v=nJ7mRfcNZQI).**
 
 
-An exclusive license is "a licence in writing, signed by or on behalf of the owner or prospective owner of copyright, authorising the licensee, to the exclusion of all other persons, to do an act that … the owner of the copyright would, but for the licence, have the exclusive right to do". [^CA_10_1] Exclusive licences give the licensee the power to sublicense and the title to sue for infringement. [^CA_119]
+An exclusive licence is "a licence in writing, signed by or on behalf of the owner or prospective owner of copyright, authorising the licensee, to the exclusion of all other persons, to do an act that … the owner of the copyright would, but for the licence, have the exclusive right to do".[^CA_10_1] Under s 119, an exclusive licensee has concurrent rights of action and remedies for infringement (under ss 115, 115A, and 116) except against the copyright owner; whether an exclusive licensee has power to grant sublicences depends on the terms of the licence rather than s 119 itself.[^CA_119]
 
+[^CA_10_1]: _CA_ [s 10(1)](https://www.legislation.gov.au/C1968A00063/latest/text).
 
-[^CA_10_1]:  _CA_ [s 10(1)](https://www.austlii.edu.au/cgi-bin/viewdoc/au/legis/cth/consol_act/ca1968133/s10.html)
-
-[^CA_119]: _CA_ s 119
+[^CA_119]: _CA_ s 119.
 
 
 In the instance there is a non-exclusive licence, others may have rights to use or make use of the copyright work.
@@ -69,9 +72,9 @@ Gratuitous licences may be revoked at any time.[^Trumpet]
 [^Trumpet]: _Trumpet Software Pty Ltd v OzEmail Pty Ltd_ [[1996] FCA 560](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1996/560.html)
 
 
-### Implied licenses
+### Implied Licences
 
-Licenses can be implied from the circumstances. A newspaper editor has an implied licence to publish letters to the editor. This is always subject to directions to the contrary. An implied license also exists to use commissioned copyright material for the purposes contemplated.
+Licences can be implied or inferred from the surrounding circumstances and the commercial purpose of a transaction. A newspaper editor ordinarily has an implied licence to publish letters to the editor, subject to directions to the contrary. Similarly, where copyright material is commissioned for a specific purpose, courts may imply or infer a licence permitting the commissioning party—and, where contemplated by the arrangement, subsequent owners or platforms—to use the material for that purpose unless expressly restricted.
 
 <div markdown="block" class="box  case">
 ##### _Beck v Montana Constructions Pty Ltd_ (1963) WN (NSW) 1578
@@ -84,6 +87,10 @@ In the case of _Beck v Montana Constructions Pty Ltd_ [^Beck] a firm of architec
 It was held that there was an implied licence in favour of the purchaser to use the plans in respect of the same land.
 
 </div>
+
+The High Court confirmed and developed this principle in [_Concrete Pty Ltd v Parramatta Design & Developments Pty Ltd_](https://www.hcourt.gov.au/sites/default/files/eresources/2006/HCA/55.pdf) [2006] HCA 55, (2006) 229 CLR 577. Where an architect prepared plans for a joint-venture development consent application without express restriction, the Court unanimously held that an implied licence permitted a subsequent purchaser of the land with development consent to use those drawings to construct the approved building.
+
+In [_Realestate.com.au Pty Ltd v Hardingham_](https://www.hcourt.gov.au/sites/default/files/eresources/2022/HCA/39.pdf) [2022] HCA 39, the High Court applied objective contractual principles to informal digital commissioning arrangements. Where a professional photographer informally agreed to supply property photographs and floor plans to real estate agencies for marketing on major online portals, the Court unanimously held that a reasonable person in the parties' position would infer or imply a licence permitting the agencies to sub-license the images to the portal and its historical property database affiliate on standard platform terms.
 
 ### Creative Commons Licensing
 
@@ -105,10 +112,22 @@ There are four conditions that can be applied to a Creative Commons license.
 > Video unavailable. Please help by creating a new video on Creative Commons Licensing.
 
 
-### Statutory Licences
+### Statutory Licences and Collecting Societies
 
-A statutory licence involves the copyright owner making the copyright work available for use (to a specific audience) without requiring permission. The copyright owner is then entitled to be compensated for the use of their work.
+A statutory licence allows a specified user—such as an educational institution or a government—to use copyright material without the copyright owner's permission, subject to statutory conditions and the payment of equitable remuneration.
 
-In December 2017 the statutory licensing scheme in Australia was simplified. The previous educational statutory licences in Parts VA and VB of the _Copyright Act 1968_ (Cth) was replaced by one simplified statutory licence. [^CA113NU] The statutory licence will be discussed in more detail in the Chapter on Copyright Limitations and Exceptions.
+In December 2017, the _Copyright Amendment (Disability Access and Other Measures) Act 2017_ (Cth) consolidated the educational statutory licensing regime.[^ca_2017_lic] The previous educational statutory licences in Parts VA and VB of the _Copyright Act 1968_ (Cth) were replaced by a single simplified statutory licence in Part IVA Division 4 (ss 113N–113U), under which s 113P is the operative provision permitting educational institutions to copy and communicate works and broadcasts for educational purposes when a remuneration notice (s 113Q) is in force.[^CA113NU] Under s 113Q(2A)–(2D), inserted by Schedule 1 of the [_Copyright Amendment Act 2026_](https://www.legislation.gov.au/C2026A00029/asmade/text) (Cth), copying or communicating covered by an orphan-works notice under s 116AAE(6) is excluded from licensed copying under s 113P. Statutory licences are discussed further in [Limitations and Exceptions](/ausip/copyrightdefences/), and the separate government statutory licence in s 183 is discussed in [Crown Copyright](/ausip/crowncopyright/).
 
-[^CA113NU]: _CA_ ss 113N - 113U
+Part IVA Division 5 (ss 113V–113ZC) governs the declaration, corporate requirements, and accountability of educational collecting societies (such as Copyright Agency for works and Screenrights for broadcasts, alongside other collecting societies such as APRA AMCOS and PPCA).[^ca_div5] Australia's declared collecting societies operate under the Code of Conduct for Copyright Collecting Societies, which since 2019 separates annual compliance reviews from triennial governance reviews of the Code itself (most recently reported in the May 2025 Triennial Review Report).[^code_conduct] Where parties cannot agree on equitable remuneration under a statutory or collective licence, the Copyright Tribunal determines the amount; under ss 157A and 157B, the Tribunal must have regard to relevant ACCC guidelines if requested by a party and may join the ACCC as a party.[^ca_157a] In February 2023, Universities Australia (acting on behalf of 39 universities) and Copyright Agency reached an agreement fixing s 113P remuneration through 2026.[^ua_ca_2023]
+
+[^ca_2017_lic]: [_Copyright Amendment (Disability Access and Other Measures) Act 2017_](https://www.legislation.gov.au/C2017A00049/latest/details) (Cth) sch 1.
+
+[^CA113NU]: _CA_ pt IVA div 4, ss 113P, 113Q(2A)–(2D), 113R.
+
+[^ca_div5]: _CA_ pt IVA div 5 (ss 113V–113ZC).
+
+[^code_conduct]: Code of Conduct for Copyright Collecting Societies, [Triennial Reviews](https://www.copyrightcodeofconduct.org.au/triennial-reviews) (2025 Triennial Review Report published 19 May 2025).
+
+[^ca_157a]: _CA_ ss 157A, 157B.
+
+[^ua_ca_2023]: Copyright Agency, [Copyright Agency and university sector reach agreement on copyright licence fees](https://www.copyright.com.au/2023/02/copyright-agency-and-university-sector-reach-agreement-on-copyright-licence-fees/) (23 February 2023).
