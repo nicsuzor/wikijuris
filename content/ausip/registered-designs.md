@@ -84,7 +84,7 @@ If the application does not include a Statement of Newness and Distinctiveness i
 
 ### Entitlement and Filing
 
-Any person may file a design application (s 21(1)), though only an entitled person under s 13 may be entered on the Register as the registered owner.[^AUTOREPLACEDDAs13ENDREPLACE] Under s 13(1), entitlement belongs to the designer (s 13(1)(a)), the employer or commissioning party unless otherwise agreed (s 13(1)(b)), or a person deriving title or entitled to an assignment (s 13(1)(c)–(e)). Where a design is registered by a non-entitled person, the Register may be revoked and an entitled person may apply under ss 51–55 to register the design with its original priority date.
+Any person may file a design application (s 21(1)), though only an entitled person under s 13 may be entered on the Register as the registered owner.[^AUTOREPLACEDDAs13ENDREPLACE] Under s 13(1), entitlement belongs to the designer (s 13(1)(a)), the employer or commissioning party unless otherwise agreed (s 13(1)(b)), or a person deriving title or entitled to an assignment (s 13(1)(c)–(e)). Where a design is registered by a non-entitled person, the registration may be revoked and an entitled person may apply under ss 51–55 to register the design with its original priority date.
 
 A single design application may cover more than one design where they relate to the same product, a common design for multiple products, or multiple designs for products within the same Locarno Agreement class (s 22(1)), provided the entitled person is the same for each design (s 22(2)).[^AUTOREPLACEDDAs21ENDREPLACE] Registration occurs without substantive examination—only the minimum filing requirements and formal requirements are checked.[^AUTOREPLACEDDAss2439and40ENDREPLACE]
 
