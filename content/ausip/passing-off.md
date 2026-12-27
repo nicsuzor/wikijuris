@@ -13,7 +13,7 @@ parent: Australian IP Law
 1. Table of Contents
 {:toc}
 
-This chapter will explain the law of passing off, the elements required to establish passing of and how it applies in practice.
+This chapter will explain the law of passing off, the elements required to establish passing off and how it applies in practice.
 
 ## Introduction to Passing Off
 
@@ -57,11 +57,11 @@ Passing off was originally recognised by both common law court and courts of equ
 
 ### Passing Off as a Common Law Tort
 
-Commons law considered passing off a form of fraud. The commons law focus in therefore on the representation of traders and whether consumers have been deceived by the representations of traders. A common law action for passing off would be brought by a consumer who had been deceived into trading with one proprietor on the assumption that they were in fact dealing with another trader. The action of passing off expanded over the 20th Century into the tort known today.
+Common law considered passing off a form of fraud. The common law focus is therefore on the representation of traders and whether consumers have been deceived by the representations of traders. A common law action for passing off would be brought by a rival trader whose customers had been deceived into trading with one proprietor on the assumption that they were in fact dealing with the plaintiff. The action of passing off expanded over the 20th Century into the tort known today.
 
 ### Passing Off and Equity
 
-The court of equity were interested in passing off, not as a form of fraud, but in relation to the property aspects, namely the reputation of the trader. The equity court's focus on business reputation is one characteristic which is still central to todays tort of passing off.  
+The court of equity were interested in passing off, not as a form of fraud, but in relation to the property aspects, namely the reputation of the trader. The equity court's focus on business reputation is one characteristic which is still central to today's tort of passing off.  
 
 ## The Elements of Passing Off
 
@@ -74,7 +74,9 @@ Passing off has three core elements known as "the classic trinity".[^ConAgra]
 
 2. A misrepresentation by the defendant (intentional or otherwise) in the course of trade; and
 
-3. That the plaintiff suffers, or in a quia timet action is likely to suffer, damage by reason of the erroneous belief engendered by the defendant’s misrepresentation that the source of the defendant’s goods or services is the same as the source of those offered by the plaintiff.
+3. That the plaintiff suffers, or in a quia timet action is likely to suffer, damage to its goodwill by reason of the erroneous belief engendered by the defendant’s misrepresentation (such as a belief that the defendant’s goods, services, or business are those of, or are connected with, endorsed by, or share an exclusive quality with, the plaintiff).[^campomar_goodwill]
+
+[^campomar_goodwill]: *Campomar Sociedad, Limitada v Nike International Limited* [[2000] HCA 12](https://www.hcourt.gov.au/sites/default/files/eresources/2000/HCA/12.pdf); (2000) 202 CLR 45 at [109].
 
 Passing off is not about stopping competition it is about dealing with the misrepresentation regarding the reputation of the plaintiff. The *classic cases* of passing off concern a misrepresentation as to the source of origin of goods. Some courts have gone further, extending the tort of passing off and providing protection where there has been passing off as to the quality of goods.
 
@@ -93,15 +95,12 @@ To establish this element for the purpose of passing off, the following must be 
 
 ### Who can Establish Business Reputation
 
-Courts have taken a very liberal approach to this question – so, only even vaguely commercial activity would satisfy this – ie professional associations and charities. There is no requirement that the public be aware of the plaintiff’s identity as a proprietor, but only that the public think that the goods come from a particular source which in fact is the plaintiff.[^AUTOREPLACEDReckittColmanENDREPLACE]
+Courts have taken a very liberal approach to this question – so, only even vaguely commercial activity would satisfy this – ie professional associations and charities. There is no requirement that the public be aware of the plaintiff’s identity as a proprietor, but only that the public think that the goods come from a particular source which in fact is the plaintiff.[^reckitt_colman]
 
 
-[^AUTOREPLACEDReckittColmanENDREPLACE]: *Reckitt & Colman*
+[^reckitt_colman]: *Reckitt & Colman Products Ltd v Borden Inc* [1990] RPC 341
 
-There is no need for plaintiff to be the only source of the goodwill attached to a particular trade indicia. The plaintiff may be one of many, perhaps hundreds who share in the goodwill attached to a particular indicia – ie *Advocaat case* and *Champagne Case* – the goodwill attached to Advocaat and Champagne respectively were shared by many manufactures.[^AUTOREPLACEDReckittColmanENDREPLACE]  Two traders may also be honest concurrent users of particular indicia, in which case each will not normally have an action against the other. This is because the first trader will not normally have had a sufficient reputation at the time the second-comer had also begun trading under the name.
-
-
-[^AUTOREPLACEDReckittColmanENDREPLACE]: *Reckitt & Colman*
+There is no need for plaintiff to be the only source of the goodwill attached to a particular trade indicia. The plaintiff may be one of many, perhaps hundreds who share in the goodwill attached to a particular indicia – ie *Advocaat case* and *Champagne Case* – the goodwill attached to Advocaat and Champagne respectively were shared by many manufactures.[^reckitt_colman] Two traders may also be concurrent users of particular indicia, in which case each will not normally have an action against the other. This is because the first trader will not normally have had a sufficient exclusive reputation at the time the second-comer had also begun trading under the name (distinct from the statutory defence of honest concurrent use under registered trade mark law in ss 44(3) and 122(1)(f)–(fa) of the *Trade Marks Act 1995* (Cth)).
 
 
 #### When must Reputation be Established?
@@ -188,12 +187,12 @@ Held: Trader must have a reputation in the jurisdiction. No need to show actual 
 
 ### Proving Reputation
 
-May be proved by expert evidence, witness evidence or survey evidence.  Expert evidence will be admissible if the expertise of the witness arises from specialised knowledge for example marketing experts or experts in a certain type of marketing (such as wine marketing).[^AUTOREPLACEDHenschkevRosemountENDREPLACE] Consumers may be brought into court to testify where they have actually been deceived but this type of evidence is not very probative.[^AUTOREPLACEDParkdalevPuxuENDREPLACE] While the court may accept expert and witness evidence, the probity of this evidence will vary greatly.
+May be proved by expert evidence, witness evidence or survey evidence.  Expert evidence will be admissible if the expertise of the witness arises from specialised knowledge for example marketing experts or experts in a certain type of marketing (such as wine marketing).[^AUTOREPLACEDHenschkevRosemountENDREPLACE] Consumers may be brought into court to testify where they have actually been deceived but this type of evidence is not very probative.[^parkdale_puxu] While the court may accept expert and witness evidence, the probity of this evidence will vary greatly.
 
 [^AUTOREPLACEDHenschkevRosemountENDREPLACE]: *Henschke v Rosemount*
 
 
-[^AUTOREPLACEDParkdalevPuxuENDREPLACE]: *Parkdale v Puxu*
+[^parkdale_puxu]: *Parkdale v Puxu*
 
 
 Survey evidence was not accepted until 1990s, before this it was rejected as hearsay. Survey evidence will only be admissible if testimonial evidence from the persons responsible for the survey evidence would also be admissible and subject to cross-examination. Factors that go towards whether survey evidence would be accepted by the court include whether:
@@ -221,7 +220,7 @@ The court's recognition of the value and impact of indirect advertising techniqu
 
 Facts: Hansen marketed and sold the Monster Energy drink in a number of countries around the globe. The drink was not launched in Australia yet because H was attempting to first familiarise Australia with the product before launch. It was doing this through indirect marketing - sponsoring athletes, athletic competitions, clothing, merchandise etc. B, a manufacturer and distributor of beverages in Australia, decided to expand into energy drinks and their own Australian version of the Monster Energy drink. The two drinks had the same name, contained the same ingredients, and came in a can of the same size marked with the same colours. In response to these actions, Hansen brought proceedings seeking an injunction and damages, on the grounds that by selling their Monster Energy drink in Australia, Bickfords had engaged in passing off, among other things. The main issue was whether Hansen had a sufficient reputation in Australia in the MONSTER ENERGY mark, at the relevant date, in relation to energy drinks.
 
-Held:  On appeal from the Federal Court to the Full Federal Court  it was held that in a passing-off claim, it is necessary to demonstrate that a significant or substantial proportion of persons within a *relevant market,* as opposed to the *target market,* were misled. He emphasised that this was the case, even if the relevant market was smaller than the target market. Justice Finkelstein was the most vocal on the issue of indirect advertising. On this subject he noted, that on the facts it was open to the primary judge to infer that the indirect advertising employed by Hansen could establish reputation as well as, if not better than, direct advertising and that in the first instance greater weight should have be given to the indirect marketing campaign undertaken by Hansen to establish its reputation. The case was remitted back to the trial judge but was settled before the hearing.
+Held:  On appeal from the Federal Court to the Full Federal Court  it was held that in a passing-off claim, it is necessary to demonstrate that a significant or substantial proportion of persons within a *relevant market,* as opposed to the *target market,* were misled. He emphasised that this was the case, even if the relevant market was smaller than the target market. Justice Finkelstein was the most vocal on the issue of indirect advertising. On this subject he noted, that on the facts it was open to the primary judge to infer that the indirect advertising employed by Hansen could establish reputation as well as, if not better than, direct advertising and that in the first instance greater weight should have been given to the indirect marketing campaign undertaken by Hansen to establish its reputation. The case was remitted back to the trial judge but was settled before the hearing.
 </div>
 
 
@@ -350,7 +349,7 @@ When considering whether conduct is likely to deceive the courts consider:
 
 ### Other Requirements for Misrepresentation
 
-Authority suggests misrepresentation must continue up until the point of sale and if cleared up before the point of purchase this will be insufficient for There must be likelihood of actual deception, mere confusion or a cause to wonder whether there is an association is not sufficient.[^Parkdale] However, if there is a deliberate attempt to create uncertainty, then this would amount to deception.[^Bridgestock] misrepresentation.[^Cadbury]
+Authority suggests that if any initial misapprehension is cleared up before the point of purchase, this will often be insufficient for misrepresentation, although initial deception or a deliberate attempt to create uncertainty may still suffice depending on the circumstances.[^Cadbury] There must be a likelihood of actual deception; mere confusion or a cause to wonder whether there is an association is not sufficient.[^Parkdale] However, if there is a deliberate attempt to create uncertainty, then this would amount to deception.[^Bridgestock]
 
 
 [^Cadbury]: *Cadbury Schweppes*
@@ -368,7 +367,7 @@ Survey evidence will not be admissible to establish whether potential consumers 
 
 ## Element 3: Damage
 
-There is no requirement that actual damage be shown, only a *likelihood of damage* - a real and tangible risk of damage.[^AUTOREPLACEDHendersonvRadioCorporationENDREPLACE] Moreover, damage must only really be established if the plaintiff wants more than nominal damages or an injunction – ie where the plaintiff is seeking damages or an account of profits.  Where the first two elements have been established in an action for passing off, damage will often be presumed. Damage must be by reason of an erroneous belief engendered by the defendant’s misrepresentation that the source of the defendant’s goods or services is the same as the source of those offered by the plaintiff.
+There is no requirement that actual damage be shown, only a *likelihood of damage* - a real and tangible risk of damage.[^AUTOREPLACEDHendersonvRadioCorporationENDREPLACE] Moreover, damage must only really be established if the plaintiff wants more than nominal damages or an injunction – ie where the plaintiff is seeking damages or an account of profits.  Where the first two elements have been established in an action for passing off, damage will often be presumed. Damage must be by reason of an erroneous belief engendered by the defendant’s misrepresentation as to the source, connection, endorsement, or exclusive quality of the defendant’s goods, services, or business.[^campomar_goodwill]
 
 [^AUTOREPLACEDHendersonvRadioCorporationENDREPLACE]: *Henderson v Radio Corporation*
 
@@ -399,9 +398,7 @@ It is far less likely that a disclaimer will neutralise the effect of a particul
 [^AUTOREPLACEDHutchencevSouthSeaBubbleCoENDREPLACE]: *Hutchence v South Sea Bubble Co*
 
 
-On the other hand, where goods are expensive, disclaimers are likely to be more effective because the goods will be subject to closer inspection prior to purchase. Courts will also consider whether normal labelling of product and if the product is labelled in the normal and reasonable way to indicate its correct origin, this will go against a finding of passing off.[^AUTOREPLACEDParkdalevPuxuENDREPLACE] There are no blanket rules when it comes to disclaimers.
-
-[^AUTOREPLACEDParkdalevPuxuENDREPLACE]: *Parkdale v Puxu*
+On the other hand, where goods are expensive, disclaimers are likely to be more effective because the goods will be subject to closer inspection prior to purchase. Courts will also consider whether normal labelling of product and if the product is labelled in the normal and reasonable way to indicate its correct origin, this will go against a finding of passing off.[^parkdale_puxu] There are no blanket rules when it comes to disclaimers.
 
 
 <div markdown="block" class="box  case">
@@ -413,19 +410,19 @@ Tamberlin J in *Twentieth Century Fox v South Australian Brewing*:
 
 ## Remedies
 
-There are two main remedies available for an action in passing off. These are injunctions and damages. In instances involving fraud, an account of profits may be sought. Further, where there is evidence of fraud exemplary damages may be sought.[^Hogan]
+There are two main remedies available for an action in passing off. These are injunctions and damages. In instances involving fraud, an account of profits may be sought. Further, where there is evidence of fraud exemplary damages may be sought.[^Hogan] Under s 230(2) of the *Trade Marks Act 1995* (Cth), however, damages may not be awarded in a passing off action arising from the defendant's use of a registered trade mark of which the defendant is the registered owner or an authorised user if the defendant proves that, at the time use began, the defendant was unaware (and had no reasonable means of finding out) that the plaintiff's mark was in use and immediately ceased using the mark upon becoming aware of the plaintiff's trade mark.[^tma_s230]
 
 
-[^Hogan]: Hogan v Koala Dundee Pty Ltd* [1988] FCA 333, *Pacific Dunlop Ltd v Hogan* [1989] FCA 185 and *Irvine v Talksport* Ltd [2002] EWHC 367 (Ch)
+[^Hogan]: *Hogan v Koala Dundee Pty Ltd* [1988] FCA 333, *Pacific Dunlop Ltd v Hogan* [1989] FCA 185 and *Irvine v Talksport Ltd* [2002] EWHC 367 (Ch)
+
+[^tma_s230]: *Trade Marks Act 1995* (Cth) [s 230(2)](https://www.legislation.gov.au/C2004A04969/latest/text).
 
 ## Defences
 
-There are a number of defences which apply to passing off.
+There are a number of matters commonly raised in defence to a passing off action:
 
-These include:
-
-* Honest concurrent use;
-* Bona fide use of one's own name;
+* Concurrent use (reflecting a lack of exclusive reputation in the plaintiff when the defendant began trading; statutory honest concurrent use is a registered trade mark doctrine under ss 44(3) and 122(1)(f)–(fa) of the *Trade Marks Act 1995* (Cth));
+* Bona fide use of one's own name (a narrow qualification that does not excuse conduct that deceives consumers);
 * Consent;
 * Shared goodwill; and
 * Effective use of a disclaimer/sufficiently distinguishing the defendant's goods from the plaintiff's goods.
@@ -444,7 +441,7 @@ Held: Young J recognised that a body formed to conduct religious services does n
 ## Extension of Passing Off - Character Merchandising and Celebrity Endorsements
 
 Passing off can be used in instances of character merchandising or celebrity endorsement.
-This provides, for famous people, an ability to prevent others from using their likeness.  The basis for this is that consumers may be mislead into thinking the reputable person has endorsed the goods or services.
+This provides, for famous people, an ability to prevent others from using their likeness.  The basis for this is that consumers may be misled into thinking the reputable person has endorsed the goods or services.
 
 Character merchandising = using the reputation of a well-known fictitious character to give a name to and add to the popularity of goods not otherwise connected with the character.
 
@@ -525,7 +522,7 @@ Northrop J said:
 
 </div>
 <div markdown="block" class="box  case">
-##### Talmax Pty Ltd v Telstra Corporation Ltd_ [1997] 2 Qd R 444
+##### _Talmax Pty Ltd v Telstra Corporation Ltd_ [1997] 2 Qd R 444
 
 An advertisement (including an article) promoting the Telecom Australian Open Swimming Championships and which featured a picture of Kieren Perkins suggested to the ordinary reader that he was endorsing Telecom products/services or had consented to the article and that he was a member of the Telecom Dolphins, which he was not.
 
@@ -539,8 +536,24 @@ Laddie J could not conceive of a clearer example of endorsement than the manner 
 <div markdown="block" class="box  case">
 ##### _Buttrose & Anor v The Senior’s Choice (Australia) Pty Ltd & Anor_ [2013] FCCA 2050
 
-The defendants had no reasonable prospect of defending claims of copyright infringement, passing off and breaches of the ACL with respect to their use of an image of Buttrose together with a link to an interview she had done with the ABC
+The defendants had no reasonable prospect of defending claims of copyright infringement, passing off and breaches of the ACL with respect to their use of an image of Buttrose together with a link to an interview she had done with the ABC (the Federal Circuit Court merged into the Federal Circuit and Family Court of Australia (Division 2) on 1 September 2021).
 </div>
+
+## Passing Off Online and Domain Name Disputes
+
+Passing off and statutory misleading-conduct claims frequently arise online in disputes over domain names, website metadata, and search-engine keyword advertising.
+
+For domain names in the .au namespace, administrative resolution is available under the [.au Dispute Resolution Policy (auDRP)](https://www.auda.org.au/au-domain-names/au-rules-and-policies/au-dispute-resolution-policy-audrp-2016-01),[^audrp_2016] alongside domain eligibility requirements in the [auDA Licensing Rules](https://www.auda.org.au/au-domain-names/au-rules-and-policies/au-domain-administration-rules-licensing-2/).[^auda_2019] Under paragraph 4(a) of Schedule A to the auDRP, a complainant may seek cancellation or transfer of a .au domain name that is identical or confusingly similar to a name, trade mark, or service mark in which the complainant has rights, where the registrant has no rights or legitimate interests and the domain name was registered *or* subsequently used in bad faith—a disjunctive test broader than ICANN's Uniform Domain Name Dispute Resolution Policy (UDRP) for generic top-level domains, which requires both registration *and* use in bad faith.
+
+In search-engine keyword advertising, an advertiser who purchases a competitor's brand name as a keyword may face liability under passing off or the *Australian Consumer Law* if the resulting advertisement misleads consumers. By contrast, in *Google Inc v Australian Competition and Consumer Commission*,[^google_accc] the High Court unanimously held that an automated search engine displaying third-party sponsored links whose content is determined by advertisers does not itself make, adopt, or endorse the advertisers' misleading representations under statutory misleading-conduct law.
+
+For detailed discussion of domain name eligibility, auDRP and UDRP procedure, website metatags, and search-engine intermediary liability, see [Regulating the Domain Name System](/cyberlaw/dns/) and [Intermediary Liability for Trade Mark Infringement, Passing Off, and Misleading and Deceptive Conduct](/cyberlaw/intermediaries_tm/).
+
+[^audrp_2016]: .au Domain Administration, *auDRP Policy No. 2016-01* (effective 15 April 2016), Schedule A, para 4(a).
+
+[^auda_2019]: .au Domain Administration, *.au Domain Administration Rules: Licensing* (Policy No. 2019-01).
+
+[^google_accc]: *Google Inc v Australian Competition and Consumer Commission* [[2013] HCA 1](https://www.hcourt.gov.au/sites/default/files/eresources/2013/HCA/1.pdf); (2013) 249 CLR 435 at [73].
 
 ## Passing Off and Misleading and Deceptive Conduct
 
@@ -549,9 +562,14 @@ Passing off protects reputation and the legitimate rights and business interests
 <div markdown="block" class="box tip">
 
 ##### Passing off, trade marks, and consumer law
-Passing off operates similarly to trade mark infringement in some ways, but trademark infringement is easier to prove. Where trademark infringement does not apply, passing off may provide a remedy. Section 29 of the Australian Consumer law can also provide a remedy in some cases. Section 29 prohibits 'false or misleading representations about goods or services', and includes prohibitions on false or misleading representations that a person, goods, or services are sponsored, approved, or affiliated with a brand or person.
+Passing off operates similarly to trade mark infringement in some ways, but trade mark infringement is easier to prove where a valid registration exists. Where trade mark infringement does not apply, passing off may provide a remedy alongside the *Australian Consumer Law* (*ACL*, Schedule 2 to the [*Competition and Consumer Act 2010* (Cth)](https://www.legislation.gov.au/C2004A00109/latest/text)). Section 18 of the *ACL* prohibits misleading or deceptive conduct in trade or commerce, while ss 29(1)(g) and 29(1)(h) prohibit false or misleading representations in connection with goods or services that the goods or services have sponsorship, approval, performance characteristics, accessories, uses, or benefits, or that a person has a sponsorship, approval, or affiliation (with parallel protection in relation to land under s 30(1)(a)). Damages for contraventions are recoverable under s 236 of the *ACL* within six years.
 
 </div>
+
+{: .example }
+> **_Bed Bath 'N' Table Pty Ltd v Global Retail Brands Australia Pty Ltd_ [[2025] HCA 50](https://www.hcourt.gov.au/sites/default/files/eresources/2025-12-10/HCA/Bed%20Bath%20%27N%27%20Table%20Pty%20Ltd%20v%20Global%20Retail%20Brands%20Australia%20Pty%20Ltd%20%28M32-2025%29%20%5B2025%5D%20HCA%2050.pdf)**
+>
+> The High Court unanimously held that the absence of trade mark deceptive similarity under s 120(1) of the *Trade Marks Act 1995* (Cth) does not preclude a finding of misleading or deceptive conduct under s 18(1) of the *Australian Consumer Law*. Unlike registered trade mark infringement, s 18(1) evaluates the immediate and broader context—including store get-up and the plaintiff's established reputation—and a trader's wilful blindness to the possibility of consumer confusion can be relevant as evidence supporting the objective likelihood that conduct is misleading or deceptive.
 
 <div markdown="block" class="box  case">
 ##### _Parkdale v Puxu_ (1982) 149 CLR 191
@@ -565,4 +583,6 @@ Not enough that Parkdale’s conduct is confusing or causes people to wonder [cf
 
 ### Advantages of Trade Mark Claim over Passing Off
 
-With trade mark infringement, there is no need to prove reputation.  Defendants in trade mark actions cannot rely on disclaimers to the same extent as in passing off. Additional damages for trade mark infringement now available under new s 126(2) _TMA_ – not available for passing off. Trade mark law will be considered in the following chapters in more detail.
+With trade mark infringement, there is no need to prove reputation (and under *Self Care IP Holdings Pty Ltd v Allergan Australia Pty Ltd*,[^self_care] a registered mark's reputation is irrelevant to assessing deceptive similarity under s 120(1) *TMA*). Defendants in trade mark actions cannot rely on disclaimers to the same extent as in passing off. Statutory additional damages are available for flagrant trade mark infringement under s 126(2) *TMA*, whereas passing off relies on common law damages (including exemplary damages where fraud is established, as noted under Remedies above). Trade mark law will be considered in the following chapters in more detail.
+
+[^self_care]: *Self Care IP Holdings Pty Ltd v Allergan Australia Pty Ltd* [[2023] HCA 8](https://www.hcourt.gov.au/sites/default/files/eresources/2023/HCA/8.pdf); (2023) 171 IPR 120 at [50].
