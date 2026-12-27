@@ -69,7 +69,7 @@ Where a creator is working under a contract of employment, the rule is that the 
 In determining whether the work is created in the course of employment, it can be helpful to ask: "Whether on the one hand the employee is employed as part of the business and his work is an integral part of the business, or whether his work is not integrated into the business but is only accessory to it, or, […] the work is done by him in business on his own account."[^AUTOREPLACEDMrDiljeetTitusvMrAlfredAAdebare1302006DLT130DelhiHighCourtENDREPLACE]
 
 
-[^AUTOREPLACEDMrDiljeetTitusvMrAlfredAAdebare1302006DLT130DelhiHighCourtENDREPLACE]: _Mr Diljeet Titus v Mr. Alfred A Adebare_ 130 (2006) DLT 130 (Delhi High Court)
+[^AUTOREPLACEDMrDiljeetTitusvMrAlfredAAdebare1302006DLT130DelhiHighCourtENDREPLACE]: _Beloff v Pressdram Ltd_ [1973] 1 All ER 241, 250 (Ungoed-Thomas J), quoted in _Redrock Holdings Pty Ltd v Hinkley_ [[2001] VSC 91](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/vic/VSC/2001/91.html), [20]
 
 <div markdown="block" class="box  case">
 ##### Beloff v Pressdram Ltd[^AUTOREPLACED1973FSR33ENDREPLACE]
@@ -150,7 +150,7 @@ Held, where a person communicates an idea to an author and the author clothes th
 Joint authors take ownership as tenants in common – each has title to sue and can sue each other.[^AUTOREPLACEDPriorvSheldonENDREPLACE]
 
 
-[^AUTOREPLACEDPriorvSheldonENDREPLACE]: _Prior v Sheldon_
+[^AUTOREPLACEDPriorvSheldonENDREPLACE]: _Prior v Sheldon_ [[2000] FCA 438](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2000/438.html)
 
 
 **Video overview by Olivia Wright on [Tenants in Common and Copyright](https://www.youtube.com/watch?v=SuR0HoFVO2Y).**
@@ -174,7 +174,7 @@ For recordings of live performances, the sound recording is owned jointly by the
 Pursuant to s 97, where a person commissions a sound recording for valuable consideration, then the person who commissioned the recording is the copyright owner, subject to any agreement to the contrary.[^AUTOREPLACEDCAENDREPLACE]
 
 
-[^AUTOREPLACEDCAENDREPLACE]: _CA_
+[^AUTOREPLACEDCAENDREPLACE]: _CA_ [s 97(3)](https://www.austlii.edu.au/cgi-bin/viewdoc/au/legis/cth/consol_act/ca1968133/s97.html)
 
 
 
@@ -255,9 +255,9 @@ The duration of Crown copyright is 50 years.
 The Copyright Law Review Committee (CLRC) recommended the abolition of special privileges for the Crown in their report, Crown Copyright (2005), but the Australian Government did not implement these recommendations.
 
 <div markdown="block" class="box  case">
-##### _Copyright Agency Limited v State of NSW_ [2007] FCAC 80
+##### _Copyright Agency Limited v State of NSW_ [[2007] FCAFC 80](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCAFC/2007/80.html)
 
-In the case of [Copyright Agency Limited v State of NSW](http://classic.austlii.edu.au/au/cases/cth/FCAFC/2007/80.html) the Copyright Tribunal heard a claim by the Copyright Agency Limited (CAL), whose members include surveyors, for orders under ss 183(5) and 183(A) of the _Copyright Act 1968_ (Cth) in respect of a number of surveyors' plans and the State of New South Wales' 'dealings' in respect of them. Following the determination of the Tribunal, questions of law were referred to the Full Federal Court.
+In the case of [Copyright Agency Limited v State of NSW](http://classic.austlii.edu.au/au/cases/cth/FCAFC/2007/80.html) the Copyright Tribunal heard a claim by the Copyright Agency Limited (CAL), whose members include surveyors, for orders under ss 183(5) and 183A of the _Copyright Act 1968_ (Cth) in respect of a number of surveyors' plans and the State of New South Wales' 'dealings' in respect of them. Following the determination of the Tribunal, questions of law were referred to the Full Federal Court.
 
 Held, that the New South Wales Government did not own copyright in the surveyors' plans. The court stressed that, when considering the issue of Crown copyright, it is important to understand the relevant legislation under which the works are created and its history.
 

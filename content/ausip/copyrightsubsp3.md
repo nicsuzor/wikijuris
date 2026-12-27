@@ -115,12 +115,12 @@ Examples of literary works include:
 * Football pool coupons;[^AUTOREPLACEDLadbrokeFootballLtdvWilliamHillFootballLtd19641WLR27ENDREPLACE]
 
 
-[^AUTOREPLACEDLadbrokeFootballLtdvWilliamHillFootballLtd19641WLR27ENDREPLACE]: _Ladbroke (Football) Ltd v William Hill (Football) Ltd_ [1964] 1 WLR 27
+[^AUTOREPLACEDLadbrokeFootballLtdvWilliamHillFootballLtd19641WLR27ENDREPLACE]: _Ladbroke (Football) Ltd v William Hill (Football) Ltd_ [1964] 1 WLR 273
 
 * A racing programme;[^AUTOREPLACEDMandervOBrien1934SASR87ENDREPLACE]
 
 
-[^AUTOREPLACEDMandervOBrien1934SASR87ENDREPLACE]: _Mander v O’Brien_ (1934) SASR 87
+[^AUTOREPLACEDMandervOBrien1934SASR87ENDREPLACE]: _Mander v O’Brien_ [1934] SASR 87
 
 * Chronological lists of football matches;[^AUTOREPLACEDFootballLeagueLtdvLittlewoodsPoolsLtd1959Ch637ENDREPLACE]
 
@@ -186,7 +186,7 @@ Held, although the name was original, it was not sufficiently substantial for co
 ##### _Francis, Day & Hunter Ltd v Twentieth Century Fox Corp_[^AUTOREPLACEDUKPC68ENDREPLACE]
 
 
-[^AUTOREPLACEDUKPC68ENDREPLACE]: UKPC 68
+[^AUTOREPLACEDUKPC68ENDREPLACE]: [[1939] UKPC 68](https://www.bailii.org/uk/cases/UKPC/1939/1939_68.html); [1940] AC 112
 
 Francis, Day and Hunter had released a song titled "The Man Who Broke the Bank at Monte Carlo". Years later, 20th Century Fox put out a movie by the same title, but had no other connections to the song. Francis sued for copyright infringement.
 
@@ -242,7 +242,7 @@ Databases are also protected as literary works. However, court cases have impose
 
 These additional requirements are imposed because often data compilations consist of pure facts or information compiled in a logical order. The law considers that pure facts and information (most data) should be free for the public to use, unless there is an extra layer of creativity that goes into their compilation and organisation.
 
-In the case of [Computer Edge Pty Ltd v Apple Computer Inc](http://classic.austlii.edu.au/au/journals/ANZCompuLawJl/1984/13.html), it was held that programs in object code (as opposed to source code) were not literary works.
+In the case of _Computer Edge Pty Ltd v Apple Computer Inc_ [[1986] HCA 19](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/1986/19.html); (1986) 161 CLR 171, it was held that programs in object code (as opposed to source code) were not literary works.
 
 This case was pre the 1984 amendments to the _Act_. These amendments provided that copyright subsists regardless of the code, language or notation used.
 
@@ -296,7 +296,7 @@ It was held that the repetitive elements alone did not constitute a dramatic wor
 </div>
 
 <div markdown="block" class="box  case">
-##### Nine Network Australia Pty Ltd v ABC [1999]48 IPR 333
+##### Nine Network Australia Pty Ltd v ABC [1999] FCA 1864
 
 
 In the case of [Nine Network Australia Pty v ABC](http://classic.austlii.edu.au/au/cases/cth/FCA/1999/1864.html), the Nine Network had paid $450,000 towards the Council of the City of Sydney’s fireworks display to welcome the new millennium.  The Nine Network tried to restrain the ABC from broadcasting in Australia anything featuring the fireworks, the procession of lanterns on Sydney Harbour and decorations on the Harbour Bridge.
@@ -343,7 +343,7 @@ Drawing is defined as including "a diagram, map, chart or plan".[^AUTOREPLACEDCA
 
 [^AUTOREPLACEDCAs101ENDREPLACE]: _CA_ s 10(1)
 
-[^AUTOREPLACEDAncherMortlockMurraryWoolleyPtyLtdvHookerHomesPtyLtdENDREPLACE]: _Ancher, Mortlock, Murrary & Woolley Pty Ltd v Hooker Homes Pty Ltd_
+[^AUTOREPLACEDAncherMortlockMurraryWoolleyPtyLtdvHookerHomesPtyLtdENDREPLACE]: _Ancher, Mortlock, Murray & Woolley Pty Ltd v Hooker Homes Pty Ltd_ [1971] 2 NSWLR 278
 
 
 #### Copyright in Sculptures
@@ -509,18 +509,18 @@ In Australia, a compilation will be protected by copyright as an original litera
 
 * *Ladbroke (Football) Ltd v William Hill (Football) Ltd* [1964] 1 WLR 273: Held, football coupons attracted copyright, even though none of the component parts were original.
 
-* *G.A. Cramp & Sons Pty Ltd v Frank Smythson Ltd*: Held, the selection and publication of seven tables of commonplace information in diaries did not attract copyright – the pieces of information were common knowledge and did not involve a sufficient degree of skill and labour by the publisher.
+* *G.A. Cramp & Sons Ltd v Frank Smythson Ltd* [1944] AC 329: Held, the selection and publication of seven tables of commonplace information in diaries did not attract copyright – the pieces of information were common knowledge and did not involve a sufficient degree of skill and labour by the publisher.
 
 * *Football League Ltd v Littlewoods Pools Ltd* [1959] Ch 637: Held, copyright did subsist in the chronological list of matches of the football league, having regard to the skill and labour involved.
 
-* *Kalamazoo (Aust.) Pty Ltd v Compact Business Systems Pty Ltd*: Held, copyright subsisted in compilations of blank accounting forms.
+* *Kalamazoo (Aust.) Pty Ltd v Compact Business Systems Pty Ltd* [[1985] QSC 223](https://www.queenslandjudgments.com.au/caselaw/qsc/1985/223); [1990] 1 Qd R 231: Held, copyright subsisted in compilations of blank accounting forms.
 
 * *Primary Health Care Limited v Commissioner of Taxation* [2010] FCA 419: Held, the minimal effort required for a doctor to write consultation notes was sufficient to demonstrate "a continuous narrative showing independent intellectual effort expended in expression" and therefore constitute an original literary work. Health summaries and prescriptions, however, only contained names of medications, dosage and standard directions, and the list of previous illnesses and procedures. These did not qualify as original literary works "embodying independent intellectual effort directed towards expression."
 
 
 **Major Cases**
 <div markdown="block" class="box  case">
-#####  _Feist Publications Inc v Rural Telephone Service Co Inc._ (US)
+#####  _Feist Publications Inc v Rural Telephone Service Co Inc._, 499 US 340 (1991) (US)
 
 US position: original works must possess "some minimal degree of creativity"
 
@@ -645,7 +645,7 @@ There is still some uncertainty as to what degree of "independent intellectual e
 
 * "The level of intellectual effort necessary to produce an original literary work is not required to rise to the level of “creativity" or “inventiveness”. In determining whether a literary work is original, the focus of consideration is not upon creativity or novelty, but upon the origin of the work in some intellectual effort of the author.” (Keane CJ, [58])
 
-#####  _Fairfax Media Publications v Reeds International Books_  (2010) 189 FCR 109
+#####  _Fairfax Media Publications v Reed International Books_  (2010) 189 FCR 109
 
 Fairfax, publisher of the Australian Financial Review, alleged that Reed had infringed copyright by copying AFR headlines as part of its media monitoring service.
 

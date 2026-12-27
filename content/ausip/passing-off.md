@@ -152,7 +152,7 @@ For example in *Reckitt & Colman*, the court accepted that the shape of a lemon 
 
 
 <div markdown="block" class="box  case">
-##### _Advocaat Case: Erven Warnink v J Townsend & Sons_ [1979] AC 731
+##### _Advocaat Case: Erven Warnink v J Townend & Sons_ [1979] AC 731
 
 Facts:  Plaintiff and other Dutch companies manufactured and marketed 'advocaat' in the UK for some time (Dutch standards required brandewijn, egg yolks, sugar). Substantial reputation and goodwill. Defendants marketed 'Keeling's Old English Advocaat' (egg powder and sherry). Not able to be mistaken for the Dutch product.
 
@@ -179,7 +179,7 @@ The reputation must be established in the jurisdiction, but note that there is n
 
 
 <div markdown="block" class="box  case">
-##### _Con Agra Inc v McCain Goods (Aust) Pty Ltd_ [1992] FCA 159
+##### _ConAgra Inc v McCain Foods (Aust) Pty Ltd_ [1992] FCA 159
 
 Facts: McCain copied the name “Healthy Choice” from a product seen in US.
 
@@ -330,7 +330,7 @@ The Full Federal Court in *Sydneywide Distributors Pty Ltd v Red Bull Australia 
 
 In determining intent to defraud the conduct of the defendant must be viewed as a whole - consideration cannot be given to words or acts which in isolation would be likely to mislead if those words or acts, when put into context, were not capable of misleading. [^Parkdale] In *Parkdale* the defendant's furniture closely resembled that of the plaintiff in a way that suggested deliberate copying. However, because the defendant adequately labelled their furniture so as to show the true origin of the goods, there was no passing off.
 
-[^Parkdale]: *Parkdale Custom Built Furniture Pty Ltd v Puxo Pty Ltd* (1982) 149 CLR 19
+[^Parkdale]: *Parkdale Custom Built Furniture Pty Ltd v Puxu Pty Ltd* (1982) 149 CLR 191
 
 
 Whether or not there has been deception or likely deception is tested against a group of relevant persons, which is generally the class of potential customers likely to be affected by or exposed to the conduct. It is necessary that a significant segment of the relevant class would be deceived. [^Parkdale]
@@ -355,7 +355,7 @@ Authority suggests misrepresentation must continue up until the point of sale an
 
 [^Cadbury]: *Cadbury Schweppes*
 
-[^Bridgestock]: Lockhart J in *Bridge Stockbrokers v Bridges* (1984) 5 IPR 81
+[^Bridgestock]: Lockhart J in *Bridge Stockbrokers v Bridges* (1984) 4 FCR 460
 
 
 ### Proving Misrepresentation
@@ -416,7 +416,7 @@ Tamberlin J in *Twentieth Century Fox v South Australian Brewing*:
 There are two main remedies available for an action in passing off. These are injunctions and damages. In instances involving fraud, an account of profits may be sought. Further, where there is evidence of fraud exemplary damages may be sought.[^Hogan]
 
 
-[^Hogan]: Hogan v Koala Dundee Pty Ltd* [1988] FCA 333, *Pacific Dunlop Ltd v Hogan* [1989] FCA 185 and *Irvine v Talksport* Ltd [2002] EWHC 367 (Cth)
+[^Hogan]: Hogan v Koala Dundee Pty Ltd* [1988] FCA 333, *Pacific Dunlop Ltd v Hogan* [1989] FCA 185 and *Irvine v Talksport* Ltd [2002] EWHC 367 (Ch)
 
 ## Defences
 
@@ -518,7 +518,7 @@ The defendant’s use of the image of two well-known ballroom dancers on a recor
 </div>
 
 <div markdown="block" class="box  case">
-##### _Gary Honey v Australian Airlines Ltd and House of Tabor Inc_ [1988] FCA 177
+##### _Gary Honey v Australian Airlines Ltd and House of Tabor Inc_ [1989] FCA 177
 Northrop J said:
 
 >"The groups and members of groups receiving the poster would have been aware that the poster was but one of many published and distributed by Australian Airlines depicting sporting activities in which, mainly, the persons whose photographs appeared were non-celebrities. On a true analysis, the poster should be described as promoting excellence in sport and the desirability of participating in sport".
@@ -527,7 +527,7 @@ Northrop J said:
 <div markdown="block" class="box  case">
 ##### Talmax Pty Ltd v Telstra Corporation Ltd_ [1997] 2 Qd R 444
 
-An advertisement (including an article) promoting the Telecom Australian Open Swimming Championships and which featured a picture of Kieran Perkins suggested to the ordinary reader that he was endorsing Telecom products/services or had consented to the article and that he was a member of the Telecom Dolphins, which he was not.
+An advertisement (including an article) promoting the Telecom Australian Open Swimming Championships and which featured a picture of Kieren Perkins suggested to the ordinary reader that he was endorsing Telecom products/services or had consented to the article and that he was a member of the Telecom Dolphins, which he was not.
 
 </div>
 <div markdown="block" class="box  case">

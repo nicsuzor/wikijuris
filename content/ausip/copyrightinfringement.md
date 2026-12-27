@@ -158,7 +158,7 @@ An infringement may be indirect.[^AUTOREPLACEDLEDBuildersPtyLtdvEagleHomes1999FC
 
 [^AUTOREPLACEDLEDBuildersPtyLtdvEagleHomes1999FCA584ENDREPLACE]: _LED Builders Pty Ltd v Eagle Homes_ [1999] FCA 584
 
-[^AUTOREPLACEDBarretPropertyGroupPtyLtdvDennisFamilyHomesPtyLtd201191IPR1ENDREPLACE]: _Barret Property Group Pty Ltd v Dennis Family Homes Pty Ltd_ (2011) 91 IPR 1
+[^AUTOREPLACEDBarretPropertyGroupPtyLtdvDennisFamilyHomesPtyLtd201191IPR1ENDREPLACE]: _Barrett Property Group Pty Ltd v Dennis Family Homes Pty Ltd_ [[2011] FCA 246](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2011/246.html); (2011) 91 IPR 1
 
 
 This will not always be the case, because causal links may be established indirectly. Copyright could exist in the artistic work of a dress design drawing. A person may infringe this copyright without access to the artistic work. The could do so by copying the dress fashioned from the design drawing.[^AUTOREPLACEDBurkeMargotBurkeLtdvSpicersDressDesigns1936Ch400ENDREPLACE]
@@ -399,11 +399,11 @@ Pursuant to s 87 of the _Act_ television and sound broadcasts are protected. Thi
 
 </div>
 <div markdown="block" class="box  case">
-##### *Network Ten Pty Ltd v TCN Channel Nine Pty Ltd ("The Panel")* [2002] FCAFC 146
+##### *Network Ten Pty Ltd v TCN Channel Nine Pty Ltd ("The Panel")* [2004] HCA 14
 
-In the case of [Network Ten Pty Ltd v TCN Channel Nine Pty Ltd](http://classic.austlii.edu.au/au/cases/cth/FCAFC/2002/146.html) Ten’s show broadcast clips taken from other networks.  Nine sued under right to re-broadcast.
+In the case of [Network Ten Pty Ltd v TCN Channel Nine Pty Ltd](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/2004/14.html) Ten’s show broadcast clips taken from other networks.  Nine sued under right to re-broadcast.
 
-The Full Federal Court held that any unauthorised rebroadcasting of a broadcast would be an infringement of copyright (subject to any defence of fair dealing that Ten might have had).
+The [Full Federal Court](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCAFC/2002/146.html) held that any unauthorised rebroadcasting of a broadcast would be an infringement of copyright (subject to any defence of fair dealing that Ten might have had).
 
 The case was appealed to the High Court. It was held that copyright is only infringed if you rebroadcast the program, or a substantial part of the program.  Otherwise broadcast makers would get much more protection than other copyright owners.
 
@@ -562,12 +562,12 @@ There is an exclusive right to enter into a commercial rental arrangement, but i
 * a literary, musical or dramatic work reproduced in sound recording;[^AUTOREPLACEDCAs31cENDREPLACE] and
 
 
-[^AUTOREPLACEDCAs31cENDREPLACE]: _CA_ s 31(c)
+[^AUTOREPLACEDCAs31cENDREPLACE]: _CA_ s 31(1)(c)
 
 * a computer program.[^AUTOREPLACEDCAs31dENDREPLACE]
 
 
-[^AUTOREPLACEDCAs31dENDREPLACE]: _CA_ s 31(d)
+[^AUTOREPLACEDCAs31dENDREPLACE]: _CA_ s 31(1)(d)
 
 
 ### Importation of Infringing Articles

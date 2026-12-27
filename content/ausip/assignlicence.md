@@ -50,10 +50,10 @@ A license is a permission to use copyright material in ways that would otherwise
 **Video overview by Kylie Pappalardo on [Copyright Licences](https://www.youtube.com/watch?v=nJ7mRfcNZQI).**
 
 
-An exclusive license is "a licence in writing, signed by or on behalf of the owner or prospective owner of copyright, authorising the licensee, to the exclusion of all other persons, to do an act that … the owner of the copyright would, but for the licence, have the exclusive right to do". [^CA_10_1] s 10(1) Exclusive licences give the licensee the power to sublicense and the title to sue for infringement. [^CA_119]
+An exclusive license is "a licence in writing, signed by or on behalf of the owner or prospective owner of copyright, authorising the licensee, to the exclusion of all other persons, to do an act that … the owner of the copyright would, but for the licence, have the exclusive right to do". [^CA_10_1] Exclusive licences give the licensee the power to sublicense and the title to sue for infringement. [^CA_119]
 
 
-[^CA_10_1]:  _CA_
+[^CA_10_1]:  _CA_ [s 10(1)](https://www.austlii.edu.au/cgi-bin/viewdoc/au/legis/cth/consol_act/ca1968133/s10.html)
 
 [^CA_119]: _CA_ s 119
 
@@ -66,7 +66,7 @@ Often the licence is inside the box the software comes in – Shrinkwrap license
 
 Gratuitous licences may be revoked at any time.[^Trumpet]
 
-[^Trumpet]: _Trumpet Winsock v Ozemail_ [1996] 560 FCA 1
+[^Trumpet]: _Trumpet Software Pty Ltd v OzEmail Pty Ltd_ [[1996] FCA 560](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1996/560.html)
 
 
 ### Implied licenses
