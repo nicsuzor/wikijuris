@@ -38,9 +38,9 @@ Australia was obliged to implement DMCA-style legislation (known as TRIPS+) as a
 
 ### Only ISPs (and some other institutions) can rely on the Safe Harbours
 
-The Australian Safe Harbours, unlike those in the US DMCA, were initially only applicable to 'Carriage Service Providers' (CSP). This is defined in [Telecommunications Act 1997 (Cth) s 87](http://www.austlii.edu.au/au/legis/cth/consol_act/ta1997214/s87.html). Essentially, a CSP is an ISP. What this means, crucially, is that the Australian safe harbours do not apply to content hosts.
+The Australian safe harbours, unlike those in the US DMCA, were initially only applicable to 'Carriage Service Providers' (CSP), as defined in [_Telecommunications Act 1997_ (Cth) s 87](https://www.legislation.gov.au/C2004A05145/latest/text). Essentially, a CSP is an ISP. What this means, crucially, is that the Australian safe harbours do not apply to commercial content hosts.
 
-The safe harbours were [amended recently](http://www5.austlii.edu.au/au/legis/cth/consol_act/ca1968133/s116aba.html) to also cover organisations assisting persons with a disability, libraries, archives, key cultural institutions, and educational institutions. The Government declined to extend them to content hosts and other online service providers.
+Under the [_Copyright Amendment (Service Providers) Act 2018_ (Cth)](https://www.legislation.gov.au/C2018A00071/latest/details), [s 116ABA of the _Copyright Act 1968_ (Cth)](https://www.legislation.gov.au/C1968A00063/latest/text) extends safe harbour eligibility beyond CSPs to organisations assisting persons with a disability, public and parliamentary libraries, archives, educational institutions, and key cultural institutions. The Parliament declined to extend them to commercial content hosts and other online platforms. For a concise statutory overview of Part V Div 2AA alongside copyright authorisation, see [Australian IP Law: Copyright Infringement](/ausip/copyrightinfringement/).
 
 There are four safe harbours that apply to different types of activity:
 
@@ -202,7 +202,7 @@ However, the plaintiffs were unable to establish actual harm, and could not show
 
 The Federal Court awarded Pokémon $1 in damages, no injunctive relief, and 70% of its court costs.
 
-This case neatly illustrates a concern that content hosts and other internet companies have had in Australia: how can they adequately manage the risks of running a service that involves user-generated content?
+This case neatly illustrates a concern that content hosts and other internet companies have had in Australia: how can they adequately manage the risks of running a service that involves user-generated content? By contrast, in _[Real Estate Tool Box Pty Ltd v Campaigntrack Pty Ltd](https://www.hcourt.gov.au/sites/default/files/eresources/2023/HCA/38.pdf)_ [2023] HCA 38, the High Court unanimously held that parties commissioning independent software development who instructed the developer not to infringe, lacked knowledge or suspicion of copying, and had no commercial stake in infringement did not authorise infringement under s 36(1A). For non-ISP authorisation principles under the _Copyright Act 1968_ (Cth), see [Australian IP Law: Copyright Infringement](/ausip/copyrightinfringement/).
 
 ## Some US Authority
 
@@ -327,13 +327,13 @@ While the wording of the section may appear to provide an important defence to I
   
 Note that this video overview is of the original provision, which covered site blocking but not de-indexing.
 
-Section [115A](http://www5.austlii.edu.au/au/legis/cth/consol_act/ca1968133/s115a.html) of the _Copyright Act 1968_ (Cth) was inserted by a 2015 amendment to the Copyright Act. The section enables a copyright owner to obtain an injunction to require a carriage service provider to block access to infringing websites and other internet resources.
+Section [115A](https://www.legislation.gov.au/C1968A00063/latest/text) of the _Copyright Act 1968_ (Cth) was inserted in 2015 and broadened by the [_Copyright Amendment (Online Infringement) Act 2018_ (Cth)](https://www.legislation.gov.au/C2018A00157/latest/details). The section enables a copyright owner to obtain a Federal Court injunction requiring carriage service providers to take reasonable steps to disable access to infringing overseas online locations, and requiring non-excluded online search engine providers to de-index those locations (s 115A(2)). For the statutory remedies overview, see [Australian IP Law: Copyright Remedies](/ausip/copyrightremedies/) and [Copyright Infringement](/ausip/copyrightinfringement/).
 
-The Act empowers the Federal Court to order injunctive relief against ISPs on application by copyright owners in respect of an 'online location'. Copyright owners are required to show that "the online location infringes, or facilitates an infringement of, the copyright", and that "the primary purpose of the online location is to infringe, or to facilitate the infringement of, copyright (whether or not in Australia)."
+Under s 115A(1), copyright owners must show that the online location outside Australia "infringes, or facilitates an infringement, of the copyright", and that it has "the primary purpose or the primary effect of infringing, or facilitating an infringement, of copyright (whether or not in Australia)"—with the 2018 amendment adding "or the primary effect" alongside a rebuttable presumption that the online location is outside Australia (s 115A(5A)).
 
 The Act uses a definition that catches foreign internet sites that 'infringe or facilitate' infringement of copyright. 'Facilitate' is not a defined term in Australian copyright law; there is considerable uncertainty as to the breadth of this test. Presumably, the term is designed to include foreign sites that help people to infringe -- for example by providing software or indexing services -- but may not necessarily 'authorise' infringement.
 
-The Act introduces a primary limiting factor on this broad 'facilitates' test: the 'primary purpose' of the foreign site must be to infringe or facilitate copyright infringement. Again, this 'primary purpose' test is not defined, but is presumably designed to exclude general purpose services which may be used to infringe. A general purpose search engine, for example, might link to infringing copyright and therefore 'facilitate' infringement, but its 'primary purpose' is to facilitate access to information generally, not to facilitate infringement.
+The primary-purpose or primary-effect threshold acts as a limiting factor on this broad 'facilitates' test, excluding general-purpose services (such as general search engines) whose primary purpose and primary effect are not to infringe or facilitate infringement.
 
 The Federal Court must also take into account any other relevant matters before ordering injunctive relief. There is an enumerated list of the types of things the Court may have regard to in the legislation, and the most significant of these include "whether disabling access to the online location is a proportionate response in the circumstances"; "the impact on any person, or class of persons, likely to be affected by the grant of the injunction;" and "whether it is in the public interest to disable access to the online location".
 
