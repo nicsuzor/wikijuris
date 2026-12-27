@@ -14,7 +14,7 @@ nav_order: 80
 
 ## Domain Names
 
-DNS stands for Domain Name System ('DNS'). The DNS translates a domain name, which is the text you type into a web browser to access a website, such as facebook.com, google.com, or qut.edu.au, into its corresponding IP address. This IP address is a unique series of numbers assigned to each device on the Internet. For example, one of facebook.com's IPv4 addresses is '173.252.120.6'. There are two versions of IP addresses in use: IPv4 and IPv6. IPv4 addresses, like the one mentioned above, consist of four groups of numbers separated by periods. However, with the growing number of devices connected to the internet, the IPv4 address space is becoming exhausted. To address this, IPv6 was introduced, which uses a longer, more complex address format, such as '2401:db00:21:7007::1000'. Since domain names are relatively simple and consist of easy-to-remember words, the Domain Name System plays a crucial role in making the internet more accessible to users by converting these user-friendly domain names into the numerical IP addresses that computers use to identify each other on the network.
+DNS stands for Domain Name System ('DNS'). The DNS translates a domain name, which is the text you type into a web browser to access a website, such as facebook.com, google.com, or qut.edu.au, into its corresponding IP address. This IP address is a unique series of numbers assigned to each device on the Internet. For example, one of facebook.com's IPv4 addresses is '173.252.120.6'. There are two versions of IP addresses in use: IPv4 and IPv6. IPv4 addresses, like the one mentioned above, consist of four groups of numbers separated by periods. However, the central IANA IPv4 address pool (and APNIC's regional pool) reached exhaustion in 2011, driving the transition to IPv6, which uses a longer address format such as '2401:db00:21:7007::1000'. Since domain names are relatively simple and consist of easy-to-remember words, the Domain Name System plays a crucial role in making the internet more accessible to users by converting these user-friendly domain names into the numerical IP addresses that computers use to identify each other on the network.
 
 ### The Domain Name Structure
 
@@ -25,7 +25,7 @@ Domain names, like _qut.edu.au_, have three main levels:
 
 ### Types of Domain Names
 
-At the top of the DNS hierarchy is the root zone file, edited by Internet Assigned Numbers Authority (IANA), under the control of an agency of the US Department of Commerce. The root zone file contains a list of the names and numeric IP addresses of the authoritative DNS root name servers for all the top level domains published to the internet by 13 root name servers at more than 80 locations in 34 countries, maintained by a variety of organisations. Root name servers contain information about the name servers of all the top level domains (TLDs) and country code top level domains (ccTLDs), redirecting internet traffic to the name server for the relevant TLD or ccTLD as indicated in the domain name. Verisign Global Registry Services maintains the primary root server, called “a.root-servers.net” and copies of its central database, the root zone file, are stored on each of the 12 additional root servers.
+At the top of the DNS hierarchy is the root zone file, administered by the Internet Assigned Numbers Authority (IANA), having transitioned from US Department of Commerce (NTIA) oversight to the global multistakeholder community via ICANN and Public Technical Identifiers (PTI) on 1 October 2016. The root zone file contains a list of the names and numeric IP addresses of the authoritative DNS root name servers for all the top level domains published to the internet by 13 root name servers at more than 80 locations in 34 countries, maintained by a variety of organisations. Root name servers contain information about the name servers of all the top level domains (TLDs) and country code top level domains (ccTLDs), redirecting internet traffic to the name server for the relevant TLD or ccTLD as indicated in the domain name. Verisign Global Registry Services maintains the primary root server, called “a.root-servers.net” and copies of its central database, the root zone file, are stored on each of the 12 additional root servers.
 
 The root name servers are computers that maintain the authoritative list of top level domain names and which contain pointers to other computers containing directories of domains at the second, third and subsequent levels of the hierarchy. The root name servers answer queries from other parts of the DNS but no internet traffic passes through them.  If a name server receives a query for which it does not have any information, it forwards the query to a root name server which then answers with a referral to the authoritative servers for the appropriate TLD or with an indication that no such TLD exists.  
 
@@ -33,54 +33,40 @@ TLDs can be either generic (gTLD) or country codes (ccTLD). Generally, ccTLDs ca
 
 TLDs can be open, restricted or sponsored. Open TLDS (e.g. '.com' and '.net') can be used by anybody. In contrast, to register a restricted domain name (e.g. '.edu' and '.gov'), eligibility criteria must be met. Finally, sponsored domain names (e.g. '.museum', '.jobs') are only available to particular stakeholders. An organition who sponsors the domain name is able to set rules about how these domains may be used.
 
-### Registering A Domain Name In The .au ccTLDs
+### Registering A Domain Name In The .au ccTLD
 
-**Darren Brown Explains [Domain Name Registration in Australia](https://www.youtube.com/watch?time_continue=1&v=w5LSJMFaSsM)**
+*(Darren Brown's overview video on Domain Name Registration in Australia is unavailable.)*
 
-There are general rules that apply to all open 2LD domain names within the  .au namespace. A .au domain name licence may only be allocated to a Registrant who is an “Australian”. Each domain name is required to: consist of from 2 to 63 characters; contain only letters (a – z), numbers (0 – 9), hyphens ( - ) or a combination of these; start and end with a letter or number, not a hypen; not contain a hyphen in the third or fourth positions, eg ab-cd.com.au. Eligibility criteria differ among the .au 2LDs. For example, eligibility for .com.au and .net.au domain names is now based on the following indicators:
+All .au domain name licences are governed by the _.au Domain Administration Rules: Licensing_ (Policy No. 2019-01), which commenced on 12 April 2021 (replacing the former 2008-06 rules) and was updated on 24 March 2022 to introduce the .au direct namespace.[^auda_2019_01] A .au domain name licence may only be allocated to a person who satisfies the **Australian Presence** requirement (para 1.4, covering Australian citizens and permanent residents, Australian-registered companies and registrable bodies, registered business names, partnerships, trusts, incorporated associations, Australian trade mark owners or applicants, and related entities). Each domain name must satisfy syntactical requirements (including consisting of 2 to 63 characters using letters 'a–z', numbers '0–9', or hyphens, starting and ending with a letter or number, and avoiding hyphens in the third and fourth positions unless an internationalised domain name).
 
-* an Australian registered company
-* trading under an Australian registered business name; in any Australian State or Territory
-* an Australian partnership or sole trader
-* a foreign company licensed to trade in Australia
-* an owner of an Australian registered trade mark or a trade mark application
-* an association incorporated in any Australian State or Territory
-* an Australian commercial statutory body
+**.au direct Namespace (Second-Level .au)**
 
-**Allocation Rules**
+Since 24 March 2022 (with general availability opening in October 2022 after a priority allocation window for existing .au licensees), registrants may register domain names directly at the second level (such as 'example.au') under para 2.4.3.[^auda_direct] Any person satisfying the Australian Presence requirement may apply for a .au direct licence without commercial-entity status or name-match allocation restrictions.
 
-A Registrant can obtain a domain name in the .com.au, .net.au, .org.au and .asn.au open 2LDs if it:
+**.com.au and .net.au Allocation Rules**
 
-* Exactly matches the name of the Registrant’s company or trading name, organization or association name or trade mark;
-* Is an or acronym or abbreviation of the Registrant’s company or trading name, organization or association name or trade mark; or
-* is otherwise closely and substantially connected to the Registrant.
+Under para 2.4.4, a person applying for a .com.au or .net.au licence must be a **Commercial Entity**, and the domain name applied for must be:
 
-**“Close and Substantial Connection”**
+* a **Match** or **Acronym** of the person's company, business, statutory, or personal name (or of a related Australian body corporate, partnership, or trust);
+* a **Match** of the person's Australian registered or pending trade mark; or
+* a **Match** or **Synonym** of the name of a service the person provides, goods the person sells, an event the person registers or sponsors, an activity the person facilitates, teaches, or trains, or premises the person operates.
 
-A Registrant may obtain a domain name licence for a name that has a close and substantial connection with the Registrant.[^AUTOREPLACEDSeeClause10ofGuidelinesforAccreditedRegistrarsontheInterpretationofPolicyRulesforOpen2LDs200806athttpwwwaudaorgaupoliciesauda200806AUTOREPLACED] This requirement was introduced in 2002. For .com.au and .net.au domain names, a “close and substantial connection” with the Registrant may be established where the name refers to:
+These objective Match, Acronym, and Synonym criteria replaced the former 'close and substantial connection' test. Where an applicant establishes Australian Presence solely by relying on an Australian trade mark, para 2.4.5 requires the domain name to be an **Exact Match** to the words that are the subject matter of that trade mark.
 
-[^AUTOREPLACEDSeeClause10ofGuidelinesforAccreditedRegistrarsontheInterpretationofPolicyRulesforOpen2LDs200806athttpwwwaudaorgaupoliciesauda200806AUTOREPLACED]: See Clause 10 of Guidelines for Accredited Registrars on the Interpretation of Policy Rules for Open 2LDs (2008-06) at http://www.auda.org.au/policies/auda-2008-06/
-
-
-
-* a product that the Registrant manufactures or sells;
-* a service the Registrant provides;
-* an event the Registrant sponsors or organizes;
-* an activity the Registrant facilitates, teaches or trains;
-* a venue operated by the Registrant; or
-* a profession practised by the Registrant’s employees.
+[^auda_2019_01]: auDA, [_.au Domain Administration Rules: Licensing_ (Policy No. 2019-01)](https://www.auda.org.au/au-domain-names/au-rules-and-policies/au-domain-administration-rules-licensing-2/).
+[^auda_direct]: auDA, [_.au Direct Priority Allocation Process_](https://www.auda.org.au/au-domain-names/the-different-au-domain-names/au-direct-domain-names/au-direct-priority-allocation-process/).
 
 ### Care and Control
 
-The Domain Name System comes under the exclusive control of the Internet Corporation for Assigned Names and Numbers, [ICANN](https://en.wikipedia.org/wiki/ICANN), which is  an American company registered and based in California.  ICANN determines whether or not a domain can be registered, or if the translation to your IP address will be performed, and is a '[choke point](https://web.archive.org/web/20260306083546/https://techland.time.com/2010/12/03/wikileaks-domain-name-killed-and-why-it-wont-kill-wikileaks/)' for regulation. The Australian Domain Administration (AuDA) is authorised by ICANN to administer the '.au' TLD. AuDA has licenced AusRegistry Pty Ltd to operate the '.au' domain name register. There are 34 registrars of open 2LDs in this domain space, with over 3000 resellers of Australian domain names.
+The Domain Name System comes under the coordination of the Internet Corporation for Assigned Names and Numbers, [ICANN](https://en.wikipedia.org/wiki/ICANN), a non-profit corporation based in California. ICANN coordinates global DNS identifiers and is a '[choke point](https://web.archive.org/web/20260306083546/https://techland.time.com/2010/12/03/wikileaks-domain-name-killed-and-why-it-wont-kill-wikileaks/)' for regulation. The .au Domain Administration (auDA) administers the .au ccTLD. auDA contracts [Identity Digital Australia](https://www.auda.org.au/registrar-resources/the-au-registry/) to operate the .au registry, and accredits [31 registrars](https://www.auda.org.au/registrar-resources/list-of-au-accredited-registrars/) to offer registration services.
 
 ### Registering and Transferring Domain Names
 
-Domain names are registered on a first-come, first-served basis. There is no general prohibition on registering domain names if a similar trade mark exists and trade marks owners have no general right to own corresponding domain names. Further, there is no obligation on the Registrar to consider whether the requested domain name infringes the rights of any third party. These factors mean that anybody can apply to register an available domain name by entering a contract with the relevant domain name agency.
+Domain names are registered on a first-come, first-served basis. There is no general prohibition on registering domain names if a similar trade mark exists and trade marks owners have no general right to own corresponding domain names. Further, there is no obligation on the Registrar to consider whether the requested domain name infringes the rights of any third party. These factors mean that anybody eligible can apply to register an available domain name by entering a contract with an accredited registrar.
 
-The registration of a domain name is valid for two years, with the option of renewal in perpetuity. Once a domain name expires, it immediately becomes available to the public. There are no limits on the number of domain names that a person can register.
+Under Policy No. 2019-01, a .au domain name licence may be registered or renewed for a licence period of **1, 2, 3, 4 or 5 years** (para 1.4), with ongoing renewal provided the registrant remains eligible. Once a licence expires, the registrant has a **30-calendar-day** renewal grace period before the domain name becomes available to the public on a first-come, first-served basis (paras 2.14.4–2.14.5). There are no limits on the number of domain names that an eligible person can register.
 
-Initially, the transfer of domain names was prohbited, in an attempt to stop people from deliberately registering domain names in order to profit from selling it. However, this restriction was removed in 2002. Today, a domain name can be sold and transferred provided that six months have passed since registration of a domain name.
+The former six-month transfer lock has been abolished: under paras 2.13.1–2.13.3 of Policy No. 2019-01, a registrant may transfer an unexpired licence through a registrar at any time, provided both parties satisfy applicable eligibility and allocation criteria and the licence is not subject to an active complaint, dispute resolution proceeding, or court proceeding.
 
 ## Domain Name Disputes
 
@@ -88,7 +74,7 @@ There is an apparent need for more straightforward, inexpensive procedures for r
 
 Following its introduction in 2000, the UDRP rapidly became the international standard for resolving domain name disputes. The UDRP establishes procedures for dealing with disputes between a domain name Registrant and a third party complainant (ie, a party other than the Registrar) in cases where the DN is identical or confusingly similar to the complainant’s trade mark and it is alleged that the domain name has been registered and is being used in bad faith.
 
-The UDRP applies to disputes in the .com, .org, .net, .biz, .info and .name gTLDs. The UDRP is binding on all ICANN-accredited Registrars for these TLDs, through inclusion of the UDRP in their Registrar Agreements with ICANN. The UDRP is designed to protect existing trade marks by discouraging, and resolving disputes about the abusive registration of trade marks as domain names. Where a domain name has been registered in bad faith, it can be cancelled or transferred to the trade mark owner.
+The UDRP applies to disputes across [all ICANN-accredited gTLDs](https://www.wipo.int/amc/en/domains/gtld/), including legacy domains (.com, .org, .net, .biz, .info, .name) as well as over 1,200 new gTLDs delegated since 2012, through inclusion of the UDRP in ICANN Registrar Agreements. The UDRP is designed to protect existing trade marks by discouraging, and resolving disputes about the abusive registration of trade marks as domain names. Where a domain name has been registered and used in bad faith, it can be cancelled or transferred to the trade mark owner.
 
 The UDRP acknowledges that other avenues are available for resolution of trade mark-based domain name disputes between a Registrant and third party complainant. For example, disputes can be resolved by mutual agreement between the parties, arbitration, or proceedings in a court of competent jurisdiction.
 
@@ -108,10 +94,19 @@ Disputes over who should have the rights to use a domain name can arise in many 
 
 ### Elements of a Dispute
 
-Under the UDRP and auDRP clause (4)(a), three requirements must be met for a domain name to be cancelled or transferred to the trade mark owner:
-  * Must be identical or confusingly similar with a trade mark of the complainant;
-  * The registrant has no right or legitimate interest in the domain name;
-  * THe domain name must be registered and used in bad faith.
+Although the auDRP is modelled on the UDRP, their thresholds under paragraph 4(a) differ in two important respects:[^udrp_audrp]
+
+Under [UDRP para 4(a)](https://www.icann.org/resources/pages/policy-2012-02-25-en), a complainant must prove:
+  * the domain name is identical or confusingly similar to a **trademark or service mark** in which the complainant has rights;
+  * the registrant has no rights or legitimate interests in respect of the domain name; and
+  * the domain name has been registered **and** is being used in bad faith (a **conjunctive** requirement).
+
+Under [auDRP Schedule A para 4(a)](https://www.auda.org.au/au-domain-names/au-rules-and-policies/au-dispute-resolution-policy-audrp-2016-01), a complainant must prove:
+  * the domain name is identical or confusingly similar to **a name, trademark or service mark** in which the complainant has rights (covering company, business, statutory, trading, and personal names as well as trade marks);
+  * the registrant has no rights or legitimate interests in respect of the domain name; and
+  * the domain name has been registered **or** subsequently used in bad faith (a **disjunctive** requirement).
+
+[^udrp_audrp]: ICANN, [Uniform Domain Name Dispute Resolution Policy](https://www.icann.org/resources/pages/policy-2012-02-25-en) para 4(a); auDA, [_.au Dispute Resolution Policy (auDRP)_ (Policy No. 2016-01)](https://www.auda.org.au/au-domain-names/au-rules-and-policies/au-dispute-resolution-policy-audrp-2016-01) sch A para 4(a).
 
 #### Legitimate Interest
 
@@ -124,26 +119,24 @@ Clause 4(c) provides the definition of a legitimate interest:
 
 **Watch an [overview of the UDRP and the meaning of 'bad faith'](https://youtu.be/WFdUt9urNhs) by Josephine Hungerford**
 
-The UDRP does not provide an explicit definition of ‘bad faith’, but both the UDRP and AuDRP enumerate circumstances amounting to bad faith in clause 4(b):
-  * Domain name registered primarily for the purpose of selling, renting or otherwise transferring the domain name registration to the owner of the trade mark or service mark or their competitor;
-  * Domain name registered in order to prevent the owner of the trade mark or service mark from reflecting the mark in a corresponding domain name;
-  * Domain name registered primarily for the purpose of disrupting business of a competitor; or
-  * By using the domain name, the registrant has intentionally attempted to attract, for commercial gain, internet users to the website, by creating a likelihood of confusion with the complainant's mark.
+Neither the UDRP nor the auDRP provides an exhaustive definition of 'bad faith', but both enumerate circumstances amounting to bad faith in paragraph 4(b):
+  * Domain name registered primarily for the purpose of selling, renting or otherwise transferring the domain name registration to the owner of the name, trade mark or service mark (or a competitor) for valuable consideration in excess of documented out-of-pocket costs;
+  * Domain name registered in order to prevent the owner of the name, trade mark or service mark from reflecting it in a corresponding domain name;
+  * Domain name registered primarily for the purpose of disrupting the business or activities of another person;
+  * By using the domain name, the registrant has intentionally attempted to attract, for commercial gain, internet users to the website by creating a likelihood of confusion with the complainant's name or mark; or
+  * Under **auDRP Schedule A para 4(b)(v)** specifically, any of the registrant's representations or warranties as to eligibility or third-party rights given on application or renewal are, or subsequently become, false or misleading in any manner.
 
-Where the second registrant can establish a right and legitimate interest in the domain name under paragraph 4(c) of the UDPR, it is likely that the domain name has not been registered in bad faith. Circumstances which indicate that the domain name has not been registered in bad faith include the honest use of the domain name in connection with an offering of goods or services, the registrant of the second domain name being commonly known by the domain name or the legitimate and non-commercial use of the domain name without the intent to divert the consumer or tarnish the name or trademark in question.
+Where the second registrant can establish a right and legitimate interest in the domain name under paragraph 4(c) of the UDRP (or auDRP), it is likely that the domain name has not been registered in bad faith. Circumstances which indicate that the domain name has not been registered in bad faith include the honest use of the domain name in connection with an offering of goods or services, the registrant of the second domain name being commonly known by the domain name or the legitimate and non-commercial use of the domain name without the intent to divert the consumer or tarnish the name or trademark in question.
 
 ### Domain Name Disputes in Australia
 
-Administrative dispute resolution procedures based on the UDRP have been adopted by the administrators of many ccTLDs, including the .au ccTLD. The .au Domain Administration (AuDA) board((Current auDRP proceedings are available at http://www.auda.org.au/audrp/current-proceedings/. Archived proceedings can be accessed at http://www.auda.org.au/audrp/proceedings-archive/.
-)) approved the _Dispute Resolution Working Party Report_ (June 2001) recommendations for a dispute resolution policy. It adopted the AuDRP, which is based on the UDRP, and applies to all .au subdomains. The auDRP commenced on 1 August 2002.[^AUTOREPLACEDhttpwwwaudaorgaupolicyaudrpAUTOREPLACED] The AuDRP provides for cheaper, faster alternatives to litigation for resolution of disputes between a registrant and another party who claims to have rights to the domain name. Complaints are submitted to any auDA-approved dispute resolution providers and are heard by a panel of either 1 or 3 providers. Providers, each who have their own rules, include:
+Administrative dispute resolution procedures based on the UDRP have been adopted by the administrators of many ccTLDs, including the .au ccTLD. The .au Domain Administration (auDA) board[^audrp_proceedings] approved the _Dispute Resolution Working Party Report_ (June 2001) recommendations for a dispute resolution policy. It adopted the auDRP, which is based on the UDRP, and applies to all .au namespaces (now governed by Policy No. 2016-01).[^audrp_policy] The auDRP commenced on 1 August 2002 and provides a cheaper, faster alternative to litigation for resolving disputes between a registrant and another party claiming rights to the domain name. Complaints are submitted to an [auDA-approved dispute resolution provider](https://www.auda.org.au/au-domain-names/complaints-and-disputes/au-disputes/the-audrp-process/) and are heard by a panel of either 1 or 3 panellists. The approved auDRP providers are:
 
-[^AUTOREPLACEDhttpwwwaudaorgaupolicyaudrpAUTOREPLACED]: http://www.auda.org.au/policy/audrp
+* **Resolution Institute**
+* **World Intellectual Property Organisation (WIPO)**
 
-
-  * Leading Edge ADR (LEADR)
-  * Chartered Institute of Arbitrators (CIArb)
-  * Institute of Arbitrators & Mediators Aust (IAMA)
-  * WIPO
+[^audrp_proceedings]: auDA, [auDRP Proceedings Database](https://www.auda.org.au/au-domain-names/complaints-and-disputes/au-disputes/audrp-proceedings-database/).
+[^audrp_policy]: auDA, [_.au Dispute Resolution Policy (auDRP)_ (Policy No. 2016-01)](https://www.auda.org.au/au-domain-names/au-rules-and-policies/au-dispute-resolution-policy-audrp-2016-01).
 
 ### Domain Name Disputes in the United States
 
@@ -191,7 +184,7 @@ Australian trade marks are usually protected through registration under the Comm
 
 In Australia, TMs can be either registered or unregistered (common law); registration is not compulsory for protection of business reputation. However, registration confers considerable advantages, so should be done where possible. In particular, registered trade marks are easier and cheaper to enforce. Obtaining a trade mark registration under the _Trade Marks Act 1995_ (Cth) may be seen as taking out a form of insurance. If registered owners of trade marks consider that their TMs have been infringed, they have a comparatively cheap and expeditious way of taking action against the infringer. In many cases, a letter of demand to the infringer providing details of the owner's registration will enable the matter to be settled out of court.
 
-TMs are registered in respect to particular classes of goods and services. Generally, a TM can only be registered in relation to the particular types of goods or services it is used in relation to. If a TM is registered in classes in which the goods or services are not sold, the TM is vulnerable to cancellation. Thus, the TM system cannot be used to secure rights in a name against all other uses of that name.
+TMs are registered in respect to particular classes of goods and services. Generally, a TM can only be registered in relation to the particular types of goods or services it is used in relation to. If a TM is not used in good faith for a continuous three-year period, it is vulnerable to removal for non-use under Part 9 (ss 92–105) of the _Trade Marks Act 1995_ (Cth) (see [Australian IP Law: Trade Mark Infringement & Defences](/ausip/trade-mark-infringement/)). Thus, the TM system cannot be used to secure rights in a name against all other uses of that name.
 
 The registration of business, company, or domain names does not confer property rights or rights to use the name as a TM. It is a common misconception that a company name or registered business or domain name gives exclusive rights to the name, and that it is not possible for anyone else to adopt a similar name.
 
@@ -199,14 +192,16 @@ Company names and registered business names are often permitted to co-exist. Thi
 
 ### Trade Mark Infringement
 
-A trade mark is infringed under s 120(1) of the _Trade Marks Act 1995_ (Cth)by another person's use of the name  if:
+A trade mark is infringed under s 120(1) of the _Trade Marks Act 1995_ (Cth) by another person's use of the name if:
   * The sign used by the potential infringer is substantially identical with or deceptively similar to the trade mark;
-  * The sign is used in relation to the same or similar goods or services; and
+  * The sign is used in relation to the goods or services in respect of which the trade mark is registered; and
   * The sign is used as a trade mark.
+
+For the general elements of trade mark infringement and defences under Australian law, see [Australian IP Law: Trade Mark Infringement & Defences](/ausip/trade-mark-infringement/), and for online intermediary and keyword-advertising issues, see [Intermediary Liability for Trade Mark Infringement](../intermediaries_tm/).
 
 Trade mark infringement is problematic online, especially due to territorial problems. There is potential that the same trade mark can be owned by different companies in different jurisdictions - with no intention of either owner trading off each other's reputation. This means that the rights of a trade mark owner in one jurisdiction may be infringed by an overseas website being accessible within the jurisdiction.
 
-In _Ward Group Pty Ltd v Brodie & Stone Plc_ [2005] FCA 471, the Federal Court held that for an overseas website to constitute trade mark infringement in Australia, the website must specifically target users located in Australia. THe World Intellectual Property Organisation ("WIPO") similarly recommended that a trade mark cannot be seen to have commercial effect in a particular jurisdiction unless the website that uses that trade mark is targeted at that place.
+In _Ward Group Pty Ltd v Brodie & Stone Plc_ [2005] FCA 471, the Federal Court held that for an overseas website to constitute trade mark infringement in Australia, the website must specifically target users located in Australia. The World Intellectual Property Organisation ("WIPO") similarly recommended that a trade mark cannot be seen to have commercial effect in a particular jurisdiction unless the website that uses that trade mark is targeted at that place.
 
 Issues also arise in online trade mark infringement cases, as some websites may not be engaging in trade or commerce at all, or may be selling goods and services different to those claimed within the registration. If this occurs, trade mark infringement proceedings will not be successful.
 
@@ -214,11 +209,9 @@ Issues also arise in online trade mark infringement cases, as some websites may 
 
 **Robert Tranent Explains [Cybersquatting and Applicable Remedies Under the auDRP](https://www.youtube.com/watch?v=YHcpQpF2LVc)**
 
-In Australia the mere registration of a domain name does not constitute use (and therefore infringement) of a trade mark. There are no reported Australian cases in which a domain name has been held to have infringed a registered trade mark under s 120 of the Trade Marks Act 1995. It is at least theoretically possible for a .au domain name to infringe a registered trade mark[^AUTOREPLACEDseeCSRLtdvResourceCapitalAustraliaPtyLtd2003FCA279AUTOREPLACED]
+In Australia, the mere registration of a domain name does not constitute use (and therefore infringement) of a trade mark.[^csr_2003] However, where a domain name is used as a trade mark in connection with advertising or supplying goods or services—as in _Mantra Group Pty Ltd v Tailly Pty Ltd (No 2)_ below—Australian courts have held that it can infringe a registered trade mark under s 120 of the _Trade Marks Act 1995_ (Cth). The Advisory Council on Intellectual Property (ACIP) commented in its 2004 issues paper, _A review of the relationship between trade marks and business names, company names and domain names_:
 
-
-[^AUTOREPLACEDseeCSRLtdvResourceCapitalAustraliaPtyLtd2003FCA279AUTOREPLACED]: see CSR Ltd v Resource Capital Australia Pty Ltd [2003] FCA 279
-. The Advisory Council on Intellectual Property (ACIP) commented in its 2004 issues paper, _A review of the relationship between trade marks and business names, company names and domain names _
+[^csr_2003]: see _CSR Ltd v Resource Capital Australia Pty Ltd_ [2003] FCA 279.
 
 >"Registered trade mark infringement may occur where a domain name is registered in good faith, where the words in the domain name are identical with, substantially identical with or deceptively similar to a registered trade mark, and where the domain name is connected with a website concerned with trading in the same goods or services, or goods or services of the same description as those in relation to which the trade mark is registered."
 
@@ -247,17 +240,17 @@ The court concluded that the use of the domain name 'www.tennis-warehouse.com' c
 
 ### Mantra Group Pty Ltd v Tailly Pty Ltd (No 2) ("Mantra")
 
-Mantra was the exclusive on-site letting agent of about a third of the apartments in a residential apartment complex called, CIRCLE ON CAVILL, located at Surfers Paradise. Mantra owned three registered TMs incorporating the words, CIRCLE ON CAVILL, covering various property management and accomodation services.
+Mantra was the exclusive on-site letting agent of about a third of the apartments in a residential apartment complex called, CIRCLE ON CAVILL, located at Surfers Paradise. Mantra owned three registered TMs incorporating the words, CIRCLE ON CAVILL, covering various property management and accommodation services.
 
 Tailly was the off-site letting agent for approximately 39 apartments in the CIRCLE ON CAVILL complex. Tailly used the words CIRCLE ON CAVILL in 10 domain names and websites. Tailly also used the words CIRCLE ON CAVILL as metatags in its websites' source code. Tailly achieved rankings for its websites as high as number 4. Mantra alleged that Tailly had infringed the CIRCLE ON CAVILL trade marks and had engaged in misleading and deceptive conduct.
 
-Tailly argued that CIRCLE ON CAVILL described the location and the name of the apartment complex, not the origin on Mantra's goods and services. Further, it argued that the words CIRCLE ON CAVILL were used in good faith to indicate the geographical origin of its accomodation (a defence to infringement (sub-section 122 (1)(b)(i) Trade Marks Act)).
+Tailly argued that CIRCLE ON CAVILL described the location and the name of the apartment complex, not the origin on Mantra's goods and services. Further, it argued that the words CIRCLE ON CAVILL were used in good faith to indicate the geographical origin of its accommodation (a defence to infringement (sub-section 122 (1)(b)(i) Trade Marks Act)).
 
 Reeves J rejected both of Tailly's arguments.  Although Tailly’s websites did contain descriptive uses of the words CIRCLE ON CAVILL, the court held "this descriptive use pales into insignificance” when compared to the use Tailly made of those words to denote Tailly as the origin of the off-site letting services. The phrase "geographic origin… of… services" in the TMA refers to the name of a country, region, city, town, and not to a privately-owned building.
 
-Good faith was not made out because the words CIRCLE ON CAVILL had been used over 250 times as metatages in the source code for each website, and the words were used repeatedly on the websites for search engine optimisation purposes.
+Good faith was not made out because the words CIRCLE ON CAVILL had been used over 250 times as metatags in the source code for each website, and the words were used repeatedly on the websites for search engine optimisation purposes.
 
-Tailly was ordered to transfer to Mantra registration of the domain names incorporating the CIRCLE ON CAVILL words. Futher, an injunction was ordered restraining Tailly from using CIRCLE ON CAVILL or similar words as trade marks. Finally, Tailly was ordered to pay Mantra its profits derived from bookings sourced via the infringing websites.
+Tailly was ordered to transfer to Mantra registration of the domain names incorporating the CIRCLE ON CAVILL words. Further, an injunction was ordered restraining Tailly from using CIRCLE ON CAVILL or similar words as trade marks. Finally, Tailly was ordered to pay Mantra its profits derived from bookings sourced via the infringing websites.
 
 ### Summary of Case Law
 
@@ -269,7 +262,7 @@ Including another's trade marks excessively in metatags on a website – you may
 
 ## Australian Consumer Law contraventions and Passing Off
 
-In several decisions, the use of domain names has been held to contravene ss 52 (misleading and deceptive conduct) and/or 53 (misrepresentations of the _Trade Practices Act 1974_ (Cth) ("TPA")  - now ss 18 and 29 of the Australian Consumer Law (_Competition and Consumer Act 2010_ (Cth) Schedule 2) respectively). In these cases, courts have made orders requiring all necessary steps to be taken to transfer, cancel or de-register the disputed domain name.
+In several decisions, the use of domain names or website metatags has been held to contravene passing off or the statutory prohibition on misleading or deceptive conduct and false representations (formerly ss 52 and 53 of the _Trade Practices Act 1974_ (Cth), now ss 18 and 29 of the Australian Consumer Law in Schedule 2 to the _Competition and Consumer Act 2010_ (Cth)). In these cases, courts have made orders requiring all necessary steps to be taken to transfer, cancel or de-register the disputed domain name. For the Australian law of passing off and s 18 of the Australian Consumer Law—and for keyword advertising—see [Australian IP Law: Passing Off](/ausip/passing-off/) and [Intermediary Liability for Trade Mark Infringement](../intermediaries_tm/).
 
 * _Macquarie Bank Ltd v Seagle_ [2008] FCA 1417 – registrant breached TPA s 52 in registering domain names related to Macquarie Bank  in .com, .net and .us domains
 
