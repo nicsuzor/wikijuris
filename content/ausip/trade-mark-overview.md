@@ -23,8 +23,8 @@ The origins of trade mark law can be traced back to medieval times when traders 
 
 In Australia, there are a number sources of trade mark law including:
 
-1. [Trade Marks Act 1995 (Cth)](https://www.legislation.gov.au/Details/C2019C00085);
-2. [Trade Marks Regulations 1995 (Cth)](https://www.legislation.gov.au/Details/F2018C00773);
+1. _[Trade Marks Act 1995](https://www.legislation.gov.au/C2004A04969/latest/text)_ (Cth);
+2. _[Trade Marks Regulations 1995](https://www.legislation.gov.au/F1996B00084/latest/text)_ (Cth);
 3. International law and treaties; and
 4. The common law tort of passing off.
 
@@ -44,26 +44,26 @@ Trade marks serve the economic function of reducing consumer search costs by hel
 
 ## International Law and Trade Marks
 
-The trade marks legislation was amended in 1995 to align with Australia's obligations under the _[Agreement of Trade-Related Aspects of Intellectual Property Rights](https://www.wto.org/english/docs_e/legal_e/27-trips_01_e.htm)_ (_TRIPS_). As Australia is a _WTO_ country, there are a number of minimum standards relating to trade marks that each _WTO_ country must meet. This includes having a trade mark registration system. Whilst trade marks do not have to be registered, there are a number of benefits of using the registered trade mark system as opposed to relying on the common law to recognise ownership of trade marks through reputation. These benefits include 'prima facie proof of ownership'.
+The _Trade Marks Act 1995_ (Cth) repealed and replaced the _Trade Marks Act 1955_ (Cth), commencing on 1 January 1996, to align Australian trade mark law with Australia's obligations under the _[Agreement on Trade-Related Aspects of Intellectual Property Rights](https://www.wto.org/english/docs_e/legal_e/27-trips_01_e.htm)_ (_TRIPS_). As Australia is a _WTO_ country, there are a number of minimum standards relating to trade marks that each _WTO_ country must meet. This includes having a trade mark registration system. Whilst trade marks do not have to be registered, there are a number of benefits of using the registered trade mark system as opposed to relying on the common law to recognise ownership of trade marks through reputation. These benefits include 'prima facie proof of ownership'.
 
 ## The Registration Process
 
 The process of registering trade marks involves seven steps.
 
-1.	Application: An application is made under s 27 _TMA_;
-2.	Examination: The Trade Mark Office examines the trade mark, and an amendment is made if necessary;
-3.	Acceptance/Rejection: The Trade Mark Office either accepts or rejects the trade mark;
-4.	Opposition: The Trade Mark Office advertises the trade mark for two months, during which time any third party can object to the trade mark;
-5.	Registration: If no oppositions are lodged, or after oppositions are successfully overcome, the trade mark is registered;
-6.	Renewal: A trade mark is valid for 10 years under s 72(3) _TMA_, and must be renewed every 10 years to remain on foot under s 75 _TMA_;
-7.	Amendment/Cancellation: Once a trade mark is registered, it can be amended or cancelled on application of interested third parties or the registrar. The onus is on the party seeking the amendment or cancellation.
+1.	Application: An application is made under s 27 _TMA_, requiring the applicant to claim ownership and to use, intend to use, authorise use of, or intend to assign the mark to a body corporate about to be constituted (s 27(1));
+2.	Examination: The Trade Marks Office examines the application against formal and substantive grounds under the presumption of registrability (s 33 _TMA_), issuing an examination report and allowing amendment or response if grounds for rejection exist;
+3.	Acceptance/Rejection: Under s 33 _TMA_, the Trade Marks Office must accept the application unless satisfied there are grounds for rejection (or it was not properly made), and must notify the applicant and publish the decision under s 34(b) _TMA_ and reg 4.11A _TMR_ in a computer database maintained by the Trade Marks Office (replacing Official Journal publication from 17 May 2024);
+4.	Opposition: Under s 52(1) _TMA_, a person (any person) may oppose registration by filing a notice of intention to oppose within two months of database publication (reg 5.6 _TMR_), followed by a statement of grounds and particulars within one month (reg 5.7 _TMR_);
+5.	Registration: If no oppositions are lodged, or after oppositions are successfully overcome, the trade mark is registered (s 68 _TMA_);
+6.	Renewal: A trade mark is initially registered for 10 years from its filing date under s 72(3) _TMA_, and may be renewed indefinitely for further 10-year periods on request and fee payment without proof of use under ss 75 and 77 _TMA_ (including within a six-month post-expiry grace period under s 79 _TMA_, alongside delayed-registration renewal rules in Div 3 ss 80A–80H);
+7.	Amendment/Cancellation and Removal: After registration, the Register may be rectified by cancelling or amending a registration on application by an aggrieved person or the Registrar to a prescribed court under s 88(1) _TMA_ (defined in s 190 as the Federal Court, the Federal Circuit and Family Court of Australia (Division 2), or a State or Territory Supreme Court), by the Registrar's administrative amendment or revocation powers (such as ss 38, 84A–84D _TMA_), or on an application by any person for non-use removal under Part 9 (ss 92–93 _TMA_, subject to a three-year non-use period under s 93(2)).
 
-The process of registering domestic and international applications for trade marks will be discussed in the following chapter.
+The process of registering domestic and international applications for trade marks is discussed in [the following chapter](/ausip/trade-mark-registration/).
 
 
 ## Trade Marks Act 1995 (Cth)
 
-The _TMA_ made significant changes to the law relating to trade marks and, as noted earlier, this was in part a response to Australia’s new obligations under the _TRIPS_. As a result of the changes, the _TMA_ was broadened to offer protection where a trade mark is used in relation to goods of the same description or in relation to closely related service.
+The _TMA_ made significant changes to the law relating to trade marks and, as noted earlier, this was in part a response to Australia’s new obligations under the _TRIPS_. As a result of the changes, the _TMA_ was broadened to offer protection where a trade mark is used in relation to goods of the same description or in relation to closely related services.
 
 The _TMA_ also offers extended protection to well-known marks, by granting protection where the trade mark is used on unrelated goods or services.
 
@@ -72,13 +72,13 @@ The _TMA_ further permits the registration of trade marks that are not inherentl
 
 [^AUTOREPLACEDTMAs41ENDREPLACE]: _TMA_ s 41
 
-While there are significant differences between the 1955 Act and the _TMA_, many existing concepts were left in place in the current _Act_, and so cases decided under the 1955 Act are still relevant.
+While there are significant differences between the 1955 Act and the _TMA_, many existing concepts were left in place in the _TMA_, and so cases decided under the 1955 Act are still relevant.
 
 ## Why Have a Registered Trade Mark System?
 
-The _TMA_ was introduced to help overcome some of the limitations of passing-off law. In particular, the legislative regime for registration sought to overcome the difficulty of having to prove reputation before an action could be brought against the misappropriation of a trade mark. It also provided a system of property rights in the mark itself, the appropriation of which was not dependent on there being a misrepresentation.
+Continuing the federal registration system first introduced in Australia in 1905, registration under the _TMA_ helps overcome some of the limitations of passing-off law. In particular, the legislative regime for registration avoids the difficulty of having to prove reputation before an action can be brought against the misappropriation of a trade mark. It also provides a system of property rights in the mark itself, the infringement of which does not depend on establishing a misrepresentation.
 
-The _TMA_ provides certainty, by clearly defining the boundaries of a trade mark. It also gives property rights in the trade mark itself, rather than in the goodwill attached to the mark.
+The _TMA_ provides certainty by clearly defining the boundaries of a registered trade mark. Under s 21 _TMA_, a registered trade mark is personal property, and under s 106(3) _TMA_ it may be assigned with or without the goodwill of the business concerned, rather than existing solely through the goodwill protected by passing off.
 
 ## What Does Trade Mark Registration Give You?
 
@@ -107,23 +107,24 @@ These elements will be outlined in more detail below.
 
 ### A Sign
 
-A sign includes the following or any combination of the following: a letter, word, name, signature, numeral, device, brand, heading, label, ticket, aspect of packaging, shape, colour, sound or scent.[^AUTOREPLACEDTMAs6ENDREPLACE]
+A sign includes the following or any combination of the following: a letter, word, name, signature, numeral, device, brand, heading, label, ticket, aspect of packaging, shape, colour, sound or scent.[^tma_s6]
 
-[^AUTOREPLACEDTMAs6ENDREPLACE]: _TMA_ s 6
+[^tma_s6]: _TMA_ s 6
 
 ### Used or Intended to be Used to Distinguish
 
-Use ‘as a trade mark’ is use of the mark as a *badge of origin* whether the trade mark would have been understood by consumers as being used to *indicate a connection* in the course of trade between the goods or services and the person using it.
+Use ‘as a trade mark’ is use of the mark as a *badge of origin*—that is, whether the sign would be understood by consumers as being used to *indicate a connection* in the course of trade between the goods or services and the person using it.[^gallo_badge]
 
-Use of a trade mark in relation to goods/services also means use of the trade mark upon, or in physical or other relation to,  the goods (including secondhand goods) or services.[^AUTOREPLACEDTMAs74and5ENDREPLACE]
+Use of a trade mark in relation to goods/services also means use of the trade mark upon, or in physical or other relation to, the goods (including secondhand goods) or services.[^AUTOREPLACEDTMAs74and5ENDREPLACE] In addition, under s 7(2) _TMA_, where a trade mark consists of any letter, word, name, or numeral (or combination), an aural representation of the trade mark constitutes use of the trade mark.
 
+[^gallo_badge]: *E & J Gallo Winery v Lion Nathan Australia Pty Ltd* [[2010] HCA 15](https://www.hcourt.gov.au/sites/default/files/eresources/2010/HCA/15.pdf); (2010) 241 CLR 144 at [41]–[43]; *Self Care IP Holdings Pty Ltd v Allergan Australia Pty Ltd* [[2023] HCA 8](https://www.hcourt.gov.au/sites/default/files/eresources/2023/HCA/8.pdf); (2023) 171 IPR 120 at [23]–[24].
 
 [^AUTOREPLACEDTMAs74and5ENDREPLACE]: _TMA_ s 7(4) and (5)
 
 
 ### Distinguishing Goods or Services in the Course of Trade
 
-There is no requirement that trade result in actual sales or dealing in the goods – it is enough if the goods or services have been offered or advertised for sale or hire. However, a trade mark must be registered with respect to one or more classes of goods and/or services.[^AUTOREPLACEDTMAs19ENDREPLACE] There are 34 classes of goods and 11 classes of services. See IP Australia, Trade Marks Classification Search, [Classes of Goods](http://xeno.ipaustralia.gov.au/tmgns/facelets/tmgoods.xhtml)
+There is no requirement that trade result in actual sales or dealing in the goods – it is enough if the goods or services have been offered or advertised for sale or hire. However, a trade mark must be registered with respect to one or more classes of goods and/or services under the Nice Classification.[^AUTOREPLACEDTMAs19ENDREPLACE] There are 34 classes of goods and 11 classes of services (Schedule 1 Pt 4 of the *Regulatory Reform Omnibus Act 2026* (Cth), commencing 18 March 2027, updates ss 19(3) and 27(5) _TMA_ to refer dynamically to the Nice Agreement as in force for Australia from time to time). See IP Australia, Trade Marks Classification Search, [Classes of Goods and Services](https://tmgns.search.ipaustralia.gov.au/).
 
 [^AUTOREPLACEDTMAs19ENDREPLACE]: _TMA_ s 19
 
@@ -137,11 +138,11 @@ There are four types of trade marks which can be registered:
 
 1.  **Standard trade mark**: A sign used, or intended to be used, to distinguish goods or services dealt with or provided in the course of trade, from goods or services dealt with or provided by any other person.[^AUTOREPLACEDTMAs17ENDREPLACE]
 
-2.  **Collective trade mark**: A sign used by members of an association to distinguish goods or services provided by persons who are not members of that association. For example, *Industry Super Funds*.
+2.  **Collective trade mark** (Part 15, ss 162–167 _TMA_): A sign used, or intended to be used, in relation to goods or services dealt with or provided in the course of trade by members of an association to distinguish those goods or services from goods or services dealt with or provided by persons who are not members of that association (s 162 _TMA_). Collective trade marks cannot be assigned (s 163(1), excluding Part 10), and use by a member counts as use by the association (s 163(2)). For example, *Industry Super Funds*.
 
-3.  **Defensive trade mark**: Protects well-known marks where a trade mark has been used to such an extent for goods or services that its use on other goods or services is likely to mislead the public.  A defensive trade mark is not subject to use requirements.  For example *Holden*, *Coke*, *Levi's*. See video by Luke Chandler on [Defensive Trade Marks](https://www.youtube.com/watch?v=xfb8qqBdzp0)
+3.  **Defensive trade mark** (Part 17, ss 185–189 _TMA_): Protects well-known registered marks where, because of the extent of use on the registered goods or services, use of the mark in relation to other goods or services will be taken to indicate that there is a connection between those other goods or services and the registered owner (s 185(1) _TMA_—there is no requirement that the public would be misled). A defensive trade mark is exempt from intention-to-use and non-use removal (ss 185(2), 186 _TMA_), while remaining subject to s 120(1) infringement comparison without importing reputation (*Self Care IP Holdings Pty Ltd v Allergan Australia Pty Ltd* [[2023] HCA 8](https://www.hcourt.gov.au/sites/default/files/eresources/2023/HCA/8.pdf)). For example *Holden*, *Coke*, *Levi's*. See video by Luke Chandler on [Defensive Trade Marks](https://www.youtube.com/watch?v=xfb8qqBdzp0)
 
-4.  **Certification trade mark**: A sign distinguishing goods or services in respect of origin, material, mode of manufacture, accuracy or some other characteristics.  For example *Woolmark*, *Heart Foundation Tick*, *Fresh Care*. See video by Ethan McCann on [Certification Marks](https://www.youtube.com/watch?v=XhrvRSXeq2U)
+4.  **Certification trade mark** (Part 16, ss 169–183 _TMA_): A sign used to distinguish goods or services certified by the owner (or an approved certifier) in relation to quality, accuracy, or another characteristic such as origin, material, or mode of manufacture from uncertified goods or services (s 169 _TMA_). Applications must be accompanied by rules governing use (s 173 _TMA_) approved by the Australian Competition and Consumer Commission (ACCC) (ss 174–175 _TMA_) covering certification criteria, independent certifier competence, public detriment, and dispute resolution. For example *Woolmark*, *Heart Foundation Tick*, *Fresh Care*. See video by Ethan McCann on [Certification Marks](https://www.youtube.com/watch?v=XhrvRSXeq2U)
 
 
 [^AUTOREPLACEDTMAs17ENDREPLACE]: _TMA_ s 17
@@ -156,7 +157,7 @@ An aspect of packaging or part of a product may constitute a trade mark. For exa
 
 [^AUTOREPLACED199813IPR69ENDREPLACE]:  (1988) 13 IPR 69
 
-A shape may include the entirety of the goods. If the shape of the goods is not essential and is separate from the function of the goods, the shape can be registered as a trade mark. However, a shape cannot be registered if it is entirely functional.[^AUTOREPLACEDKoninklijkePhilipsElectronicsNVvRemingtonProductsAustraliaPtyLtd1999FCA816ENDREPLACE]
+A shape may include the entirety of the goods. Under s 41 _TMA_, registrability turns on whether the shape is capable of distinguishing the applicant's goods or services from those of other traders (rather than an absolute statutory exclusion for functional features), though shapes dictated solely by function are generally not inherently adapted to distinguish. If the shape of the goods is not essential and is separate from the function of the goods, the shape can be registered as a trade mark. However, a shape cannot be registered if it is entirely functional.[^AUTOREPLACEDKoninklijkePhilipsElectronicsNVvRemingtonProductsAustraliaPtyLtd1999FCA816ENDREPLACE]
 
 [^AUTOREPLACEDKoninklijkePhilipsElectronicsNVvRemingtonProductsAustraliaPtyLtd1999FCA816ENDREPLACE]: *Koninklijke Philips Electronics NV v Remington Products Australia Pty Ltd* [1999] FCA 816
 
@@ -164,22 +165,20 @@ In *Kenman Kandy Australia Pty Ltd v Registrar of Trade Marks*,[^AUTOREPLACED200
 
 [^AUTOREPLACED2002FCAFC273ENDREPLACE]: [2002] FCAFC 273
 
-However, in *[Koninklijke Philips Electronics NV v Remington Products Australia Pty Ltd](http://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1999/816.html)*,[^AUTOREPLACED1999FCA816ENDREPLACE] the design of a triple-headed rotary shaver could not be registered as a trade mark since the configuration of the three heads was the best design and did not add anything extra to distinguish the product.
+However, in *[Koninklijke Philips Electronics NV v Remington Products Australia Pty Ltd](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1999/816.html)*,[^AUTOREPLACED1999FCA816ENDREPLACE] the design of a triple-headed rotary shaver could not be registered as a trade mark since the configuration of the three heads was the best design and did not add anything extra to distinguish the product.
 
 [^AUTOREPLACED1999FCA816ENDREPLACE]: [1999] FCA 816
 
 ### Colour
 
-Colour is an important element to brands. The colour often acts as a visual symbol provoking memories and attachment. Colour is expressly listed as able to constitute a sign.[^AUTOREPLACEDTMAs6ENDREPLACE]
-
-[^AUTOREPLACEDTMAs6ENDREPLACE]: _TMA_ s 6
+Colour is an important element to brands. The colour often acts as a visual symbol provoking memories and attachment. Colour is expressly listed as able to constitute a sign.[^tma_s6]
 
 The legal requirements for colours to be trade marks are that it:
 
 1.	needs to be distinctive; and
 2.	needs to be used as a trade mark.
 
-In order for a colour to be distinctive it needs to be capable to distinguish goods and services from other products and services. To determine whether a colour is being used as a trade mark an objective analysis of the purpose and nature of the use of the colour must be undertaken. The colour must be used as a ‘ badge of honour’ to distinguish the product form those of other competitors.
+In order for a colour to be distinctive it needs to be capable of distinguishing goods and services from other products and services. To determine whether a colour is being used as a trade mark an objective analysis of the purpose and nature of the use of the colour must be undertaken. The colour must be used as a ‘badge of origin’ to distinguish the product from those of other competitors.
 
 
 **Video overview by Kate Clinton on [Colour Marks](https://www.youtube.com/watch?v=CNl9ncEadXM)**
@@ -187,7 +186,7 @@ In order for a colour to be distinctive it needs to be capable to distinguish go
 
 Colour can be registered as a trade mark if the colour is distinct and has no functional purpose.
 
-In *[Philmac Pty Limited v The Registrar of Trade Marks](http://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2002/1551.html)*,[^AUTOREPLACED2002FCA1551ENDREPLACE] a terracotta shade on plastic pipes and pipe fittings could be registered as a trade mark as the colour had no functional purpose. In contrast, in *[Smith Kline and French Laboratories (Australia) Ltd v Registrar of Trade Marks](http://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/1967/42.html)*,[^AUTOREPLACED1967HCA42ENDREPLACE] the colour scheme of a pharmaceutical capsule which was half transparent and revealed multi-coloured pellets of medicine was refused registration as the trade mark could not be described apart from the capsule.
+In *[Philmac Pty Limited v The Registrar of Trade Marks](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2002/1551.html)*,[^AUTOREPLACED2002FCA1551ENDREPLACE] a terracotta shade on plastic pipes and pipe fittings could be registered as a trade mark as the colour had no functional purpose. In contrast, in *[Smith Kline and French Laboratories (Australia) Ltd v Registrar of Trade Marks](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/1967/42.html)*,[^AUTOREPLACED1967HCA42ENDREPLACE] the colour scheme of a pharmaceutical capsule which was half transparent and revealed multi-coloured pellets of medicine was refused registration as the trade mark could not be described apart from the capsule.
 
 [^AUTOREPLACED2002FCA1551ENDREPLACE]: [2002] FCA 1551
 
@@ -195,7 +194,7 @@ In *[Philmac Pty Limited v The Registrar of Trade Marks](http://www.austlii.edu.
 
 ### Sound
 
-Sound trade marks are considered non-traditional trade marks and require more detailed information in order to be registered. This includes sheet music to represent the sound and an audio copy of the sound.
+Sound trade marks are considered non-traditional trade marks and require specific representation and descriptive detail in order to be registered. Under s 40 _TMA_ and reg 4.3(7) of the _Trade Marks Regulations 1995_ (Cth), the application must include a graphical representation (such as musical notation or a precise written description) together with a concise and accurate description of the sound trade mark, and under reg 4.3(8) the Registrar may require a further description or a specimen (such as an audio recording) if needed for proper examination.
 
 Much like other types of trade marks, in order to register the sound mark the sound must be distinctive and needs to be used as a trade mark.
 
@@ -211,9 +210,9 @@ According to s 6 of the _TMA_ a scent is capable of being a trade mark. In order
 
 As with all other types of trade marks, scents are only registrable if they are capable of distinguishing the product. The natural scent of the product or a scent used to mask unpleasant natural scents of the product has a functional purpose and will not be capable of distinguishing the product. For example, a coffee shop could not trade mark the scent of coffee as the scent forms part of the product.
 
-Scents also must be adequately graphically represented in the trade mark application (this can be by way of a written description) and the applicant needs to be able to outline how the scent will be applied in the trade mark. Meeting the requirement for graphical representation is particularly challenging for scent marks.
+Scents must also be capable of being graphically represented under s 40 _TMA_ and accompanied by a concise and accurate description under reg 4.3(7) _TMR_ (for example, a written description setting out the scent and how it is applied to the goods or services). Meeting the requirement for graphical representation is particularly challenging for scent marks.
 
-There is no requirement to provide a sample of the scent when applying for trade mark registration, however it can be requested at the point the registration application is reviewed.
+There is no requirement to provide a sample of the scent when applying for trade mark registration, however under reg 4.3(8)(d) _TMR_ the Registrar may require a specimen if the description or representation does not sufficiently demonstrate the nature or features of the mark.
 
 **Video overview by Luana Maeyke on [Scent Marks](https://www.youtube.com/watch?v=foAqYOABIXk)**
 
