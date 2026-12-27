@@ -276,7 +276,7 @@ Held: An action in passing was not successful. Passing off does not ground a mon
 </div>
 
 <div markdown="block" class="box  case">
-##### _Lego System Aktieselskab v Lego M Lemelstrich Ltd_ (1983) 9 FSR 155
+##### _Lego System Aktieselskab v Lego M Lemelstrich Ltd_ [1983] FSR 155
 
 Facts: Loss of opportunity for business expansion. Defendant legitimately sold garden equipment under the name 'LEGO' in Israel.
 
