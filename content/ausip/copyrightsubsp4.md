@@ -17,7 +17,7 @@ grand_parent: Australian IP Law
 
 The _Copyright Act 1968_ (Cth) (_CA_) introduced new categories of subject matter in order to protect entrepreneurial investment. Part IV aims to protect "new" technologies and the investment of resources in the production of media and content.
 
-The content protected by Part IV is known as "subject matter other than works" or, more succinctly, "other subject matter" This subject matter includes:
+The content protected by Part IV is known as "subject matter other than works" or, more succinctly, "other subject matter". This subject matter includes:
 
 * Sound recordings;[^AUTOREPLACEDCAs89ENDREPLACE]
 
@@ -36,7 +36,7 @@ The content protected by Part IV is known as "subject matter other than works" o
 
 [^AUTOREPLACEDCAs92ENDREPLACE]: _CA_ s 92
 
-For these subject matter, there is no requirement of originality. Rights are granted to the "makers" of these subject matter. The terminology for the creator is different in Part III and IV - the creators of Part III works are called "authors" and the creators of Part IV subject matter are called "makers".
+For Part IV subject matter, there is no requirement of originality; rights are granted instead to the "makers" of the subject matter. The terminology for creators differs between Parts III and IV: creators of Part III works are called "authors", whereas creators of Part IV subject matter are called "makers".
 
 Copyright in Part IV subject matter is "in addition to, and independent of" any copyright subsisting in the work under Part III.[^AUTOREPLACEDCAs1131ENDREPLACE] Thus, a single item may have many layers of copyright. For example, a recording of a song will have copyright protection in the underlying musical work (the musical notation), literary work (the lyrics), as well as copyright in the actual sound recording.
 
@@ -78,19 +78,27 @@ The means by which a "moving picture" is produced is not relevant in determining
 
 
 
-In the cases [Sega Enterprises Ltd v Galaxy Electronics Pty Ltd](http://classic.austlii.edu.au/au/cases/cth/FCA/1996/761.html)[^AUTOREPLACED1996FCA761ENDREPLACE] and [Galaxy Electronics Pty Ltd v Sega Enterprises Ltd](http://classic.austlii.edu.au/au/cases/cth/FCA/1997/403.html)[^AUTOREPLACED1997FCA403ENDREPLACE] Sega wanted to stop parallel imports of its video games.  As there is no restriction on importing non-infringing computer programs, Sega argued that the games were "films".
+In the cases [_Sega Enterprises Ltd v Galaxy Electronics Pty Ltd_](http://classic.austlii.edu.au/au/cases/cth/FCA/1996/761.html)[^AUTOREPLACED1996FCA761ENDREPLACE] and [_Galaxy Electronics Pty Ltd v Sega Enterprises Ltd_](http://classic.austlii.edu.au/au/cases/cth/FCA/1997/403.html),[^AUTOREPLACED1997FCA403ENDREPLACE] Sega wanted to stop parallel imports of its video games. As there is no restriction on importing non-infringing computer programs, Sega argued that the games were "films".
 
 [^AUTOREPLACED1996FCA761ENDREPLACE]: [1996] FCA 761
 
 [^AUTOREPLACED1997FCA403ENDREPLACE]: [1997] FCA 403
 
 
-It was held that the moving images in a computer-generated video game was a film. The definition should not be interpreted narrowly, but is intended to cover new technologies, the emphasis being on the end product rather than the means adopted to create those pictures.
+It was held that the moving images in a computer-generated video game constituted a cinematograph film. The definition should not be interpreted narrowly, as it is intended to cover new technologies, with the emphasis on the end product rather than the means adopted to create those pictures.
 
 Virtual Cop was in reality very similar to a traditional movie; two protagonist police officers struggle to investigate criminal activities at various locations, complete with an introduction and triumphant finale.
 
-  * it is not the means by which the video is shown on the screen, but the end result that is important.
-  * The important distinction is that the video game is capable of producing the video imagery and the soundtrack, and hence that video and soundtrack was 'embodied' in the game.
+  * It is not the means by which the video is shown on the screen, but the end result that is important.
+  * The important distinction is that the video game is capable of producing the video imagery and the soundtrack, and hence that video imagery and soundtrack were 'embodied' in the game.
+
+Interactive game discs can therefore embody both a Part III computer program and a Part IV cinematograph film. In *Kabushiki Kaisha Sony Computer Entertainment v Stevens*, the Full Federal Court held that PlayStation console "mod chips" circumvented a technological protection measure because the console's access-code protection inhibited copyright infringement, while rejecting the argument that loading small fragments of program data into console random access memory (RAM) during gameplay reproduced a substantial part in material form.[^sony_fcafc] On appeal in [*Stevens v Kabushiki Kaisha Sony Computer Entertainment*](https://www.hcourt.gov.au/sites/default/files/eresources/2005/HCA/58.pdf), the High Court reversed on the pre-2006 statutory definition of technological protection measure and confirmed that transiently copying small portions of game data into RAM while a game is played did not embody a substantial part of the Part IV cinematograph film in RAM (prompting Parliament to enact the expanded Part V Division 2A access-control TPM regime in 2006; see [Copyright Infringement](/ausip/copyrightinfringement/)).[^sony_hca]
+
+By contrast, an unfixed transmission stream lacks the statutory embodiment required for a film. In *Seven Network (Operations) Ltd v Commissioner of Taxation*, both the Federal Court and the Full Federal Court held that live international Olympic digital data feeds transmitted to Australia did not constitute a Part IV cinematograph film because an ephemeral electronic data signal lacks the aggregate of visual images and sounds embodied in an article or thing required for statutory film subsistence prior to fixation at the receiving end.[^seven_network]
+
+[^sony_fcafc]: _Kabushiki Kaisha Sony Computer Entertainment v Stevens_ [2003] FCAFC 157.
+[^sony_hca]: [_Stevens v Kabushiki Kaisha Sony Computer Entertainment_ [2005] HCA 58; (2005) 224 CLR 193](https://www.hcourt.gov.au/sites/default/files/eresources/2005/HCA/58.pdf).
+[^seven_network]: _Seven Network (Operations) Ltd v Commissioner of Taxation_ [2014] FCA 1411; affirmed [2016] FCAFC 70.
 
 
 
@@ -114,7 +122,7 @@ There are three relevant definitions in s 10 of the _Act_:
 A key aspect of the concept of broadcasting, which is apparent in the definition of "broadcast", is that it is "to the public".
 
 
-In the case of [Telstra Corp Ltd v Australasian Performing Right Association Ltd](http://classic.austlii.edu.au/au/cases/cth/HCA/1997/41.html)[^AUTOREPLACED1997191CLR140ENDREPLACE] APRA argued that when Telstra played music on hold to subscribers, it was broadcasting that music to the public.
+In the case of [_Telstra Corp Ltd v Australasian Performing Right Association Ltd_](http://classic.austlii.edu.au/au/cases/cth/HCA/1997/41.html),[^AUTOREPLACED1997191CLR140ENDREPLACE] APRA argued that when Telstra played music on hold to subscribers, it was broadcasting that music to the public.
 
 [^AUTOREPLACED1997191CLR140ENDREPLACE]:  (1997) 191 CLR 140
 
@@ -127,7 +135,7 @@ It was held that music on hold played to individual callers was considered to be
 
 
 
-In the High Court of Australia case of [Network Ten Pty Ltd v TCN Channel Nine Pty Ltd](https://www.hcourt.gov.au/sites/default/files/eresources/2004/HCA/14.pdf)[^AUTOREPLACED2004218CLR273ENDREPLACE] Network Ten had a variety show called The Panel, which broadcast clips taken from other networks. A panel of commentators then provided (often humorous) commentary on the clips. The Panel used several short clips taken from Channel Nine. Nine sued under right to rebroadcast.
+In the High Court of Australia case of [_Network Ten Pty Ltd v TCN Channel Nine Pty Ltd_](https://www.hcourt.gov.au/sites/default/files/eresources/2004/HCA/14.pdf),[^AUTOREPLACED2004218CLR273ENDREPLACE] Network Ten had a variety show called _The Panel_, which broadcast clips taken from other networks. A panel of commentators then provided (often humorous) commentary on the clips. _The Panel_ used several short clips taken from Channel Nine. Nine sued for infringement of its broadcast copyright (the exclusive right to rebroadcast).
 
 The Full Federal Court held that any unauthorised rebroadcasting of a broadcast would be an infringement of copyright (subject to any defence of fair dealing that Ten might have had).
 
@@ -149,11 +157,17 @@ Copyright is only infringed if you rebroadcast the program, or a substantial par
 
 In dissent, Kirby J and Callinan J held in separate judgments that any short series of images will be a broadcast, so any re-broadcasting of any images must be re-broadcasting of a broadcast, regardless of length.
 
+Part IV television and sound broadcasts are also subject to the Crown use statutory licence under s 183(1): in *Australian News Channel Pty Ltd v Isentia Pty Ltd*, a unanimous Full Federal Court confirmed that s 183 covers third-party commercial media-monitoring services acting under written government authorisation to supply broadcast monitoring items for the services of the Commonwealth or a State (see [Crown Copyright](/ausip/crowncopyright/)).[^anc_isentia]
+
+[^anc_isentia]: _Australian News Channel Pty Ltd v Isentia Pty Ltd_ [2025] FCAFC 49.
+
 ## Published Editions of Works
 
 Section 92 of the _Copyright Act_ provides that "copyright subsists in a published edition of a literary, dramatic, musical or artistic work, or, of 2 or more literary, dramatic, musical or artistic works".
 
-The published edition copyright protects the layout and formatting of printed pages. For example, the precise layout and formatting of newspaper pages will attract separate copyright protection than the underlying literary and artistic works forming the actual newspaper articles.
+The published edition copyright protects the publisher's typographical arrangement, layout, and visual formatting of printed pages. For example, the overall layout and typographical presentation of newspaper pages attract separate copyright protection from the underlying literary and artistic works forming the individual articles. In *Nationwide News Pty Ltd v Copyright Agency Ltd*, the Full Federal Court clarified that Part IV published-edition copyright protects the presentation and layout of the edition as a whole rather than individual works within it, holding that copying an isolated article from a newspaper or periodical did not reproduce a substantial part of the overall published edition where the edition's typographical arrangement and layout were not taken.[^nationwide_cal]
+
+[^nationwide_cal]: _Nationwide News Pty Ltd v Copyright Agency Ltd_ [1996] FCA 257; (1996) 65 FCR 399.
 
 This type of protection was only introduced with the _Copyright Act 1968_, and accordingly, there is no copyright protection afforded to published editions where first publication took place before 1 May 1969 (the commencement of the _Act_).[^AUTOREPLACEDCAs224ENDREPLACE]
 
