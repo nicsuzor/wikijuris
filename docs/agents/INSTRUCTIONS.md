@@ -57,7 +57,7 @@ We are writing a collaborative textbook about IP and Internet Law.
 5. Close issue with explanation of resolution
 
 ### D. Periodic Multi-Chapter Legal Updates
-1. Follow the draft update workflow in [.agents/templates/wf-wikijuris-periodic-update.md](../../.agents/templates/wf-wikijuris-periodic-update.md) using a shared staging branch (`<year>-update`), disjoint per-chapter PRs into staging, non-drafter verification with blind 1-in-10 control sampling, and one final PR to `main` (`main == deployed`).
+1. Follow the draft update workflow in [.agents/templates/wf-wikijuris-periodic-update.md](../../.agents/templates/wf-wikijuris-periodic-update.md) using two-track discovery and baseline case-box inventory, open and authenticated browser/library and citator verification, disjoint per-chapter PRs into `<year>-update`, non-drafter verification with blind 1-in-10 control sampling, a consolidated editorial recommendation brief for flagged items, and holding the single `<year>-update` -> `main` PR until all waves and owner decisions complete (`main == deployed`).
 
 
 ## Editorial Guidelines
