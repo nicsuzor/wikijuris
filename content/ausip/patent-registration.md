@@ -15,7 +15,7 @@ grand_parent: Australian IP Law
 1. Table of Contents
 {:toc}
 
-To obtain a valid patent, an invention must satisfy strict statutory criteria. This chapter discusses the substantive and procedural requirements of patentability. All section references in this chapter are to the _Patents Act 1990_ (Cth) (_PA_) unless otherwise noted.
+To obtain a valid patent, an invention must satisfy strict statutory criteria. This chapter discusses the substantive and procedural requirements of patentability. All section references in this chapter are to the _Patents Act 1990_ (Cth) (_PA_) unless otherwise noted. For ownership, licensing, infringement, defences, and remedies, see [Patent Ownership, Exploitation, and Infringement](/ausip/patent-infringement/).
 
 ## Definitions
 
@@ -64,7 +64,7 @@ There are statutory exclusions from patentability and discretionary grounds on w
 
 Under s 18(2) of the _Act_, human beings, and the biological processes for their generation, are not patentable inventions. This means that generally, methods of in vitro fertilisation are excluded from patentability.
 
-Under s 18(3) of the _Act_, for the purposes of an innovation patent (phased out from 26 August 2021 under s 52(3) and ss 101B(2)(ha), 101E(1)(a)(viiia)), plants and animals, and the biological processes for the generation of plants and animals, are not patentable inventions. However, s 18(4) provides that s 18(3) does not apply if the invention is a microbiological process or a product of such a process.
+Under s 18(3) of the _Act_, for the purposes of an innovation patent (phased out from 26 August 2021 under s 52(3) and ss 101B(2)(ha), 101E(1)(a)(viiia)), plants and animals, and the biological processes for the generation of plants and animals, are not patentable inventions. However, s 18(4) provides that s 18(3) does not apply if the invention is a microbiological process or a product of such a process. (For Australia's _sui generis_ protection of new plant varieties, see [Plant Breeders' Rights](/ausip/plant_breeders_rights/).)
 
 There are also two areas where the _TRIPS Agreement_ permits WTO members to exclude inventions from patentability. First, _TRIPS_ permits members to exclude inventions whose commercial exploitation must be prevented to "...protect ordre public or morality, including to protect human, animal or plant life or health or to avoid serious prejudice to the environment".[^trips-art27-2] Second, _TRIPS_ permits exclusions with respect to diagnostic, therapeutic, and surgical methods for treating humans or animals, and plants and animals (other than micro-organisms and microbiological processes).[^trips-art27-3]
 
@@ -129,7 +129,7 @@ Section 6 of the _Statute of Monopolies_ excludes grants that are "contrary to t
 
 ### Patentable Subject Matter: Computer Software
 
-In relation to computer software, copyright protects against the reproduction of a computer program in material form, but does not prevent independent creation. Patent protection for computer software provides protection against independent creation and for the means by which a result is obtained.
+In relation to computer software, [copyright](/ausip/copyrightsubsp3/#copyright-protection-for-software-and-databases) protects against the reproduction of a computer program in material form, but does not prevent independent creation. Patent protection for computer software provides protection against independent creation and for the means by which a result is obtained.
 
 
 <div markdown="block" class="box  case">
@@ -269,6 +269,8 @@ By contrast, in _Ariosa Diagnostics, Inc v Sequenom, Inc_ [2021] FCAFC 101, the 
 
 [^ariosa-2021]: _Ariosa Diagnostics, Inc v Sequenom, Inc_ [2021] FCAFC 101; IP Australia, _Patent Manual of Practice and Procedure_, s 5.6.8.11 ('Nucleic Acids and Genetic Information', updated 9 December 2026).
 
+See also [Genetic Resources](/ausip/genetic_resources/) on international and Australian access, benefit-sharing, and disclosure-of-origin rules affecting inventions involving biological or genetic materials and associated traditional knowledge.
+
 ## Requirement 2: Novelty
 
 In order to be patentable the invention must be new. This requires the invention to have not been disclosed to the public before the priority date. The invention is compared to the prior art base, which consists of prior art information that is publicly available in a document or through doing an act, or in two or more related documents or acts anywhere in the world.[^AUTOREPLACEDPAs71ENDREPLACE]
@@ -276,10 +278,6 @@ In order to be patentable the invention must be new. This requires the invention
 [^AUTOREPLACEDPAs71ENDREPLACE]: _PA_ s 7(1)
 
 Novelty is required by ss 18(1)(b)(i), 18(1A)(b)(i) and 7(1) of the _Act_.
-
-{: .help }
-> Video unavailable. Please help by creating a new video on The test of Novelty in patent law.
-
 
 **Video overview by Jess Smith on [Novelty](https://www.youtube.com/watch?v=K5mZI8syVcA).**
 
@@ -307,7 +305,10 @@ One of the key ways to determine if a patent has been anticipated by content wit
 
  > “The basic test for anticipation… is the same as that for infringement… whether the alleged anticipation would, if the patent were valid, constitute an infringement.”
 
-Where a prior disclosure would infringe if the patent were valid, it anticipates the claim; an invention also lacks novelty where a prior art disclosure gives clear and unmistakable directions that enable a person skilled in the relevant art to perform the claimed invention. Anticipation by inevitable result occurs where following a prior publication's clear directions inevitably yields what is claimed, even if the prior document did not explicitly recognise that inherent mechanism or property.[^novozymes-damorgold] Similarly, prior public use, sale, or display destroys novelty where a skilled person inspecting the article could discern or reverse-engineer all essential features of the claim.[^novozymes-damorgold] The prior art must disclose all essential features of the invention as claimed.[^Nicaro517] It is not permissible to 'mosaic' unrelated pieces of prior art information to destroy novelty,[^Minesota] although different publications or acts may be read together where there is clear incorporation by reference or where a person skilled in the relevant art would treat related documents or acts as a single source of information (s 7(1)(b)).[^Nicaro]
+* Where a prior disclosure would infringe if the patent were valid, it anticipates the claim; an invention also lacks novelty where a prior art disclosure gives clear and unmistakable directions that enable a person skilled in the relevant art to perform the claimed invention.
+* Anticipation by inevitable result occurs where following a prior publication's clear directions inevitably yields what is claimed, even if the prior document did not explicitly recognise that inherent mechanism or property.[^novozymes-damorgold]
+* Similarly, prior public use, sale, or display destroys novelty where a skilled person inspecting the article could discern or reverse-engineer all essential features of the claim.[^novozymes-damorgold] The prior art must disclose all essential features of the invention as claimed.[^Nicaro517]
+* It is not permissible to 'mosaic' unrelated pieces of prior art information to destroy novelty,[^Minesota] although different publications or acts may be read together where there is clear incorporation by reference or where a person skilled in the relevant art would treat related documents or acts as a single source of information (s 7(1)(b)).[^Nicaro]
 
 [^AUTOREPLACED1977137CLR228ENDREPLACE]: _Meyers Taylor Pty Ltd v Vicarr Industries Ltd_ [1977] HCA 19; (1977) 137 CLR 228.
 
@@ -319,7 +320,7 @@ Where a prior disclosure would infringe if the patent were valid, it anticipates
 
 [^Nicaro]: _Nicaro Holdings Pty Ltd v Martin Engineering Co_ (1990) 91 ALR 513.
 
-An inventor who discloses his/her invention to the public before the priority date will anticipate his or her own invention. This may result in the invention lacking novelty. However, disclosure of an invention to a person who is subject to an obligation of confidence will not destroy novelty.  There is also a grace period where an applicant can file a complete patent application within 12 months of the disclosure and still be granted a patent.[^pa24]
+An inventor who discloses his/her invention to the public before the priority date will anticipate his or her own invention. This may result in the invention lacking novelty. However, disclosure of an invention to a person who is subject to an [obligation of confidence](/ausip/breach-of-confidence/) will not destroy novelty.  There is also a grace period where an applicant can file a complete patent application within 12 months of the disclosure and still be granted a patent.[^pa24]
 
 [^pa24]: _PA_ s 24
 
@@ -360,18 +361,11 @@ A standard patent must involve an inventive step. Under ss 18(1)(b)(ii) and 7(2)
 
 **Video overview by Shiva Abassi  on [Inventive Step](https://www.youtube.com/watch?v=Pvi38hb98hY).**
 
-{: .help }
-> Video unavailable. Please help by creating a new video on Inventive Step.
-
-
 A 'person skilled in the relevant art' is a hypothetical “non-inventive” person who possesses “ordinary skill” who works in the art or science of the invention.[^Lundbeck] This can be a team of researchers.[^Aktie30]
 
 [^Lundbeck]: H Lundbeck A/S v Alphapharm Pty Ltd (2009) 177 FCR 151, 190, [173] per Bennett J
 
 [^Aktie30]: Aktiebolaget Hässle v Alphapharm Pty (2002) 212 CLR 411, 426 [30]
-
-{: .help }
-> Video unavailable. Please help by creating a new video on A person skilled in the art.
 
 **Video overview by Nathan Dowrick on [A person skilled in the art](https://www.youtube.com/watch?v=s1ER6lusqV0).**
 
@@ -458,10 +452,10 @@ Pursuant to s 9 of the _Act_, the following acts are taken not to be secret use 
 
 **Held:** The inquiry focuses on whether the patentee derived a commercial benefit from the invention before the priority date—a single commercial transaction suffices, regardless of how close to the priority date it occurred, because pre-priority commercial exploitation would otherwise extend the effective 20-year statutory monopoly. Producing 15 to 20 hammers ready for commercial sale after receiving a customer order, without evidence of ongoing technical trials or testing, demonstrated that genuine trial and experimentation had ended and commercial exploitation had begun.
 
+</div>
+
 {: .help }
 > The video overview by Sam D'Arro on _Azuko Pty Ltd v Old Digger_ is unavailable. Please help by creating a new video on _Azuko Pty Ltd v Old Digger_.
-
-</div>
 
 By contrast, in _SNF (Australia) Pty Limited v BASF Australia Ltd_ [2019] FCA 425, large-scale industrial mineral slurry treatment trials conducted at operating mine sites before the priority date were held to fall within the s 9(a) reasonable-trial-and-experiment exception, because evaluating the process genuinely required full-scale industrial testing rather than commercial marketing.[^snf-basf-2019]
 

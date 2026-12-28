@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Patent Infringement
+title: Patent Ownership, Exploitation, and Infringement
 nav_order: 64
 parent: Patent
 grand_parent: Australian IP Law
@@ -8,11 +8,13 @@ grand_parent: Australian IP Law
 
 
 
-# Patent Ownership, exploitation, and infringement
+# Patent Ownership, Exploitation, and Infringement
 {: .no_toc }
 
 1. Table of Contents
 {:toc}
+
+For patentability requirements and the application process, see [Patent Overview](/ausip/patent-overview/) and [Patent Registration](/ausip/patent-registration/).
 
 ## Ownership and Exploitation
 
@@ -67,7 +69,7 @@ Ownership can also vest in employers by way of implied terms. Where employees ar
 
 [^AUTOREPLACEDUWAvGray200982IPR206ENDREPLACE]: _University of Western Australia v Gray_ [2009] FCAFC 116; (2009) 179 FCR 346; (2009) 82 IPR 206.
 
-## Ownership and Exploitation: Assignment and Licensing
+## Assignment, Licensing, and Exhaustion
 
 ### Assignment
 Patents are considered personal property.[^pa-s13-2-prop] The rights conferred to a patent owner/s are the exclusive rights to exploit the invention.[^AUTOREPLACEDs13ENDREPLACE] Patents can be bought, sold, traded, assigned or licensed. An assignment must be in writing signed by or on behalf of the assignor and assignee.[^AUTOREPLACEDs141ENDREPLACE] A patent may be assigned for a place in, or part of, the patent area.[^pa-s14-2] The patent right can be divided up geographically (e.g. in different states in Australia).
@@ -123,27 +125,6 @@ Licences are commonly classified as exclusive, sole, or non-exclusive:
 * **Sole licence**: Confers a licence on a single licensee to the exclusion of third parties, while permitting the patentee itself to continue exploiting the invention.
 * **Non-exclusive licence**: Permits the patentee to grant concurrent licences to multiple licensees while continuing to exploit the invention itself; non-exclusive licences may be limited by geography, duration, purpose, scope, or field of industry.
 
-### Patent Exhaustion and Parallel Importation
-
-Under Australian law, an authorised first sale of a patented product exhausts the patentee's exclusive rights under s 13(1) to use, sell, or otherwise dispose of that particular product.[^calidad-2020] In *Calidad Pty Ltd v Seiko Epson Corporation* [2020] HCA 41, a 4:3 High Court majority expressly departed from the long-standing implied licence doctrine associated with *National Phonograph Co of Australia Ltd v Menck* (1911) 12 CLR 15.[^menck-1911] Under the exhaustion doctrine, once a patentee (or an authorised party) sells a patented article—whether in Australia or overseas—the purchaser and subsequent owners acquire full chattel rights to use, resell, or import that product (enabling parallel importation of genuinely marketed goods without patent infringement). Contractual restrictions on downstream use or resale may still bind immediate contracting parties as a matter of contract law, but they do not run with the chattel to turn subsequent dealings into patent infringement.
-
-Exhaustion applies to the rights of use and sale in respect of the sold article, not to the patentee's separate exclusive right to *make* a new embodiment of the claimed invention. Repair, refurbishment, or modification of a sold product to enable re-use does not infringe where the article retains its essential identity (as in *Calidad*, where spent printer ink cartridges were refilled and reset without recreating a new embodiment), whereas dismantling or reconstructing an article so as to make a new product taking all essential features of the claim remains an infringing making.
-
-[^calidad-2020]: *Calidad Pty Ltd v Seiko Epson Corporation* [2020] HCA 41.
-
-[^menck-1911]: *National Phonograph Co of Australia Ltd v Menck* (1911) 12 CLR 15; [1911] UKPCHCA 1.
-
-### Compulsory Licences
-
-Compulsory licences are available by court order under Chapter 12 of the *Act*:
-
-* **General public-interest compulsory licences (s 133)**: Following amendments enacted in 2020 (which replaced the former "reasonable requirements of the public" test and repealed s 135), the Federal Court may order a compulsory licence where demand in Australia is not being met on reasonable terms, authorisation is essential to meet that demand, the applicant has tried for a reasonable period without success to obtain authority on reasonable terms, the patentee gives no satisfactory reason for non-exploitation, and granting the licence is in the **public interest** (having regard to public benefits, commercial costs and benefits to the patentee and applicant, competition, and impact on innovation), as well as additional requirements where exploitation is sought for a dependent invention.[^pa-s133]
-* **Patented pharmaceutical invention (PPI) export compulsory licences (ss 136B–136M)**: Under Part 3 of Chapter 12 (implementing the WTO TRIPS mechanism for export of medicines), a person may apply to the Federal Court for a PPI compulsory licence to manufacture a patented pharmaceutical product in Australia for export to an eligible importing country facing a public health problem in circumstances of emergency, extreme urgency, or public non-commercial use, subject to agreed or court-determined remuneration.[^pa-s136b-m]
-
-[^pa-s133]: *Patents Act 1990* (Cth) s 133(3), as amended by *Intellectual Property Laws Amendment (Productivity Commission Response Part 2 and Other Measures) Act 2020* (Cth) Sch 4.
-
-[^pa-s136b-m]: *Patents Act 1990* (Cth) ss 136B–136M, inserted by *Intellectual Property Laws Amendment Act 2015* (Cth) Sch 1.
-
 **Exclusive Licences**
 
 An exclusive licensee may commence infringement proceedings.[^AUTOREPLACEDs1201ENDREPLACE] The licensee must join the patentee as a party as co-plaintiff (joint legal representation) or as a defendant.[^pa-s120-2]
@@ -164,6 +145,27 @@ Multiple exclusive licences in respect of different acts or fields of exploitati
 
 [^AUTOREPLACEDBristolMyersSquibbCompanyvApotexPtyLtdNo52013FCA1114425439perYatesJENDREPLACE]: *Bristol-Myers Squibb Company v Apotex Pty Ltd (No 5)* [2013] FCA 1114, [425]-[439] per Yates J.
 [^bms-fcafc-2015]: *Bristol-Myers Squibb Company v Apotex Pty Ltd* [2015] FCAFC 2.
+
+### Patent Exhaustion and Parallel Importation
+
+Under Australian law, an authorised first sale of a patented product exhausts the patentee's exclusive rights under s 13(1) to use, sell, or otherwise dispose of that particular product.[^calidad-2020] In *Calidad Pty Ltd v Seiko Epson Corporation* [2020] HCA 41, a 4:3 High Court majority expressly departed from the long-standing implied licence doctrine associated with *National Phonograph Co of Australia Ltd v Menck* (1911) 12 CLR 15.[^menck-1911] Under the exhaustion doctrine, once a patentee (or an authorised party) sells a patented article—whether in Australia or overseas—the purchaser and subsequent owners acquire full chattel rights to use, resell, or import that product (enabling parallel importation of genuinely marketed goods without patent infringement). Contractual restrictions on downstream use or resale may still bind immediate contracting parties as a matter of contract law, but they do not run with the chattel to turn subsequent dealings into patent infringement.
+
+Exhaustion applies to the rights of use and sale in respect of the sold article, not to the patentee's separate exclusive right to *make* a new embodiment of the claimed invention. Repair, refurbishment, or modification of a sold product to enable re-use does not infringe where the article retains its essential identity (as in *Calidad*, where spent printer ink cartridges were refilled and reset without recreating a new embodiment), whereas dismantling or reconstructing an article so as to make a new product taking all essential features of the claim remains an infringing making.
+
+[^calidad-2020]: *Calidad Pty Ltd v Seiko Epson Corporation* [2020] HCA 41.
+
+[^menck-1911]: *National Phonograph Co of Australia Ltd v Menck* (1911) 12 CLR 15; [1911] UKPCHCA 1.
+
+### Compulsory Licences
+
+Compulsory licences are available by court order under Chapter 12 of the *Act*:
+
+* **General public-interest compulsory licences (s 133)**: Following amendments enacted in 2020 (which replaced the former "reasonable requirements of the public" test and repealed s 135), the Federal Court may order a compulsory licence where demand in Australia is not being met on reasonable terms, authorisation is essential to meet that demand, the applicant has tried for a reasonable period without success to obtain authority on reasonable terms, the patentee gives no satisfactory reason for non-exploitation, and granting the licence is in the **public interest** (having regard to public benefits, commercial costs and benefits to the patentee and applicant, competition, and impact on innovation), as well as additional requirements where exploitation is sought for a dependent invention.[^pa-s133]
+* **Patented pharmaceutical invention (PPI) export compulsory licences (ss 136B–136M)**: Under Part 3 of Chapter 12 (implementing the WTO TRIPS mechanism for export of medicines), a person may apply to the Federal Court for a PPI compulsory licence to manufacture a patented pharmaceutical product in Australia for export to an eligible importing country facing a public health problem in circumstances of emergency, extreme urgency, or public non-commercial use, subject to agreed or court-determined remuneration.[^pa-s136b-m]
+
+[^pa-s133]: *Patents Act 1990* (Cth) s 133(3), as amended by *Intellectual Property Laws Amendment (Productivity Commission Response Part 2 and Other Measures) Act 2020* (Cth) Sch 4.
+
+[^pa-s136b-m]: *Patents Act 1990* (Cth) ss 136B–136M, inserted by *Intellectual Property Laws Amendment Act 2015* (Cth) Sch 1.
 
 ## Infringement
 
@@ -243,11 +245,11 @@ Section 117 of the _Act_ outlines the doctrine of contributory infringement.
 
 * Section 117(2)  A reference in subsection (1) to the use of a product by a person is a reference to:
 
-  - a. if the product is capable of only one reasonable use, having regard to its nature or design that use; or
+  - a. if the product is capable of only one reasonable use, having regard to its nature or design—that use; or
 
-  - b. if the product is not a staple commercial product any use of the product, if the supplier had reason to believe that the person would put it to that use; or
+  - b. if the product is not a staple commercial product—any use of the product, if the supplier had reason to believe that the person would put it to that use; or
 
-  - c. in any case the use of the product in accordance with any instructions for the use of the product, or any inducement to use the product, given to the person by the supplier or contained in an advertisement published by or with the authority of the supplier.
+  - c. in any case—the use of the product in accordance with any instructions for the use of the product, or any inducement to use the product, given to the person by the supplier or contained in an advertisement published by or with the authority of the supplier.
 
 The mere completion of supply of the product amounts to infringement. It is immaterial whether the product is put to an infringing use.[^AUTOREPLACEDCollinsvNorthernTerritory2007161FCR54961FrenchJGenericHealthPtyLtdvOtsukaPharmaceuticalCoLtd2013296ALR50140ENDREPLACE]
 
@@ -358,7 +360,7 @@ A non-infringement declaration can be awarded.[^AUTOREPLACEDss125127ENDREPLACE] 
 
 ### Revocation
 
-The Minister or any other person may apply to a prescribed court for an order revoking a patent under s 138 (though an innovation patent must first be certified under s 138(1A)), and a defendant in infringement proceedings may likewise counterclaim for revocation under s 121.[^AUTOREPLACEDs121ENDREPLACE] This reflects that grant of a patent is no guarantee of validity.[^AUTOREPLACEDs20ENDREPLACE] A patent may be revoked wholly or in respect of particular claims solely on the exhaustive grounds in s 138(3): that the patentee is not entitled to the patent (provided the court considers revocation just and equitable under s 138(4)); that the invention is not a patentable invention; that the patent or an amendment of the patent request or complete specification was obtained by fraud, false suggestion, or misrepresentation; or that the specification fails to comply with s 40(2), (3), or (3A).[^pa-s138] A patentee whose claims survive a validity challenge may apply for a certificate of validity pursuant to s 19, which can support an enhanced costs order in subsequent proceedings.
+The Minister or any other person may apply to a prescribed court for an order revoking a patent under s 138 (though an innovation patent must first be certified under s 138(1A)), and a defendant in infringement proceedings may likewise counterclaim for revocation under s 121.[^AUTOREPLACEDs121ENDREPLACE] This reflects that grant of a patent is no guarantee of validity.[^AUTOREPLACEDs20ENDREPLACE] A patent may be revoked wholly or in respect of particular claims solely on the exhaustive grounds in s 138(3): that the patentee is not entitled to the patent (provided the court considers revocation just and equitable under s 138(4)); that the invention is not a patentable invention; that the patent or an amendment of the patent request or complete specification was obtained by fraud, false suggestion, or misrepresentation; or that the specification fails to comply with s 40(2), (3), or (3A).[^pa-s138] A patentee whose claims survive a validity challenge may apply for a certificate of validity pursuant to s 19, which can support an enhanced costs order in subsequent proceedings. (On the substantive requirements of patentability and specification compliance under s 40, see [Patent Registration](/ausip/patent-registration/).)
 
 
 [^AUTOREPLACEDs121ENDREPLACE]: s 121
@@ -424,6 +426,6 @@ Since 2004, Parliament has repeatedly amended the _Patents Act 1990_ (Cth) to al
 [^pa-amendments-post2004]: See *Intellectual Property Laws Amendment Act 2006* (Cth); *Intellectual Property Laws Amendment (Raising the Bar) Act 2012* (Cth); *Intellectual Property Laws Amendment Act 2015* (Cth); *Treasury Laws Amendment (2018 Measures No. 5) Act 2019* (Cth) Sch 4; *Intellectual Property Laws Amendment (Productivity Commission Response Part 2 and Other Measures) Act 2020* (Cth); *Statute Law Amendment (Prescribed Forms and Other Updates) Act 2023* (Cth) Sch 5; *Regulatory Reform Omnibus Act 2026* (Cth) Sch 1 Pt 2.
 
 
-#### Access to Medicine
+### Access to Medicine
 
 **Video overview by Tess Van Geelen on [The Doha Declaration and global access to medicines](https://www.youtube.com/watch?v=1niAYHEPmmY).**
