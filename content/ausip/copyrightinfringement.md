@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Copyright Infringement
-nav_order: 26
+nav_order: 27
 parent: Copyright
 grand_parent: Australian IP Law
 ---
@@ -432,7 +432,7 @@ It was held that the newspaper and magazine owners had rights to published editi
 
 </div>
 
-### Commercial Rental Arrangements
+## Commercial Rental Arrangements
 
 Unlike indirect infringement, entering into a commercial rental arrangement is a direct exclusive right of the copyright owner, limited to:
 
@@ -528,7 +528,9 @@ Wide World of Sports (Grand Final Celebration/Glen Lazarus cartwheel): Ten copie
 
 The Today Show (child yawning): Ten copied nine seconds of the programme.
 
->"The footage rebroadcast involved part of an interview by Richard Wilkins with Alex Breden, and his mother. Alex was a child celebrity who featured on the HBA health insurance advertisements. The extract showed Alex yawning while being interviewed. It is a memorable part of the interview". (Finkelstein J) "The particular part taken is nine seconds in length during which a child is shown yawning in an interview with the presenter, Mr Richard Wilkins. The part taken is fleeting in nature and on the periphery of the original broadcast, making little, if any, contribution to the subject matter of that broadcast. The footage taken is only incidental to the source broadcast, and is trivial, inconsequential or insignificant in terms of that broadcast". (Hely J)
+>"The footage rebroadcast involved part of an interview by Richard Wilkins with Alex Breden, and his mother. Alex was a child celebrity who featured on the HBA health insurance advertisements. The extract showed Alex yawning while being interviewed. It is a memorable part of the interview". (Finkelstein J)
+>
+>"The particular part taken is nine seconds in length during which a child is shown yawning in an interview with the presenter, Mr Richard Wilkins. The part taken is fleeting in nature and on the periphery of the original broadcast, making little, if any, contribution to the subject matter of that broadcast. The footage taken is only incidental to the source broadcast, and is trivial, inconsequential or insignificant in terms of that broadcast". (Hely J)
 
 Not a substantial part:
 
@@ -619,7 +621,11 @@ Section 10(1) now defines a "technological protection measure" to encompass both
 
 Crucially, s 10(1) excludes from both definitions measures that control geographic market segmentation (such as DVD or game region coding) by preventing playback in Australia of a non-infringing copy acquired outside Australia, as well as measures embodied in computer programs within machines or devices that restrict the use of other goods or services in relation to that machine or device.
 
-Civil actions lie against a person who knowingly or negligently circumvents an access control TPM (s 116AN(1)), manufactures, imports, distributes, offers, provides or communicates a circumvention device for a TPM (s 116AO(1)), or provides or offers a circumvention service for a TPM (s 116AP(1))—as illustrated in _Take-Two Interactive Software, Inc v Anderson (No 2)_ [2024] FCA 1459, which addressed access-control TPM circumvention (ss 116AN–116AO) and copyright infringement by developers of _Grand Theft Auto V_ 'cheat' menu software modifying game execution and memory. Parallel criminal offences apply where conduct is engaged in with the intention of obtaining a commercial advantage or profit, or where commercial dealings or large-scale circumvention affect copyright owners prejudicially (ss 132APC–132APE). Civil and criminal liability are subject to statutory exceptions—including permission, computer program interoperability, encryption research, computer security testing, online privacy protection, law enforcement and national security, and acquisition decisions by libraries, archives and educational institutions (s 116AN(2)–(8))—together with prescribed non-infringing acts under s 116AN(9)(c) and reg 40 of the [_Copyright Regulations 2017_ (Cth)](https://www.legislation.gov.au/F2017L01649/latest/text) (such as disability access, educational flexible dealing under s 200AB(3) for non-game works, library/archive exceptions, and repairing malfunctioning TPMs or damaged host products). See also [Intermediary Liability for Copyright Infringement](/cyberlaw/intermediaries_copyright/).
+Civil actions lie against a person who knowingly or negligently circumvents an access control TPM (s 116AN(1)), manufactures, imports, distributes, offers, provides or communicates a circumvention device for a TPM (s 116AO(1)), or provides or offers a circumvention service for a TPM (s 116AP(1))—as illustrated in _Take-Two Interactive Software, Inc v Anderson (No 2)_ [2024] FCA 1459, which addressed access-control TPM circumvention (ss 116AN–116AO) and copyright infringement by developers of _Grand Theft Auto V_ 'cheat' menu software modifying game execution and memory.
+
+Parallel criminal offences apply where conduct is engaged in with the intention of obtaining a commercial advantage or profit, or where commercial dealings or large-scale circumvention affect copyright owners prejudicially (ss 132APC–132APE).
+
+Civil and criminal liability are subject to statutory exceptions—including permission, computer program interoperability, encryption research, computer security testing, online privacy protection, law enforcement and national security, and acquisition decisions by libraries, archives and educational institutions (s 116AN(2)–(8))—together with prescribed non-infringing acts under s 116AN(9)(c) and reg 40 of the [_Copyright Regulations 2017_ (Cth)](https://www.legislation.gov.au/F2017L01649/latest/text) (such as disability access, educational flexible dealing under s 200AB(3) for non-game works, library/archive exceptions, and repairing malfunctioning TPMs or damaged host products). See also [Intermediary Liability for Copyright Infringement](/cyberlaw/intermediaries_copyright/).
 
 ## Rights Management Information and Encoded Broadcasts
 
@@ -706,10 +712,6 @@ Other statutory relaxations allow the parallel importation of legitimate copies:
 
 [^ca_parallel_2003]: _CA_ ss 44E, 44F, 112DA
 
-* **Customs seizure (Part V Div 7, ss 134B–135AK)**: Overhauled by the _Intellectual Property Laws Amendment (Raising the Bar) Act 2012_ (Cth), Part V Division 7 allows a copyright owner to lodge a Notice of Objection and security undertaking with the Australian Border Force (s 135), empowering the Comptroller-General of Customs to seize suspected infringing commercial imports; seized copies are automatically forfeited unless the importer lodges a claim for release within the prescribed claim period (ss 135AEA–135AEB).[^ca_customs]
-
-[^ca_customs]: _CA_ ss 134B–135AK; see [Australian Border Force IP Notice of Objection Guidance](https://www.abf.gov.au/help-and-support-subsite/Pages/notices/intellectual-property.aspx)
-
 
 <div markdown="block" class="box  case">
 ##### *Interstate Parcel Express Co Pty Ltd v Time-Life International (Nederlands) B.V.* [1977] HCA 52; (1977) 138 CLR 534
@@ -733,3 +735,9 @@ Raben imported 1000 copies of a Cher CD from Germany.  Polygram sued for infring
 Held, Raben had infringed copyright – supplier’s response ought reasonably have led the defendant to assume the true position and therefore reasonably knew that making the CD in Australia would have constituted an infringement of copyright.
 
 </div>
+
+### Border Enforcement and Customs Seizure
+
+Overhauled by the _Intellectual Property Laws Amendment (Raising the Bar) Act 2012_ (Cth), Part V Division 7 (ss 134B–135AK) allows a copyright owner to lodge a Notice of Objection and security undertaking with the Australian Border Force (s 135), empowering the Comptroller-General of Customs to seize suspected infringing commercial imports; seized copies are automatically forfeited unless the importer lodges a claim for release within the prescribed claim period (ss 135AEA–135AEB).[^ca_customs]
+
+[^ca_customs]: _CA_ ss 134B–135AK; see [Australian Border Force IP Notice of Objection Guidance](https://www.abf.gov.au/help-and-support-subsite/Pages/notices/intellectual-property.aspx)

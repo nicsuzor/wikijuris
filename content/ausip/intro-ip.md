@@ -18,7 +18,7 @@ This chapter introduces intellectual property law in Australia, outlining the pr
 
 ## What is Intellectual Property?
 
-Intellectual Property (IP) is a broad umbrella covering distinct legal regimes that protect specific kinds of creative, innovative, and commercial outputs. Statutory IP rights—such as copyright, patents, trade marks, registered designs, plant breeder's rights, and circuit layout rights—are forms of intangible personal property, unlike physical property that can be seen and touched. By contrast, confidential information (including trade secrets) is not property in itself, and its protection in Australia rests in equitable obligations of confidence and contract rather than a common-law tort.[^farah_2007] Moreover, Australian fiduciary obligations are strictly proscriptive rather than prescriptive, so a relationship of trust and confidence does not confer a positive fiduciary right of access to records such as medical files.[^breen_1996]
+Intellectual Property (IP) is a broad umbrella covering distinct legal regimes that protect specific kinds of creative, innovative, and commercial outputs. Statutory IP rights—such as copyright, patents, trade marks, registered designs, plant breeder's rights, and circuit layout rights—are forms of intangible personal property, unlike physical property that can be seen and touched. By contrast, confidential information (including trade secrets) is not property in itself, and its protection in Australia rests in [equitable obligations of confidence](/ausip/breach-of-confidence/) and contract rather than a common-law tort.[^farah_2007] Moreover, Australian fiduciary obligations are strictly proscriptive rather than prescriptive, so a relationship of trust and confidence does not confer a positive fiduciary right of access to records such as medical files.[^breen_1996]
 
 [^farah_2007]: [_Farah Constructions Pty Ltd v Say-Dee Pty Ltd_ [2007] HCA 22](https://www.hcourt.gov.au/sites/default/files/eresources/2007/HCA/22.pdf), [118].
 [^breen_1996]: _Breen v Williams_ [1996] HCA 57; (1996) 186 CLR 71.
@@ -63,7 +63,7 @@ In this video, Rob talks about the rights he considered to [protect the IP in a 
 
 #### Copyright
 
-The term ‘copyright’ refers to the legal rights vested in the creators and publishers of an artistic, dramatic, musical or literary work, as well as sound recordings, films and broadcasts. From the moment a work comes into existence, copyright grants its creator an automatic right to copy, publish, perform and distribute the work.   
+The term ‘[copyright](/ausip/copyrightbackground/)’ refers to the legal rights vested in the creators and publishers of an artistic, dramatic, musical or literary work, as well as sound recordings, films and broadcasts. From the moment a work comes into existence, copyright grants its creator an automatic right to copy, publish, perform and distribute the work.   
 
 The main objective of copyright is to promote creativity and provide incentives to people who invest their time and talent in creating works of cultural and economic significance.
 
@@ -73,7 +73,7 @@ Over time, copyright has evolved in its scope and application. It also covers co
 
 #### Patents
 
-A patent is a grant of exclusive rights to 'exploit' a new and useful invention. An invention might be a product (such as a machine), a process (such as a method for extracting one chemical from another), or a new technical solution to an existing problem. Some software inventions may also be protected by a patent.
+A [patent](/ausip/patent-overview/) is a grant of exclusive rights to 'exploit' a new and useful invention. An invention might be a product (such as a machine), a process (such as a method for extracting one chemical from another), or a new technical solution to an existing problem. Some software inventions may also be protected by a patent.
 
 Patents are a form of registered intellectual property rights. Unlike copyright, patent rights do not automatically vest upon creation (or in this case, invention), only upon registration.
 
@@ -81,7 +81,7 @@ The objective of patent law is to recognise inventors for their inventions and e
 
 #### Trade Marks
 
-A ‘trade mark’ is a sign with which a trade or business can identify itself in the market. A trade mark helps a business to distinguish its goods or services from those of competitors in a marketplace. We commonly think of these marks as ‘logos’, but the kinds of signs that can be registered as a trade mark are much broader. A trade mark may consist of a letter, number, word, phrase, sound, smell, shape, logo, picture, movement, aspect of packaging, or a combination of these. While it is possible to register a trade mark over something like a colour or smell, it is relatively rare.
+A ‘[trade mark](/ausip/trade-mark-overview/)’ is a sign with which a trade or business can identify itself in the market. A trade mark helps a business to distinguish its goods or services from those of competitors in a marketplace. We commonly think of these marks as ‘logos’, but the kinds of signs that can be registered as a trade mark are much broader. A trade mark may consist of a letter, number, word, phrase, sound, smell, shape, logo, picture, movement, aspect of packaging, or a combination of these. While it is possible to register a trade mark over something like a colour or smell, it is relatively rare.
 
 Once registered, a trade mark gives the owner a legal right to:
 
@@ -89,16 +89,16 @@ Once registered, a trade mark gives the owner a legal right to:
 * permit others to use the mark, or sell the mark.
 
 <div markdown="block" class="box tip">
-The meaning and function of a ‘trade mark’ are different from those of a ‘company name’, ‘business name’, and ‘domain name’ or URL. A business may choose to adopt the same trade mark as its company name; however, registering a business name or a domain name does not by itself give the owner the right to stop others from adopting the same or a similar company or business name.
+The meaning and function of a ‘trade mark’ are different from those of a ‘company name’, ‘business name’, and ‘[domain name](/cyberlaw/dns/)’ or URL. A business may choose to adopt the same trade mark as its company name; however, registering a business name or a domain name does not by itself give the owner the right to stop others from adopting the same or a similar company or business name.
 </div>
 
-Not all marks, trade dress, or other branding elements are registered. Unregistered trade marks and indicia may have protection under the tort of passing off and the statutory prohibition on misleading or deceptive conduct in trade or commerce under [s 18 of the Australian Consumer Law](https://www.legislation.gov.au/C2004A00109/latest/text) (which replaced s 52 of the former *Trade Practices Act 1974* (Cth) from 1 January 2011).[^acl_s18]
+Not all marks, trade dress, or other branding elements are registered. Unregistered trade marks and indicia may have protection under the tort of [passing off](/ausip/passing-off/) and the statutory prohibition on misleading or deceptive conduct in trade or commerce under [s 18 of the Australian Consumer Law](https://www.legislation.gov.au/C2004A00109/latest/text) (which replaced s 52 of the former *Trade Practices Act 1974* (Cth) from 1 January 2011).[^acl_s18]
 
 [^acl_s18]: *Competition and Consumer Act 2010* (Cth) sch 2 (Australian Consumer Law) s 18; *Trade Practices Amendment (Australian Consumer Law) Act (No. 2) 2010* (Cth).
 
 #### Designs
 
-A design right aims to protect the outward appearance or aesthetic appeal of a product. It covers shapes, ornamentation, configuration and pattern. Designs differ from patents in that they cover how a product looks, rather than how it works.
+A [design right](/ausip/registered-designs/) aims to protect the outward appearance or aesthetic appeal of a product. It covers shapes, ornamentation, configuration and pattern. Designs differ from patents in that they cover how a product looks, rather than how it works.
 
 To qualify for registration, a design must have a commercial application or use, and must be new and distinctive compared to what has gone before. Once registered, the law gives the owner the sole right to commercially use, license or sell the design. Under [s 46 of the *Designs Act 2003* (Cth)](https://www.legislation.gov.au/C2004A01232/latest/text), design registration lasts for 5 years from the filing date, with the opportunity to renew once up to 10 years.[^design_term]
 
@@ -120,15 +120,15 @@ In addition to the four main categories of IP discussed above, there are also a 
 
 | Intellectual Property Area | Rights | Source of Law in Australia |
 |-------|------|------|
-| Copyright | to copy and distribute creative works and productions | [_Copyright Act 1968_ (Cth)](https://www.legislation.gov.au/C1968A00063/latest/text) |
-| Artist's resale royalty | to receive a 5% royalty on eligible commercial resales of visual artworks | [_Resale Royalty Right for Visual Artists Act 2009_ (Cth)](https://www.legislation.gov.au/C2009A00125/latest/text) |
-| Trade marks | to use words and symbols to identify your goods and services in trade | [_Trade Marks Act 1995_ (Cth)](https://www.legislation.gov.au/C2004A04969/latest/text) |
-| Patents | to commercially exploit an invention | [_Patents Act 1990_ (Cth)](https://www.legislation.gov.au/C2004A04014/latest/text) |
-| Design | to apply a shape or pattern to a creation | [_Designs Act 2003_ (Cth)](https://www.legislation.gov.au/C2004A01232/latest/text) |
-| Plant Breeders' Rights | to commercialise and control new plant materials | [_Plant Breeder's Rights Act 1994_ (Cth)](https://www.legislation.gov.au/C2004A04783/latest/text) |
-| Circuit designs | to copy, exploit, and create circuitry in accordance with the layout | [_Circuit Layouts Act 1989_ (Cth)](https://www.legislation.gov.au/C2004A03776/latest/text) |
-| Geographical Indications | to protect place-based names and designations for wines and goods | [_Trade Marks Act 1995_ (Cth)](https://www.legislation.gov.au/C2004A04969/latest/text); [_Wine Australia Act 2013_ (Cth)](https://www.legislation.gov.au/C2004A02362/latest/text) |
-| Trade secrets and confidential information | to prevent unauthorised use or disclosure of confidential information | Equity and contract (Breach of Confidence) |
+| [Copyright](/ausip/copyrightbackground/) | to copy and distribute creative works and productions | [_Copyright Act 1968_ (Cth)](https://www.legislation.gov.au/C1968A00063/latest/text) |
+| [Artist's resale royalty](/ausip/moralrights/#artists-resale-royalty) | to receive a 5% royalty on eligible commercial resales of visual artworks | [_Resale Royalty Right for Visual Artists Act 2009_ (Cth)](https://www.legislation.gov.au/C2009A00125/latest/text) |
+| [Trade marks](/ausip/trade-mark-overview/) | to use words and symbols to identify your goods and services in trade | [_Trade Marks Act 1995_ (Cth)](https://www.legislation.gov.au/C2004A04969/latest/text) |
+| [Patents](/ausip/patent-overview/) | to commercially exploit an invention | [_Patents Act 1990_ (Cth)](https://www.legislation.gov.au/C2004A04014/latest/text) |
+| [Design](/ausip/registered-designs/) | to apply a shape or pattern to a creation | [_Designs Act 2003_ (Cth)](https://www.legislation.gov.au/C2004A01232/latest/text) |
+| [Plant Breeders' Rights](/ausip/plant_breeders_rights/) | to commercialise and control new plant materials | [_Plant Breeder's Rights Act 1994_ (Cth)](https://www.legislation.gov.au/C2004A04783/latest/text) |
+| [Circuit designs](/ausip/copyrightsubsp3/#artistic-work) | to copy, exploit, and create circuitry in accordance with the layout | [_Circuit Layouts Act 1989_ (Cth)](https://www.legislation.gov.au/C2004A03776/latest/text) |
+| [Geographical Indications](/ausip/trade-mark-registration/) | to protect place-based names and designations for wines and goods | [_Trade Marks Act 1995_ (Cth)](https://www.legislation.gov.au/C2004A04969/latest/text); [_Wine Australia Act 2013_ (Cth)](https://www.legislation.gov.au/C2004A02362/latest/text) |
+| [Trade secrets and confidential information](/ausip/breach-of-confidence/) | to prevent unauthorised use or disclosure of confidential information | Equity and contract (Breach of Confidence) |
 
 ### Indigenous Cultural and Intellectual Property (ICIP)
 
@@ -138,7 +138,12 @@ Existing Australian statutory IP laws protect individual, time-limited creations
 
 Federal intellectual property statutes rest primarily on s 51(xviii) of the Australian Constitution, which empowers the Commonwealth Parliament to make laws with respect to "copyrights, patents of inventions and designs, and trade marks". Although early High Court authority read those categories narrowly—holding in *Attorney-General (NSW) v Brewery Employees Union of NSW* (*Union Label Case*) that workers' trade union labels did not fall within the 1900 concept of "trade marks"[^union_label]—modern constitutional doctrine rejects a static 1900 ceiling. In *The Grain Pool of Western Australia v Commonwealth*, the High Court confirmed that s 51(xviii) accommodates evolving forms of intellectual property, upholding federal plant variety and plant breeder's rights legislation as a valid exercise of the IP power.[^grain_pool]
 
-Parliament's power under s 51(xviii) operates alongside other constitutional guarantees and limits. Legislation enacted under s 51(xviii) that creates or adjusts competing statutory intellectual property rights—such as the *Circuit Layouts Act 1989* (Cth)—is generally characterised as an adjustment of rights outside the s 51(xxxi) requirement of acquisition of property on just terms, as held in *Nintendo Co Ltd v Centronics Systems Pty Ltd*.[^nintendo_hca] Similarly, in *JT International SA v Commonwealth*, the High Court held that plain-packaging restrictions preventing tobacco companies from using their trade marks and packaging copyright did not effect an acquisition of property under s 51(xxxi), because neither the Commonwealth nor any third party acquired a proprietary interest or benefit.[^jti_hca] Conversely, compulsory levies attached to IP regimes must comply with s 55 of the Constitution governing laws imposing taxation: in *Australian Tape Manufacturers Association Ltd v Commonwealth*, a statutory blank-tape "royalty" payable to a collecting society was held invalid under s 55 because the compulsory exaction constituted a tax enacted alongside non-tax provisions.[^tape_mfrs] Where Parliament reaches beyond s 51(xviii) under the nationhood or incidental power to confer broad statutory monopolies over ordinary words and expressions, *Davis v Commonwealth* further establishes that disproportionate restrictions on freedom of expression are invalid.[^davis_hca]
+Parliament's power under s 51(xviii) operates alongside other constitutional guarantees and limits:
+
+* **Adjustment of competing statutory rights (s 51(xxxi))**: Legislation enacted under s 51(xviii) that creates or adjusts competing statutory intellectual property rights—such as the *Circuit Layouts Act 1989* (Cth)—is generally characterised as an adjustment of rights outside the s 51(xxxi) requirement of acquisition of property on just terms, as held in *Nintendo Co Ltd v Centronics Systems Pty Ltd*.[^nintendo_hca]
+* **Regulation without acquisition of property (s 51(xxxi))**: Similarly, in *JT International SA v Commonwealth*, the High Court held that plain-packaging restrictions preventing tobacco companies from using their trade marks and packaging copyright did not effect an acquisition of property under s 51(xxxi), because neither the Commonwealth nor any third party acquired a proprietary interest or benefit.[^jti_hca]
+* **Compulsory levies and taxation (s 55)**: Conversely, compulsory levies attached to IP regimes must comply with s 55 of the Constitution governing laws imposing taxation: in *Australian Tape Manufacturers Association Ltd v Commonwealth*, a statutory blank-tape "royalty" payable to a collecting society was held invalid under s 55 because the compulsory exaction constituted a tax enacted alongside non-tax provisions.[^tape_mfrs]
+* **Disproportionate limits on freedom of expression**: Where Parliament reaches beyond s 51(xviii) under the nationhood or incidental power to confer broad statutory monopolies over ordinary words and expressions, *Davis v Commonwealth* further establishes that disproportionate restrictions on freedom of expression are invalid.[^davis_hca]
 
 [^union_label]: [_Attorney-General (NSW) v Brewery Employees Union of NSW_ [1908] HCA 94; (1908) 6 CLR 469](https://www.hcourt.gov.au/sites/default/files/eresources/1908/HCA/94.pdf).
 [^grain_pool]: [_The Grain Pool of Western Australia v Commonwealth_ [2000] HCA 14; (2000) 202 CLR 479](https://www.hcourt.gov.au/sites/default/files/eresources/2000/HCA/14.pdf).
@@ -160,7 +165,9 @@ Civil intellectual property proceedings in Australia are heard concurrently by t
 [^fca_ip1]: Federal Court of Australia, *Intellectual Property Practice Note (IP-1)* (7 February 2025).
 [^fcfcoa_ip]: See, for example, *Copyright Act 1968* (Cth) s 131D (excluding s 115A site-blocking applications); *Designs Act 2003* (Cth) s 83A; *Plant Breeder's Rights Act 1994* (Cth) s 56A.
 
-Intellectual property rights also interact closely with competition law. Effective 12 September 2019, Schedule 4 of the [*Treasury Laws Amendment (2018 Measures No. 5) Act 2019* (Cth)](https://www.legislation.gov.au/C2019A00015/asmade/text) repealed s 51(3) of the *Competition and Consumer Act 2010* (Cth), removing the former exemption for conditions in IP licences and assignments from Part IV cartel and anti-competitive conduct prohibitions. The Australian Competition and Consumer Commission (ACCC) issued its *Guidelines on the repeal of subsection 51(3) of the Competition and Consumer Act 2010* (30 August 2019) explaining how IP licensing, assignment, and pooling arrangements are assessed under cartel, s 45 anti-competitive agreement, and s 47 exclusive-dealing rules, as well as when notification or authorisation is available.[^accc_s51_3] The ACCC also assesses certification trade mark rules for competition and consumer impacts under Part 16 of the *Trade Marks Act 1995* (Cth) and examines digital platform market power (culminating in its *Digital Platform Services Inquiry* Final Report in March 2025). In addition, from 1 January 2026, Australia's mandatory and suspensory ACCC merger clearance regime under the [*Treasury Laws Amendment (Mergers and Acquisitions Reform) Act 2024* (Cth)](https://www.legislation.gov.au/C2024A00137/asmade/text) captures qualifying acquisitions of shares or assets, including IP portfolios.
+Intellectual property rights also interact closely with competition law. Effective 12 September 2019, Schedule 4 of the [*Treasury Laws Amendment (2018 Measures No. 5) Act 2019* (Cth)](https://www.legislation.gov.au/C2019A00015/asmade/text) repealed s 51(3) of the *Competition and Consumer Act 2010* (Cth), removing the former exemption for conditions in IP licences and assignments from Part IV cartel and anti-competitive conduct prohibitions. The Australian Competition and Consumer Commission (ACCC) issued its *Guidelines on the repeal of subsection 51(3) of the Competition and Consumer Act 2010* (30 August 2019) explaining how IP licensing, assignment, and pooling arrangements are assessed under cartel, s 45 anti-competitive agreement, and s 47 exclusive-dealing rules, as well as when notification or authorisation is available.[^accc_s51_3]
+
+The ACCC also assesses certification trade mark rules for competition and consumer impacts under Part 16 of the *Trade Marks Act 1995* (Cth) and examines digital platform market power (culminating in its *Digital Platform Services Inquiry* Final Report in March 2025). In addition, from 1 January 2026, Australia's mandatory and suspensory ACCC merger clearance regime under the [*Treasury Laws Amendment (Mergers and Acquisitions Reform) Act 2024* (Cth)](https://www.legislation.gov.au/C2024A00137/asmade/text) captures qualifying acquisitions of shares or assets, including IP portfolios.
 
 [^accc_s51_3]: Australian Competition and Consumer Commission, *Guidelines on the repeal of subsection 51(3) of the Competition and Consumer Act 2010* (30 August 2019).
 

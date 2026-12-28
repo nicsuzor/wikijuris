@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Remedies for Infringement of Copyright
-nav_order: 28
+nav_order: 29
 parent: Copyright
 grand_parent: Australian IP Law
 ---
@@ -12,7 +12,7 @@ grand_parent: Australian IP Law
 1. Table of Contents
 {:toc}
 
-The _Copyright Act 1968_ (Cth) (_CA_) provides that a copyright owner may bring an action for infringement of copyright.[^AUTOREPLACEDCAs1151ENDREPLACE] Civil remedies available to copyright owners include injunctions and either damages or an account of profits,[^ca_s115_2] alongside criminal remedies for commercial-scale infringement. These remedies are discussed in detail in this chapter.
+The _Copyright Act 1968_ (Cth) (_CA_) provides that a copyright owner may bring an action for infringement of copyright (see [Copyright Assignments and Licences](/ausip/assignlicence/#licences) on exclusive licensees).[^AUTOREPLACEDCAs1151ENDREPLACE] Civil remedies available to copyright owners include injunctions and either damages or an account of profits,[^ca_s115_2] alongside criminal remedies for commercial-scale infringement. These remedies are discussed in detail in this chapter.
 
 [^AUTOREPLACEDCAs1151ENDREPLACE]: _CA_ s 115(1)
 
@@ -79,7 +79,14 @@ The Court held that copyright had been infringed. Further, the Court assessed ad
 
 </div>
 
-Australian courts have frequently awarded substantial additional damages under s 115(4) to deter deliberate commercial copying and mark contumelious post-notice conduct—including for unauthorised publication of family photographs in a commercial book (*Corby v Allen & Unwin Pty Ltd* [2013] FCA 370), deliberate commercial copying of a competitor's printer-cartridge compatibility tables (*Dynamic Supplies Pty Ltd v Tonnex International Pty Ltd (No 3)* [2014] FCA 909), distribution of counterfeit fitness equipment and manuals (*Vertical Leisure Ltd v Skyrunner Pty Ltd* [2014] FCCA 2033), deliberate reproduction of project-home architectural plans (*Henley Arch Pty Ltd v Lucky Homes Pty Ltd* [2016] FCA 1217), unauthorised political-campaign adaptation of a popular musical work ($1,000,000 in additional damages alongside $500,000 compensatory damages in *Universal Music Publishing Pty Ltd v Palmer (No 2)* [2021] FCA 434), and deliberate copying of artistic elements in a competitor's baby-food packaging during a "benchmarking" redesign (*Aldi Foods Pty Ltd v Hampden Holdings I.P. Pty Ltd* [2026] FCAFC 103).[^add_damages_cases]
+Australian courts have frequently awarded substantial additional damages under s 115(4) to deter deliberate commercial copying and mark contumelious post-notice conduct, including:[^add_damages_cases]
+
+* unauthorised publication of family photographs in a commercial book (*Corby v Allen & Unwin Pty Ltd* [2013] FCA 370);
+* deliberate commercial copying of a competitor's printer-cartridge compatibility tables (*Dynamic Supplies Pty Ltd v Tonnex International Pty Ltd (No 3)* [2014] FCA 909);
+* distribution of counterfeit fitness equipment and manuals (*Vertical Leisure Ltd v Skyrunner Pty Ltd* [2014] FCCA 2033);
+* deliberate reproduction of project-home architectural plans (*Henley Arch Pty Ltd v Lucky Homes Pty Ltd* [2016] FCA 1217);
+* unauthorised political-campaign adaptation of a popular musical work ($1,000,000 in additional damages alongside $500,000 compensatory damages in *Universal Music Publishing Pty Ltd v Palmer (No 2)* [2021] FCA 434); and
+* deliberate copying of artistic elements in a competitor's baby-food packaging during a "benchmarking" redesign (*Aldi Foods Pty Ltd v Hampden Holdings I.P. Pty Ltd* [2026] FCAFC 103).
 
 [^add_damages_cases]: _Corby v Allen & Unwin Pty Ltd_ [2013] FCA 370; _Dynamic Supplies Pty Ltd v Tonnex International Pty Ltd (No 3)_ [2014] FCA 909; _Vertical Leisure Ltd v Skyrunner Pty Ltd_ [2014] FCCA 2033; _Henley Arch Pty Ltd v Lucky Homes Pty Ltd_ [2016] FCA 1217; _Universal Music Publishing Pty Ltd v Palmer (No 2)_ [2021] FCA 434; _Aldi Foods Pty Ltd v Hampden Holdings I.P. Pty Ltd_ [2026] FCAFC 103
 
@@ -170,7 +177,7 @@ Beginning with the first Australian site-blocking orders in *Roadshow Films Pty 
 
 ### Orphan Works: Limited Remedies (Part V Div 2AAA)
 
-Schedule 1 of the [_Copyright Amendment Act 2026_ (Cth)](https://www.legislation.gov.au/C2026A00029/asmade/text) (commenced 2 April 2026, applying prospectively to uses occurring or beginning on or after 2 April 2026) inserted Part V Division 2AAA (ss 116AAB–116AAG), creating a remedies-limitation scheme where a copyright owner could not be identified and located before an infringing use (s 116AAB).[^ca_orphan_works] Division 2AAA does not make the use non-infringing, but bars a court from awarding damages, an account of profits, additional damages, or other monetary relief (s 116AAD(2)) if the defendant discharges the onus (s 116AAD(5)) of proving all four conditions in s 116AAE:
+Schedule 1 of the [_Copyright Amendment Act 2026_ (Cth)](https://www.legislation.gov.au/C2026A00029/asmade/text) (commenced 2 April 2026, applying prospectively to uses occurring or beginning on or after 2 April 2026) inserted Part V Division 2AAA (ss 116AAB–116AAG), creating a remedies-limitation scheme where a copyright owner could not be identified and located before an infringing use (s 116AAB; compare the [safe harbours](/ausip/copyrightinfringement/#safe-harbours) scheme for qualifying service providers in Part V Division 2AA).[^ca_orphan_works] Division 2AAA does not make the use non-infringing, but bars a court from awarding damages, an account of profits, additional damages, or other monetary relief (s 116AAD(2)) if the defendant discharges the onus (s 116AAD(5)) of proving all four conditions in s 116AAE:
 
 1. a **reasonably diligent search** for the copyright owner was conducted (s 116AAE(2),(8));
 2. the search was conducted within a **reasonable period** before the infringing use (s 116AAE(3));

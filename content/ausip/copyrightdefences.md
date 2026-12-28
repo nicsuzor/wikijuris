@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Copyright Limitations and Exceptions
-nav_order: 27
+nav_order: 28
 parent: Copyright
 grand_parent: Australian IP Law
 ---
@@ -33,7 +33,7 @@ In addition, the _Copyright Act 1968_ (Cth) provides specific royalty-free excep
 
 ## Limitations, exceptions, or users' rights?
 
-The exclusive rights of copyright holders are extensive and wide reaching. As a result of these rights, there is a need for copyright law to ensure that a balance of interests is reached between private interests and public interests. This balance seeks to ensure creators are encouraged and provided incentives to create innovative materials, on the one hand, and the interests of users of copyright materials, on the other hand.
+The [exclusive rights](/ausip/copyrightinfringement/) of copyright holders are extensive and wide reaching. As a result of these rights, there is a need for copyright law to ensure that a balance of interests is reached between private interests and public interests. This balance seeks to ensure creators are encouraged and provided incentives to create innovative materials, on the one hand, and the interests of users of copyright materials, on the other hand.
 
 The Copyright Law Review Committee (CLRC), Copyright and Contract (2002) states:
 
@@ -264,15 +264,6 @@ The _Act_ provides that it is not an infringement to make a fair dealing with a 
 
 For Part IV subject matter, seeking or giving professional advice from those practitioners is covered by an outright specific exception rather than a fair dealing test.[^AUTOREPLACEDCAs104bandcENDREPLACE]
 
-### Judicial Proceedings
-
-A general exception from infringement of copyright in sound recordings, films, broadcasts and published editions applies for acts done in the course of judicial proceedings or the reporting of such proceedings[^AUTOREPLACEDCAs104aENDREPLACE] or in the course of seeking or giving professional advice from a lawyer, patent attorney or trade marks attorney.[^AUTOREPLACEDCAs104bandcENDREPLACE] The _Act_ likewise provides that any act done in relation to a literary, dramatic, musical or artistic work for the purpose of a judicial proceeding or the report of a judicial proceeding is exempted from copyright infringement.[^AUTOREPLACEDCAs431ENDREPLACE]
-
-[^AUTOREPLACEDCAs104aENDREPLACE]: _CA_ s 104(a)
-
-
-[^AUTOREPLACEDCAs431ENDREPLACE]: _CA_ s 43(1)
-
 [^AUTOREPLACEDCAs104bandcENDREPLACE]: _CA_ s 104(b) and (c)
 
 
@@ -442,10 +433,6 @@ Optus cannot rely on the "private and domestic use" defence of s111: "There is n
 In addition to allowing private users of copyright to make recordings (as discussed above in time shifting), there is also a provision which allows private users to format shift. Format shifting involves reproducing copyright content in a different format without attracting copyright infringement. An example of this would be reproducing a copy of a CD onto an iPod or other listening device.   
 
 
-{: .help }
-> Video unavailable. Please help by creating a new video on Format Shifting.
-
-
 **Video overview by Lachlan McCormick on [Format Shifting](https://www.youtube.com/watch?v=VTpMtSzNjC8).**
 
 
@@ -590,40 +577,39 @@ Sections 43A and 111A exempt temporary reproductions of works or adaptations (s 
 
 ### Public Interest and Equitable Discretion
 
-Australian law does not recognise a general common-law public-interest defence overriding statutory copyright outside the exceptions enacted in the _Copyright Act 1968_ (Cth) (in contrast to public-interest limits on equitable obligations of confidence). In _Commonwealth v John Fairfax & Sons Ltd_ [1980] HCA 44; (1980) 147 CLR 39, however, Mason J observed that equity may in narrow circumstances refuse injunctive relief for copyright infringement where restraint would suppress disclosure of serious iniquity or vital public-interest governmental matters (see also _Collier Constructions Pty Ltd v Foskett Pty Ltd_ (1990) 19 IPR 44).
+Australian law does not recognise a general common-law public-interest defence overriding statutory copyright outside the exceptions enacted in the _Copyright Act 1968_ (Cth) (in contrast to public-interest limits on [equitable obligations of confidence](/ausip/breach-of-confidence/)). In _Commonwealth v John Fairfax & Sons Ltd_ [1980] HCA 44; (1980) 147 CLR 39, however, Mason J observed that equity may in narrow circumstances refuse injunctive relief for copyright infringement where restraint would suppress disclosure of serious iniquity or vital public-interest governmental matters (see also _Collier Constructions Pty Ltd v Foskett Pty Ltd_ (1990) 19 IPR 44).
+
+### Judicial Proceedings
+
+A general exception from infringement of copyright in sound recordings, films, broadcasts and published editions applies for acts done in the course of judicial proceedings or the reporting of such proceedings.[^AUTOREPLACEDCAs104aENDREPLACE] The _Act_ likewise provides that any act done in relation to a literary, dramatic, musical or artistic work for the purpose of a judicial proceeding or the report of a judicial proceeding is exempted from copyright infringement.[^AUTOREPLACEDCAs431ENDREPLACE]
+
+[^AUTOREPLACEDCAs104aENDREPLACE]: _CA_ s 104(a)
+
+[^AUTOREPLACEDCAs431ENDREPLACE]: _CA_ s 43(1)
 
 ### Other Specific, Royalty Free Exceptions
 
 Other specific, royalty-free exceptions include:
 
-The performance of a literary, dramatic or musical work or playing a sound recording or film in the course of non-profit educational instruction will not infringe copyright where the audience is limited to persons taking part in the instruction or directly connected with the place of instruction.[^AUTOREPLACEDCAs28ENDREPLACE] Under amendments made by Schedule 2 of the [_Copyright Amendment Act 2026_ (Cth)](https://www.legislation.gov.au/C2026A00029/asmade/text) (commenced 2 April 2026 and applying prospectively), s 28(8)–(10) extends this exception beyond physical classrooms to remote and hybrid instruction conducted using technology—provided remote participants take part at the same or substantially the same time as the instruction is given—and treats parents, guardians, or others assisting an instructor or student as taking part in the instruction. Similarly, the public performance of a literary, dramatic or musical work or an adaptation of such a work, by the use of reception equipment or a record, at a "premises where people reside or sleep, as part of the amenities provided exclusively for residents or inmates of the premises or for those residents or inmates and their guests" will not be infringing.[^AUTOREPLACEDCAs46seealsos1061inrespectofsoundrecordingsENDREPLACE]
-
+* **Non-profit educational instruction (s 28)**: The performance of a literary, dramatic or musical work or playing a sound recording or film in the course of non-profit educational instruction will not infringe copyright where the audience is limited to persons taking part in the instruction or directly connected with the place of instruction.[^AUTOREPLACEDCAs28ENDREPLACE] Under amendments made by Schedule 2 of the [_Copyright Amendment Act 2026_ (Cth)](https://www.legislation.gov.au/C2026A00029/asmade/text) (commenced 2 April 2026 and applying prospectively), s 28(8)–(10) extends this exception beyond physical classrooms to remote and hybrid instruction conducted using technology—provided remote participants take part at the same or substantially the same time as the instruction is given—and treats parents, guardians, or others assisting an instructor or student as taking part in the instruction.
+* **Residential amenities (ss 46, 106(1))**: The public performance of a literary, dramatic or musical work or an adaptation of such a work, by the use of reception equipment or a record, at a "premises where people reside or sleep, as part of the amenities provided exclusively for residents or inmates of the premises or for those residents or inmates and their guests" will not be infringing.[^AUTOREPLACEDCAs46seealsos1061inrespectofsoundrecordingsENDREPLACE]
+* **Publicly situated buildings and sculptures (ss 65, 66)**: It is not an infringement to photograph, paint, draw, film or include in a television broadcast a building, a model of a building, a sculpture or a work of artistic craftsmanship which is permanently displayed in a public place or in premises open to the public.[^AUTOREPLACEDCAss65and66ENDREPLACE]
+* **Incidental inclusion in film or broadcast (s 67)**: Copyright in an artistic work is not infringed if the work is included in a film or television broadcast, incidentally to the principal matters represented in the film or broadcast.[^AUTOREPLACEDCAs67ENDREPLACE]
+* **Public reading or recitation of reasonable extracts (s 45)**: It is not an infringement to read or recite in public or to include in a sound or television broadcast of a reading or recitation, a reasonable length extract from a published literary or dramatic work or an adaptation of such a work, as long as the work is given sufficient acknowledgement.[^AUTOREPLACEDCAs45ENDREPLACE]
+* **Subsequent artistic works by the same creator (s 72)**: Copyright in an artistic work is not infringed by the creator of that work if he or she makes a later artistic work which does not repeat or imitate the main design of the earlier work.[^AUTOREPLACEDCAs72ENDREPLACE]
+* **Reconstruction of buildings (s 73)**: Where there is copyright in a building, copyright is not infringed by reconstructing it.[^AUTOREPLACEDCAs73ENDREPLACE]
 
 [^AUTOREPLACEDCAs28ENDREPLACE]: _CA_ s 28
 
 [^AUTOREPLACEDCAs46seealsos1061inrespectofsoundrecordingsENDREPLACE]: _CA_ s 46 – see also s 106(1) in respect of sound recordings
 
-
-It is not an infringement to photograph, paint, draw, film or include in a television broadcast a building, a model of a building, a sculpture or a work of artistic craftsmanship which is permanently displayed in a public place or in premises open to the public.[^AUTOREPLACEDCAss65and66ENDREPLACE]
-
-
 [^AUTOREPLACEDCAss65and66ENDREPLACE]: _CA_ ss 65 and 66
-
-Copyright in an artistic work is not infringed if the work is included in a film or television broadcast, incidentally to the principal matters represented in the film or broadcast.[^AUTOREPLACEDCAs67ENDREPLACE]  It is also not an infringement to read or recite in public or to include in a sound or television broadcast of a reading or recitation, a reasonable length extract from a published literary or dramatic work or an adaptation of such a work, as long as the work is given sufficient acknowledgement.[^AUTOREPLACEDCAs45ENDREPLACE]
-
 
 [^AUTOREPLACEDCAs67ENDREPLACE]: _CA_ s 67
 
 [^AUTOREPLACEDCAs45ENDREPLACE]: _CA_ s 45
 
-
-Copyright in an artistic work is not infringed by the creator of that work if he or she makes a later artistic work which does not repeat or imitate the main design of the earlier work.[^AUTOREPLACEDCAs72ENDREPLACE]
-
-
 [^AUTOREPLACEDCAs72ENDREPLACE]: _CA_ s 72
-
-Where there is copyright in a building, copyright is not infringed by reconstructing it.[^AUTOREPLACEDCAs73ENDREPLACE]
-
 
 [^AUTOREPLACEDCAs73ENDREPLACE]: _CA_ s 73
 

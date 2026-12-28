@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Moral Rights and Performers Rights
-nav_order: 29
+title: Moral Rights and Performers' Rights
+nav_order: 30
 parent: Copyright
 grand_parent: Australian IP Law
 ---
 
-# Moral Rights and Performers Rights
+# Moral Rights and Performers' Rights
 {: .no_toc }
 
 1. Table of Contents
@@ -30,7 +30,7 @@ While the *Copyright Act 1968* (Cth) as originally enacted contained statutory d
 
 **Video overview by Nicolas Suzor on [Moral Rights](https://www.youtube.com/watch?v=Zg_pPoz2BXY&index=6&list=PLa0bKPnUKQrzsxtMxKxWy_Ed2KWNs-s0u).**
 
-## Rights Granted to Authors
+## Moral Rights of Authors and Performers
 
 ### Right of Attribution
 
@@ -107,9 +107,6 @@ The _Act_ sets out factors to be taken into account in determining whether the a
 * whether the work was created in the course of employment or under a contract of service; and
 * if there are two or more authors or co-performers, their views about the failure to attribute or derogatory treatment.
 
-{: .help }
-> Video unavailable. Please help by creating a new video on Moral Rights and Reasonableness.
-
 **Video overview by Courtney Steffens on [Moral Rights and Reasonableness](https://www.youtube.com/watch?v=mlfjVQYif3s)**
 
 ## Consent and Assignment
@@ -118,7 +115,7 @@ Australian law does not provide for a general waiver of moral rights; instead, P
 
 In *McCallum v Projector Films Pty Ltd (Liability)* [2026] FCA 173 (and final orders in *McCallum v Projector Films Pty Ltd* [2026] FCA 653), the Federal Court confirmed that a cinematograph film's principal director holds statutory attribution and false-attribution rights under Part IX and held that broad, pre-creation blanket moral-rights waiver clauses in commercial engagement agreements failed to satisfy the statutory genuine-consent requirements in ss 195AW–195AWA.[^mccallum_2026]
 
-Moral rights cannot be assigned. Even after the economic rights in copyright have been assigned, the creator retains their moral rights (ss 195AN(3), 195ANB(3)).
+Moral rights cannot be assigned. Even after the economic rights in copyright have been [assigned](/ausip/assignlicence/), the creator retains their moral rights (ss 195AN(3), 195ANB(3)).
 
 [^mr_consent]: _Copyright Act 1968_ (Cth) ss 195AW, 195AWA, 195AWB, 195AXJ, 195AXK.
 [^mccallum_2026]: _McCallum v Projector Films Pty Ltd (Liability)_ [2026] FCA 173; _McCallum v Projector Films Pty Ltd_ [2026] FCA 653.
@@ -127,27 +124,38 @@ Moral rights cannot be assigned. Even after the economic rights in copyright hav
 
 Australian moral rights litigation illustrates how courts assess attribution, false attribution, derogatory treatment, and reasonableness, alongside comparative decisions from other jurisdictions. Moral rights are loosely derived from the French system of *droit moral*; while foreign authorities do not bind Australian courts, they illustrate the kinds of alteration or contextual treatment that can affect an author's honour or reputation.
 
-In *Meskenas v ACP Publishing Pty Ltd* [2006] FMCA 1136—the first Australian decision awarding moral-rights damages—a magazine published a photograph depicting the late cardiac surgeon Dr Victor Chang standing beside a portrait of himself painted by Vladas Meskenas, while erroneously crediting the painting to another artist. Although Meskenas did not own copyright in the painting, the Federal Magistrates Court held that the publisher infringed both his right of attribution and his right against false attribution, awarding moral-rights damages for distress and lack of timely correction.[^meskenas_2006]
+{: .example }
+> **_Meskenas v ACP Publishing Pty Ltd_ [2006] FMCA 1136**
+>
+> In *Meskenas v ACP Publishing Pty Ltd* [2006] FMCA 1136—the first Australian decision awarding moral-rights damages—a magazine published a photograph depicting the late cardiac surgeon Dr Victor Chang standing beside a portrait of himself painted by Vladas Meskenas, while erroneously crediting the painting to another artist. Although Meskenas did not own copyright in the painting, the Federal Magistrates Court held that the publisher infringed both his right of attribution and his right against false attribution, awarding moral-rights damages for distress and lack of timely correction.[^meskenas_2006]
 
 [^meskenas_2006]: _Meskenas v ACP Publishing Pty Ltd_ [2006] FMCA 1136.
 
-The case of [Perez & Ors v Fernandez](http://classic.austlii.edu.au/au/cases/cth/FMCA/2012/2.html) involved Armando Perez ("Pitbull"), the US-based author and performer of the song "Bon, Bon". Fernandez, a Perth-based DJ and promoter ("DJ Suave"), had planned to host Perez on an Australian tour, and Perez had recorded a promotional audio drop referring to Fernandez. After the tour fell through, Fernandez deleted a prominent part of the song and spliced in the promotional audio drop so as to make it appear that Fernandez was endorsed within the song itself, streaming the altered version online.
-
-The Federal Magistrates Court (now the Federal Circuit and Family Court of Australia (Division 2)) held that the altered track infringed Perez's right of integrity (awarding $10,000 in moral-rights damages alongside copyright damages) because:
-
-* splicing the promotional drop into the song was a material alteration or distortion;
-* it was prejudicial to Perez's honour and reputation, both because it created a false association suggesting Perez endorsed Fernandez after their commercial breakdown—causing Perez anger and distress (a subjective factor) and undermining the careful control recording artists exercise over commercial associations (an objective factor)—and because listeners familiar with Perez's work would perceive the alteration as mocking Perez to promote Fernandez at his expense; and
-* Fernandez's conduct was not reasonable in the circumstances.[^perez_fernandez]
+{: .example }
+> **_Perez & Ors v Fernandez_ [2012] FMCA 2; (2012) 260 FLR 1**
+>
+> The case of [Perez & Ors v Fernandez](http://classic.austlii.edu.au/au/cases/cth/FMCA/2012/2.html) involved Armando Perez ("Pitbull"), the US-based author and performer of the song "Bon, Bon". Fernandez, a Perth-based DJ and promoter ("DJ Suave"), had planned to host Perez on an Australian tour, and Perez had recorded a promotional audio drop referring to Fernandez. After the tour fell through, Fernandez deleted a prominent part of the song and spliced in the promotional audio drop so as to make it appear that Fernandez was endorsed within the song itself, streaming the altered version online.
+>
+> The Federal Magistrates Court (now the Federal Circuit and Family Court of Australia (Division 2)) held that the altered track infringed Perez's right of integrity (awarding $10,000 in moral-rights damages alongside copyright damages) because:
+>
+> * splicing the promotional drop into the song was a material alteration or distortion;
+> * it was prejudicial to Perez's honour and reputation, both because it created a false association suggesting Perez endorsed Fernandez after their commercial breakdown—causing Perez anger and distress (a subjective factor) and undermining the careful control recording artists exercise over commercial associations (an objective factor)—and because listeners familiar with Perez's work would perceive the alteration as mocking Perez to promote Fernandez at his expense; and
+> * Fernandez's conduct was not reasonable in the circumstances.[^perez_fernandez]
 
 [^perez_fernandez]: _Perez & Ors v Fernandez_ [2012] FMCA 2; (2012) 260 FLR 1.
 
-The earlier decision in [Schott Musik International GmbH v Colossal Records of Australia Pty Ltd](http://classic.austlii.edu.au/au/cases/cth/FCA/1997/531.html)[^schott_musik] involved a techno remix of Carl Orff's classical choral work *Carmina Burana* and examined whether the remix "debased" the original work. Before the enactment of comprehensive moral rights in 2000, s 55(2) of the _Copyright Act 1968_ (Cth) denied the statutory recording licence for musical works if an adaptation "debased" the original work.
+{: .example }
+> **_Schott Musik International GmbH v Colossal Records of Australia Pty Ltd_ [1997] FCA 531**
+>
+> The earlier decision in [Schott Musik International GmbH v Colossal Records of Australia Pty Ltd](http://classic.austlii.edu.au/au/cases/cth/FCA/1997/531.html)[^schott_musik] involved a techno remix of Carl Orff's classical choral work *Carmina Burana* and examined whether the remix "debased" the original work. Before the enactment of comprehensive moral rights in 2000, s 55(2) of the _Copyright Act 1968_ (Cth) denied the statutory recording licence for musical works if an adaptation "debased" the original work.
+>
+> The Federal Court held that a wide approach should be taken, having regard to the broad spectrum of community tastes and values. At first instance, Tamberlin J considered that "[t]he term 'debase' calls for a value judgment based on a significant lowering in integrity, value, esteem or quality of the work", and concluded that the techno remix did not debase *Carmina Burana*—noting the absence of any reduction in the value of the original, the lack of "any widespread perception of reduction in quality, rank or dignity", evidence that interest and sales of the original may have increased, and that the remix "preserves substantial and essential elements of the original intact, communicates a powerful exuberance and rhythmic character quite consistent with the character of the work".
+>
+> On appeal, the Full Federal Court dismissed the challenge, articulating overlapping formulations: Wilcox J stated that "the adaptation must be so lacking in integrity or quality that it can properly be said to have degraded the original work", while Lindgren J observed that "another... way of formulating this question is to ask whether the allegedly infringing arrangement is an impermissible distortion, mutilation or other modification of the musical work. Of course the word 'impermissible' itself invokes questions of evaluation and degree". The Full Court emphasised that "'debase' is a strong term which requires much more than an opinion, even an expert opinion, that the adaptation is musically inferior".
 
 [^schott_musik]: _Schott Musik International GmbH v Colossal Records of Australia Pty Ltd_ (1996) 71 FCR 37 (first instance); [1997] FCA 531 (Full Court).
 
-The Federal Court held that a wide approach should be taken, having regard to the broad spectrum of community tastes and values. At first instance, Tamberlin J considered that "[t]he term 'debase' calls for a value judgment based on a significant lowering in integrity, value, esteem or quality of the work", and concluded that the techno remix did not debase *Carmina Burana*—noting the absence of any reduction in the value of the original, the lack of "any widespread perception of reduction in quality, rank or dignity", evidence that interest and sales of the original may have increased, and that the remix "preserves substantial and essential elements of the original intact, communicates a powerful exuberance and rhythmic character quite consistent with the character of the work".
-
-On appeal, the Full Federal Court dismissed the challenge, articulating overlapping formulations: Wilcox J stated that "the adaptation must be so lacking in integrity or quality that it can properly be said to have degraded the original work", while Lindgren J observed that "another... way of formulating this question is to ask whether the allegedly infringing arrangement is an impermissible distortion, mutilation or other modification of the musical work. Of course the word 'impermissible' itself invokes questions of evaluation and degree". The Full Court emphasised that "'debase' is a strong term which requires much more than an opinion, even an expert opinion, that the adaptation is musically inferior".
+### Comparative International Illustrations
 
 <div markdown="block" class="box  case">
 ##### _Buffet v Fersing_ (1962) D Jur 570 (Fr)
@@ -180,7 +188,7 @@ In 2003, the UK High Court found that there was no infringement of moral rights 
 
 ## Remedies
 
-Under s 195AZA(1) (for authors) and s 195AZGC(1) (for performers) of the *Copyright Act 1968* (Cth), a court may grant any one or more of five statutory remedies for infringement of moral rights:[^mr_remedies]
+Under s 195AZA(1) (for authors) and s 195AZGC(1) (for performers) of the *Copyright Act 1968* (Cth), a court may grant any one or more of five statutory remedies for infringement of moral rights (compare [Remedies for Infringement of Copyright](/ausip/copyrightremedies/)):[^mr_remedies]
 
 * an injunction (subject to such terms as the court thinks fit);
 * damages for loss resulting from the infringement;
@@ -226,7 +234,7 @@ The 2026 Act establishes a single statutory framework empowering the Minister to
 
 Part IX of the *Copyright Act 1968* (Cth) protects individual authors and performers rather than community custodianship of traditional cultural expressions. A 2003 Exposure Draft proposal for Indigenous communal moral rights under the *Copyright Act* was never enacted.
 
-In December 2022, the Productivity Commission's *Aboriginal and Torres Strait Islander Visual Arts and Crafts* study report concluded that existing intellectual property statutes inadequately protect Indigenous Cultural and Intellectual Property (**ICIP**) and recommended stand-alone legislation recognising First Nations traditional owners' rights.[^pc_icip] Under the National Cultural Policy *Revive* (January 2023), the Australian Government committed to developing stand-alone First Nations ICIP legislation, and in January 2025 appointed an eight-member First Nations Expert Working Group to co-design legislative options.[^ofta_icip] The broader intersection between Australian intellectual property law and First Nations cultural rights is outlined in [Introduction to Intellectual Property](../intro-ip/).
+In December 2022, the Productivity Commission's *Aboriginal and Torres Strait Islander Visual Arts and Crafts* study report concluded that existing intellectual property statutes inadequately protect Indigenous Cultural and Intellectual Property (**ICIP**) and recommended stand-alone legislation recognising First Nations traditional owners' rights.[^pc_icip] Under the National Cultural Policy *Revive* (January 2023), the Australian Government committed to developing stand-alone First Nations ICIP legislation, and in January 2025 appointed an eight-member First Nations Expert Working Group to co-design legislative options.[^ofta_icip] The broader intersection between Australian intellectual property law and First Nations cultural rights is outlined in [Introduction to Intellectual Property](/ausip/intro-ip/).
 
 [^pc_icip]: Productivity Commission, *Aboriginal and Torres Strait Islander Visual Arts and Crafts* (Study Report, December 2022) (<https://www.pc.gov.au/inquiries-and-research/indigenous-arts/report/>).
 [^ofta_icip]: Office for the Arts, *Protecting First Nations Traditional Knowledge and Traditional Cultural Expressions* (<https://www.arts.gov.au/what-we-do/indigenous-arts-and-languages/protecting-first-nations-traditional-knowledge-and-traditional-cultural-expressions>); National Indigenous Australians Agency, *Expert Working Group on Indigenous Cultural and Intellectual Property* (28 January 2025) (<https://www.indigenous.gov.au/news/expert-working-group-indigenous-cultural-and-intellectual-property>).
