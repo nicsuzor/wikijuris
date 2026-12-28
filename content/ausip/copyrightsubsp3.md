@@ -19,7 +19,7 @@ grand_parent: Australian IP Law
 
 In this section, you will learn when copyright subsists in various types of material.
 
-Copyright protection in the _Copyright Act 1968_ (Cth), (_CA_) is split between original works (Part III) and "subject matter other than works" (Part IV). Original works include literary, dramatic, musical or artistic works. Subject matter other than works includes sound recordings, films, broadcasts and published editions.[^ca_s10]
+Copyright protection in the _Copyright Act 1968_ (Cth), (_CA_) is split between original works (Part III) and ["subject matter other than works" (Part IV)](/ausip/copyrightsubsp4/). Original works include literary, dramatic, musical or artistic works. Subject matter other than works includes sound recordings, films, broadcasts and published editions.[^ca_s10]
 
 
 [^ca_s10]: _CA_ s 10
@@ -134,7 +134,7 @@ Examples of literary works include:
 
 #### Headlines, Titles and Names
 
-Copyright does not normally subsist in titles and names. Generally, titles and single words are better protected through trade mark law and passing off than copyright.
+Copyright does not normally subsist in titles and names. Generally, titles and single words are better protected through [trade mark law](/ausip/trade-mark-registration/) and [passing off](/ausip/passing-off/) than copyright.
 
 **Video overview by Kylie Pappalardo on [Copyright in Headlines, Titles and Names.](https://www.youtube.com/watch?v=rwKiQzl1Hw4&list=PLL6gyWv948RU57yYR5ruBZ9tF7pZ_aEra&index=6)**
 
@@ -235,7 +235,7 @@ Databases are also protected as literary works. However, court cases have establ
 * the work must originate from one or more identifiable human authors rather than a purely automated machine process; and
 * those authors must exercise independent intellectual effort directed to the particular form of expression.
 
-These requirements apply because data compilations frequently consist of pure facts or information arranged in a functional order, and pure facts remain free for the public to use unless human authors contribute original selection, presentation, or arrangement. Applying these principles in *Acohs Pty Ltd v Ucorp Pty Ltd*, the Federal Court and Full Federal Court held that HTML source code and material safety data sheet compilations generated automatically by software from database fields lacked copyright subsistence because the resulting output did not originate from the independent intellectual effort of human authors (while also rejecting an expansive implied licence over third-party reuse of transcribed sheets).[^acohs_2012]
+These requirements apply because data compilations frequently consist of pure facts or information arranged in a functional order, and pure facts remain free for the public to use unless human authors contribute original selection, presentation, or arrangement. Applying these principles in *Acohs Pty Ltd v Ucorp Pty Ltd*, the Federal Court and Full Federal Court held that HTML source code and material safety data sheet compilations generated automatically by software from database fields lacked copyright subsistence because the resulting output did not originate from the independent intellectual effort of human authors (while also rejecting an expansive implied licence over third-party reuse of transcribed sheets; see further [Artificial Intelligence: Authorship](/cyberlaw/artificial_intelligence/#authorship)).[^acohs_2012]
 
 [^acohs_2012]: _Acohs Pty Ltd v Ucorp Pty Ltd_ [2010] FCA 577; affirmed _Acohs Pty Ltd v Ucorp Pty Ltd_ [2012] FCAFC 16.
 
@@ -300,7 +300,7 @@ The schedule of the fireworks display would not be such a work, since the reduct
 
 >"It is, one would think, common place in at least a half of the present decade that firework shows with music are planned. It has never been suggested to my knowledge, and there is no reported case in which the matter has been subjected to legal analysis which has suggested that copyright subsists in a fireworks show set to music just because the sequence of events is scripted. That does not mean that copyright might not exist. It may merely be the result either of difficulties of enforcing the non filming of such events or it may be that no one has thought deeply about the issue. At the heart of the problem may well be that copyright is a monopolistic right existing not to protect ideas as such but the physical manifestation of some original literary, artistic or dramatic work".
 
-The ABC could have potentially used the fair dealing exception of reporting the news in this instance.
+The ABC could have potentially used the [fair dealing exception of reporting the news](/ausip/copyrightdefences/) in this instance.
 </div>
 
 ### Musical Work
@@ -316,7 +316,7 @@ Under s 10(1), "artistic work" is defined exhaustively to mean paintings, sculpt
 [^circuit_layouts]: *Circuit Layouts Act 1989* (Cth) s 5 (definition of "circuit layout").
 
 
-**Copyright in Paintings**
+#### Copyright in Paintings
 
 The case of _Merchandising Corp of America v Harpbond_[^AUTOREPLACED1983FSR32ENDREPLACE] outlines the copyright which subsists in paintings.
 
@@ -525,122 +525,118 @@ While the Full Federal Court in *Desktop Marketing* (below) initially declined t
 
 [^icetv_feist]: *IceTV Pty Limited v Nine Network Australia Pty Limited* [2009] HCA 14; (2009) 239 CLR 458, [48], [52], [187]–[188].
 
-##### _Desktop Marketing Systems Pty Ltd v Telstra Corp Ltd_ [2002] FCAFC 112
-
-In the case of [_Desktop Marketing Systems Pty Ltd v Telstra Corp Ltd_](http://classic.austlii.edu.au/au/cases/cth/FCAFC/2002/112.html), Telstra published the Yellow Pages and the White Pages. Desktop Marketing produced and sold phone directories on CD-ROMs of varying levels of sophistication with White and Yellow Pages listings, which could be searched in different ways by name, address, postcode, industry, and the like. The data used to produce the CD-ROMs were taken from Telstra’s phone books and re-keyed by a team of workers in the Philippines. Desktop Marketing also used Telstra’s headings, though it added its own search software.
-
-Held, copyright subsisted in Telstra’s White Pages and Yellow Pages directories, and that copyright had been infringed.
-
-Factual compilations may be protected merely on the basis that substantial labour and expense has been devoted to their creation.  This was true even of a "whole of universe" compilation such as the White Pages, where there was no element of selectivity in the organisation or presentation of the data, and even though the labour and expense here had not so much gone into the “collection” of the data (which was in fact simply received from subscribers) as into the development of systems for its verification and storage.
-
-The court noted that it was open to Desktop Marketing to obtain all the facts contained in the Telstra directories by its own independent inquiry, and produce its own compilation of the results. As long as there had been no copying of Telstra’s product by Desktop Marketing, there would be no copyright infringement.  
-
-  * See Lindgren J at 472-478 and Sackville J at 539.
-
-Full Federal Court held that a compilation would attract copyright protection if:
-
-* It was produced as a result of the exercise of skill, judgment or knowledge in the selection, presentation or arrangement of material; or
-
-* It required the investment of substantial labour or expense in collecting the material included in the compilation (the "sweat of the brow" approach).
-
-*(Note: following *IceTV* [2009] HCA 14, this second "sweat of the brow" limb—relying on labour or expense alone without independent intellectual effort directed to the form of expression—can no longer be relied upon as good law.)*
-
-Clearly Telstra incurred significant labour and expense in collecting, verifying, and collating the directories. The Full Court considered that this labour interest ("sweat of the brow") ought to be protected against misappropriation.
-
-
-**Important:** While Desktop Marketing has not been explicitly overruled, it must now be treated with caution.
-
-
-#####  _IceTV Pty Limited v Nine Network Australia Pty Limited_  (2009) 239 CLR 458
-
-
-In the case of [IceTV Pty Limited v Nine Network Australia Pty Limited](https://www.hcourt.gov.au/sites/default/files/eresources/2009/HCA/14.pdf) Channel 9 created a Weekly Schedule of television programmes to be broadcast each week. They alleged that each Weekly Schedule was a compilation, and therefore a literary work under the _Copyright Act_, and that IceTV had infringed copyright by taking part of the time and title information from the Aggregated Guides (guides produced by third party Aggregators, authorised by Nine and to whom Nine provides the Weekly Schedule) and including it in their own (electronic) guide, the "IceGuide".
-
-
-The Weekly Schedule consisted of a spreadsheet with the details of dates, titles, start and finish times of television programs ("time and title information"); additional details such as episode titles, episode numbers, currency information, program formats, classification, etc; and short synopses of the TV programs.
-
-
-IceTV conceded originality at first instance(!).
-
-  * The High Court's discussion on originality, in terms of subsistence, was accordingly strictly obiter dicta
-
-  * However, originality was discussed in terms of infringement.
-
-
-French CJ, Crennan and Kiefel JJ at [42]-[43]:
-
-> "The expression of the time and title information, in respect of each programme, is not a form of expression which requires particular mental effort or exertion. The way in which the information can be conveyed is very limited. Expressing a title of a programme to be broadcast merely requires knowledge of the title, generally bestowed by the producer of the programme rather than by a broadcaster of it. Expressing the time at which a programme is broadcast, for public consumption, can only practically be done in words or figures relating to a 12 or 24-hour time cycle for a day. The authors of the Weekly Schedule (or the Nine Database) had little, if any, choice in the particular form of expression adopted, as that expression was essentially dictated by the nature of the information. The expression lacks the requisite originality (in the sense explained) for the part to constitute a substantial part.
+{: .example }
+> **_Desktop Marketing Systems Pty Ltd v Telstra Corp Ltd_ [2002] FCAFC 112**
 >
+> In the case of [_Desktop Marketing Systems Pty Ltd v Telstra Corp Ltd_](http://classic.austlii.edu.au/au/cases/cth/FCAFC/2002/112.html), Telstra published the Yellow Pages and the White Pages. Desktop Marketing produced and sold phone directories on CD-ROMs of varying levels of sophistication with White and Yellow Pages listings, which could be searched in different ways by name, address, postcode, industry, and the like. The data used to produce the CD-ROMs were taken from Telstra’s phone books and re-keyed by a team of workers in the Philippines. Desktop Marketing also used Telstra’s headings, though it added its own search software.
 >
-> Counsel for Nine sought to place importance upon the production not only of time and title information in respect of each programme, but also of the chronological arrangement of the time and title information for various programmes. Whether a selection or arrangement of elements constitutes a substantial part of a work depends on the degree of originality of that selection or arrangement. In this case, a chronological arrangement of times at which programmes will be broadcast is obvious and prosaic, and plainly lacks the requisite originality.
+> Held, copyright subsisted in Telstra’s White Pages and Yellow Pages directories, and that copyright had been infringed.
 >
+> Factual compilations may be protected merely on the basis that substantial labour and expense has been devoted to their creation.  This was true even of a "whole of universe" compilation such as the White Pages, where there was no element of selectivity in the organisation or presentation of the data, and even though the labour and expense here had not so much gone into the “collection” of the data (which was in fact simply received from subscribers) as into the development of systems for its verification and storage.
 >
-> These considerations lead to the conclusion that the part of the Weekly Schedule (or the Nine Database) alleged to have been reproduced was not a substantial part."
-
-
-French CJ, Crennan and Kiefel JJ also stated at [48], [52] (in obiter):
-
-> "It may be that too much has been made, in the context of subsistence, of the kind of skill and labour which must be expended by an author for a work to be an "original" work. The requirement of the Act is only that the work originates with an author or joint authors from some independent intellectual effort. Be that as it may, as noted previously, since the subsistence of copyright need not be considered in this appeal, the relevance of skill and labour to that inquiry need not be considered further".
+> The court noted that it was open to Desktop Marketing to obtain all the facts contained in the Telstra directories by its own independent inquiry, and produce its own compilation of the results. As long as there had been no copying of Telstra’s product by Desktop Marketing, there would be no copyright infringement.  
 >
+> * See Lindgren J at 472-478 and Sackville J at 539.
 >
-> "Rewarding skill and labour in respect of compilations without any real consideration of the productive effort directed to coming up with a particular form of expression of information can lead to error. The error is of a kind which might enable copyright law to be employed to achieve anti-competitive behaviour of a sort not contemplated by the balance struck in the Act between the rights of authors and the entitlements of the reading public."
-
-
-Gummow, Hayne and Heydon JJ stated (at [157]-[160]):
-
-> "The issue requiring the comparison between what was taken and the whole of the work in suit may be distorted by a mediation, inspired by *Desktop Marketing*, upon the protection given by the Act against misappropriation of any investment of skill and labour by the author. In the present case, the temptation then is to classify the slivers [of information] each as original literary works…
+> Full Federal Court held that a compilation would attract copyright protection if:
 >
+> * It was produced as a result of the exercise of skill, judgment or knowledge in the selection, presentation or arrangement of material; or
 >
-> … the more remote the level of abstraction of the "interest", the greater the risk of protecting the “ideas” of the author rather than their fixed expression.”
-
-
-Gummow, Hayne and Heydon JJ accepted the submission by IceTV that the originality of the Weekly Schedule "lay not in the provision of time and title information, but in the selection and presentation of that information together with additional programme information and synopses, to produce a composite whole" ([152]). Accordingly, like French CJ and Crennan and Kiefel JJ, they found that IceTV had not reproduced a substantial part of Nine’s original copyright work.
-
-An important obiter remark was made by Gummow, Hayne and Heydon JJ immediately following their conclusion:
-
-> "One final point should be made. This concerns the submission by the Digital Alliance that this Court consider the Full Court’s decision in Desktop Marketing and, to the contrary of Desktop Marketing, affirm that there must be some “creative spark" or exercise of “skill and judgment” before a work is sufficiently “original” for the subsistence of copyright.
+> * It required the investment of substantial labour or expense in collecting the material included in the compilation (the "sweat of the brow" approach).
 >
+> *(Note: following *IceTV* [2009] HCA 14, this second "sweat of the brow" limb—relying on labour or expense alone without independent intellectual effort directed to the form of expression—can no longer be relied upon as good law.)*
 >
-> It is by no means apparent that the law even before the 1911 Act was to any different effect to that for which the Digital Alliance contends. It may be that the reasoning in Desktop Marketing with respect to compilations is out of line with the understanding of copyright law over many years. These reasons explain the need to treat with some caution the emphasis in Desktop Marketing upon "labour and expense" per se and upon misappropriation. However, in the light of the admission of Ice that the Weekly Schedule was an original literary work, this is not an appropriate occasion to take any further the subject of originality in copyright works.”
+> Clearly Telstra incurred significant labour and expense in collecting, verifying, and collating the directories. The Full Court considered that this labour interest ("sweat of the brow") ought to be protected against misappropriation.
+>
+> **Important:** While Desktop Marketing has not been explicitly overruled, it must now be treated with caution.
 
-##### _Telstra Corporation Ltd v Phone Directories Company Pty Ltd_ [2010] FCAFC 149; (2010) 194 FCR 142
+{: .example }
+> **_IceTV Pty Limited v Nine Network Australia Pty Limited_ (2009) 239 CLR 458**
+>
+> In the case of [IceTV Pty Limited v Nine Network Australia Pty Limited](https://www.hcourt.gov.au/sites/default/files/eresources/2009/HCA/14.pdf) Channel 9 created a Weekly Schedule of television programmes to be broadcast each week. They alleged that each Weekly Schedule was a compilation, and therefore a literary work under the _Copyright Act_, and that IceTV had infringed copyright by taking part of the time and title information from the Aggregated Guides (guides produced by third party Aggregators, authorised by Nine and to whom Nine provides the Weekly Schedule) and including it in their own (electronic) guide, the "IceGuide".
+>
+> The Weekly Schedule consisted of a spreadsheet with the details of dates, titles, start and finish times of television programs ("time and title information"); additional details such as episode titles, episode numbers, currency information, program formats, classification, etc; and short synopses of the TV programs.
+>
+> IceTV conceded originality at first instance(!).
+>
+> * The High Court's discussion on originality, in terms of subsistence, was accordingly strictly obiter dicta
+>
+> * However, originality was discussed in terms of infringement.
+>
+> French CJ, Crennan and Kiefel JJ at [42]-[43]:
+>
+> {: .quote }
+> > "The expression of the time and title information, in respect of each programme, is not a form of expression which requires particular mental effort or exertion. The way in which the information can be conveyed is very limited. Expressing a title of a programme to be broadcast merely requires knowledge of the title, generally bestowed by the producer of the programme rather than by a broadcaster of it. Expressing the time at which a programme is broadcast, for public consumption, can only practically be done in words or figures relating to a 12 or 24-hour time cycle for a day. The authors of the Weekly Schedule (or the Nine Database) had little, if any, choice in the particular form of expression adopted, as that expression was essentially dictated by the nature of the information. The expression lacks the requisite originality (in the sense explained) for the part to constitute a substantial part.
+> >
+> > Counsel for Nine sought to place importance upon the production not only of time and title information in respect of each programme, but also of the chronological arrangement of the time and title information for various programmes. Whether a selection or arrangement of elements constitutes a substantial part of a work depends on the degree of originality of that selection or arrangement. In this case, a chronological arrangement of times at which programmes will be broadcast is obvious and prosaic, and plainly lacks the requisite originality.
+> >
+> > These considerations lead to the conclusion that the part of the Weekly Schedule (or the Nine Database) alleged to have been reproduced was not a substantial part."
+>
+> French CJ, Crennan and Kiefel JJ also stated at [48], [52] (in obiter):
+>
+> {: .quote }
+> > "It may be that too much has been made, in the context of subsistence, of the kind of skill and labour which must be expended by an author for a work to be an "original" work. The requirement of the Act is only that the work originates with an author or joint authors from some independent intellectual effort. Be that as it may, as noted previously, since the subsistence of copyright need not be considered in this appeal, the relevance of skill and labour to that inquiry need not be considered further".
+> >
+> > "Rewarding skill and labour in respect of compilations without any real consideration of the productive effort directed to coming up with a particular form of expression of information can lead to error. The error is of a kind which might enable copyright law to be employed to achieve anti-competitive behaviour of a sort not contemplated by the balance struck in the Act between the rights of authors and the entitlements of the reading public."
+>
+> Gummow, Hayne and Heydon JJ stated (at [157]-[160]):
+>
+> {: .quote }
+> > "The issue requiring the comparison between what was taken and the whole of the work in suit may be distorted by a mediation, inspired by *Desktop Marketing*, upon the protection given by the Act against misappropriation of any investment of skill and labour by the author. In the present case, the temptation then is to classify the slivers [of information] each as original literary works…
+> >
+> > … the more remote the level of abstraction of the "interest", the greater the risk of protecting the “ideas” of the author rather than their fixed expression.”
+>
+> Gummow, Hayne and Heydon JJ accepted the submission by IceTV that the originality of the Weekly Schedule "lay not in the provision of time and title information, but in the selection and presentation of that information together with additional programme information and synopses, to produce a composite whole" ([152]). Accordingly, like French CJ and Crennan and Kiefel JJ, they found that IceTV had not reproduced a substantial part of Nine’s original copyright work.
+>
+> An important obiter remark was made by Gummow, Hayne and Heydon JJ immediately following their conclusion:
+>
+> {: .quote }
+> > "One final point should be made. This concerns the submission by the Digital Alliance that this Court consider the Full Court’s decision in Desktop Marketing and, to the contrary of Desktop Marketing, affirm that there must be some “creative spark" or exercise of “skill and judgment” before a work is sufficiently “original” for the subsistence of copyright.
+> >
+> > It is by no means apparent that the law even before the 1911 Act was to any different effect to that for which the Digital Alliance contends. It may be that the reasoning in Desktop Marketing with respect to compilations is out of line with the understanding of copyright law over many years. These reasons explain the need to treat with some caution the emphasis in Desktop Marketing upon "labour and expense" per se and upon misappropriation. However, in the light of the admission of Ice that the Weekly Schedule was an original literary work, this is not an appropriate occasion to take any further the subject of originality in copyright works.”
 
-In the case of [_Telstra Corporation Ltd v Phone Directories Company Pty Ltd_](http://classic.austlii.edu.au/au/cases/cth/FCAFC/2010/149.html),[^telstra_pdc] the question again arose as to whether copyright subsists in Telstra's White Pages and Yellow Pages directories.
+{: .example }
+> **_Telstra Corporation Ltd v Phone Directories Company Pty Ltd_ [2010] FCAFC 149; (2010) 194 FCR 142**
+>
+> In the case of [_Telstra Corporation Ltd v Phone Directories Company Pty Ltd_](http://classic.austlii.edu.au/au/cases/cth/FCAFC/2010/149.html),[^telstra_pdc] the question again arose as to whether copyright subsists in Telstra's White Pages and Yellow Pages directories.
+>
+> At first instance, Gordon J, consistent with *IceTV*, rejected the notion that skill, labour, or expense alone can give rise to copyright protection. There must be something more, and that something more is the exercise of "independent intellectual effort" and/or “sufficient effort of a literary nature”.
+>
+> Ultimately, the case turned on two factors:
+>
+> 1. Firstly, Telstra's inability to identify with any degree of certainty the "authors" of the telephone directories. Gordon J found that there were numerous people who had contributed in part to the production of the directories – some of these people were employees and some were independent contractors; some were still in the Applicants' employ but others were not; and some had played only minor roles whereas others had played more significant roles. The exact number of contributors was unknown and the Applicants had not identified who the contributors were.
+>
+> 2. Secondly, Gordon J held that even if the authors could be identified with sufficient clarity and certainty (which they could not), the people suggested to be the authors of the works did not exercise "independent intellectual effort" and/or “sufficient effort of a literary nature”. The majority of the processes creating the directories were heavily automated. A system of computer-imposed “Rules” controlled the content and prescribed the form of expression of the works. Any human discretion had to be exercised in accordance with the Rules. The system was designed to limit originality, not provide for it. The tasks performed by individuals applying the Rules were mechanical and often able to be completed in large numbers swiftly. Very few people had any part to play in the final presentation of the works or the particular form of the expression of the information. Gordon J rejected the Applicants' contention that the relevant intellectual effort involved was understanding and applying the Rules, holding that the independent intellectual effort required must be directed to the creation of the work and that the independent effort claimed by the Applicant was not.
+>
+> Consequently, Gordon J held that none of the works were original and none of the people said to be authors of the works exercised "independent intellectual effort" or “sufficient effort of a literary nature” in creating the works.
+>
+> Justice Gordon stated:
+>
+> {: .quote }
+> > "Authorship and originality are correlatives. The question of whether copyright subsists is concerned with the particular form of expression of the work. You must identify authors, and those authors must direct their contribution (assessed as either an “independent intellectual effort" of a “sufficient effort of a literary nature”) to the particular form of expression of the work. Start with the work. Find its authors. They must have done something, howsoever defined, that can be considered original. The Applicants have failed to satisfy these conditions. Whether originality be the product of some “independent intellectual effort” and / or the exercise of “sufficient effort of a literary nature”, or involve a “creative spark” or the exercise of “skill and judgment”, it is not evident in the claim made by the Applicants". (Gordon J at first instance, [344])
+>
+> The Full Federal Court upheld the decision at first instance and dismissed the appeal.
+>
+> * Again, Telstra had incurred significant labour and expense in collecting, verifying, and collating the directories.
+>
+>   * However, the skill and labour exerted was aimed predominantly in creating the database. It was not aimed at producing the actual final expression in any way that could be said to originate in the intellectual effort of an individual.
+>
+>   * Critically, the final form of the directories was generated by a computer program.
+>
+>   * Skill and labour not directed to the creation of the final expression generally do not count towards originality.
+>
+> {: .quote }
+> > "The reasons of the High Court in *IceTV* authoritatively establish that the focus of attention in relation to the subsistence of copyright is not upon a general concern to prevent misappropriation of skill and labour but upon the protection of copyright in literary works which originate from individuals. In this case copyright was said to subsist in the directories as compilations, but the directories were not compiled by individuals". (Keane CJ, [96])
+>
+> Special leave to appeal to the High Court was denied.
+>
+> There is still some uncertainty as to what degree of "independent intellectual effort” in determining the final form of expression is required.
+>
+> * "The level of intellectual effort necessary to produce an original literary work is not required to rise to the level of “creativity" or “inventiveness”. In determining whether a literary work is original, the focus of consideration is not upon creativity or novelty, but upon the origin of the work in some intellectual effort of the author.” (Keane CJ, [58])
 
 [^telstra_pdc]: _Telstra Corporation Ltd v Phone Directories Company Pty Ltd_ [2010] FCAFC 149; (2010) 194 FCR 142.
 
-At first instance, Gordon J, consistent with *IceTV*, rejected the notion that skill, labour, or expense alone can give rise to copyright protection. There must be something more, and that something more is the exercise of "independent intellectual effort" and/or “sufficient effort of a literary nature”.
-
-Ultimately, the case turned on two factors:
-
-1. Firstly, Telstra's inability to identify with any degree of certainty the "authors" of the telephone directories. Gordon J found that there were numerous people who had contributed in part to the production of the directories – some of these people were employees and some were independent contractors; some were still in the Applicants' employ but others were not; and some had played only minor roles whereas others had played more significant roles. The exact number of contributors was unknown and the Applicants had not identified who the contributors were.
-
-2. Secondly, Gordon J held that even if the authors could be identified with sufficient clarity and certainty (which they could not), the people suggested to be the authors of the works did not exercise "independent intellectual effort" and/or “sufficient effort of a literary nature”. The majority of the processes creating the directories were heavily automated. A system of computer-imposed “Rules” controlled the content and prescribed the form of expression of the works. Any human discretion had to be exercised in accordance with the Rules. The system was designed to limit originality, not provide for it. The tasks performed by individuals applying the Rules were mechanical and often able to be completed in large numbers swiftly. Very few people had any part to play in the final presentation of the works or the particular form of the expression of the information. Gordon J rejected the Applicants' contention that the relevant intellectual effort involved was understanding and applying the Rules, holding that the independent intellectual effort required must be directed to the creation of the work and that the independent effort claimed by the Applicant was not.
-
-Consequently, Gordon J held that none of the works were original and none of the people said to be authors of the works exercised "independent intellectual effort" or “sufficient effort of a literary nature” in creating the works.
-
-Justice Gordon stated:
-
-> "Authorship and originality are correlatives. The question of whether copyright subsists is concerned with the particular form of expression of the work. You must identify authors, and those authors must direct their contribution (assessed as either an “independent intellectual effort" of a “sufficient effort of a literary nature”) to the particular form of expression of the work. Start with the work. Find its authors. They must have done something, howsoever defined, that can be considered original. The Applicants have failed to satisfy these conditions. Whether originality be the product of some “independent intellectual effort” and / or the exercise of “sufficient effort of a literary nature”, or involve a “creative spark” or the exercise of “skill and judgment”, it is not evident in the claim made by the Applicants”. (Gordon J at first instance, [344])
-
-
-The Full Federal Court upheld the decision at first instance and dismissed the appeal.
-
-* Again, Telstra had incurred significant labour and expense in collecting, verifying, and collating the directories.
-
-    * However, the skill and labour exerted was aimed predominantly in creating the database. It was not aimed at producing the actual final expression in any way that could be said to originate in the intellectual effort of an individual.
-
-    * Critically, the final form of the directories was generated by a computer program.
-
-    * Skill and labour not directed to the creation of the final expression generally do not count towards originality.
-
->"The reasons of the High Court in *IceTV* authoritatively establish that the focus of attention in relation to the subsistence of copyright is not upon a general concern to prevent misappropriation of skill and labour but upon the protection of copyright in literary works which originate from individuals. In this case copyright was said to subsist in the directories as compilations, but the directories were not compiled by individuals". (Keane CJ, [96])
-
-Special leave to appeal to the High Court was denied.
-
-There is still some uncertainty as to what degree of "independent intellectual effort” in determining the final form of expression is required.
-
-* "The level of intellectual effort necessary to produce an original literary work is not required to rise to the level of “creativity" or “inventiveness”. In determining whether a literary work is original, the focus of consideration is not upon creativity or novelty, but upon the origin of the work in some intellectual effort of the author.” (Keane CJ, [58])
+For the implications of *Telstra* and *Acohs* for automated and AI-generated outputs, see [Artificial Intelligence: Authorship](/cyberlaw/artificial_intelligence/#authorship).
 
 #####  _Fairfax Media Publications v Reed International Books_  (2010) 189 FCR 109
 

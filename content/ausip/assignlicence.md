@@ -25,7 +25,7 @@ Copyright is a personal property right. Copyright confers exclusive rights to do
 
 ## Assignments
 
-An assignment is a transfer of copyright ownership from one person (the assignor) to another person (the assignee). Section 196(2) provides that an assignment may be limited in any way, including by the specific rights assigned (the copyright owner does not have to assign all of their copyright interests at once), jurisdiction, or a period of time. If the assignment is with respect to partial rights, the copyright owner splits the copyright into separate interests.
+An assignment is a transfer of [copyright ownership](/ausip/copyrightownership/) from one person (the assignor) to another person (the assignee). Section 196(2) provides that an assignment may be limited in any way, including by the specific rights assigned (the copyright owner does not have to assign all of their copyright interests at once), jurisdiction, or a period of time. If the assignment is with respect to partial rights, the copyright owner splits the copyright into separate interests.
 
 Section 196(1) of the _Copyright Act 1968_ provides that: "Copyright is personal property and […] is transmissible by assignment, by will and by devolution by operation of law".
 
@@ -54,7 +54,9 @@ A licence is a permission to use copyright material in ways that would otherwise
 **Video overview by Kylie Pappalardo on [Copyright Licences](https://www.youtube.com/watch?v=nJ7mRfcNZQI).**
 
 
-An exclusive licence is "a licence in writing, signed by or on behalf of the owner or prospective owner of copyright, authorizing the licensee, to the exclusion of all other persons, to do an act that … the owner of the copyright would, but for the licence, have the exclusive right to do".[^CA_10_1] Under s 119, an exclusive licensee has rights of action and remedies for infringement (concurrently with the copyright owner for actions under ss 115 and 115A pursuant to s 119(a), and in place of the owner for conversion or detention actions under s 116 pursuant to s 119(b)–(c)) except against the copyright owner; whether an exclusive licensee has power to grant sublicences depends on the terms of the licence rather than s 119 itself.[^CA_119]
+### Exclusive and Non-Exclusive Licences
+
+An exclusive licence is "a licence in writing, signed by or on behalf of the owner or prospective owner of copyright, authorizing the licensee, to the exclusion of all other persons, to do an act that … the owner of the copyright would, but for the licence, have the exclusive right to do".[^CA_10_1] Under s 119, an exclusive licensee has [rights of action and remedies for infringement](/ausip/copyrightremedies/) (concurrently with the copyright owner for actions under ss 115 and 115A pursuant to s 119(a), and in place of the owner for conversion or detention actions under s 116 pursuant to s 119(b)–(c)) except against the copyright owner; whether an exclusive licensee has power to grant sublicences depends on the terms of the licence rather than s 119 itself.[^CA_119]
 
 [^CA_10_1]: _CA_ [s 10(1)](https://www.legislation.gov.au/C1968A00063/latest/text).
 
@@ -62,6 +64,8 @@ An exclusive licence is "a licence in writing, signed by or on behalf of the own
 
 
 Under a non-exclusive licence, the copyright owner remains free to exercise the copyright and to grant permissions to other licensees.
+
+### Software Licences, Bare Licences, and Revocation
 
 Where ordinary use of a product would otherwise infringe copyright—as with computer software—commercial distribution typically relies on licensing rather than transferring copyright ownership. A purchaser acquires title to any physical medium (such as a disc), while permission to copy, install, or run the software flows from the accompanying licence. Historically, standard-form software licences have been enclosed inside retail packaging (*shrinkwrap* licences) or presented electronically for user acceptance prior to downloading or installing (*clickwrap* licences).
 

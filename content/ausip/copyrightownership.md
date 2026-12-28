@@ -24,14 +24,14 @@ A copyright creator is a person who uses their intellectual abilities to create 
 A copyright owner is a person who owns the copyright either through creation or by assignment (legal transfer of ownership). Generally, a person who creates the work also automatically owns the copyright. However, there are certain exceptions to this rule. The creator of a work and its copyright owner will not always be the same person.
 
 <div markdown="block" class="box tip">
-It’s interesting to note that under the law, only a human being can be the *creator* of a copyrightable work. However, the right to own copyright extends to artificial entities such as a company.
+It’s interesting to note that under the law, only a human being can be the *creator* of a copyrightable work (see [Part III Works](/ausip/copyrightsubsp3/) and [Artificial Intelligence: Authorship](/cyberlaw/artificial_intelligence/#authorship)). However, the right to own copyright extends to artificial entities such as a company.
 </div>
 
 A copyright owner has exclusive rights in their work. This means that if anybody else wants to use a copyright protected work, they must obtain the copyright owner’s permission or they must operate under a legal exception.
 
 ## Ownership of Original (Part III) Works
 
-For Part III works, the general rule is that the author of the work is the first owner of copyright.[^AUTOREPLACEDCAs352ENDREPLACE] Copyright ownership can be modified by contract, and in practice it often is. For example, book authors may transfer copyright ownership in a book to their publisher under a publishing contract, or recording artists may transfer copyright in the songs they write to their record company. A transfer of copyright ownership is called an "assignment". This practice means that the creator (author) of a copyright work and the owner of a copyright work may in fact be different people.
+For Part III works, the general rule is that the author of the work is the first owner of copyright.[^AUTOREPLACEDCAs352ENDREPLACE] Copyright ownership can be modified by contract, and in practice it often is. For example, book authors may transfer copyright ownership in a book to their publisher under a publishing contract, or recording artists may transfer copyright in the songs they write to their record company. A transfer of copyright ownership is called an ["assignment"](/ausip/assignlicence/). This practice means that the creator (author) of a copyright work and the owner of a copyright work may in fact be different people.
 
 [^AUTOREPLACEDCAs352ENDREPLACE]: _CA_ s 35(2)
 
@@ -130,7 +130,7 @@ The plaintiff artist was commissioned to make a drawing of a hotel.  Two years l
 Held, the defendants had infringed copyright – there was no implied licence for the defendants to reproduce the work.
 </div>
 
-### Joint Authorship and Co-Ownership
+## Joint Authorship and Co-Ownership
 
 Joint authorship and co-ownership of copyright are distinct concepts. Joint authorship concerns how a work is created, whereas co-ownership concerns how copyright title is held—which may arise from joint authorship, from statutory co-making (such as sound recordings of live performances), or by assignment or agreement.
 
@@ -216,7 +216,7 @@ The owner of copyright in a published edition is the publisher.[^AUTOREPLACEDCAs
 
 ## Proof of Ownership
 
-In a copyright case, unless ownership is put in issue, copyright is presumed to subsist and the plaintiff is presumed to be the owner.[^AUTOREPLACEDCAs126ENDREPLACE]
+In a copyright case, unless ownership is put in issue, copyright is presumed to [subsist](/ausip/copyrightsubsp3/) and the plaintiff is presumed to be the owner.[^AUTOREPLACEDCAs126ENDREPLACE]
 
 
 [^AUTOREPLACEDCAs126ENDREPLACE]: _CA_ s 126
