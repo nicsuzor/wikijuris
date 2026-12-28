@@ -15,7 +15,12 @@ parent: Australian IP Law
 1. Table of Contents
 {:toc}
 
-# Patent basics
+## Patent basics
+
+{: .note }
+> **Patents Module Roadmap**: This chapter introduces the patent system, types, and history.
+> - [Patent Registration](/ausip/patent-registration/) — patentability requirements, specification rules, and application process.
+> - [Patent Ownership, Exploitation, and Infringement](/ausip/patent-infringement/) — rights, licensing, infringement, defences, and remedies.
 
 A patent is a legally enforceable right in a new and useful invention, product or process. It is granted in the form of a formal statutory grant upon application by any person (typically the inventor or a person deriving title from the inventor).[^pa29] In Australia, patents are governed by the _Patents Act 1990_ (Cth) (_PA_), administered by IP Australia in Canberra, and granted by the Commissioner of Patents.[^pa61]
 
@@ -24,26 +29,26 @@ A patent is a legally enforceable right in a new and useful invention, product o
 
 **Video: [Protecting your product](https://www.youtube.com/watch?v=l9eRdOP_Fhg)**
 
-## What is a Patent?
+### What is a Patent?
 
 Under the _PA_, a patent is a grant by the Crown (the Commonwealth government), which gives the patentee the exclusive rights, during the term of the patent, to exploit the invention and to authorise another person to exploit the invention.[^pa13] Under Schedule 1, 'exploit' includes: in relation to a product, making, hiring, selling or otherwise disposing of the product, offering to do any of those things, using or importing it, or keeping it for any of those purposes; and in relation to a method or process, using the method or process or doing any of those product acts in respect of a product resulting from that use. These exclusive rights apply throughout the patent area (Australia and the Australian continental shelf) for the duration of the patent. The period of protection provided by the patent depends on the type of patent.
 
 [^pa13]: _Patents Act 1990_ (Cth) s 13(1), sch 1 (definitions of 'exploit' and 'patent area').
 
-### Statutory Object of the Act
+#### Statutory Object of the Act
 
 Section 2A of the _PA_ (inserted by the _Intellectual Property Laws Amendment (Productivity Commission Response Part 2 and Other Measures) Act 2020_ (Cth) Schedule 1 Part 1, with effect from 27 February 2020) states that the object of the Act is to provide an Australian patent system that promotes economic wellbeing through technological innovation and the transfer and dissemination of technology, balancing over time the interests of producers, owners and users of technology and the public.[^pa2a]
 
 [^pa2a]: _Patents Act 1990_ (Cth) s 2A.
 
-### Patent Administration and Trans-Tasman Patent Attorneys
+#### Patent Administration and Trans-Tasman Patent Attorneys
 
 IP Australia administers the patent system under the _PA_, including maintaining the Register and conducting preliminary searches and opinions (s 43A), substantive examination (ss 44–45), and revocation of acceptance where appropriate (s 50A). Under Chapter 20 of the _PA_, patent attorneys are registered and regulated under the trans-Tasman regime with New Zealand (s 198), with merits review of registration refusals by the Designated Manager and specified decisions of the Commissioner lying to the Administrative Review Tribunal (s 224). Schedule 1 Part 2 of the _Regulatory Reform Omnibus Act 2026_ (Cth) (commencing 19 September 2026) amended ss 198(4A), 198(9A), and 228(2)(r) to permit distinct re-registration rules and close a loophole affecting formerly registered patent attorneys.[^rro2026]
 
 [^rro2026]: _Patents Act 1990_ (Cth) ss 198(4A), 198(9A), 224, 228(2)(r); _Regulatory Reform Omnibus Act 2026_ (Cth) sch 1 pt 2.
 
 
-## Examples of Granted Patents
+### Examples of Granted Patents
 
 Notable inventions that have been the subject of patents include:
 
@@ -59,13 +64,13 @@ Annotated drawings often form part of patents.
 
 [^myriad_ov]: _D'Arcy v Myriad Genetics Inc_ [2015] HCA 35; (2015) 258 CLR 334, [28].
 
-# Kinds of Patents & Duration
+## Kinds of Patents & Duration
 
 Australian patent law historically provided for two types of patents: a **standard patent** and an **innovation patent**. Standard patents remain available, whereas new innovation patents were phased out from 26 August 2021 under s 52(3) of the _PA_ (inserted by the _Intellectual Property Laws Amendment (Productivity Commission Response Part 2 and Other Measures) Act 2020_ (Cth) Schedule 1 Part 2).[^pa52_3] No innovation patent can be granted on an application with a patent date on or after 26 August 2021 (s 52(3)), and any divisional or converted innovation patent derived from an earlier parent application can pass substantive examination and certification only if every claim in its complete specification also has a priority date before 26 August 2021 (ss 101B(2)(ha), 101E(1)(a)(viiia)). Existing pre-cutoff grants continue for their eight-year maximum term, expiring at the latest on 25 August 2029.
 
 [^pa52_3]: _Patents Act 1990_ (Cth) ss 52(3), 101B(2)(ha), 101E(1)(a)(viiia); _Intellectual Property Laws Amendment (Productivity Commission Response Part 2 and Other Measures) Act 2020_ (Cth) sch 1 pt 2.
 
-## Standard Patents
+### Standard Patents
 
 A standard patent requires an inventive step, meaning that the invention is not obvious to a person skilled in the relevant technological field and differs from existing technology.
 
@@ -73,7 +78,7 @@ A standard patent is granted only after substantive examination confirms that th
 
 [^pa67]: _Patents Act 1990_ (Cth) s 67.
 
-### Extensions for Pharmaceutical Patents
+#### Extensions for Pharmaceutical Patents
 
 An extension of up to five years can be sought for eligible pharmaceutical patents.[^pa7079] Because pharmaceuticals require regulatory approval before they can be sold to the public, patentees may apply to compensate for regulatory delay in obtaining marketing approval. Under s 71(2), the **application for an extension of term** must be made during the term of the patent and within six months after the latest of: (a) the date the patent was granted; (b) the date of commencement of the first inclusion in the Australian Register of Therapeutic Goods (ARTG) of goods containing or consisting of the substance; or (c) the commencement of s 71.[^pa71_2] In [_Alphapharm Pty Ltd v H Lundbeck A/S_ [2014] HCA 42](https://www.hcourt.gov.au/sites/default/files/eresources/2014/HCA/42.pdf), the High Court held that s 71(2) imposes two distinct time limits and that the Commissioner may extend the six-month window under s 223.[^alphapharm]
 
@@ -116,7 +121,7 @@ There are specific limits on the patentee's exclusive rights during the extended
 > Video unavailable. Please help by creating a new video on Requirements For Extension of Time for Pharmaceutical Patents.
 
 
-## Innovation Patents
+### Innovation Patents
 
 Innovation patents have been phased out under s 52(3) of the _PA_ (inserted by the _Intellectual Property Laws Amendment (Productivity Commission Response Part 2 and Other Measures) Act 2020_ (Cth) Schedule 1 Part 2), which prevents the grant of any innovation patent with a patent date on or after 26 August 2021. While new standalone innovation patents cannot be filed, pre-cutoff grants—together with divisional or converted innovation patents derived from an earlier parent or standard application dated before 26 August 2021 whose claims each carry a priority date before 26 August 2021 (ss 101B(2)(ha), 101E(1)(a)(viiia))—continue until expiry on or before 25 August 2029.
 
@@ -130,7 +135,7 @@ The maximum duration of an innovation patent is eight years from the date of the
 
 **Video overview by Maddison D on [The Difference Between a Standard Patent and an Innovation Patent](https://www.youtube.com/watch?v=G77xPOYJZng).**
 
-## Comparison of Standard Patents and Phased-Out Innovation Patents
+### Comparison of Standard Patents and Phased-Out Innovation Patents
 
 For current official guidance on patent types, see [IP Australia's overview of patents](https://www.ipaustralia.gov.au/patents/what-are-patents).
 
@@ -149,15 +154,15 @@ Duration of protection for both types of patents is measured from the date of th
 [^pa65]: _Patents Act 1990_ (Cth) s 65.
 
 
-### Rationale of the Patent System
+## Rationale of the Patent System
 
 It is generally accepted that the patent system serves two main goals. First, it encourages innovation: patents give inventors a limited period of exclusivity in which to exploit their invention and recoup research and development costs. This is not a reward for an inventor's natural rights, but a statutory bargain designed so that the public ultimately benefits from technological advancement. Exclusivity, in this sense, restricts the unauthorised use of new inventions in the short term in order to encourage their creation.
 
-The second goal of the patent system is to disseminate new knowledge. Inventors are encouraged, in exchange for a time-limited statutory monopoly, to publish a full description of their new inventions and explain in the patent specification how to perform them. The patent system is designed so that the incentive to publish and obtain statutory protection outweighs the incentive to keep new inventions secret.
+The second goal of the patent system is to disseminate new knowledge. Inventors are encouraged, in exchange for a time-limited statutory monopoly, to publish a full description of their new inventions and explain in the patent specification how to perform them. The patent system is designed so that the incentive to publish and obtain statutory protection outweighs the incentive to keep new inventions secret (see [Breach of Confidence](/ausip/breach-of-confidence/)).
 
 **Video overview by Brandon Vagnini on [The Goals of The Patent System](https://www.youtube.com/watch?v=G2qWEp0hsyc).**
 
-### Overview of Patent Law
+## Overview of Patent Law
 
 The object of patent law, now articulated in s 2A of the _PA_, is to promote economic wellbeing through technological innovation and the transfer and dissemination of technology, balancing over time the interests of producers, owners, users, and the public. For an invention to be patentable, the following elements must be met:
 
@@ -174,7 +179,7 @@ The object of patent law, now articulated in s 2A of the _PA_, is to promote eco
 
 Patent law seeks to balance the private right to exploit an invention (an incentive granted by the State so that the public can benefit from new inventions) against the public benefit of adding to the store of public knowledge and promoting access to new products and processes.
 
-### Origins of Patent Law
+## Origins of Patent Law
 
 Patents were systematically granted in Venice from 1450, where the Republic issued a decree requiring new and inventive devices to be communicated to the state in order to obtain legal protection against imitators. King Henry II of France introduced the practice of publishing the description of an invention in a patent in 1555. Patents were granted by the monarchy and by other institutions such as the _Maison du Roi_ and the Parlement of Paris, with novelty examined by the French Academy of Sciences.
 
@@ -194,4 +199,4 @@ The _Statute of Monopolies_ became the foundation for modern patent law in Engla
 
 The notion of patent law, like many Australian laws, comes from the Anglo-Saxon heritage of the UK. The letters patent was the first type of patent issued by the Crown, providing the recipient with rights to practise their trade or craft.
 
-Before Federation in 1901, the Australian colonies enacted the first patent laws in Australia independently. It was not until 1903 that a Commonwealth Act was enacted, the _Patents Act 1903_ (Cth), pursuant to s 51(xviii) of the _Australian Constitution_. Since that time there have been significant legislative revisions leading to the current _Patents Act 1990_ (Cth), alongside the _Patents Regulations 1991_ (Cth), which complement the _Act_.
+Before Federation in 1901, the Australian colonies enacted the first patent laws in Australia independently. It was not until 1903 that a Commonwealth Act was enacted, the _Patents Act 1903_ (Cth), pursuant to s 51(xviii) of the _Australian Constitution_ (see [Introduction to Intellectual Property: Constitutional Foundations and Limits](/ausip/intro-ip/#constitutional-foundations-and-limits)). Since that time there have been significant legislative revisions leading to the current _Patents Act 1990_ (Cth), alongside the _Patents Regulations 1991_ (Cth), which complement the _Act_.
