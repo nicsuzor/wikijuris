@@ -11,9 +11,11 @@ nav_order: 70
 1. Table of Contents
 {:toc}
 
+## Australian Position: Direct Platform Use and Joint Tortfeasorship
+
 Unlike the _Copyright Act 1968_ (Cth) and _Patents Act 1990_ (Cth), the [_Trade Marks Act 1995_ (Cth)](https://www.legislation.gov.au/C2004A04969/latest/text) does not contain a provision making liable those who authorise others to infringe a trade mark (s 20(1) defines the owner's exclusive right to use and authorise use rather than creating a general authorisation tort). Should the _Trade Marks Act 1995_ (Cth) be amended to include an express statutory provision extending liability for infringement to those who authorise infringement of registered trade marks?
 
-In the absence of a statutory authorisation provision, Australian claims extending beyond an immediate corporate infringer turn on direct trade mark use under s 120 or common-law joint tortfeasorship. In _Redbubble Ltd v Hells Angels Motorcycle Corporation (Australia) Pty Ltd_ [2024] FCAFC 15, the Full Court of the Federal Court confirmed that an online print-on-demand marketplace can itself be directly liable as a trade mark infringer under s 120(1) where user-uploaded infringing designs slip through moderation and are displayed, manufactured, and supplied through its platform, while recalibrating remedies to nominal damages and targeted notice-and-takedown compliance orders. Separately, company directors who personally direct or procure infringing branding, passing off, or misleading conduct may be held personally liable alongside the company as joint tortfeasors for their knowing involvement (_Hashtag Burgers Pty Ltd v In-N-Out Burgers, Inc_ [2020] FCAFC 235). For the broader Australian framework on direct s 120 trade mark infringement, online platforms, and joint tortfeasorship, see [Australian IP Law: Trade Mark Infringement & Defences](/ausip/trade-mark-infringement/) and [Regulating the Domain Name System](../dns/). Comparative developments have also emerged in UK and US courts.
+In the absence of a statutory authorisation provision, Australian claims extending beyond an immediate corporate infringer turn on direct trade mark use under s 120 or common-law joint tortfeasorship. In _Redbubble Ltd v Hells Angels Motorcycle Corporation (Australia) Pty Ltd_ [2024] FCAFC 15, the Full Court of the Federal Court confirmed that an online print-on-demand marketplace can itself be directly liable as a trade mark infringer under s 120(1) where user-uploaded infringing designs slip through moderation and are displayed, manufactured, and supplied through its platform, while recalibrating remedies to nominal damages and targeted notice-and-takedown compliance orders. Separately, company directors who personally direct or procure infringing branding, passing off, or misleading conduct may be held personally liable alongside the company as joint tortfeasors for their knowing involvement (_Hashtag Burgers Pty Ltd v In-N-Out Burgers, Inc_ [2020] FCAFC 235). For the broader Australian framework on direct s 120 trade mark infringement, online platforms, and joint tortfeasorship, see [Australian IP Law: Trade Mark Infringement & Defences](/ausip/trade-mark-infringement/), [Regulating the Domain Name System](../dns/), and—for the earlier copyright proceedings involving Redbubble—[Copyright Safe Harbours](/cyberlaw/intermediaries_safe_harbours/#pokemon-v-redbubble). Comparative developments have also emerged in UK and US courts.
 
 ## UK Developments
 
@@ -66,19 +68,16 @@ The ISPs appealed further to the UK Supreme Court on the issue of compliance cos
 
 In Australia, the Productivity Commission expressed concerns similar to those noted by Lord Justice Kitchin regarding counterfeit trade-marked goods: see Australian Government, Productivity Commission, _Intellectual Property Arrangements: Final Report_ (Inquiry Report No 78, 2016) 553–555.
 
-<div markdown="block" class="box warning">
-
-Do you think the Australian _Trade Marks Act 1995_ (Cth) should be amended to include intermediary blocking provisions similar to s 115A of the _Copyright Act 1968_ (Cth)?
-
-Do you think an Australian plaintiff might invoke the court's inherent or general statutory jurisdiction for an injunction requiring ISPs to block counterfeit websites?
-
-In the UK, the Supreme Court held that brand owners would have to indemnify the ISPs for the costs of compliance as the ISPs are "innocent". Do you find that convincing? Do you think this will deter brand owners from seeking such orders in the future?
-
-</div>
+{: .note }
+> Do you think the Australian _Trade Marks Act 1995_ (Cth) should be amended to include intermediary blocking provisions similar to s 115A of the _Copyright Act 1968_ (Cth)?
+>
+> Do you think an Australian plaintiff might invoke the court's inherent or general statutory jurisdiction for an injunction requiring ISPs to block counterfeit websites?
+>
+> In the UK, the Supreme Court held that brand owners would have to indemnify the ISPs for the costs of compliance as the ISPs are "innocent". Do you find that convincing? Do you think this will deter brand owners from seeking such orders in the future?
 
 ## US Developments
 
-US trade mark law and IP law in general differ significantly from Australian law, making direct comparative case studies difficult. However, a 2019 US case is highlighted here for its illustrative fact pattern. Can a domain name registrar be liable for registering a domain name for a counterfeiter's website?
+US trade mark law and IP law in general differ significantly from Australian law, making direct comparative case studies difficult. However, a 2019 US case is highlighted here for its illustrative fact pattern. Can a domain name registrar be liable for registering a domain name for a counterfeiter's website? On domain name registration and dispute resolution more generally, see [Regulating the Domain Name System](/cyberlaw/dns/).
 
 <div markdown="block" class="box case">
 
@@ -107,6 +106,8 @@ Advertisers who use brands as search keywords have sometimes been held liable fo
 * _Australian Competition and Consumer Commission v Trading Post Australia Pty Ltd_ (2011) 197 FCR 498 per Nicholas J: legal principles [31]–[38]; facts in relation to Kloster Ford advertisement [85]–[88]; analysis at [94]–[100], and in relation to Representations A and B [118]–[130]. Note that these findings were not overturned on appeal.
 
 In _Google Inc v ACCC_ [[2013] HCA 1; (2013) 249 CLR 435](https://www.hcourt.gov.au/sites/default/files/eresources/2013/HCA/1.pdf), the High Court held that Google was not liable when it created a system to enable third parties to create advertisements that were reproduced on Google’s search results pages. The High Court was clear in finding that Google did not ‘endorse’ advertisements submitted by third parties and published on its own web pages, on the basis that the content of the material was wholly determined by the advertiser and published automatically by Google. Google ‘did not itself engage in misleading or deceptive conduct, or endorse or adopt the representations which it displayed on behalf of advertisers’ (at [73] (French CJ, Crennan and Kiefel JJ)). Liability for misleading and deceptive conduct is strict, but requires actual wrongful conduct on the part of the defendant that is likely to mislead or deceive — there is no separate secondary head of liability. Whether Google knew that the content was misleading was irrelevant.
+
+## Further Reading
 
 For further reading, see:
 

@@ -12,6 +12,10 @@ nav_order: 80
 1. Table of Contents
 {:toc}
 
+## Chapter Overview
+
+This Chapter explains how the Domain Name System (DNS) translates human-readable domain names into IP addresses, how domain names are structured and allocated globally and within the Australian .au namespace, and how domain name disputes are resolved under the UDRP and auDRP. It also examines when registering or using a domain name, website, or metatag infringes registered trade mark rights or constitutes passing off or misleading and deceptive conduct under Australian law.
+
 ## Domain Names
 
 DNS stands for Domain Name System ('DNS'). The DNS translates a domain name, which is the text you type into a web browser to access a website, such as facebook.com, google.com, or qut.edu.au, into its corresponding IP address. This IP address is a unique series of numbers assigned to each device on the Internet. For example, one of facebook.com's IPv4 addresses is '173.252.120.6'. There are two versions of IP addresses in use: IPv4 and IPv6. IPv4 addresses, like the one mentioned above, consist of four groups of numbers separated by periods. However, the central IANA IPv4 address pool (and APNIC's regional pool) reached exhaustion in 2011, driving the transition to IPv6, which uses a longer address format such as '2401:db00:21:7007::1000'. Since domain names are relatively simple and consist of easy-to-remember words, the Domain Name System plays a crucial role in making the internet more accessible to users by converting these user-friendly domain names into the numerical IP addresses that computers use to identify each other on the network.
@@ -59,7 +63,7 @@ These objective Match, Acronym, and Synonym criteria replaced the former 'close 
 
 ### Care and Control
 
-The Domain Name System comes under the coordination of the Internet Corporation for Assigned Names and Numbers, [ICANN](https://en.wikipedia.org/wiki/ICANN), a non-profit corporation based in California. ICANN coordinates global DNS identifiers and is a '[choke point](https://web.archive.org/web/20260306083546/https://techland.time.com/2010/12/03/wikileaks-domain-name-killed-and-why-it-wont-kill-wikileaks/)' for regulation. The .au Domain Administration (auDA) administers the .au ccTLD. auDA contracts [Identity Digital Australia](https://www.auda.org.au/registrar-resources/the-au-registry/) to operate the .au registry, and accredits [31 registrars](https://www.auda.org.au/registrar-resources/list-of-au-accredited-registrars/) to offer registration services.
+The Domain Name System comes under the coordination of the Internet Corporation for Assigned Names and Numbers, [ICANN](https://en.wikipedia.org/wiki/ICANN), a non-profit corporation based in California. ICANN coordinates global DNS identifiers and is a '[choke point](https://web.archive.org/web/20260306083546/https://techland.time.com/2010/12/03/wikileaks-domain-name-killed-and-why-it-wont-kill-wikileaks/)' for regulation (compare ISP-level site-blocking and notice-and-takedown mechanisms in [Copyright Safe Harbours](/cyberlaw/intermediaries_safe_harbours/)). The .au Domain Administration (auDA) administers the .au ccTLD. auDA contracts [Identity Digital Australia](https://www.auda.org.au/registrar-resources/the-au-registry/) to operate the .au registry, and accredits [31 registrars](https://www.auda.org.au/registrar-resources/list-of-au-accredited-registrars/) to offer registration services.
 
 ### Registering and Transferring Domain Names
 
@@ -71,7 +75,7 @@ The former six-month transfer lock has been abolished: under paras 2.13.1–2.13
 
 ## Domain Name Disputes
 
-There is an apparent need for more straightforward, inexpensive procedures for resolving disputes between domain name registrants and third parties about entitlement to register and use domain names. A WIPO report in 1999 entitled _The Management of Internet Names and Addresses: Intellectual Property Issues_ recommended the introduction of mandatory and uniform procedures for resolving disputes about names registered in the gTLDs. Acceptance of this recommendation led to development of the Uniform Domain Name Dispute Resolution Policy (UDRP). This policy was approved by ICANN in October 1999 and entered into force on 1 January 2000.
+Prior to 1999 (and 2002 for '.au' namespaces), there was no dedicated administrative dispute resolution policy for domain names; resolving disputes required court proceedings for trade mark infringement, passing off, or contravention of the TPA. There is an apparent need for more straightforward, inexpensive procedures for resolving disputes between domain name registrants and third parties about entitlement to register and use domain names. A WIPO report in 1999 entitled _The Management of Internet Names and Addresses: Intellectual Property Issues_ recommended the introduction of mandatory and uniform procedures for resolving disputes about names registered in the gTLDs. Acceptance of this recommendation led to development of the Uniform Domain Name Dispute Resolution Policy (UDRP). This policy was approved by ICANN in October 1999 and entered into force on 1 January 2000.
 
 Following its introduction in 2000, the UDRP rapidly became the international standard for resolving domain name disputes. The UDRP establishes procedures for dealing with disputes between a domain name registrant and a third-party complainant (i.e. a party other than the registrar) in cases where the domain name is identical or confusingly similar to the complainant’s trade mark and it is alleged that the domain name has been registered and is being used in bad faith.
 
@@ -92,6 +96,16 @@ Disputes over who should have the rights to use a domain name can arise in many 
 * **Criticism Sites**: where a domain name is registered with the aim of criticising or commenting upon another person or company.
 
 * **Reverse Domain Name Hijacking**: involves a complaint brought in bad faith by a third party against a domain name registrant in an attempt to deprive the registrant of a domain name it legitimately registered.
+
+### Domain Name Disputes in Australia
+
+Administrative dispute resolution procedures based on the UDRP have been adopted by the administrators of many ccTLDs, including the .au ccTLD. The .au Domain Administration (auDA) board[^audrp_proceedings] approved the _Dispute Resolution Working Party Report_ (June 2001) recommendations for a dispute resolution policy. It adopted the auDRP, which is based on the UDRP, and applies to all .au namespaces (now governed by Policy No. 2016-01).[^audrp_policy] The auDRP commenced on 1 August 2002 and provides a cheaper, faster alternative to litigation for resolving disputes between a registrant and another party claiming rights to the domain name. Complaints are submitted to an [auDA-approved dispute resolution provider](https://www.auda.org.au/au-domain-names/complaints-and-disputes/au-disputes/the-audrp-process/) and are heard by a panel of either 1 or 3 panellists. The approved auDRP providers are:
+
+* **Resolution Institute**
+* **World Intellectual Property Organisation (WIPO)**
+
+[^audrp_proceedings]: auDA, [auDRP Proceedings Database](https://www.auda.org.au/au-domain-names/complaints-and-disputes/au-disputes/audrp-proceedings-database/).
+[^audrp_policy]: auDA, [_.au Dispute Resolution Policy (auDRP)_ (Policy No. 2016-01)](https://www.auda.org.au/au-domain-names/au-rules-and-policies/au-dispute-resolution-policy-audrp-2016-01).
 
 ### Elements of a Dispute
 
@@ -132,16 +146,6 @@ Neither the UDRP nor the auDRP provides an exhaustive definition of 'bad faith',
 * Under **auDRP Schedule A para 4(b)(v)** specifically, any of the registrant's representations or warranties as to eligibility or third-party rights given on application or renewal are, or subsequently become, false or misleading in any manner.
 
 Where the second registrant can establish a right and legitimate interest in the domain name under paragraph 4(c) of the UDRP (or auDRP), it is likely that the domain name has not been registered in bad faith. Circumstances which indicate that the domain name has not been registered in bad faith include the honest use of the domain name in connection with an offering of goods or services, the registrant of the second domain name being commonly known by the domain name or the legitimate and non-commercial use of the domain name without the intent to divert the consumer or tarnish the name or trademark in question.
-
-### Domain Name Disputes in Australia
-
-Administrative dispute resolution procedures based on the UDRP have been adopted by the administrators of many ccTLDs, including the .au ccTLD. The .au Domain Administration (auDA) board[^audrp_proceedings] approved the _Dispute Resolution Working Party Report_ (June 2001) recommendations for a dispute resolution policy. It adopted the auDRP, which is based on the UDRP, and applies to all .au namespaces (now governed by Policy No. 2016-01).[^audrp_policy] The auDRP commenced on 1 August 2002 and provides a cheaper, faster alternative to litigation for resolving disputes between a registrant and another party claiming rights to the domain name. Complaints are submitted to an [auDA-approved dispute resolution provider](https://www.auda.org.au/au-domain-names/complaints-and-disputes/au-disputes/the-audrp-process/) and are heard by a panel of either 1 or 3 panellists. The approved auDRP providers are:
-
-* **Resolution Institute**
-* **World Intellectual Property Organisation (WIPO)**
-
-[^audrp_proceedings]: auDA, [auDRP Proceedings Database](https://www.auda.org.au/au-domain-names/complaints-and-disputes/au-disputes/audrp-proceedings-database/).
-[^audrp_policy]: auDA, [_.au Dispute Resolution Policy (auDRP)_ (Policy No. 2016-01)](https://www.auda.org.au/au-domain-names/au-rules-and-policies/au-dispute-resolution-policy-audrp-2016-01).
 
 ### Domain Name Disputes in the United States
 
@@ -192,7 +196,7 @@ Trade marks are registered in respect of particular classes of goods and service
 
 Registering a business name, company name, or domain name does not itself confer proprietary rights or an affirmative statutory right to use that name as a trade mark. It is a common misconception that holding a company name, registered business name, or domain name grants exclusive rights to the name or immunises the holder against infringement claims.
 
-Company names and registered business names are administrative registrations and are not designed to confer brand exclusivity. Domain name licences operate similarly, although technical uniqueness prevents two registrants from holding the identical domain string simultaneously. Securing exclusive statutory rights to a commercial name or brand therefore requires registering it as a trade mark.
+Company names and registered business names are administrative registrations and are not designed to confer brand exclusivity. Domain name licences operate similarly, although technical uniqueness prevents two registrants from holding the identical domain string simultaneously. Securing exclusive statutory rights to a commercial name or brand therefore requires registering it as a trade mark (see [Australian IP Law: Trade Mark Registration](/ausip/trade-mark-registration/)).
 
 ### Trade Mark Infringement
 
@@ -206,7 +210,7 @@ For the general elements of trade mark infringement and defences under Australia
 
 Trade mark enforcement online raises acute territoriality questions. Identical or similar marks may legitimately be owned by unrelated businesses in different jurisdictions without either trader seeking to trade off the other's reputation, creating potential conflict whenever an overseas website is accessible in Australia.
 
-In _Ward Group Pty Ltd v Brodie & Stone plc_ [2005] FCA 471, the Federal Court held that mere passive accessibility of an overseas website in Australia does not constitute trade mark use in Australia; for an overseas website to infringe an Australian trade mark, it must specifically target consumers located in Australia. Conversely, targeting Australian consumers—for example through country selectors, Australian dollar pricing, or shipping options to Australia—does constitute trade mark use in Australia (_International Hair Cosmetics Group Pty Ltd v International Hair Cosmetics Ltd_ [2011] FCA 339). The World Intellectual Property Organisation ("WIPO") has similarly recommended that online use of a sign should be treated as having commercial effect in a jurisdiction only where the website is targeted at that jurisdiction.
+In _Ward Group Pty Ltd v Brodie & Stone plc_ [2005] FCA 471, the Federal Court held that mere passive accessibility of an overseas website in Australia does not constitute trade mark use in Australia; for an overseas website to infringe an Australian trade mark, it must specifically target consumers located in Australia. Conversely, targeting Australian consumers—for example through country selectors, Australian dollar pricing, or shipping options to Australia—does constitute trade mark use in Australia (_International Hair Cosmetics Group Pty Ltd v International Hair Cosmetics Ltd_ [2011] FCA 339). The World Intellectual Property Organisation ("WIPO") has similarly recommended that online use of a sign should be treated as having commercial effect in a jurisdiction only where the website is targeted at that jurisdiction (on cross-border online jurisdiction generally, see [Jurisdiction](/cyberlaw/jurisdiction/)).
 
 Online trade mark claims will also fail where a website is non-commercial (not acting in the course of trade) or supplies only goods and services outside the scope of the Australian registration (subject to s 120(2) and s 120(3)).
 
@@ -287,5 +291,3 @@ In several decisions, the use of domain names, online storefronts, or website me
 * _The Pokémon Company International, Inc v Pokemon Pty Ltd_ [2022] FCA 1561 – urgent interlocutory injunctions granted under the Australian Consumer Law restraining unauthorised website and blockchain/NFT promotions ('PokeWorld') falsely claiming official affiliation with Pokémon characters and marks.
 
 * _Jacksons Drawing Supplies Pty Ltd v Jackson's Art Supplies Ltd_ [2025] FCA 530; _(No 2)_ [2025] FCA 1127 – localising an overseas e-commerce storefront for Australian consumers (using Australian dollar pricing, an Australian URL subdirectory, and a local dispatch warehouse) created a misleading representation and passing off against an established local retailer; relief in _(No 2)_ tailored prominent disclaimers rather than an outright prohibition given delay.
-
-Prior to 1999 (and 2002 for '.au' namespaces), there was no dedicated administrative dispute resolution policy for domain names; resolving disputes required court proceedings for trade mark infringement, passing off, or contravention of the TPA.

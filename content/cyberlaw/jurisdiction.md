@@ -15,7 +15,7 @@ parent: Governing the Internet
 
 ## Chapter Overview
 
-This Chapter introduces you to the concept of jurisdiction in the internet context. It starts by explaining the differences between jurisdiction in the narrow sense, which generally refers to the power and authority of a court to hear and decide on a matter, and in the broad sense, which encompasses the separate yet related issues of choice of law, choice of forum, and recognition and enforcement.[^fitzgerald_57] This Chapter explains the different types of jurisdiction, including personal, subject matter and in rem, as well as choice of law, choice of forum, and recognition and enforcement in turn. It concludes with a short case study.
+This Chapter introduces you to the concept of jurisdiction in the internet context. It starts by explaining the differences between jurisdiction in the narrow sense, which generally refers to the power and authority of a court to hear and decide on a matter, and in the broad sense, which encompasses the separate yet related issues of choice of law, choice of forum, and recognition and enforcement.[^fitzgerald_57] This Chapter explains the different types of jurisdiction, including personal, subject matter and in rem, as well as choice of law, choice of forum, and recognition and enforcement in turn. It concludes with a short case study. For substantive online regulatory frameworks where these jurisdictional rules apply, see [Intermediary Liability for Defamation](/cyberlaw/intermediaries_defamation/), [Copyright Safe Harbours](/cyberlaw/intermediaries_safe_harbours/), [Regulating the Domain Name System](/cyberlaw/dns/), and [Office of the eSafety Commissioner](/cyberlaw/esafety_commission/).
 
 [^fitzgerald_57]: Brian Fitzgerald et al, _Internet and E-commerce Law, Business and Policy_ (Thomson Reuters (Professional) Australia Limited, 2011) 57 ff
 
@@ -123,7 +123,7 @@ IP rights are territorial. Australian courts have jurisdiction only over IP righ
 
 ## In Rem Jurisdiction
 
-_In rem_ jurisdiction, which roughly translates to jurisdiction 'about or over a thing', enables a court to exercise power over property (real or personal) or a legal status even where _in personam_ jurisdiction over the owner is absent. An action _in rem_ treats the property itself as the primary object of the action rather than enforcing personal liabilities unconnected with the property, and operates against the world. Courts commonly exercise _in rem_ jurisdiction in admiralty, real-property, forfeiture, and domain-name disputes.
+_In rem_ jurisdiction, which roughly translates to jurisdiction 'about or over a thing', enables a court to exercise power over property (real or personal) or a legal status even where _in personam_ jurisdiction over the owner is absent. An action _in rem_ treats the property itself as the primary object of the action rather than enforcing personal liabilities unconnected with the property, and operates against the world. Courts commonly exercise _in rem_ jurisdiction in admiralty, real-property, forfeiture, and domain-name disputes (see [Regulating the Domain Name System](/cyberlaw/dns/)).
 
 ### In Rem Jurisdiction and Domain Names
 
@@ -206,7 +206,7 @@ Factors that a court may take into consideration when applying the _Voth_ test i
 
   * **Facts:** Berg, a former employee of Macquarie Bank residing in the United States, posted allegedly defamatory material about the bank and its executives on a US-based website. Macquarie applied in the Supreme Court of New South Wales for an interlocutory injunction restraining publication.
   * **Issue:** Whether the court should grant an interlocutory injunction restraining online publication occurring from outside Australia.
-  * **Held:** Although the court possessed jurisdiction in principle, it declined to grant the interlocutory injunction having regard to the practical unenforceability of the order against a respondent outside Australia, the indiscriminate global reach of an unconditioned online restraint effectively superimposing NSW defamation standards worldwide, and traditional judicial caution against prior restraint in defamation proceedings.
+  * **Held:** Although the court possessed jurisdiction in principle, it declined to grant the interlocutory injunction having regard to the practical unenforceability of the order against a respondent outside Australia, the indiscriminate global reach of an unconditioned online restraint effectively superimposing NSW defamation standards worldwide, and traditional judicial caution against prior restraint in defamation proceedings. (On online defamation publication and intermediary liability in Australia, see [Intermediary Liability for Defamation](/cyberlaw/intermediaries_defamation/).)
 
 ## Service
 
