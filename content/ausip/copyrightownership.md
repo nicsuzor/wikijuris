@@ -17,9 +17,9 @@ grand_parent: Australian IP Law
 1. Table of Contents
 {:toc}
 
-This chapter explores copyright ownership and the different situations which may effect ownership of copyright content.
+This chapter explores copyright ownership and the different situations that affect ownership of copyright material.
 
-A copyright creator is a person who uses their intellectual abilities, to create a work of literary, dramatic, musical or artistic creativity. There can be more than one creator of a work. In legal documents and legislation, the creator is often referred to as the ‘author’. The term ‘author’ is used broadly, so that an author may be an artist or a music composer (not just the writer of a book).
+A copyright creator is a person who uses their intellectual abilities to create a work of literary, dramatic, musical or artistic creativity. There can be more than one creator of a work. In legal documents and legislation, the creator is often referred to as the ‘author’. The term ‘author’ is used broadly, so that an author may be an artist or a music composer (not just the writer of a book).
 
 A copyright owner is a person who owns the copyright either through creation or by assignment (legal transfer of ownership). Generally, a person who creates the work also automatically owns the copyright. However, there are certain exceptions to this rule. The creator of a work and its copyright owner will not always be the same person.
 
@@ -31,12 +31,12 @@ A copyright owner has exclusive rights in their work. This means that if anybody
 
 ## Ownership of Original (Part III) Works
 
-For Part III works, the general rule is that the author of the work is the first owner of copyright.[^AUTOREPLACEDCAs352ENDREPLACE] Copyright ownership can be modified by contract, and in practice it is often done so. For example, authors of books may transfer copyright ownership of their book to their publisher in the publishing contract, or a recording artists may transfer copyright in the songs they write to their record company. A transfer of copyright ownership is called an "assignment". This practice means that the creator (author) of a copyright work and the owner of a copyright work may in fact be different people.
+For Part III works, the general rule is that the author of the work is the first owner of copyright.[^AUTOREPLACEDCAs352ENDREPLACE] Copyright ownership can be modified by contract, and in practice it often is. For example, book authors may transfer copyright ownership in a book to their publisher under a publishing contract, or recording artists may transfer copyright in the songs they write to their record company. A transfer of copyright ownership is called an "assignment". This practice means that the creator (author) of a copyright work and the owner of a copyright work may in fact be different people.
 
 [^AUTOREPLACEDCAs352ENDREPLACE]: _CA_ s 35(2)
 
 
-Section 10 of the _Act_ provides that the author of a photograph is the person who took the photograph. Subjects of photographs (i.e the people in the photograph) have no copyright interest in the photograph.
+Section 10 of the _Act_ provides that the author of a photograph is the person who took the photograph. Subjects of photographs (that is, the people depicted in the photograph) have no copyright interest in the photograph.
 
 
 **Video overview by Kylie Pappalardo on [Copyright Ownership](https://www.youtube.com/watch?v=uvGg9CM19wo&list=PLL6gyWv948RU928wTpzqyDBwmIcfy2-Zz&index=9).**
@@ -65,11 +65,15 @@ Where a creator is working under a contract of service or apprenticeship, the em
 **Video overview by Rachel Choi on [Distinguishing Employees and Independent Contractors](https://vimeo.com/122047180).**
 
 
-Where the parties have comprehensively committed their working relationship to a written contract whose validity is not challenged as a sham, varied, or displaced by estoppel, the High Court has held that whether the worker is an employee under a contract of service or an independent contractor turns on the legal rights and obligations established by that contract rather than an open-ended review of subsequent work practices.[^personnel_jamsek] For informal or unwritten arrangements, courts continue to examine the totality of the relationship—including the classic test asking whether the person is employed as an integral part of the business or carries on business on their own account.[^beloff_redrock] Even where an employment relationship exists, s 35(6) vests copyright in the employer only if the specific work was made in pursuance of the terms of that employment.
+Where the parties have comprehensively committed their working relationship to a written contract whose validity is not challenged as a sham, varied, or displaced by estoppel, the High Court has held that whether the worker is an employee under a contract of service or an independent contractor turns on the legal rights and obligations established by that contract rather than an open-ended review of subsequent work practices.[^personnel_jamsek] For informal or unwritten arrangements, courts continue to examine the totality of the relationship—including the classic test asking whether the person is employed as an integral part of the business or carries on business on their own account.[^beloff_redrock] Even where an employment relationship exists, s 35(6) vests copyright in the employer only if the specific work was made in pursuance of the terms of that employment. For example, software code libraries developed by an employed programmer as part of their duties vest in the employer under s 35(6) (_Redrock Holdings Pty Ltd v Hinkley_ [2001] VSC 91), whereas copyright remains with the creator where a work is created outside working hours on the employee's own initiative without employer direction[^edsonic] or where software tools are developed outside the scope of academic or research employment duties.[^insight_src]
 
 [^personnel_jamsek]: [_Construction, Forestry, Maritime, Mining and Energy Union v Personnel Contracting Pty Ltd_](https://www.hcourt.gov.au/sites/default/files/eresources/2022/HCA/1.pdf) [2022] HCA 1; [_ZG Operations Australia Pty Ltd v Jamsek_](https://www.hcourt.gov.au/sites/default/files/eresources/2022/HCA/2.pdf) [2022] HCA 2.
 
 [^beloff_redrock]: _Beloff v Pressdram Ltd_ [1973] 1 All ER 241, 250 (Ungoed-Thomas J), quoted in _Redrock Holdings Pty Ltd v Hinkley_ [[2001] VSC 91](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/vic/VSC/2001/91.html), [20]
+
+[^edsonic]: _EdSonic Pty Ltd v Cassidy_ [2010] FCA 1008.
+
+[^insight_src]: _Insight SRC IP Holdings Pty Ltd v Australian Council for Educational Research Ltd_ [2012] FCA 779 (also addressing title and standing to recover infringement damages following assignment).
 
 <div markdown="block" class="box  case">
 ##### Beloff v Pressdram Ltd
@@ -81,12 +85,12 @@ Held, as the plaintiff was employed under a contract of service, the copyright i
 [^beloff_fsr]: [1973] FSR 33
 </div>
 
-The issue of ownership also arises when dealing with student produced work. Unless specifically employed to produce work in pursuance of the terms of employment (as outlined above), any work produced by a student will be owned by the student.
+The issue of ownership also arises when dealing with student-produced work. Unless specifically employed to produce work in pursuance of the terms of employment (as outlined above), any work produced by a student will be owned by the student.
 
 
 ### Journalists
 
-Journalists are the owners of copyright in the articles they produce within the terms of their employment only with respect to s 35(4):
+Under s 35(4), journalists own copyright in works they produce in pursuance of the terms of their employment with the proprietor of a newspaper, magazine, or similar periodical only with respect to:
 
 * reproduction of the work for the purpose of inclusion in a book; or
 
@@ -123,7 +127,7 @@ Under s 35(5), if the person who commissions the relevant artistic works makes k
 
 The plaintiff artist was commissioned to make a drawing of a hotel.  Two years later, ads in the paper for the sale of the hotel included a reproduction of the drawing.  The plaintiff sued for infringement of copyright.
 
-Held, the defendants had infringed copyright – there was no implied license for the defendants to reproduce the work.
+Held, the defendants had infringed copyright – there was no implied licence for the defendants to reproduce the work.
 </div>
 
 ### Joint Authorship and Co-Ownership
@@ -142,9 +146,13 @@ Held, where a person communicates an idea to an author and the author clothes th
 </div>
 
 
-Where two or more persons co-own a copyright—including joint authors—they hold copyright as tenants in common rather than joint tenants: each co-owner holds a separate share, has standing to sue for infringement (and can sue a co-owner who exercises or licences an exclusive right without consent).[^prior_sheldon]
+Where two or more persons co-own a copyright—including joint authors—they hold copyright as tenants in common rather than joint tenants: each co-owner holds a separate share and has standing to sue for infringement, including against another co-owner who exercises or licenses an exclusive right without consent.[^prior_sheldon]
 
 [^prior_sheldon]: _Prior v Sheldon_ [[2000] FCA 438](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2000/438.html)
+
+Australian copyright law does not treat communal Indigenous custodianship as statutory joint authorship where a single artist executes the work. In _Bulun Bulun v R & T Textiles Pty Ltd_, the Federal Court rejected a claim of joint authorship under s 10(1) between an Indigenous artist and traditional clan owners who had not physically contributed to the painting's artistic expression, while recognising that an Indigenous artist authorised under customary law to depict sacred ritual knowledge owed fiduciary obligations to the clan to preserve the integrity of the work and enforce copyright where needed.[^bulun_own] See also [Background to Copyright](/ausip/copyrightbackground/) and [Moral Rights](/ausip/moralrights/).
+
+[^bulun_own]: _Bulun Bulun v R & T Textiles Pty Ltd_ [1998] FCA 1082; (1998) 86 FCR 244.
 
 
 **Video overview by Olivia Wright on [Tenants in Common and Copyright](https://www.youtube.com/watch?v=SuR0HoFVO2Y).**
@@ -178,15 +186,19 @@ The first owner of copyright in a cinematograph film is the maker of the film.[^
 
 Section 22(4) of the _Act_ provides that a maker of a film is the person who undertook the necessary arrangements for the production of the first copy of the film. This person will generally be the producer of the film.
 
-Pursuant to s 98(3), where a cinematograph film is commissioned under an agreement for valuable consideration, then the person who commissioned the film will be the owner of copyright in the film, subject to any agreement to the contrary.
+Pursuant to s 98(3), where a cinematograph film is commissioned under an agreement for valuable consideration, the person who commissioned the film is the owner of copyright in the film, subject to any agreement to the contrary. Where the parties instead agree that the creator retains copyright and grants a commercial licence over commissioned aerial video footage, courts will not imply unexpressed time or territory restrictions into that licence.[^whitsunday_own]
+
+[^whitsunday_own]: _Whitsunday Aerial Solutions Professionals Pty Ltd v Emprja Pty Ltd_ [2021] FCCA 1548. See [Copyright Assignments and Licences](/ausip/assignlicence/).
 
 Directors are given very limited economic rights with respect to cinematograph films. Under s 98(4)–(7), introduced by the _Copyright Amendment (Film Directors' Rights) Act 2005_ (Cth), a director is included as a maker (and co-owner) **only** where the film is **not a commissioned film**, and only so far as copyright consists of the right to include the film in a retransmission of a free-to-air broadcast. If the director directed the film under the terms of employment under a contract of service or apprenticeship, the employer is substituted for the director unless agreed otherwise.[^ca_s98_4]
 
-Statutory copyright in a film vests in its maker under s 98(2) even if the footage was recorded covertly during a trespass. In _Farm Transparency International Limited v The Game Meats Company of Australia Pty Ltd_, the High Court set aside a declaration that the trespasser held copyright in covert abattoir footage on constructive trust for the property owner, holding that a restorative mandatory injunction requiring permanent deletion and restraining publication sufficed without transferring statutory film copyright.[^farm_transparency]
+Statutory copyright in a film vests in its maker under s 98(2) even if the footage was recorded covertly during a trespass. In _Farm Transparency International Limited v The Game Meats Company of Australia Pty Ltd_, the High Court set aside a declaration that the trespasser held copyright in covert abattoir footage on constructive trust for the property owner, holding that a restorative mandatory injunction requiring permanent deletion and restraining publication sufficed without transferring statutory film copyright.[^farm_transparency] Similarly, in _Comino v Watson Webb Pty Ltd_, the Full Federal Court set aside a constructive trust over statutory design rights imposed for breach of confidence in collaborative product development, holding that equitable proprietary relief must be proportionate to what is strictly necessary to remedy the breach.[^comino_own]
 
 [^ca_s98_4]: _CA_ s 98(4)–(7).
 
 [^farm_transparency]: [_Farm Transparency International Limited v The Game Meats Company of Australia Pty Ltd_](https://www.hcourt.gov.au/sites/default/files/eresources/2026-11-11/HCA/Farm%20Transparency%20International%20Ltd%20v%20The%20Game%20Meats%20Company%20of%20Australia%20Pty%20Ltd%20%28M105-2025%29%20%5B2026%5D%20HCA%2042.pdf) [2026] HCA 42.
+
+[^comino_own]: _Comino v Watson Webb Pty Ltd_ [2026] FCAFC 66. See [Registered Designs](/ausip/registered-designs/) and [Breach of Confidence](/ausip/breach-of-confidence/).
 
 
 ### Television and Sound Broadcasts
@@ -227,7 +239,7 @@ Section 132A (alongside ss 132AAA, 132B, and 132C) extends label, mark, and fore
 
 ## Crown Copyright
 
-The term “crown copyright” refers to Government (or “Crown”) owned copyrights.
+The term "Crown copyright" refers to copyright owned by the Commonwealth or a State (including Territory) government.
 
 **Video overview by Kylie Pappalardo on [Crown Copyright](https://www.youtube.com/watch?v=EqxyEZwLGUI).**
 
@@ -243,23 +255,23 @@ These include:
 
 [^AUTOREPLACEDCAs177ENDREPLACE]: _CA_ s 177
 
-* sound recording and films made by, or under the direction or control of the Crown.[^AUTOREPLACEDCAs178ENDREPLACE]
+* sound recordings and films made by, or under the direction or control of the Crown.[^AUTOREPLACEDCAs178ENDREPLACE]
 
 
 [^AUTOREPLACEDCAs178ENDREPLACE]: _CA_ s 178
 
-Under s 180 of the _Copyright Act_ (as replaced from 1 January 2019 and amended by Schedule 3 Part 4 of the _Copyright Amendment Act 2026_ (Cth)), Crown copyright in works, sound recordings, and cinematograph films subsists until 50 years after the calendar year in which the material is made—even where the Commonwealth or a State assigned copyright or would have owned it but for an agreement under s 179.[^ca_s180_own] Crown copyright may also be acquired by assignment; for example, on 25 January 2022 the Commonwealth acquired copyright in the Aboriginal Flag from its creator Harold Thomas (who retained his moral rights) and granted a free public licence for its use.[^aboriginal_flag] For further detail on Crown copyright and government use, see [Crown Copyright](/ausip/crowncopyright/).
+Under s 180 of the _Copyright Act_ (as replaced from 1 January 2019 and amended by Schedule 3 Part 4 of the _Copyright Amendment Act 2026_ (Cth), commenced 2 April 2026 and applying to material made before, on, or after commencement), Crown copyright in works, sound recordings, and cinematograph films subsists until 50 years after the calendar year in which the material is made—even where the Commonwealth or a State assigned copyright or would have owned it but for an agreement under s 179.[^ca_s180_own] Crown copyright may also be acquired by assignment; for example, on 25 January 2022 the Commonwealth acquired copyright in the Aboriginal Flag from its creator Harold Thomas (who retained his moral rights) and granted a free public licence for its use.[^aboriginal_flag] For further detail on Crown copyright and government use, see [Crown Copyright](/ausip/crowncopyright/).
 
 [^ca_s180_own]: _CA_ ss 179, 180; [_Copyright Amendment Act 2026_](https://www.legislation.gov.au/C2026A00029/asmade/text) (Cth) sch 3 pt 4.
 
 [^aboriginal_flag]: Australian Government, [Free use of Aboriginal Flag secured for all Australians](https://www.indigenous.gov.au/news/free-use-aboriginal-flag-secured-all-australians) (25 January 2022).
 
-The Copyright Law Review Committee (CLRC) recommended the abolition of special privileges for the Crown in their report, Crown Copyright (2005), but the Australian Government did not implement these recommendations.
+The Copyright Law Review Committee (CLRC) recommended the abolition of special privileges for the Crown in its report, _Crown Copyright_ (2005), but the Australian Government did not implement these recommendations.
 
 <div markdown="block" class="box  case">
 ##### _Copyright Agency Limited v State of NSW_ [[2007] FCAFC 80](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCAFC/2007/80.html)
 
-In _Copyright Agency Limited v State of NSW_, the Copyright Tribunal heard a claim by Copyright Agency Limited (CAL), whose members include surveyors, for orders under ss 183(5) and 183A of the _Copyright Act 1968_ (Cth) in respect of registered surveyors' plans and the State of New South Wales' dealings with them. Following the Tribunal's reference, questions of law were heard by the Full Federal Court.
+In _Copyright Agency Limited v State of NSW_, the Copyright Tribunal heard a claim by Copyright Agency Limited (CAL), whose members include surveyors, for orders under ss 183(5) and 183A of the _Copyright Act 1968_ (Cth) in respect of registered surveyors' plans and the State of New South Wales' dealings with them. Before making a final determination, the Tribunal stated a case under s 161 referring questions of law to the Full Federal Court.
 
 Held, that the New South Wales Government did not own copyright in the surveyors' plans under s 176. The court stressed that, when considering Crown copyright, it is important to understand the legislation under which the works are created and its history.
 
