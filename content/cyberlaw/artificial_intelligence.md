@@ -15,9 +15,7 @@ parent: Governing the Internet
 This chapter explores the interaction between artificial intelligence (AI) and the internet, with a focus on the current growth in AI, the regulation of AI and associated challenges, and how AI can be used as a regulatory tool.
 
 
-Artificial intelligence is a type of technology that simulates human
-behaviour and creativity to perform tasks, mimicking human intelligence.
-Most systems described as artificial intelligence today are built on machine learning. Deep learning is a subset of machine learning, and generative AI is an application built on top of both:
+Artificial intelligence is a type of technology that simulates human behaviour and creativity to perform tasks, mimicking aspects of human intelligence. Most systems described as artificial intelligence today are built on machine learning. Deep learning is a subset of machine learning, and generative AI is an application built on top of both:
 
 | Term | What it does | Example |
 |------|--------------|---------|
@@ -33,23 +31,17 @@ Due to its rapid growth and development, regulatory mechanisms have struggled to
 
 ### Australia
 
-Australian lawmakers have started to regulate the use of AI. The *Online Safety (Basic Online Safety Expectations) Determination 2022*,[^6] made under section 45 of the *Online Safety Act 2021* (Cth),[^7] is an attempt to ensure the safety of internet users and reduce the risk of misuse of AI-generated content online, including deepfakes. The Determination requires that internet service providers take reasonable steps to ensure that their delivery of AI to the consumer base has safety at the forefront of its design implementation and maintenance. Reasonable steps include undertaking safety assessments, providing educational tools for users, monitoring the data used as training material for the AI systems, and implementing ways of detecting harmful content. The Determination also requires that providers are proactive in their approaches to reducing the risk of their AI being used to create harmful content.[^8]
+Australian lawmakers have started to regulate the use of AI. The _Online Safety (Basic Online Safety Expectations) Determination 2022_ (Cth),[^6] made under section 45 of the _Online Safety Act 2021_ (Cth),[^7] seeks to protect internet users and reduce the risk of misuse of AI-generated content online, including deepfakes. The Determination requires regulated service providers to take reasonable steps to ensure that safety is embedded throughout the design, implementation, and maintenance of AI features delivered to users. Reasonable steps include undertaking safety assessments, providing educational tools for users, monitoring the data used as training material for AI systems, and implementing mechanisms to detect harmful content. The Determination also requires providers to take proactive steps to reduce the risk of their AI systems being used to generate harmful content.[^8]
 
-Other Australian state and national legislation such as the *Privacy Act,*[^9] the *Privacy and Personal Information Protection Act 1998* (NSW)[^10] and the Privacy Legislation Amendment (Enforcement and Other Measures) Act 2022[^11] can assist in regulating certain elements of AI use on the internet, but there is not yet any specific legislation that directly regulates the use of AI online. However, the Australian government is currently engaged in consultation around the safe use of AI in Australia and other policy activity. Notably:
+Other Australian federal and state legislation—such as the _Privacy Act 1988_ (Cth),[^9] the _Privacy and Personal Information Protection Act 1998_ (NSW),[^10] and the _Privacy Legislation Amendment (Enforcement and Other Measures) Act 2022_ (Cth)[^11]—regulates aspects of AI data handling online, although Australia has not enacted dedicated standalone AI legislation. The Australian Government has conducted a series of consultations and governance initiatives on the safe and responsible use of AI:
 
-- June 2023: a Discussion paper was released on the safe use of AI for public comment.[^12] Topics include the opportunities and challenges of AI, and strategies for managing the risks posed by AI.
-
-- September 2023: the [AI in Government Taskforce](https://www.dta.gov.au/blogs/ai-government-taskforce-examining-use-and-governance-ai-aps) was set up
-
-- January 2024: commentary was released by the government acknowledging the challenges presented by AI and detailing the potential mechanisms which may be required for the use of AI.[^13]
-
-- February 2024: the [Artificial Intelligence Expert Group](https://www.industry.gov.au/science-technology-and-innovation/technology/artificial-intelligence#meet-the-ai-advisory-expert-group-4) was set up.
-
-- June 2024: "The National framework for the assurance of artificial intelligence in government" was released. This framework deals with the government's use of AI.
-
-- September 2024: the [Voluntary AI Safety Standard](https://www.industry.gov.au/publications/voluntary-ai-safety-standard) was released, and the [Policy for the responsible use of AI in government](https://www.digital.gov.au/policy/ai/policy) took effect.
-
-- November 2024: the [Senate Select Committee on Adopting Artificial Intelligence](https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Adopting_Artificial_Intelligence_AI/AdoptingAI/Report) published its final report, which made 13 recommendations on the use of AI.
+- **June 2023**: Released a discussion paper on the safe and responsible use of AI for public comment, examining opportunities, risks, and potential regulatory responses.[^12]
+- **September 2023**: Established the [AI in Government Taskforce](https://www.dta.gov.au/blogs/ai-government-taskforce-examining-use-and-governance-ai-aps).
+- **January 2024**: Published its interim response acknowledging high-risk AI challenges and outlining potential mandatory guardrails.[^13]
+- **February 2024**: Appointed the [Artificial Intelligence Expert Group](https://www.industry.gov.au/science-technology-and-innovation/technology/artificial-intelligence#meet-the-ai-advisory-expert-group-4).
+- **June 2024**: Released the _National Framework for the Assurance of Artificial Intelligence in Government_ governing public-sector AI deployment.
+- **September 2024**: Released the [Voluntary AI Safety Standard](https://www.industry.gov.au/publications/voluntary-ai-safety-standard), alongside commencement of the [Policy for the responsible use of AI in government](https://www.digital.gov.au/policy/ai/policy).
+- **November 2024**: The [Senate Select Committee on Adopting Artificial Intelligence](https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Adopting_Artificial_Intelligence_AI/AdoptingAI/Report) published its final report containing 13 recommendations on AI governance and copyright.
 
 
 ## Authors' rights and remedies
@@ -107,7 +99,7 @@ Where an owner does establish infringement, the remedies in the Act are availabl
 
 [^ar_s21]: _Copyright Act 1968_ (Cth) s 21.
 
-[^ar_43ab]: _Copyright Act 1968_ (Cth) ss 43A–43B.
+[^ar_43ab]: _Copyright Act 1968_ (Cth) ss 43A–43B, 111A–111B.
 
 [^ar_reuters]: _Thomson Reuters Enterprise Centre GmbH v Ross Intelligence Inc_, No 1:20-cv-613-SB (D Del, 11 February 2025); on appeal, No 25-2153 (3rd Cir), argued 11 June 2026, undecided as at 1 September 2026.
 
@@ -121,23 +113,23 @@ Where an owner does establish infringement, the remedies in the Act are availabl
 
 ## AI as a Regulatory Tool
 
-AI may be used to assist in regulating the internet. There are many examples of this, including
+AI is widely deployed to assist in regulating online activity. Common applications include:
 
-1. Fraud detection. For example, banks will use AI in real time to assess patterns of behaviour to determine whether fraudulent activity is taking place.[^19]
+1. **Fraud detection.** Financial institutions use machine-learning models in real time to assess transaction patterns and flag suspected fraudulent activity.[^19]
 
-2. Spam filtering. For example AI will use learned algorithms to analyse massive amounts of data to identify characteristics, patterns and anomalies which may indicate spam.[^20]
+2. **Spam filtering.** Automated filters use machine-learning models to analyse large volumes of messaging data and identify characteristics, patterns, and anomalies indicative of spam.[^20]
 
-3. Behavioural Patterns. For example, PayPal uses AI to monitor behavioural patterns of its users to identify potential fraudulent behaviour. If changes in spending patterns such as a large or out of character transaction is made, the transaction can be frozen pending authorisation.[^21]
+3. **Behavioural pattern monitoring.** Payment platforms such as PayPal monitor user activity patterns to detect anomalous behaviour; if an unusual change in spending patterns—such as a large or out-of-character transaction—is detected, the transaction can be frozen pending user authorisation.[^21]
 
-4. Content regulation is another area.
+4. **Content moderation.** Online platforms deploy automated classifiers to detect and action unlawful or policy-violating material at scale, as examined in the case study below.
 
 ### Case study: Algorithmic moderation as content regulation
 
-"Algorithmic moderation" refers to the use of automated systems, typically powered by machine learning algorithms and artificial intelligence (**AI**) to monitor, evaluate and manage online content. These systems are designed to detect and take action against content that violates platform policies, such as hate speech, misinformation, or explicit material. Unlike human moderators, algorithmic moderation can process vast amounts of content in real-time, making it an essential tool for large-scale platforms like social media networks.
+'Algorithmic moderation' refers to the use of automated systems, typically powered by machine learning and AI, to monitor, evaluate, and manage online content. These systems are designed to detect and take action against content that violates platform policies, such as hate speech, misinformation, or non-consensual explicit material. Unlike human moderators, automated systems can process vast volumes of content in real time, making them a central operational tool for large-scale social media networks.
 
-The concerns surrounding algorithmic moderation stem from its potential for errors and biases, which can result in the wrongful removal of legitimate content or the failure to detect harmful material. The implications of these errors are amplified by the vast reach of the internet, where decisions made by algorithms can impact millions of users in real time.
+The primary concerns surrounding algorithmic moderation stem from error rates and embedded biases, which can result in the wrongful removal of legitimate expression or the failure to detect harmful material. The consequences of those errors are amplified by the scale of major platforms, where automated classification decisions affect millions of users instantaneously.
 
-Whilst algorithmic moderation as a form of content moderation may be effective in removing illegal content, it has systemically struggled in removing harmful content, particularly where messages are communicated using rhetoric and nuance.[^alg_mod] Like with human moderation, it can be difficult to differentiate between what is "harmful" and what is merely a non-mainstream opinion.
+While algorithmic moderation can be effective at matching known illegal material, it has consistently struggled to evaluate context-dependent harmful content, particularly where meaning turns on irony, rhetoric, or cultural nuance.[^alg_mod] As with human moderation, automated systems frequently struggle to distinguish harmful speech from legitimate non-mainstream opinion.
 
 ## Generative AI and copyright in popular culture
 
@@ -160,7 +152,7 @@ Artificial intelligence has long been used in music production to supply instrum
 
 Copyright has historically protected original works created by human authors through the exercise of skill and judgement. Systems that generate content without human creative input in that sense sit awkwardly within the framework, and jurisdictions have diverged in how they respond.
 
-**Australia.** The _Copyright Act 1968_ (Cth) requires that copyright subsist in an original work authored by a qualified person — an Australian citizen or a person resident in Australia.[^gac_s32] Separately, the courts require a human author: in _Telstra Corporation Ltd v Phone Directories Company Pty Ltd_, the Full Federal Court held that a work produced by a computerised process, without sufficient independent intellectual effort from an identifiable human author, does not attract copyright.[^gac_telstra] A work generated autonomously by a system therefore has no author for the purposes of the Act, and so attracts no copyright, whatever its commercial or cultural value. Where a person uses a generative tool as an aid, the question becomes whether that person contributed sufficient independent intellectual effort to be an author, applying the originality test in _IceTV_. This analysis is set out further in the [Intermediary Liability for Copyright](../intermediaries_copyright/#ai-and-copyright) chapter.
+**Australia.** The _Copyright Act 1968_ (Cth) requires that copyright subsist in an original work authored by a qualified person — an Australian citizen or a person resident in Australia.[^gac_s32] Separately, the courts require a human author: in _Telstra Corporation Ltd v Phone Directories Company Pty Ltd_, the Full Federal Court held that a work produced by a computerised process, without sufficient independent intellectual effort from an identifiable human author, does not attract copyright.[^gac_telstra] A work generated autonomously by a system therefore has no author for the purposes of the Act, and so attracts no copyright, whatever its commercial or cultural value. Where a person uses a generative tool as an aid, the question becomes whether that person contributed sufficient independent intellectual effort to be an author, applying the originality test in _IceTV_. This analysis is set out further in the [Intermediary Liability for Copyright](../intermediaries_copyright/#ai-and-copyright) chapter. (Australian patent law applies a parallel requirement: an AI system cannot be named as an inventor under s 15(1) of the _Patents Act 1990_ (Cth), as held in _Commissioner of Patents v Thaler_ [2022] FCAFC 62 and discussed in [Australian IP Law: Patent Registration](/ausip/patent-registration/#inventorship-and-artificial-intelligence).)
 
 **United States.** The Copyright Office has maintained that protection is limited to works created by natural persons, and has declined to register works generated entirely by AI systems without sufficient human input. In _Thaler v Perlmutter_ a federal district court upheld that position, and the Court of Appeals for the DC Circuit affirmed in 2025, holding that the Copyright Act requires eligible work to be authored in the first instance by a human being.[^gac_thaler]
 
@@ -208,14 +200,14 @@ Proposals for reform include extending the definition of authorship, creating a 
 
 [^11]: *Privacy Legislation Amendment (Enforcement and Other Measures) Act 2022* (Cth).
 
-[^12]: Australian Government Department of Industry, Science and Resources, *Safe and Responsible AI in Australia* (Discussion Paper, June 2023) \<https://storage.googleapis.com/converlens-au-industry/industry/p/prj2452c8e24d7a400c72429/public_assets/Safe-and-responsible-AI-in-Australia-discussion-paper.pdf\>.
+[^12]: Australian Government Department of Industry, Science and Resources, _Safe and Responsible AI in Australia_ (Discussion Paper, June 2023) <https://storage.googleapis.com/converlens-au-industry/industry/p/prj2452c8e24d7a400c72429/public_assets/Safe-and-responsible-AI-in-Australia-discussion-paper.pdf>.
 
-[^13]: Julian Lincoln, Susannah Wilkinson and Alex Lundie, "Australia Government announces mandatory regulations for high-risk AI' (Article, Insight Australia, 18 January 2024).
+[^13]: Julian Lincoln, Susannah Wilkinson and Alex Lundie, 'Australian Government Announces Mandatory Regulations for High-Risk AI' (Insight Australia, 18 January 2024).
 
-[^19]: Ravi Sandepudi, 'The Banker's Guide: Using AI for Fraud Detection (Effective, 11 March 2024).
+[^19]: Ravi Sandepudi, 'The Banker's Guide: Using AI for Fraud Detection' (11 March 2024).
 
-[^20]: David Emelianocm, 'Advanced Spam Filtering AI, *Trimbox* (Blog Post, 21 November 2023).
+[^20]: David Emelianov, 'Advanced Spam Filtering AI', _Trimbox_ (Blog Post, 21 November 2023).
 
-[^21]: Ashtynn Baltimore, 'Is AI changing customer expectations?' (2024) *PayPal Braintree Product Team.*
+[^21]: Ashtynn Baltimore, 'Is AI Changing Customer Expectations?' (2024) _PayPal Braintree Product Team_.
 
 [^alg_mod]: Dayei Oh and John Downey, ['Does Algorithmic Content Moderation Promote Democratic Discourse? Radical Democratic Critique of Toxic Language AI'](https://doi.org/10.1080/1369118X.2024.2346531) (2025) 28(7) *Information, Communication & Society* 1157.
