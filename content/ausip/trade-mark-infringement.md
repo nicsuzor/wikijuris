@@ -28,7 +28,7 @@ Not all uses of registered trade marks will be infringements. Uses which merely 
 
 ## Exclusive Rights Granted Upon Registration
 
-Registration gives the registered owner the exclusive right to use the trade mark or authorise another person to use the trade mark in relation to the goods or services in which it is registered.[^AUTOREPLACEDTMAs201ENDREPLACE] The trade mark owner also has the right to obtain relief if the trade mark has been infringed.[^AUTOREPLACEDTMAs202ENDREPLACE]
+Registration gives the registered owner the exclusive right to use the trade mark, or authorise another person to use the trade mark, in relation to the goods or services for which it is registered.[^AUTOREPLACEDTMAs201ENDREPLACE] The trade mark owner also has the right to obtain relief if the trade mark has been infringed.[^AUTOREPLACEDTMAs202ENDREPLACE]
 
 
 [^AUTOREPLACEDTMAs201ENDREPLACE]: _TMA_ s 20(1)
@@ -50,20 +50,20 @@ Section 120 of the _TMA_ sets out the three ways in which a trade mark can be in
 
 2. A person uses, as a trade mark, a sign that is substantially identical with, or deceptively similar to, the registered trade mark in relation to goods of the same description or services that are closely related to  registered goods; or services of the same description or goods that are closely related to registered services.[^tma_s120_2]
 
-3. A person uses, as a trade mark, a sign that is substantially identical with, or deceptively similar to a registered trade mark that is well-known in Australia, in relation to:[^tma_s120_3]
+3. A person uses, as a trade mark, a sign that is substantially identical with, or deceptively similar to, a registered trade mark that is well known in Australia, where:[^tma_s120_3]
 
-  * The goods or services are not of the same description or not closely related; and
+  * The goods or services are not of the same description as, and are not closely related to, the registered goods or services; and
 
-  * Because the registered trade mark is well-known, the sign would be likely to be taken as indicating a connection between the unrelated goods/services and the registered owner of the trade mark; and
+  * Because the registered trade mark is well known, the sign would be likely to be taken as indicating a connection between the unrelated goods or services and the registered owner of the trade mark; and
 
-  * The interest of the registered owner are likely to be adversely affected.
+  * For that reason, the interests of the registered owner are likely to be adversely affected.
 
 
 [^tma_s120_1]: _TMA_ s 120(1)
 [^tma_s120_3]: _TMA_ s 120(3)
 [^tma_s120_2]: _TMA_ s 120(2)
 
-In relation to well-known trade marks, take into account the extent to which the trade mark is known within the relevant sector of the public, whether as a result of the promotion of the trade mark or for any other reason.[^AUTOREPLACEDTMAs1204ENDREPLACE]
+In determining whether a trade mark is well known in Australia, a court must take into account the extent to which the trade mark is known within the relevant sector of the public, whether as a result of the promotion of the trade mark or for any other reason.[^AUTOREPLACEDTMAs1204ENDREPLACE]
 
 
 [^AUTOREPLACEDTMAs1204ENDREPLACE]: _TMA_ s 120(4)
@@ -81,22 +81,15 @@ Infringement may occur where the defendant is using a mark as a trade mark, whic
 
 This subsection protects traders and the public from unscrupulous dealers who want to pass off a new product as someone else’s. It also protects against dilution of the value of the trade mark by allowing others to use it as they like, but in different categories.
 
-The principles of goods and services being of the same description or closely related are largely the same as those that apply in the context of _TMA_ s 44. Goods will not be of the ‘same description’ if their sale under the same mark by different companies would not be likely to lead to confusion or deception. If the public would not expect the same business to supply both of the goods and/or services, then the two are unlikely to be considered closely related.[^gallo_2009]
+The principles governing whether goods or services are of the same description or closely related largely mirror those under _TMA_ s 44, turning on commercial market reality—such as trade channels, origin, and consumer expectations—rather than formal Nice class boundaries alone.[^energy_bev_inf] Goods will not be of the 'same description' if their sale under the same mark by different traders would not be likely to lead to confusion or deception. If the public would not expect the same business to supply both the goods and the services, then the two are unlikely to be considered closely related.[^gallo_2009]
 
+[^energy_bev_inf]: _Energy Beverages LLC v Cantarella Bros Pty Ltd_ [2023] FCAFC 44.
 
 [^gallo_2009]: _E & J Gallo Winery v Lion Nathan Australia Pty Ltd_ [2009] FCAFC 27.
 
-In *[E & J Gallo Winery v Lion Nathan Australia Pty Limited](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCAFC/2009/27.html)*[^gallo_2009] Gallo Winery was the registered owner of the trade mark 'Barefoot' in relation to wines in Australia. Lion Nathan (Australia) started selling a specialty beer under the trade mark 'Barefoot Radler' from January 2008. Infringement was established as beer and wine were held to be goods of the same description. On appeal, the High Court allowed the appeal in part on non-use issues and held that commercial sales in Australia of marked goods projected into the course of trade constitute use of a trade mark as a badge of origin indicating a trade connection.[^gallo_2010]
+In *[E & J Gallo Winery v Lion Nathan Australia Pty Limited](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCAFC/2009/27.html)*,[^gallo_2009] Gallo Winery was the registered owner of the trade mark 'Barefoot' in relation to wines in Australia. Lion Nathan (Australia) began selling a specialty beer under the trade mark 'Barefoot Radler' from January 2008. Infringement was established as beer and wine were held to be goods of the same description. On appeal, the High Court allowed the appeal in part on non-use issues and held that commercial sales in Australia of marked goods projected into the course of trade constitute use of a trade mark as a badge of origin indicating a trade connection.[^gallo_2010]
 
 [^gallo_2010]: _[E & J Gallo Winery v Lion Nathan Australia Pty Ltd](https://www.hcourt.gov.au/sites/default/files/eresources/2010/HCA/15.pdf)_ [2010] HCA 15; (2010) 241 CLR 144, [41]–[43].
-
-*[Musidor BV v Tansing (t/as Apple Music House)](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1993/645.html)*,[^musidor_1993] concerned the applicant selling Rolling Stones bootlegs. The applicant made it plain in its advertising and get-up that the source of the origin of the goods was not authorised by the Rolling Stones band. The packaging of the discs expressly disclaimed a connection, stating that the recording "has not been authorised by the Rolling Stones group or their record company". Held, the applicant was not using the words "Rolling Stone" as a trade mark. In other words, the applicant was not using the words to "indicate the source or commercial origin of the goods". It was held that no infringement occurred.
-
-[^musidor_1993]: [1993] FCA 645
-
-In *[Twentieth Century Fox Film Corporation v South Australian Brewing Co Ltd](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1996/1484.html)*,[^fox_1996] 'Duff' beer, which took certain steps to disclaim association with The Simpsons, was still held to amount to infringement. Steps taken to dissociate the product from The Simpsons included the use of different get-up to the beer can depicted in the TV show, no express references to The Simpsons on the packaging, requests to retailers not to use The Simpson imagery with the product. However, there was no express disclaimer on the can. The court noted "a notable lack of any attempt to drive this message home to the "consuming public"." The beer was an express reference to The Simpsons and therefore the "disclaimers" were not effective.
-
-[^fox_1996]: [1996] FCA 1484
 
 ### Unrelated Goods Where Trade Mark is Well-Known
 
@@ -121,7 +114,7 @@ Nintendo's trademark in 'Super Mario' allowed the company to prevent a person fr
 <div markdown="block" class="box  case">
 ##### _Virgin Enterprises Limited v Klapsas_ [2001] FCA 1502
 
-Virgin obtained judgement against people trying to sell Virgin limousines or Virgin rentals. The court stressed the large investments made by Virgin in marketing and promoting the brand globally was such that if the defendant ran a Virgin ad, it was likely customers would be confused.[^AUTOREPLACEDVirginEnterprisesLimitedvKlapsas2001FCA1502ENDREPLACE]
+Virgin obtained judgment against respondents seeking to market Virgin limousines or Virgin rentals. The court stressed that the large investments made by Virgin in marketing and promoting the brand globally were such that if the defendant ran a Virgin advertisement, customers would likely be confused.[^AUTOREPLACEDVirginEnterprisesLimitedvKlapsas2001FCA1502ENDREPLACE]
 
 
 [^AUTOREPLACEDVirginEnterprisesLimitedvKlapsas2001FCA1502ENDREPLACE]: *Virgin Enterprises Limited v Klapsas* [2001] FCA 1502 https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2001/1502.html
@@ -131,37 +124,28 @@ Virgin obtained judgement against people trying to sell Virgin limousines or Vir
 <div markdown="block" class="box  case">
 ##### _San Remo Macaroni Company Pty Ltd v San Remo Gourmet Coffee Pty Ltd_ [2000] FCA 1842
 
-In *[San Remo Macaroni Company Pty Ltd v San Remo Gourmet Coffee Pty Ltd](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2000/1842.html)* - there was a serious question to be tried as to whether the use of SAN REMO on coffee machines infringed the (potentially) well-known trade mark for 'San Remo' pasta. Note this decision was made with some reluctance.[^AUTOREPLACEDSanRemoMacaroniCompanyPtyLtdvSanRemoGourmetCoffeePtyLtd2000FCA1842ENDREPLACE]
+In *[San Remo Macaroni Company Pty Ltd v San Remo Gourmet Coffee Pty Ltd](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2000/1842.html)*, there was a serious question to be tried as to whether the use of SAN REMO on coffee machines infringed the (potentially) well-known trade mark for 'San Remo' pasta. Note this decision was made with some reluctance.[^AUTOREPLACEDSanRemoMacaroniCompanyPtyLtdvSanRemoGourmetCoffeePtyLtd2000FCA1842ENDREPLACE]
 
 
 [^AUTOREPLACEDSanRemoMacaroniCompanyPtyLtdvSanRemoGourmetCoffeePtyLtd2000FCA1842ENDREPLACE]: *San Remo Macaroni Company Pty Ltd v San Remo Gourmet Coffee Pty Ltd* [2000] FCA 1842
 
 </div>
 
-Whether goods are unrelated or not closely related is a question of degree. The less ‘unrelated’ the goods or services are, the more likely that trade mark infringement will be made out.  The use must indicate a connection with the owner.[^AUTOREPLACED1999FCA1721ENDREPLACE]
+Whether goods or services are unrelated or not closely related is a question of degree. The less 'unrelated' the goods or services are, the more likely it is that trade mark infringement will be made out. Under s 120(3), the defendant's use must be likely to be taken as indicating a connection with the registered owner.
 
-<div markdown="block" class="box  case">
-##### _Coca-Cola Co v All-Fect Distributors Ltd_ [1999] FCA 1721
+This connection can arise in two broad ways:
 
-In *[Coca-Cola Co v All-Fect Distributors Ltd](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1999/1721.html)*,[^AUTOREPLACED1999FCA1721ENDREPLACE] the court held that cola lollies would not give rise to consumers questioning whether there was a connection between Coca-Cola and the lollies.  
+* Statutory passing off: a connection based on likely deception or confusion, where the sign indicates that the unrelated goods or services are commercially connected with the owner of the well-known mark; or
 
-[^AUTOREPLACED1999FCA1721ENDREPLACE]: [1999] FCA 1721
-
-</div>
-
-This connection can arise:
-
-* Statutory passing off: connection based on some actual deceit or confusion – the sign indicates the goods/services are connected with whoever owns the well-known mark with which the consumer is so familiar.
-
-* Dilution protection: connection as to a mental association with well-known mark – whether the sign used by the defendant brings the well-known trade mark to mind and reminds the consumer of the well-known trade mark.  
+* Dilution protection: a connection based on mental association with the well-known mark, where the sign brings the well-known trade mark to mind and implies an association with its owner.
 
 
-Finally, the owner's interests must be adversely affected. Usually it is quite easy to show harm at least by arguing their capacity to use, or distinguish their items has diminished due to the defendant’s use of the mark. Makes it harder for the trade mark owner to expand its market. Harm can occur in two ways:
+Finally, for that reason, the registered owner's interests must be likely to be adversely affected. Harm is often argued on the basis that the owner's capacity to distinguish its goods or services has been diminished, making it harder for the owner to expand into new markets. Harm may take the form of:
 
 
-* Statutory passing off: lost opportunity to licence, loss of custom etc (damage element in passing off).
+* Statutory passing off: lost opportunity to license or loss of custom (analogous to damage in passing off); or
 
-* Dilution protection: dilution of the well-known trade mark.
+* Dilution protection: dilution of the distinctiveness or reputation of the well-known trade mark.
 
 
 ## General Elements of Trade Mark Infringement
@@ -178,7 +162,28 @@ Not all use constitutes trade mark infringement. A person will only infringe a t
 [^AUTOREPLACEDTMAs7ENDREPLACE]: _TMA_ s 7
 
 
-A registered trade mark is likely to amount to use as a mark if the manner in which it has been employed does not serve some other purpose – it is a descriptive term, it serves some functional requirement or to communicate some other message. Ordinarily, the use of an invented word or words will amount to use as a trade mark but not always – even an invented word or words used out of context can be taken by consumers as suggestive of some quality other than commercial origin or descriptive to some degree.
+A registered trade mark is likely to be used as a mark where the manner in which it is employed functions as a badge of origin rather than serving another purpose—such as describing the goods or services, fulfilling a functional requirement, or communicating a non-source message. Ordinarily, applying an invented word or distinctive product silhouette will amount to use as a trade mark, though context always governs how consumers perceive the sign. Promotional use of an alphanumeric phone-word (such as '1300 HENLEY') can constitute infringing trade mark use where the underlying name has acquired distinctiveness,[^henley_inf] and product or packaging depictions of a three-dimensional shape can function as a badge of origin even when displayed alongside prominent word or house marks.[^rb_henkel_inf] Conversely, use of a mark on physical goods (such as Class 25 clothing) is distinct from use in relation to online retail services (Class 35).[^fanfirm_inf]
+
+[^henley_inf]: _Henley Constructions Pty Ltd v Henley Arch Pty Ltd_ [2023] FCAFC 62.
+
+[^rb_henkel_inf]: _RB (Hygiene Home) Australia Pty Ltd v Henkel Australia Pty Ltd_ [2024] FCAFC 10.
+
+[^fanfirm_inf]: _FanFirm Pty Ltd v Fanatics, LLC_ [2025] FCAFC 87.
+
+Disclaimers and surrounding packaging context also bear on whether a sign is used as a badge of trade origin. In *[Musidor BV v Tansing (t/as Apple Music House)](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1993/645.html)*,[^musidor_1993] selling unauthorised live-concert compact discs featuring 'The Rolling Stones' accompanied by prominent packaging disclaimers stating that the recordings were not authorised by the band or its record company was held to describe the performers rather than use the band's name as a badge of commercial origin for the discs, so no trade mark infringement occurred. By contrast, in *[Twentieth Century Fox Film Corporation v South Australian Brewing Co Ltd](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1996/1484.html)*,[^fox_1996] marketing real 'Duff Beer' exploiting the fictional beer from *The Simpsons* without any express disclaimer on the cans created a false association amounting to passing off and misleading or deceptive conduct, despite indirect instructions to retailers not to use *The Simpsons* imagery.
+
+[^musidor_1993]: _Musidor BV v Tansing_ [1993] FCA 645, affirmed [1994] FCA 541; (1994) 52 FCR 363.
+
+[^fox_1996]: _Twentieth Century Fox Film Corp v South Australian Brewing Co Ltd_ [1996] FCA 1484; (1996) 66 FCR 451.
+
+<div markdown="block" class="box  case">
+##### _Coca-Cola Co v All-Fect Distributors Ltd_ [1999] FCA 1721; (1999) 96 FCR 107
+
+Overturning the trial judge, the Full Federal Court allowed Coca-Cola's appeal and held that All-Fect's cola-bottle confectionery used distinctive features of Coca-Cola's registered contour-bottle shape mark (including its silhouette and fluting) as a badge of origin indicating a connection in the course of trade, establishing deceptive similarity and infringement under s 120(1) even though the marks were not substantially identical on a side-by-side comparison.[^AUTOREPLACED1999FCA1721ENDREPLACE]
+
+[^AUTOREPLACED1999FCA1721ENDREPLACE]: *[Coca-Cola Co v All-Fect Distributors Ltd](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1999/1721.html)* [1999] FCA 1721; (1999) 96 FCR 107 (quoted in *E & J Gallo Winery v Lion Nathan Australia Pty Ltd* [[2010] HCA 15](https://www.hcourt.gov.au/sites/default/files/eresources/2010/HCA/15.pdf); (2010) 241 CLR 144, [42]–[43]).
+
+</div>
 
 <div markdown="block" class="box  case">
 ##### _Shell Co (Aust) Ltd v Esso Standard Oil (Aust) Ltd_ [1963] HCA 66
@@ -187,11 +192,11 @@ A registered trade mark is likely to amount to use as a mark if the manner in wh
 
 </div>
 <div markdown="block" class="box  case">
-##### _Johnson & Johnson Australia Pty Ltd v Sterling Pharmaceuticals Pty Ltd_ [1991] FCA 310
+##### _Johnson & Johnson Australia Pty Ltd v Sterling Pharmaceuticals Pty Ltd_ [1991] FCA 402; (1991) 30 FCR 326
 
-Held that Johnson & Johnson had only used 'caplets' in a descriptive sense as to shape and dosage and not as indicative of origin or identity.[^jj_1991]
+Held that Sterling had used 'caplets' on its Panadol packaging only in a descriptive sense to indicate capsule-shaped tablet form and dosage rather than as a badge of trade origin.[^jj_1991]
 
-[^jj_1991]: [1991] FCA 310
+[^jj_1991]: _Johnson & Johnson Australia Pty Ltd v Sterling Pharmaceuticals Pty Ltd_ [1991] FCA 402; (1991) 30 FCR 326.
 
 {: .help }
 > Video unavailable. Please help by creating a new video on Use as a Trade Mark and Johnson & Johnson.
@@ -224,18 +229,24 @@ Since 'Tub Happy' was not being used to describe the qualities of the product (w
 
 The phrases 'substantial identity' and 'deceptive similarity' hold the same meaning as outlined in the previous chapter, Trade Mark Registration.
 
-Substantially identical requires a side by side comparison, having regard to the similarities and difference between the essential features.[^shell_1963] Deceptive similarity involves trade marks that so nearly resemble each other that they are likely to deceive or cause confusion.[^tma_s10]
+Substantial identity requires a side-by-side comparison, having regard to the similarities and differences between the essential features of the marks.[^shell_1963] Deceptive similarity involves trade marks that so nearly resemble each other that they are likely to deceive or cause confusion.[^tma_s10]
 
 
 [^tma_s10]: _TMA_ s 10
 
-In *Mars Australia Pty Ltd v Sweet Rewards Pty Ltd*,[^mars_2009] the registered trade marks, label and words 'Malt Balls' were sufficiently different from 'Maltesers', and purely descriptive.
+In *Mars Australia Pty Ltd v Sweet Rewards Pty Ltd*,[^mars_2009] the registered trade marks, label, and words 'Malt Balls' were sufficiently different from 'Maltesers' and purely descriptive. Shared descriptive elements and distinct consumer contexts similarly prevented deceptive similarity between 'DIGITAL POST AUSTRALIA' and 'AUSTRALIA POST', and between 'BAROSSA SIGNATURE' and 'THE SIGNATURE'.[^auspost_samsmith] Conversely, rejecting any rigid linguistic rule that English adjectives precede nouns, the Full Federal Court held 'MERCATO CENTRALE' deceptively similar to 'MERCATO' in *Caporaso Pty Ltd v Mercato Centrale Australia Pty Ltd*.[^caporaso_inf]
 
 [^mars_2009]: [2009] FCA 606
 
-In *Self Care IP Holdings Pty Ltd v Allergan Australia Pty Ltd*, the High Court unanimously settled that the reputation of a registered trade mark (or of its owner) is not relevant when assessing deceptive similarity under _TMA_ s 120(1).[^self_care_2023] The Court held that the phrase 'instant Botox® alternative' was used descriptively and laudatorily rather than as a trade mark, and that the mark PROTOX was not deceptively similar to the defensive mark BOTOX.
+[^auspost_samsmith]: _Australian Postal Corp v Digital Post Australia Pty Ltd_ [2013] FCAFC 153; _Samuel Smith & Son Pty Ltd v Pernod Ricard Winemakers Pty Ltd_ [2016] FCA 1515.
 
-[^self_care_2023]: _[Self Care IP Holdings Pty Ltd v Allergan Australia Pty Ltd](https://www.hcourt.gov.au/sites/default/files/eresources/2023/HCA/8.pdf)_ [2023] HCA 8; 171 IPR 120, [3], [48]–[50].
+[^caporaso_inf]: _Caporaso Pty Ltd v Mercato Centrale Australia Pty Ltd_ [2024] FCAFC 156.
+
+In *Self Care IP Holdings Pty Ltd v Allergan Australia Pty Ltd*, the High Court unanimously settled that the reputation of a registered trade mark (or of its owner) is not relevant when assessing deceptive similarity under _TMA_ s 120(1).[^self_care_2023] The Court held that the phrase 'instant Botox® alternative' was used descriptively and laudatorily rather than as a trade mark, and that the mark PROTOX was not deceptively similar to the defensive mark BOTOX. Applying *Self Care* without importing reputation, 'BIG JACK' and 'MEGA JACK' were likewise held not deceptively similar to 'BIG MAC' and 'MEGA MAC' under s 120(1) in *McD Asia Pacific LLC v Hungry Jack's Pty Ltd* (though accompanying '25% more Aussie beef' advertising claims contravened the Australian Consumer Law).[^mcd_hj_inf]
+
+[^self_care_2023]: _[Self Care IP Holdings Pty Ltd v Allergan Australia Pty Ltd](https://www.hcourt.gov.au/sites/default/files/eresources/2023/HCA/8.pdf)_ [2023] HCA 8; (2023) 277 CLR 186; 171 IPR 120, [3], [48]–[50].
+
+[^mcd_hj_inf]: _McD Asia Pacific LLC v Hungry Jack's Pty Ltd_ [2023] FCA 1412.
 
 
 
@@ -261,10 +272,10 @@ Blurring is the result of the unauthorised use of a trade mark which mars the se
 
 ### Tarnishment
 
-Occurs when the use of a trade mark results in the tainting or downgrading of the positive associations the trade mark has come to convey.  Often it will occur when a trade mark is linked to products of inferior quality or products of an immoral or unwholesome character or where the trade mark is portrayed in an unsavoury context likely to evoke negative thoughts about the trade mark owner.[^AUTOREPLACEDSeeforexampleToysRUsIncvAkkaoui40USPQ2d1836NDCal1996ENDREPLACE]
+Tarnishment occurs when unauthorised use of a trade mark taints or degrades the positive associations the mark conveys—typically where the mark is linked to goods of inferior quality, unwholesome contexts, or portrayals likely to evoke negative associations about the trade mark owner.[^AUTOREPLACEDSeeforexampleToysRUsIncvAkkaoui40USPQ2d1836NDCal1996ENDREPLACE]
 
 
-[^AUTOREPLACEDSeeforexampleToysRUsIncvAkkaoui40USPQ2d1836NDCal1996ENDREPLACE]: See for example *Toys ‘R Us Inc v Akkaoui* (40) USPQ 2d 1836 (ND Cal, 1996)
+[^AUTOREPLACEDSeeforexampleToysRUsIncvAkkaoui40USPQ2d1836NDCal1996ENDREPLACE]: See, for example, *Toys "R" Us, Inc v Akkaoui*, 40 USPQ 2d 1836 (ND Cal, 1996).
 
 ### Anti-dilution
 
@@ -281,7 +292,7 @@ Under section 121 _TMA_ a trade mark owner may prohibit certain acts in relation
   * Using the trade mark on registered goods or in physical relation to them in a manner which would injure the reputation of the trade mark.  
 
 
-So a person will infringe a trade mark where he or she engages in such conduct, unless the goods are acquired in good faith and without awareness of the notice of prohibition.
+A person therefore infringes a registered trade mark by engaging in such conduct, unless the goods were acquired in good faith and without awareness of the notice of prohibition.
 
 ## Defences to Trade Mark Infringement
 
@@ -293,17 +304,21 @@ Defences to trade mark infringement are found in s 122 of the _TMA_. The table b
 |-------|-------|
 | s 122(1)(a)(i)–(ii) | The person uses in good faith the person's name or the name of the person's place of business (s 122(1)(a)(i)), or the name of a predecessor in business or of the predecessor's place of business (s 122(1)(a)(ii)). See video overview by Shelby McGreachan on [The Good Faith Use of Own Name](https://www.youtube.com/watch?v=xqxoZgsN2Cw). |
 | s 122(1)(b)(i)–(ii) | The person uses a sign in good faith to indicate the kind, quality, quantity, intended purpose, value, geographical origin, or some other characteristic of goods or services (s 122(1)(b)(i)), or the time of production of goods or of the rendering of services (s 122(1)(b)(ii)). |
-| s 122(1)(c) | The person uses the trade mark in good faith to indicate the intended purpose of goods (in particular as accessories or spare parts) or services. This ensures businesses can use a TM to show that their goods (e.g. spare parts or peripherals) are compatible with another trader's goods. It is designed to ensure TM does not provide TM owners with an overly-extensive monopoly. See Video overview by Andrew Avenell on [The s 122(1)(c) Spare Parts and Accessories Defence](https://www.youtube.com/watch?v=wPJNLX_5fNc). |
+| s 122(1)(c) | The person uses the trade mark in good faith to indicate the intended purpose of goods (in particular as accessories or spare parts) or services. This ensures businesses can use a trade mark to show that their goods (for example, spare parts or peripherals) are compatible with another trader's goods, preventing trade mark owners from exercising an overly extensive monopoly. See video overview by Andrew Avenell on [The s 122(1)(c) Spare Parts and Accessories Defence](https://www.youtube.com/watch?v=wPJNLX_5fNc). |
 | s 122(1)(d) | The person uses the trade mark for the purposes of comparative advertising. Traders can use other people's marks to compare their products to another trader's, allowing use in order to distinguish from the competition and encouraging genuine comparative advertising. See video overview by Craig Sherritt on [The Comparative Advertising Defence](https://www.youtube.com/watch?v=mKiifGrx1V8). |
 | s 122(1)(e) | The person exercises a right to use a trade mark given to the person under this Act. |
 | s 122(1)(f) | A trade mark will not be infringed where the court is of the opinion that the person would obtain registration of the trade mark in his or her name if the person were to apply for it. |
 | s 122(1)(fa) | A trade mark will not be infringed where the person uses a trade mark that is substantially identical with or deceptively similar to the first-mentioned trade mark; and the court is of the opinion that the person would obtain registration of the substantially identical or deceptively similar trade mark in his or her name if the person were to apply for it. |
 | s 122(1)(g) | The trade mark will not be infringed if its use falls within a limitation or condition imposed on the registration of the mark. |
 
-In relation to ss 122(1)(f) and (fa) (incorporating honest concurrent use under s 44(3)), the High Court unanimously held in *Zip Co Limited v Firstmac Limited* that whether the defendant would obtain registration is assessed at the time of each alleged infringing act, with the onus on the alleged infringer and honesty judged objectively by the standards of ordinary, decent people.[^zip_co_2026] Separately, failing to establish deceptive similarity under _TMA_ s 120(1) does not foreclose liability for misleading or deceptive conduct under s 18 of the Australian Consumer Law, which assesses the broader store get-up context, established reputation, and any wilful blindness.[^bbnt_2025]
+In relation to ss 122(1)(f) and (fa) (incorporating honest concurrent use under s 44(3)), the High Court unanimously held in *Zip Co Limited v Firstmac Limited* (affirming *Firstmac Limited v Zip Co Limited*) that whether the defendant would obtain registration is assessed separately at the time of each occasion of alleged infringing use, with the onus on the alleged infringer and honesty judged objectively by the standards of ordinary, decent people; continuing use after ignoring adverse examination warnings or adopting a mark without honest inquiry defeats the defence.[^zip_co_2026] Separately, failing to establish deceptive similarity under _TMA_ s 120(1) does not foreclose liability for misleading or deceptive conduct under s 18 of the Australian Consumer Law, which assesses the broader store get-up context, established reputation, and any wilful blindness.[^bbnt_2025]
 
-[^zip_co_2026]: _[Zip Co Limited v Firstmac Limited](https://www.hcourt.gov.au/sites/default/files/eresources/2026-05-13/HCA/Zip%20Co%20Ltd%20v%20Firstmac%20Ltd%20%28S140-2025%29%20%5B2026%5D%20HCA%2016.pdf)_ [2026] HCA 16, [57].
+Unlike copyright law—which provides an express fair dealing exception for parody or satire (upheld for satirical environmental advocacy in *AGL Energy Ltd v Greenpeace Australia Pacific Ltd*; see [Copyright Defences](/ausip/copyrightdefences/))[^agl_greenpeace_tm]—the _TMA_ contains no standalone defence for parody, satire, or political commentary. Expressive, public-advocacy, or 'tribute' uses therefore turn on whether the defendant uses the sign as a trade mark in the course of trade for relevant goods or services and whether consumers are misled as to commercial association.[^state_street_2022]
+
+[^zip_co_2026]: _[Zip Co Limited v Firstmac Limited](https://www.hcourt.gov.au/sites/default/files/eresources/2026-05-13/HCA/Zip%20Co%20Ltd%20v%20Firstmac%20Ltd%20%28S140-2025%29%20%5B2026%5D%20HCA%2016.pdf)_ [2026] HCA 16, [56]–[58] (affirming _Firstmac Limited v Zip Co Limited_ [2025] FCAFC 30); see also _FanFirm Pty Ltd v Fanatics, LLC_ [2025] FCAFC 87.
 [^bbnt_2025]: _[Bed Bath 'N' Table Pty Ltd v Global Retail Brands Australia Pty Ltd](https://www.hcourt.gov.au/sites/default/files/eresources/2025-12-10/HCA/Bed%20Bath%20%27N%27%20Table%20Pty%20Ltd%20v%20Global%20Retail%20Brands%20Australia%20Pty%20Ltd%20%28M32-2025%29%20%5B2025%5D%20HCA%2050.pdf)_ [2025] HCA 50.
+[^agl_greenpeace_tm]: _AGL Energy Ltd v Greenpeace Australia Pacific Ltd_ [2021] FCA 625.
+[^state_street_2022]: _State Street Global Advisors Trust Company v Maurice Blackburn Pty Ltd_ [2022] FCAFC 57; (2022) 166 IPR 29 (rejecting broad trade mark and passing-off claims over a replica of the *Fearless Girl* statue used in a gender-equality campaign where consumers were not misled as to commercial association); cf _Hashtag Burgers Pty Ltd v In-N-Out Burgers, Inc_ [2020] FCAFC 235 (imitation burger branding 'DOWN-N-OUT' held deceptively similar to 'IN-N-OUT').
 
 
 
@@ -325,7 +340,7 @@ In spite of s 120, if a disclaimer has been registered in respect of a part of a
 
 Under section 122A, a person who uses a registered trade mark in relation to goods that are similar to goods in respect of which the trade mark is registered does not infringe the trade mark if: 
   * before the time of use, the person had made reasonable inquiries in relation to the trade mark; and
-  * at the time of use, a reasonable person after making such inquiries, would have concluded that the trade mark had been applied to, or in relation to, the goods by, or with the consent of, the registered trade mark owner (or other persons listed in section 122A(1)(c)).[^AUTOREPLACEDTMAs122AENDREPLACE] Because it only excuses uses in relation to similar goods, the exhaustion defence in section 122A does not apply to _TMA_ s 120(3). This provision is particularly important in relation to imported goods and second hand goods, and helps to ensure that owners cannot exercise a wider monopoly than intended under the Act.
+  * at the time of use, a reasonable person, after making such inquiries, would have concluded that the trade mark had been applied to, or in relation to, the goods by, or with the consent of, the registered trade mark owner (or other persons listed in section 122A(1)(c)).[^AUTOREPLACEDTMAs122AENDREPLACE] Because it only excuses uses in relation to similar goods, the exhaustion defence in section 122A does not apply to _TMA_ s 120(3). This provision is particularly important in relation to parallel-imported goods and second-hand goods, ensuring that owners cannot exercise a wider monopoly than intended under the Act.
 
 Section 122A governs exhaustion and consent for goods, whereas s 123 applies separately to services.
 
@@ -360,9 +375,9 @@ Under _TMA_ s 88(2), an aggrieved person or the Registrar can apply to the Court
 * Because of the circumstances applying at the time the application for rectification is filed, the use of the trade mark is likely to deceive or cause confusion (s 88(2)(c)).
 
 
-Under s 88(1), if one of these grounds is satisfied, the court can cancel the registration of the trade mark, remove or amend the entry wrongly made or remaining on the Register, or enter any condition or limitation affecting the registration of the trade mark that ought to be entered. In *Taylor v Killer Queen LLC*, the High Court clarified how s 88(2)(c) assesses post-registration likelihood of deception at the filing of the rectification application and explained the scope of the court's discretion under s 89.[^taylor_2026]
+Under s 88(1), if one of these grounds is satisfied, the court can cancel the registration of the trade mark, remove or amend the entry wrongly made or remaining on the Register, or enter any condition or limitation affecting the registration of the trade mark that ought to be entered. In *Taylor v Killer Queen LLC*, the High Court clarified that s 88(2)(c) assesses notional normal and fair use of the registered mark across the scope of its registration at the date the rectification application is filed (rather than merely actual use at that date), and confirmed that s 89 exhaustively specifies the circumstances in which a court may decline to rectify the Register.[^taylor_2026]
 
-[^taylor_2026]: _[Taylor v Killer Queen LLC](https://www.hcourt.gov.au/sites/default/files/eresources/2026-03-11/HCA/Taylor%20v%20Killer%20Queen%20LLC%20%28S49-2025%29%20%5B2026%5D%20HCA%205.pdf)_ [2026] HCA 5.
+[^taylor_2026]: _[Taylor v Killer Queen LLC](https://www.hcourt.gov.au/sites/default/files/eresources/2026-03-11/HCA/Taylor%20v%20Killer%20Queen%20LLC%20%28S49-2025%29%20%5B2026%5D%20HCA%205.pdf)_ [2026] HCA 5, [6] (Gordon A-CJ and Beech-Jones J), [114] (Steward J), [215]–[220], [241]–[248] (Jagot J).
 
 
 **Video overview by Nicolas Suzor on [Grounds for Rejection, Opposition or Rectification](https://www.youtube.com/watch?v=au3mOq9Abrg&list=PLa0bKPnUKQrzadmRvIQclmAWk9Wmg1a0P&index=6)**
@@ -372,29 +387,29 @@ Under s 88(1), if one of these grounds is satisfied, the court can cancel the re
 
 ## Cross Claims to Trade Mark Infringement
 
-If trade mark infringement under _TMA_ s 120(1), (2) or (3) is claimed, the defendant can make the following cross-claims:
+If trade mark infringement under _TMA_ s 120(1), (2), or (3) is claimed, the defendant can raise the following defences or cross-claims:
 
 * That the trade mark is not substantially identical with or deceptively similar to the registered trade mark;
 
-* That there has been no use as a trade mark – E.g. *The Panadol Case*, *Shell v Esso*;  
+* That there has been no use as a trade mark—for example, *Johnson & Johnson Australia Pty Ltd v Sterling Pharmaceuticals Pty Ltd* ('*The Panadol Case*')[^jj_1991] or *Shell Co (Aust) Ltd v Esso Standard Oil (Aust) Ltd*;[^shell_1963]
 
-* A defence to infringement found in s 122 of the _TMA_;  
+* A defence to infringement found in s 122 of the _TMA_;
 
 * Consent;[^tma_s122a_ref][^tma_s123]
 
 * Prior Use;[^tma_s124]
 
-* The plaintiff’s trade mark is not valid – cross claim for rectification or removal;[^tma_s88]
+* The plaintiff’s trade mark is not valid—cross-claim for rectification or cancellation;[^tma_s88]
 
-* The plaintiff's mark contravened a limitation or condition;[^tma_s86] and  
+* The plaintiff's mark contravened a limitation or condition;[^tma_s86] and
 
 * Removal for non-use.[^tma_s92]
 
-Further, the following claims can also be made in _TMA_ s 120(2) infringement cases:
+Further, the following contentions can also be raised in _TMA_ s 120(2) infringement cases:
 
 * The defendant's use of the mark is not likely to deceive or cause confusion.[^tma_s10]
 
-* The defendant's use of the mark is not in relation to goods or services of the same description or goods or services that are closely related to the goods or services for which the mark is registered with respect to.
+* The defendant's use of the mark is not in relation to goods or services of the same description as, or closely related to, the goods or services for which the mark is registered.
 
 
 [^tma_s122a_ref]: _TMA_ s 122A
@@ -413,11 +428,13 @@ Under _TMA_ ss 129–130A, any person aggrieved by a threat to bring proceedings
 
 ## Assignment, Licensing, and Authorised Use
 
-Registered trade marks and pending applications are personal property (s 21) and may be assigned or transmitted under Part 10 (ss 106–114) either with or without the goodwill of the business concerned (s 106(3)).[^tma_assign] An assignment may be partial as to some of the goods or services for which the mark is registered or sought, though it cannot be geographically partial within Australia (s 106(2)). Particulars of assignments and claimed interests are recorded by the Registrar under ss 107–114.
+Registered trade marks and pending applications are personal property (s 21) and may be assigned or transmitted under Part 10 (ss 106–114) either with or without the goodwill of the business concerned (s 106(3)).[^tma_assign] By contrast, unregistered trade marks and distinctive product get-up have no statutory existence independent of reputation and cannot be assigned in gross separately from the underlying business goodwill.[^kraft_bega_2020] A statutory assignment of a registered mark may be partial as to some of the goods or services for which the mark is registered or sought, though it cannot be geographically partial within Australia (s 106(2)). Particulars of assignments and claimed interests are recorded by the Registrar under ss 107–114.
 
-A trade mark owner may also license another person as an 'authorised user' under s 8. Use by an authorised user under the control of the owner—including quality control over the relevant goods or services (s 8(3)), financial control over the user's relevant trading activities (s 8(4)), or other actual control (s 8(5))—is taken to be use by the owner (s 7(3)). Subject to any agreement with the registered owner, s 26 confers statutory powers on an authorised user, including power to bring infringement proceedings with the owner's consent or if the owner refuses or fails to sue within the prescribed period.
+A trade mark owner may also license another person as an 'authorised user' under s 8. Use by an authorised user under the control of the owner—including quality control over the relevant goods or services (s 8(3)), financial control over the user's relevant trading activities (s 8(4)), or other actual control (s 8(5))—is taken to be use by the owner (s 7(3)). Actual control may be inferred within closely aligned corporate groups sharing a unity of purpose (such as common directors and integrated operations) or where an individual or trustee owner acts as the sole director, shareholder, and controlling mind of the operating company, though corporate-group unity of purpose cannot cure defective ownership at the filing date under s 27.[^authorised_use_cases] Subject to any agreement with the registered owner, s 26 confers statutory powers on an authorised user, including power to bring infringement proceedings with the owner's consent or if the owner refuses or fails to sue within the prescribed period.
 
 [^tma_assign]: _[Trade Marks Act 1995](https://www.legislation.gov.au/C2004A04969/latest/text)_ (Cth) ss 7(3), 8, 21, 26, 106–114.
+[^kraft_bega_2020]: _Kraft Foods Group Brands LLC v Bega Cheese Limited_ [2020] FCAFC 65.
+[^authorised_use_cases]: _Trident Seafoods Corp v Trident Foods Pty Ltd_ [2019] FCAFC 100; _Watson as Trustee for the Watson Family Trust v Cosmetic Warriors Ltd_ [2022] FCA 700; cf _PDP Capital Pty Ltd v Grasshopper Ventures Pty Ltd_ [2020] FCA 1078, affirmed [2021] FCAFC 128.
 
 ## Removal for Non-Use
 
@@ -428,23 +445,36 @@ A non-use application may be made on two exclusive grounds (s 92(4)):
 * **No good faith intention to use (s 92(4)(a))**: On the filing date, the applicant had no intention in good faith to use, authorise use of, or assign the mark in Australia in relation to the relevant goods or services, and the registered owner has not used the mark in good faith in Australia before the period ending one month before the non-use application (which may be filed at any time after the filing date under s 93(1)).
 * **Three years' continuous non-use (s 92(4)(b))**: The mark remained registered for a continuous three-year period ending one month before the non-use application without good faith use in Australia. For trade marks filed on or after 24 February 2019, a s 92(4)(b) application may be brought three years after particulars of the mark were entered in the Register under s 69 (s 93(2)).
 
-Where an application is opposed, the opponent bears the onus of establishing use in good faith in Australia (s 100), requiring genuine commercial use as a badge of origin.[^gallo_2010] Even where non-use is established, the Registrar or court retains a broad discretion under s 101(3) not to remove the mark if satisfied it is reasonable to leave it on the Register. Domain-name disputes and non-use cancellation are discussed further in [Regulating the Domain Name System](/cyberlaw/dns/).
+Where a non-use application is opposed (with the period for filing a notice of intention to defend extended to two months from December 2025),[^tmr_2025_inf] the opponent bears the onus of establishing use in good faith in Australia (s 100), requiring genuine commercial use as a badge of origin.[^gallo_2010] Using a domain name merely as an automatic redirect or displaying website banners that do not function as a badge of origin for the registered services is insufficient, as are unsubstantiated or abandoned promotional uses, whereas product and packaging depictions of a registered three-dimensional shape functioning as a brand cue alongside house branding can establish qualifying use.[^nonuse_cases] Even where non-use is established, the Registrar or court retains a broad discretion under s 101(3) not to remove the mark if satisfied it is reasonable to leave it on the Register. Domain-name disputes and non-use cancellation are discussed further in [Regulating the Domain Name System](/cyberlaw/dns/).
 
 [^tma_nonuse]: _[Trade Marks Act 1995](https://www.legislation.gov.au/C2004A04969/latest/text)_ (Cth) ss 92–105.
 [^health_world_2010]: _[Health World Ltd v Shin-Sun Australia Pty Ltd](https://www.hcourt.gov.au/sites/default/files/eresources/2010/HCA/13.pdf)_ [2010] HCA 13.
+[^tmr_2025_inf]: _[Trade Marks Amendment (International Registrations, Hearings and Oppositions) Regulations 2025](https://www.legislation.gov.au/F2025L01380/asmade/2025-11-18/text/original/pdf)_ (Cth).
+[^nonuse_cases]: _Seven Network (Operations) Ltd v 7-Eleven Inc_ [2024] FCAFC 65; _Energy Beverages LLC v Cantarella Bros Pty Ltd_ [2023] FCAFC 44; _RB (Hygiene Home) Australia Pty Ltd v Henkel Australia Pty Ltd_ [2024] FCAFC 10.
 
 ## Online Infringement and Intermediary Liability
 
-Unlike the _Copyright Act 1968_ (Cth) (ss 36(1A), 101(1A)) and the _Patents Act 1990_ (Cth) (s 13(1)), the _Trade Marks Act 1995_ (Cth) contains no general statutory head of secondary liability for 'authorising' trade mark infringement (s 20(1) states the owner's exclusive right to use and authorise use rather than creating a distinct authorisation tort).[^tma_intermed] Online platform, marketplace, and director liability therefore turns on whether the defendant directly uses a sign as a trade mark in the course of trade under s 120 or is personally liable under general principles of joint tortfeasorship, and on whether an overseas website targets Australian consumers. Detailed analysis of domain-name infringement, overseas targeting, keyword advertising, and intermediary liability appears in [Regulating the Domain Name System](/cyberlaw/dns/), [Intermediary Liability for Trade Mark Infringement](/cyberlaw/intermediaries_tm/), and [Jurisdiction](/cyberlaw/jurisdiction/).
+Unlike the _Copyright Act 1968_ (Cth) (ss 36(1A), 101(1A)) and the _Patents Act 1990_ (Cth) (s 13(1)), the _Trade Marks Act 1995_ (Cth) contains no general statutory head of secondary liability for 'authorising' trade mark infringement (s 20(1) defines the owner's exclusive right to use and authorise use rather than creating liability merely for authorising a third party's infringing conduct).[^tma_intermed] Online platform, marketplace, and director liability therefore turns on direct use under s 120, common law joint tortfeasorship, and territorial targeting:
 
-[^tma_intermed]: _[Trade Marks Act 1995](https://www.legislation.gov.au/C2004A04969/latest/text)_ (Cth) ss 20, 120.
+* **Online print-on-demand marketplaces**: A marketplace whose automated platform architecture displays, manufactures, and fulfils orders for user-uploaded designs can itself directly 'use' infringing signs as a trade mark in the course of trade under s 120(1), though relief may be calibrated to nominal damages and targeted moderation or takedown compliance orders where infringement slips through anti-counterfeiting filters.[^redbubble_tm]
+* **Company directors and unauthorised online promotions**: Company directors who personally direct or procure infringing branding are jointly and severally liable as joint tortfeasors alongside the corporate infringer, and rights holders may also obtain urgent interlocutory injunctions under the Australian Consumer Law against unauthorised online or digital-token promotions falsely claiming official affiliation.[^directors_pokemon]
+* **Overseas websites and metadata**: Mere passive accessibility of a foreign website in Australia does not constitute trade mark use in Australia; infringement under s 120 arises only where the overseas trader targets Australian consumers (for example, through country selectors, Australian dollar pricing, or local shipping), while embedding a competitor's registered mark in website source-code metadata visible to search indexing can also infringe.[^ward_accor]
+
+Detailed analysis of domain-name infringement, overseas targeting, keyword advertising, and intermediary liability appears in [Regulating the Domain Name System](/cyberlaw/dns/), [Intermediary Liability for Trade Mark Infringement](/cyberlaw/intermediaries_tm/), and [Jurisdiction](/cyberlaw/jurisdiction/).
+
+[^tma_intermed]: _[Trade Marks Act 1995](https://www.legislation.gov.au/C2004A04969/latest/text)_ (Cth) ss 20, 120; _PDP Capital Pty Ltd v Grasshopper Ventures Pty Ltd_ [2020] FCA 1078, affirmed [2021] FCAFC 128.
+[^redbubble_tm]: _Redbubble Ltd v Hells Angels Motorcycle Corporation (Australia) Pty Ltd_ [2024] FCAFC 15.
+[^directors_pokemon]: _Hashtag Burgers Pty Ltd v In-N-Out Burgers, Inc_ [2020] FCAFC 235; _The Pokémon Company International, Inc v Pokemon Pty Ltd_ [2022] FCA 1561.
+[^ward_accor]: _Ward Group Pty Ltd v Brodie & Stone plc_ [2005] FCA 471; _International Hair Cosmetics Group Pty Ltd v International Hair Cosmetics Ltd_ [2011] FCA 339; _Accor Australia & New Zealand Hospitality Pty Ltd v Liv Pty Ltd_ [2017] FCAFC 56.
 
 
 ## Remedies
 
-There are a number of remedies available in trade mark infringement cases. Section 126 of the _TMA_ provides a right to an injunction on any conditions the Court thinks fit, an election between damages (if harm) or an account of profits (if enriched by use of the trade mark) and additional damages where appropriate.
+Section 126(1) of the _TMA_ empowers a court in trade mark infringement proceedings to grant an injunction (subject to any condition the court thinks fit) and, at the option of the plaintiff, either damages or an account of profits. Under s 126(2), a court may also award an additional amount in assessing damages if it considers it appropriate to do so, having regard to the flagrancy of the infringement, the need to deter similar infringements, the conduct of the infringer after the act or after being informed of the alleged infringement, any benefit accrued to the infringer, and all other relevant matters.[^hugo_boss_s126]
 
-Where there has been trade mark infringement and the defendant has applied to remove the trade mark under _TMA_ s 92, the court finds that the trade mark has not been used during the critical period in good faith by the registered owner and there are grounds for removing the trade mark, then the court may not grant relief to the plaintiff by way of damages or an account of profits in respect of any trade mark infringement that has occurred during the critical period (_TMA_ s 127).
+Where a defendant in infringement proceedings applies to remove the trade mark under _TMA_ s 92, and the court finds that the trade mark has not been used in good faith during the critical period and that grounds exist for removing the mark, the court may not grant damages or an account of profits to the plaintiff in respect of any infringement occurring during that period (_TMA_ s 127).
+
+[^hugo_boss_s126]: _[Trade Marks Act 1995](https://www.legislation.gov.au/C2004A04969/latest/text)_ (Cth) s 126(2); _Hugo Boss Trade Mark Management GmbH & Co KG v Sasalili Oxford Fia_ [2014] FCA 1328.
 
 ## Border Enforcement and Criminal Offences
 
