@@ -99,7 +99,7 @@ To establish this type of infringement the trade mark must be well-known in Aust
 
 To determine whether a trade mark is well known in Australia, account must be taken of the extent to which the trade mark is known within the relevant sector of the public, whether as a result of the promotion of the trade mark or for any other reason.[^AUTOREPLACEDTMAs1204ENDREPLACE] The onus is on the trade mark owner to establish that the mark is well known in Australia.
 
-### Examples of well-known trade marks
+**Examples of well-known trade marks**
 
 <div markdown="block" class="box  case">
 ##### _Nintendo Co Ltd v Care_ [2000] FCA 1538
@@ -198,11 +198,10 @@ Held that Sterling had used 'caplets' on its Panadol packaging only in a descrip
 
 [^jj_1991]: _Johnson & Johnson Australia Pty Ltd v Sterling Pharmaceuticals Pty Ltd_ [1991] FCA 402; (1991) 30 FCR 326.
 
+</div>
+
 {: .help }
 > Video unavailable. Please help by creating a new video on Use as a Trade Mark and Johnson & Johnson.
-
-
-</div>
 
 <div markdown="block" class="box  case">
 ##### _Top Heavy v Killin_ (1996) 34 IPR 282
@@ -227,7 +226,7 @@ Since 'Tub Happy' was not being used to describe the qualities of the product (w
 
 ### Substantial Identity and Deceptive Similarity
 
-The phrases 'substantial identity' and 'deceptive similarity' hold the same meaning as outlined in the previous chapter, Trade Mark Registration.
+The phrases 'substantial identity' and 'deceptive similarity' hold the same meaning as outlined in the previous chapter, [Trade Mark Registration](/ausip/trade-mark-registration/).
 
 Substantial identity requires a side-by-side comparison, having regard to the similarities and differences between the essential features of the marks.[^shell_1963] Deceptive similarity involves trade marks that so nearly resemble each other that they are likely to deceive or cause confusion.[^tma_s10]
 
@@ -258,7 +257,7 @@ In *Self Care IP Holdings Pty Ltd v Allergan Australia Pty Ltd*, the High Court 
 
 ## Types of Trade Mark Dilution
 
-Dilution in the United States and European Union does not require confusion between two trade marks, although both regimes impose reputation thresholds: United States federal dilution relief requires a distinctive mark that is 'famous',[^us_dilution] while European Union dilution protection requires a registered mark to have a 'reputation' in the Member State or the Union.[^eu_dilution] Instead, blurring and tarnishing will amount to dilution. The Australian infringement provisions bear more similarity to passing off, and there is no explicit or clear link to dilution.
+Dilution in the United States and European Union does not require confusion between two trade marks, although both regimes impose reputation thresholds: United States federal dilution relief requires a distinctive mark that is 'famous',[^us_dilution] while European Union dilution protection requires a registered mark to have a 'reputation' in the Member State or the Union.[^eu_dilution] Instead, blurring and tarnishing will amount to dilution. The Australian infringement provisions bear more similarity to [passing off](/ausip/passing-off/), and there is no explicit or clear link to dilution.
 
 [^us_dilution]: [15 USC § 1125(c)](https://www.law.cornell.edu/uscode/text/15/1125).
 [^eu_dilution]: [Directive (EU) 2015/2436](https://eur-lex.europa.eu/eli/dir/2015/2436/oj) art 10(2)(c); [Regulation (EU) 2017/1001](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R1001) art 9(2)(c).
@@ -454,7 +453,7 @@ Where a non-use application is opposed (with the period for filing a notice of i
 
 ## Online Infringement and Intermediary Liability
 
-Unlike the _Copyright Act 1968_ (Cth) (ss 36(1A), 101(1A)) and the _Patents Act 1990_ (Cth) (s 13(1)), the _Trade Marks Act 1995_ (Cth) contains no general statutory head of secondary liability for 'authorising' trade mark infringement (s 20(1) defines the owner's exclusive right to use and authorise use rather than creating liability merely for authorising a third party's infringing conduct).[^tma_intermed] Online platform, marketplace, and director liability therefore turns on direct use under s 120, common law joint tortfeasorship, and territorial targeting:
+Unlike the _Copyright Act 1968_ (Cth) (ss 36(1A), 101(1A)) and the _Patents Act 1990_ (Cth) (s 13(1)), the _Trade Marks Act 1995_ (Cth) contains no general statutory head of secondary liability for 'authorising' trade mark infringement (s 20(1) defines the owner's exclusive right to use and authorise use rather than creating liability merely for authorising a third party's infringing conduct).[^tma_intermed] Online platform, marketplace, and director liability therefore turns on direct use under s 120, common law joint tortfeasorship, and territorial targeting (see also [Intermediary Liability for Trade Mark Infringement](/cyberlaw/intermediaries_tm/)):
 
 * **Online print-on-demand marketplaces**: A marketplace whose automated platform architecture displays, manufactures, and fulfils orders for user-uploaded designs can itself directly 'use' infringing signs as a trade mark in the course of trade under s 120(1), though relief may be calibrated to nominal damages and targeted moderation or takedown compliance orders where infringement slips through anti-counterfeiting filters.[^redbubble_tm]
 * **Company directors and unauthorised online promotions**: Company directors who personally direct or procure infringing branding are jointly and severally liable as joint tortfeasors alongside the corporate infringer, and rights holders may also obtain urgent interlocutory injunctions under the Australian Consumer Law against unauthorised online or digital-token promotions falsely claiming official affiliation.[^directors_pokemon]

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Passing Off
-nav_order: 30
+nav_order: 35
 parent: Australian IP Law
 ---
 
@@ -23,7 +23,7 @@ According to Lord Macnaghten in *Inland Revenue Commissioners v Muller & Co's Ma
 
 Business reputation may be protected through several overlapping causes of action:
 
-* registered trade mark infringement;
+* [registered trade mark infringement](/ausip/trade-mark-infringement/);
 * the tort of passing off;
 * the tort of injurious falsehood; and
 * statutory prohibitions on misleading or deceptive conduct and false representations.
@@ -297,7 +297,7 @@ The Full Federal Court in *Sydneywide Distributors Pty Ltd v Red Bull Australia 
 
 > "… where a trader, having knowledge of a particular market, borrows aspects of a competitor’s get-up, it is a reasonable inference that he or she believes that there will be a market benefit in so doing. Often, the obvious benefit will be the attraction of custom which would otherwise have gone to the competitor. It is an available inference that such borrowing was “fitted for the purpose and therefore likely to deceive or confuse… Of course, the trader may explain his or her conduct in such a way as to undermine the availability of that inference. Obviously, this reasoning will only apply where there are similarities in get-up which suggest borrowing …"
 
-In assessing misrepresentation, the defendant's conduct must be evaluated as a whole in its commercial context rather than isolating words or features that are neutralised by surrounding branding.[^Parkdale] In *Parkdale Custom Built Furniture Pty Ltd v Puxu Pty Ltd* (1982) 149 CLR 191, the defendant's high-priced lounge furniture closely copied the plaintiff's unregistered design, yet clear manufacturer labelling meant ordinary furniture buyers would not be misled as to commercial origin.
+In assessing misrepresentation, the defendant's conduct must be evaluated as a whole in its commercial context rather than isolating words or features that are neutralised by surrounding branding.[^Parkdale] In *Parkdale Custom Built Furniture Pty Ltd v Puxu Pty Ltd* (1982) 149 CLR 191, the defendant's high-priced lounge furniture closely copied the plaintiff's [unregistered design](/ausip/registered-designs/), yet clear manufacturer labelling meant ordinary furniture buyers would not be misled as to commercial origin.
 
 [^Parkdale]: *Parkdale Custom Built Furniture Pty Ltd v Puxu Pty Ltd* (1982) 149 CLR 191
 
@@ -390,7 +390,7 @@ Held: Young J recognised that a body formed to conduct religious services does n
 
 Passing off has been adapted in Australia and the United Kingdom to address unauthorised **character merchandising** (using the name or visual traits of a famous fictional character to market goods or services) and **celebrity endorsement** (using a public figure's image or persona in advertising in a way that implies endorsement or commercial approval).
 
-Crucially, in *Moorgate Tobacco Co Ltd v Philip Morris Ltd (No 2)* [1984] HCA 73; (1984) 156 CLR 414, the High Court of Australia rejected any general common-law tort of unfair competition or misappropriation of reputation or image as such.[^moorgate_1984] Consequently, Australian law confers no freestanding "publicity right" over a celebrity's likeness or a fictional character: character-merchandising and celebrity-endorsement claims succeed in passing off only where the classic trinity is satisfied through a misrepresentation leading a significant section of consumers to assume commercial licensing, sponsorship, endorsement, or approval (as emphasised by the Full Federal Court in *Pacific Dunlop Ltd v Hogan* [1989] FCA 185, qualifying Pincus J's wider trial remarks in *Hogan v Koala Dundee Pty Ltd* [1988] FCA 333).
+Crucially, in *Moorgate Tobacco Co Ltd v Philip Morris Ltd (No 2)* [1984] HCA 73; (1984) 156 CLR 414, the High Court of Australia rejected any general common-law tort of unfair competition or misappropriation of reputation or image as such.[^moorgate_1984] Consequently, Australian law confers no freestanding "publicity right" over a celebrity's likeness or a fictional character: character-merchandising and celebrity-endorsement claims succeed in passing off only where the classic trinity is satisfied through a misrepresentation leading a significant section of consumers to assume commercial licensing, sponsorship, endorsement, or approval (as emphasised by the Full Federal Court in *Pacific Dunlop Ltd v Hogan* [1989] FCA 185, qualifying Pincus J's wider trial remarks in *Hogan v Koala Dundee Pty Ltd* [1988] FCA 333). For emerging AI voice-cloning and persona issues under passing off and publicity rights, see [Artificial Intelligence](/cyberlaw/artificial_intelligence/#voice-cloning-in-music).
 
 [^moorgate_1984]: *Moorgate Tobacco Co Ltd v Philip Morris Ltd (No 2)* [1984] HCA 73; (1984) 156 CLR 414.
 
@@ -484,7 +484,7 @@ The respondents had no reasonable prospect of defending claims of copyright infr
 
 ## Passing Off Online and Domain Name Disputes
 
-Passing off and statutory misleading-conduct claims frequently arise online in cross-border e-commerce targeting, domain-name registration, website metadata, and search-engine keyword advertising.
+Passing off and statutory misleading-conduct claims frequently arise online in cross-border e-commerce targeting, [domain-name registration](/cyberlaw/dns/), website metadata, and search-engine keyword advertising.
 
 An overseas online retailer with no physical store in Australia may commit passing off and contravene ss 18 and 29 of the *Australian Consumer Law* where it localises its website to target Australian consumers in a market where a local trader holds established goodwill under a corresponding name: in *Jacksons Drawing Supplies Pty Ltd v Jackson's Art Supplies Ltd* [2025] FCA 530, a United Kingdom art-supplies retailer's use of an Australian website subdirectory, Australian-dollar pricing, and local warehouse dispatch messaging misrepresented a commercial association with an established Western Australian art-supplies retailer, while in *Jacksons Drawing Supplies Pty Ltd v Jackson's Art Supplies Ltd (No 2)* [2025] FCA 1127 the Federal Court framed final relief around prominent online disclaimers rather than an outright ban on Australian online sales in light of delay and legitimate cross-border online trade.[^jacksons_2025]
 
@@ -534,6 +534,6 @@ Registered trade mark protection offers significant forensic and commercial adva
 * **Limited effect of disclaimers and context**: External context and disclaimers play a much narrower role in answering trade mark infringement under s 120(1) than in passing off or *ACL* s 18.
 * **Statutory additional damages**: Section 126(2) *TMA* empowers courts to award additional damages for flagrant trade mark infringement without requiring common-law fraud.
 
-Registered trade mark law is examined in detail in the following chapters.
+Registered trade mark law is examined in detail in the following chapters (see [Trade Mark Overview](/ausip/trade-mark-overview/) and [Trade Mark Infringement & Defences](/ausip/trade-mark-infringement/)).
 
 [^self_care]: *Self Care IP Holdings Pty Ltd v Allergan Australia Pty Ltd* [[2023] HCA 8](https://www.hcourt.gov.au/sites/default/files/eresources/2023/HCA/8.pdf); (2023) 171 IPR 120 at [50].
