@@ -64,7 +64,7 @@ Copyright protects **expression** fixed in material form. It does not protect id
 
 
 <div markdown="block" class="box  case">
-##### _Skybase Nominees Pty Ltd v Fortuity Pty Ltd (1996) 36 IPR 529_
+##### _Skybase Nominees Pty Ltd v Fortuity Pty Ltd_ (1996) 36 IPR 529
 
 
 
@@ -92,9 +92,9 @@ A literary work includes tables and compilations, expressed in words, figures or
 A literary work is a work which is expressed in print or writing, irrespective of whether the quality or style is high.
 
 <div markdown="block" class="box  case">
-##### University of London Press v University Tutorial Press Ltd [1916] 2 Ch 601
+##### _University of London Press Ltd v University Tutorial Press Ltd_ [1916] 2 Ch 601
 
-In the case of University of London Press v University Tutorial Press Ltd[^AUTOREPLACED19162Ch601ENDREPLACE] it was held that exam papers were literary works.  
+In the case of _University of London Press Ltd v University Tutorial Press Ltd_,[^AUTOREPLACED19162Ch601ENDREPLACE] it was held that exam papers were literary works.  
 
 [^AUTOREPLACED19162Ch601ENDREPLACE]: [1916] 2 Ch 601
 
@@ -130,7 +130,7 @@ Examples of literary works include:
 * Accounting forms.[^AUTOREPLACEDKalamazooAustPtyLtdvCompactBusinessSystemsPtyLtd19855IPR213ENDREPLACE]
 
 
-[^AUTOREPLACEDKalamazooAustPtyLtdvCompactBusinessSystemsPtyLtd19855IPR213ENDREPLACE]: _Kalamazoo (Aust.) Pty Ltd v Compact Business Systems Pty Ltd_ (1985) 5 IPR 213
+[^AUTOREPLACEDKalamazooAustPtyLtdvCompactBusinessSystemsPtyLtd19855IPR213ENDREPLACE]: _Kalamazoo (Aust) Pty Ltd v Compact Business Systems Pty Ltd_ [[1985] QSC 223](https://www.queenslandjudgments.com.au/caselaw/qsc/1985/223); [1990] 1 Qd R 231.
 
 #### Headlines, Titles and Names
 
@@ -148,9 +148,9 @@ The cases of _WH Allen & Co. v Brown Watson Ltd_[^AUTOREPLACED1965RPC191ENDREPLA
 
 
 
-Held, there was passing off where the defendant's published a book entitled, “Frank Harris: My Life and Adventures”.
+Held, there was passing off where the defendants published a book entitled “Frank Harris: My Life and Adventures”.
 
-There was already a reputation in the book written by Frank Harris entitled, "My Life and Loves".
+There was already a reputation in the book written by Frank Harris entitled "My Life and Loves".
 </div>
 
 <div markdown="block" class="box  case">
@@ -159,7 +159,7 @@ There was already a reputation in the book written by Frank Harris entitled, "My
 
 [^AUTOREPLACED1980FCA159ENDREPLACE]: [1980] FCA 159
 
-In the case of [McWilliam’s Wines Pty Ltd v McDonald’s System of Australia Pty Ltd](http://classic.austlii.edu.au/au/cases/cth/FCA/1980/159.html) a wine company brought out a wine called "Big Mac". McDonalds claimed that this was a breach of s 52 of the _Trade Practices Act_ (the law preceding the Australian Consumer Law). McDonald's argued that people would be misled into thinking that the wine had some connection with McDonalds. The court held that there was no breach. McWilliam’s conduct might confuse people but this was not the same as being misled under the _Trade Practices Act_.[^acl_s18]
+In the case of [_McWilliam’s Wines Pty Ltd v McDonald’s System of Australia Pty Ltd_](http://classic.austlii.edu.au/au/cases/cth/FCA/1980/159.html), a wine company brought out a wine called "Big Mac". McDonald's claimed that this was a breach of s 52 of the _Trade Practices Act_ (the law preceding the Australian Consumer Law), arguing that consumers would be misled into thinking that the wine had some connection with McDonald's. The court held that there was no breach: McWilliam’s conduct might confuse people, but mere confusion was not the same as being misled under the _Trade Practices Act_.[^acl_s18]
 
 
 [^acl_s18]: See now [*Competition and Consumer Act 2010* (Cth)](https://www.legislation.gov.au/C2004A00109/latest/text) sch 2 (Australian Consumer Law) s 18 (prohibiting misleading or deceptive conduct; s 19 contains the information-provider exemption).
@@ -167,13 +167,13 @@ In the case of [McWilliam’s Wines Pty Ltd v McDonald’s System of Australia P
 
 <div markdown="block" class="box  case">
 
-##### Exxon Corporation v Exxon Insurance Consultants International Ltd [1982] Ch. 119
+##### _Exxon Corporation v Exxon Insurance Consultants International Ltd_ [1982] Ch 119
 
-The oil company adopted the name "Exxon" after considerable research and expense.  The defendant company, with no connection, adopted the name.  Exxon sought an injunction.
+The oil company adopted the name "Exxon" after considerable research and expense. The defendant company, with no connection, adopted the name, and Exxon sought an injunction.
 
-Held, although the name was original, it was not sufficiently substantial for copyright to subsist in the name.[^exxon_1982]
+Held, although the name was original, a single invented word was not sufficiently substantial for copyright to subsist in it as a literary work.[^exxon_1982]
 
-[^exxon_1982]: [1982] Ch. 119
+[^exxon_1982]: [1982] Ch 119.
 </div>
 
 <div markdown="block" class="box  case">
@@ -187,9 +187,9 @@ Held, a name alone cannot possess copyright unless it is sufficiently original a
 </div>
 
 <div markdown="block" class="box  case">
-##### Fairfax Media Publications v Reed International Books [2010] FCA 984
+##### _Fairfax Media Publications Pty Ltd v Reed International Books Australia Pty Ltd_ [2010] FCA 984
 
-In the case of [Fairfax Media v Reed International Books](http://classic.austlii.edu.au/au/cases/cth/FCA/2010/984.html)[^fairfax_2010], Fairfax, (the publisher of the Australian Financial Review) alleged that Reed had infringed copyright by copying AFR headlines as part of its media monitoring service. The question was whether headlines were "original literary works".[^AUTOREPLACED2010189FCR109ENDREPLACE]
+In the case of [_Fairfax Media Publications Pty Ltd v Reed International Books Australia Pty Ltd_](http://classic.austlii.edu.au/au/cases/cth/FCA/2010/984.html),[^fairfax_2010] Fairfax (publisher of the _Australian Financial Review_) alleged that Reed had infringed copyright by copying _AFR_ headlines as part of its media monitoring service. The question was whether headlines were "original literary works".[^AUTOREPLACED2010189FCR109ENDREPLACE]
 
 [^fairfax_2010]: [2010] FCA 984
 
@@ -217,6 +217,10 @@ The decision was upheld on appeal.[^AUTOREPLACEDTheNewspaperLicensingAgencyLtdOr
 [^AUTOREPLACEDTheNewspaperLicensingAgencyLtdOrsvMeltwaterHoldingBVOrs2011EWCACiv890ENDREPLACE]: _The Newspaper Licensing Agency Ltd & Ors v Meltwater Holding BV & Ors_ [2011] EWCA Civ 890
 </div>
 
+In Australia, short utilitarian phrases used in technical or operational settings face the same threshold. In *State of Victoria v Pacific Technologies (Australia) Pty Ltd*, the Federal Court held that a five-word command prompt ("Help-Help-Driver-in-Danger") programmed into emergency taxi communications equipment was too brief, functional, and commonplace to qualify as an original literary work.[^pacific_tech_2009]
+
+[^pacific_tech_2009]: _State of Victoria v Pacific Technologies (Australia) Pty Ltd_ [2009] FCA 737.
+
 #### Copyright protection for software and databases
 
 Computer programs (software) and databases are classified and protected as “literary works”. To understand why, it's necessary to briefly look at the definition of “literary works” under the Australian copyright law.[^AUTOREPLACEDSeethedefinitionsofliteraryworkandcomputerprogramins10oftheCopyrightAct1968ENDREPLACE]
@@ -226,16 +230,16 @@ Computer programs (software) and databases are classified and protected as “li
 
 The definition of “literary works” includes “a table, or compilation, expressed in words, figures or symbols (whether or not in visible form) and a computer program or compilation of computer programs.” Under the current definition in s 10(1) of the [_Copyright Act 1968_ (Cth)](https://www.legislation.gov.au/C1968A00063/latest/text) (substituted by the *Copyright Amendment (Digital Agenda) Act 2000* (Cth), replacing earlier 1984 wording), a “computer program” is defined as “a set of statements or instructions to be used directly or indirectly in a computer in order to bring about a certain result.” Thus, the source code and object code of a computer program are protected under copyright as a literary work. This gives a software developer the same rights as a creator of any other creative work. Internationally, trade commitments such as Article 28 of the [*Australia–Singapore Digital Economy Agreement*](https://www.dfat.gov.au/sites/default/files/australia-singapore-digital-economy-agreement.pdf) ([2020] ATNIF 11) also prohibit requiring the transfer of or access to software source code as a condition of importing, distributing, selling, or using software (subject to regulatory and judicial exceptions).
 
-Databases are also protected as literary works. However, court cases have imposed some additional requirements for databases and data compilations. For a database to be protected under copyright, it has to satisfy two requirements:
+Databases are also protected as literary works. However, court cases have established clear requirements for databases and data compilations. For a database or computer-generated compilation to be protected under copyright:
 
-* the database should be created by a human author i.e. not by a machine/automated process; and
-* there must be an intellectual effort involved in its creation.
+* the work must originate from one or more identifiable human authors rather than a purely automated machine process; and
+* those authors must exercise independent intellectual effort directed to the particular form of expression.
 
-These additional requirements are imposed because often data compilations consist of pure facts or information compiled in a logical order. The law considers that pure facts and information (most data) should be free for the public to use, unless there is an extra layer of creativity that goes into their compilation and organisation.
+These requirements apply because data compilations frequently consist of pure facts or information arranged in a functional order, and pure facts remain free for the public to use unless human authors contribute original selection, presentation, or arrangement. Applying these principles in *Acohs Pty Ltd v Ucorp Pty Ltd*, the Federal Court and Full Federal Court held that HTML source code and material safety data sheet compilations generated automatically by software from database fields lacked copyright subsistence because the resulting output did not originate from the independent intellectual effort of human authors (while also rejecting an expansive implied licence over third-party reuse of transcribed sheets).[^acohs_2012]
 
-In the case of _Computer Edge Pty Ltd v Apple Computer Inc_ [[1986] HCA 19](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/1986/19.html); (1986) 161 CLR 171, it was held that programs in object code (as opposed to source code) were not literary works.
+[^acohs_2012]: _Acohs Pty Ltd v Ucorp Pty Ltd_ [2010] FCA 577; affirmed _Acohs Pty Ltd v Ucorp Pty Ltd_ [2012] FCAFC 16.
 
-This case was pre the 1984 amendments to the _Act_. These amendments provided that copyright subsists regardless of the code, language or notation used.
+In the case of _Computer Edge Pty Ltd v Apple Computer Inc_ [[1986] HCA 19](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/1986/19.html); (1986) 161 CLR 171, it was held that programs in object code (as opposed to source code) were not literary works. This case concerned the _Act_ as it stood prior to the _Copyright Amendment Act 1984_ (Cth), which amended the definition of "literary work" to confirm that copyright subsists in computer programs regardless of the code, language, or notation used.
 
 <div markdown="block" class="box  case">
 
@@ -245,49 +249,50 @@ This case was pre the 1984 amendments to the _Act_. These amendments provided th
 > Video unavailable. Please help by creating a new video on Autodesk v Dyason (No 2).
 
 
-In the case of [Autodesk Inc v Dyason](http://classic.austlii.edu.au/au/cases/cth/HCA/1993/6.html), the plaintiff owned copyright in a drafting program used by architects and engineers called "Autocad".  It was sold with an electronic device, the “Autolock”, to attach to the computer. The program would not run without the “Autolock”, preventing its use on more than one computer at any one time.  The defendant cracked the code and produced a device called “Autokey”, which performed the same function as the “Autolock”.
+In the case of [_Autodesk Inc v Dyason_](http://classic.austlii.edu.au/au/cases/cth/HCA/1993/6.html), the plaintiff owned copyright in a drafting program used by architects and engineers called "Autocad". It was sold with an electronic device, the “Autolock”, to attach to the computer. The program would not run without the “Autolock”, preventing its use on more than one computer at any one time. The defendant cracked the code and produced a device called “Autokey”, which performed the same function as the “Autolock”.
 
-It was held that the defendant had infringed copyright in the "Autocad" by reproducing a substantial part of the program in the device.
+It was held that the defendant had infringed copyright in "Autocad" by reproducing a substantial part of the program in the device.
 </div>
 
 <div markdown="block" class="box  case">
-##### Data Access Corp v Powerflex Services Pty Ltd [1999] HCA 49
+##### _Data Access Corp v Powerflex Services Pty Ltd_ [1999] HCA 49
 
-In the High Court case of [Data Access Corp v Powerflex Services Pty Ltd](http://classic.austlii.edu.au/au/cases/cth/HCA/1999/49.html)[^data_access_1999], Data Access had copyright in a computer program "Dataflex", used by programmers to develop databases. Dr Bennett created a program compatible with “Dataflex”, which was sold by Powerflex Services in competition with “Dataflex”. He did not have access to the “Dataflex” source code, nor did he seek to decompile their program.
+In the High Court case of [_Data Access Corp v Powerflex Services Pty Ltd_](http://classic.austlii.edu.au/au/cases/cth/HCA/1999/49.html),[^data_access_1999] Data Access had copyright in a computer program "Dataflex", used by programmers to develop databases. Dr Bennett created a program compatible with “Dataflex”, which was sold by Powerflex Services in competition with “Dataflex”. He did not have access to the “Dataflex” source code, nor did he seek to decompile their program.
 
 [^data_access_1999]: [1999] HCA 49
 
 It was held that there was no infringement of copyright except for the use of a compression table which merely reduced computer storage space. Observing a program and developing a similar program without copying the source code or decompiling the program will not infringe copyright.
 </div>
 
+More recently, in *Hytera Communications Corporation Ltd v Motorola Solutions, Inc (No 2)*, the Full Federal Court clarified how substantial-part reproduction applies to modern firmware and software architectures, confirming that copied source-code subroutines in digital radio software can constitute a qualitatively substantial part of a computer program where they play a significant functional or architectural role in its operation, even if they represent a small fraction of total lines of code (see [Copyright Infringement](/ausip/copyrightinfringement/)).[^hytera_2026]
+
+[^hytera_2026]: _Hytera Communications Corporation Ltd v Motorola Solutions, Inc (No 2)_ [2026] FCAFC 122.
+
 ### Dramatic Work
 
-Dramatic work includes choreographic shows, scenarios or scripts for a cinematograph films.[^ca_s10_1] Dramatic work does not include a cinematograph film this form of expression is distinct from the scenario or script for a cinematograph film.
+A dramatic work includes a choreographic show or other dumb show, and a scenario or script for a cinematograph film.[^ca_s10_1] A dramatic work does not include a cinematograph film itself; that form of expression is distinct from the scenario or script for a film and is the subject of a separate copyright under Part IV.
 
-
-Copyright in a film is the subject of a separate copyright in Part IV.
-
-The essential character of a dramatic work is that it is intended to be represented or performed in some way, for example, by acting or dancing. A dramatic work must not only be intended to be performed, it must also be able to be performed. Disparate elements without sufficient unity do not amount to a dramatic work.
+The essential character of a dramatic work is that it is intended to be represented or performed in some way, for example by acting or dancing. A dramatic work must not only be intended to be performed, it must also be capable of being performed; disparate elements without sufficient unity do not amount to a dramatic work.
 
 **Video overview by Brandon Hoffler on [Dramatic Works](https://www.youtube.com/watch?v=D9OxidyITdw)**
 
 <div markdown="block" class="box  case">
 
-#####  _Green v Broadcasting Corp. of New Zealand_ [1989] RPC 469
+##### _Green v Broadcasting Corp. of New Zealand_ [1989] RPC 469
 
 A dramatic work must be capable of being performed.
 
-Hughey Green was the longstanding host of the British television talent quest "Opportunity Knocks".  Features of the show, such as the use of a “clapometer” and various catchphrases to address the audience and the competitors, were replicated by a New Zealand television program without reference to Green.
+Hughie Green was the longstanding host of the British television talent quest "Opportunity Knocks". Features of the show, such as the use of a “clapometer” and various catchphrases to address the audience and the competitors, were replicated by a New Zealand television program without reference to Green.
 
 It was held that the repetitive elements alone did not constitute a dramatic work: by themselves, their performance was meaningless since the greater part of the show, which gave meaning to the different stock elements, consisted of audience participation, varying from program to program.
 
 </div>
 
 <div markdown="block" class="box  case">
-##### Nine Network Australia Pty Ltd v ABC [1999] FCA 1864; (1999) 48 IPR 333
+##### _Nine Network Australia Pty Ltd v ABC_ [1999] FCA 1864; (1999) 48 IPR 333
 
 
-In the case of [Nine Network Australia Pty v ABC](http://classic.austlii.edu.au/au/cases/cth/FCA/1999/1864.html), the Nine Network had paid $450,000 towards the Council of the City of Sydney’s fireworks display to welcome the new millennium.  The Nine Network tried to restrain the ABC from broadcasting in Australia anything featuring the fireworks, the procession of lanterns on Sydney Harbour and decorations on the Harbour Bridge.
+In the case of [_Nine Network Australia Pty Ltd v ABC_](http://classic.austlii.edu.au/au/cases/cth/FCA/1999/1864.html), the Nine Network had paid $450,000 towards the Council of the City of Sydney’s fireworks display to welcome the new millennium. The Nine Network tried to restrain the ABC from broadcasting in Australia anything featuring the fireworks, the procession of lanterns on Sydney Harbour, and decorations on the Harbour Bridge.
 
 The court found that Nine’s contention that the display and parade were dramatic works was not strong.
 
@@ -300,11 +305,9 @@ The ABC could have potentially used the fair dealing exception of reporting the 
 
 ### Musical Work
 
+The term "musical work" is not defined in the _Copyright Act_. It is understood, however, to refer to the non-literary musical elements of a composition—its sound, melody, harmony, and rhythm. The adjective "musical" refers to the method of production rather than any requirement of artistic or aesthetic merit. Written song lyrics are protected separately as "literary works", while the recorded performance is protected as a Part IV sound recording. In *Boomerang Investments Pty Ltd v Padgett (Liability)*, for example, the Federal Court assessed musical copyright in the distinctive sung vocal melody and hook of *Love Is in the Air* as performed, distinguishing the musical work's sonic combination from literary copyright in the lyrics alone (see [Copyright Infringement](/ausip/copyrightinfringement/)).[^boomerang_2020]
 
-
-The term "musical" work is not defined in the _Copyright Act_. It is understood, however, to refer to the non-literary aspects of the song – sound, melody, harmony and rhythm. The adjective "musical" refers to the method of production and not to any artistic or aesthetic qualities which the work should possess.
-
-Lyrics to musical works are also covered under "literary works".
+[^boomerang_2020]: _Boomerang Investments Pty Ltd v Padgett (Liability)_ [2020] FCA 535.
 
 ### Artistic Work
 
@@ -326,9 +329,11 @@ Held, although there was no statutory definition of "painting", it is a word in 
 
 #### Copyright in Drawings
 
-Drawing is defined as including "a diagram, map, chart or plan".[^ca_s10_1] Architects' plans are considered artistic works.[^AUTOREPLACEDAncherMortlockMurraryWoolleyPtyLtdvHookerHomesPtyLtdENDREPLACE]
+Drawing is defined as including "a diagram, map, chart or plan".[^ca_s10_1] Architects' plans are protected as artistic works,[^AUTOREPLACEDAncherMortlockMurraryWoolleyPtyLtdvHookerHomesPtyLtdENDREPLACE] as are commercial graphic layouts on apparel and product packaging where visual elements are combined into an original expressive arrangement. In *Elwood Clothing Pty Ltd v Cotton On Clothing Pty Ltd*, the Full Federal Court held that the visual layout, selection, and spatial arrangement of text, numerals, and graphic motifs on a t-shirt constituted protected artistic expression rather than a mere unprotectable idea or style, so reproducing that overall layout infringed copyright even though literal words and numbers were changed.[^elwood_2008] Similarly, in *Aldi Foods Pty Ltd v Hampden Holdings I.P. Pty Ltd*, the Full Federal Court upheld artistic copyright subsistence and substantial-part infringement (together with additional damages) over a supermarket's "benchmarking" redesign of *Little Bellies* infant-food packaging artworks (see [Copyright Infringement](/ausip/copyrightinfringement/) and [Copyright Remedies](/ausip/copyrightremedies/)).[^aldi_2026]
 
 [^AUTOREPLACEDAncherMortlockMurraryWoolleyPtyLtdvHookerHomesPtyLtdENDREPLACE]: _Ancher, Mortlock, Murray & Woolley Pty Ltd v Hooker Homes Pty Ltd_ [1971] 2 NSWLR 278
+[^elwood_2008]: _Elwood Clothing Pty Ltd v Cotton On Clothing Pty Ltd_ [2008] FCAFC 197.
+[^aldi_2026]: _Aldi Foods Pty Ltd v Hampden Holdings I.P. Pty Ltd_ [2026] FCAFC 103.
 
 
 #### Copyright in Sculptures
@@ -336,7 +341,7 @@ Drawing is defined as including "a diagram, map, chart or plan".[^ca_s10_1] Arch
 'Sculpture' includes a cast or model made for purposes of sculpture.[^ca_s10_1]
 
 <div markdown="block" class="box  case">
-#####  _Metix v Maughan_[1997] FSR 718
+##### _Metix v Maughan_ [1997] FSR 718
 
 "A sculpture is a three-dimensional work made by an artist's hand".
 
@@ -357,11 +362,11 @@ Held, a half-tennis court was a building.
 </div>
 
 <div markdown="block" class="box  case">
-#####  _Darwin Fibreglass Pty Ltd v Kruhse Enterprises Pty Ltd_  (1998) 41 IPR 649
+##### _Darwin Fibreglass Pty Ltd v Kruhse Enterprises Pty Ltd_ (1998) 41 IPR 649
 
-Held, a fibreglass swimming pool was held to be a structure – particularly as the pools are as large as some small buildings and have a relatively long life.
+Held, a fibreglass swimming pool was a structure—particularly as the pools are as large as some small buildings and have a relatively long life.
 
-The plug and mould used for the manufacture of precast fibreglass swimming pool was not a structure, but was a model of a building.
+The plug and mould used for the manufacture of precast fibreglass swimming pools were not structures, but were models of a building.
 </div>
 
 #### Copyright in Works of Artistic Craftsmanship
@@ -409,7 +414,7 @@ A work of artistic craftsmanship may be mass produced. Factory based products ca
 
 In this case, the plaintiff designed and manufactured a distinctive machine-knitted fabric and garments – highly textured surface, complex, abstract, multi-coloured design.
 
-Held, the design for the fabric embodied in the first role of fabric produced was a work of artistic craftsmanship.
+Held, the design for the fabric embodied in the first roll of fabric produced was a work of artistic craftsmanship.
 
 "The phrase "works of artistic craftsmanship" is a composite phrase that must be construed as a whole. There is nothing to suggest that any of the words is used in other than one of its ordinary senses".
 
@@ -443,6 +448,10 @@ The designer in this case was motivated by engineering imperatives, and was not 
 
 {: .help }
 > Video unavailable. Please help by creating a new video on Burge v Swarbrick.
+
+The *Burge v Swarbrick* threshold continues to limit copyright claims over unregistered fashion and consumer products. In *State of Escape Accessories Pty Ltd v Schwartz*, both the Federal Court at first instance and the Full Federal Court on appeal held that a mass-produced perforated neoprene tote bag was not a work of artistic craftsmanship: although its designer exercised aesthetic skill in selecting materials and styling, the bag's form was substantially constrained by functional and utilitarian considerations, leaving the unregistered, industrially applied design without copyright protection under s 77(1)(a) (see [Registered Designs](/ausip/registered-designs/)).[^state_of_escape]
+
+[^state_of_escape]: _State of Escape Accessories Pty Ltd v Schwartz_ [2020] FCA 1606; affirmed _State of Escape Accessories Pty Ltd v Schwartz_ [2022] FCAFC 63.
 
 
 
@@ -496,7 +505,7 @@ Although *IceTV* and *Telstra v Phone Directories* (discussed below) arose out o
 
 * *Football League Ltd v Littlewoods Pools Ltd* [1959] Ch 637: Held, copyright did subsist in the chronological list of matches of the football league, having regard to the skill and labour involved.
 
-* *Kalamazoo (Aust.) Pty Ltd v Compact Business Systems Pty Ltd* [[1985] QSC 223](https://www.queenslandjudgments.com.au/caselaw/qsc/1985/223); [1990] 1 Qd R 231: Held, copyright subsisted in compilations of blank accounting forms.
+* *Kalamazoo (Aust) Pty Ltd v Compact Business Systems Pty Ltd* [[1985] QSC 223](https://www.queenslandjudgments.com.au/caselaw/qsc/1985/223); [1990] 1 Qd R 231: Held, copyright subsisted in compilations of blank accounting forms.
 
 * *Primary Health Care Limited v Commissioner of Taxation* [2010] FCA 419: Held, the minimal effort required for a doctor to write consultation notes was sufficient to demonstrate "a continuous narrative showing independent intellectual effort expended in expression" and therefore constitute an original literary work. Health summaries and prescriptions, however, only contained names of medications, dosage and standard directions, and the list of previous illnesses and procedures. These did not qualify as original literary works "embodying independent intellectual effort directed towards expression."
 
@@ -516,9 +525,9 @@ While the Full Federal Court in *Desktop Marketing* (below) initially declined t
 
 [^icetv_feist]: *IceTV Pty Limited v Nine Network Australia Pty Limited* [2009] HCA 14; (2009) 239 CLR 458, [48], [52], [187]–[188].
 
-##### Desktop Marketing Systems Pty Ltd v Telstra Corp Ltd [2002] FCAFC 112
+##### _Desktop Marketing Systems Pty Ltd v Telstra Corp Ltd_ [2002] FCAFC 112
 
-In the case of [Desktop Marketing Systems Pty Ltd v Telstra Corp Ltd](http://classic.austlii.edu.au/au/cases/cth/FCAFC/2002/112.html) Telstra published the Yellow Pages and the White Pages. Desktop Marketing produced and sold phone directories in CD-ROMs of varying levels of sophistication with White and Yellow pages listings, which could be searched in different ways whether by name, address, postcode, industry and the like. The data used to produce the CD-ROMS was taken from Telstra’s phone books and rekeyed by a team of workers in the Philippines. Desktop Marketing also used Telstra’s headings, though it did add its own software to do the searching.
+In the case of [_Desktop Marketing Systems Pty Ltd v Telstra Corp Ltd_](http://classic.austlii.edu.au/au/cases/cth/FCAFC/2002/112.html), Telstra published the Yellow Pages and the White Pages. Desktop Marketing produced and sold phone directories on CD-ROMs of varying levels of sophistication with White and Yellow Pages listings, which could be searched in different ways by name, address, postcode, industry, and the like. The data used to produce the CD-ROMs were taken from Telstra’s phone books and re-keyed by a team of workers in the Philippines. Desktop Marketing also used Telstra’s headings, though it added its own search software.
 
 Held, copyright subsisted in Telstra’s White Pages and Yellow Pages directories, and that copyright had been infringed.
 
@@ -569,17 +578,17 @@ French CJ, Crennan and Kiefel JJ at [42]-[43]:
 > These considerations lead to the conclusion that the part of the Weekly Schedule (or the Nine Database) alleged to have been reproduced was not a substantial part."
 
 
-French CJ, Crennan and Kiefel J also state at [48], [52] (in obiter):
+French CJ, Crennan and Kiefel JJ also stated at [48], [52] (in obiter):
 
 > "It may be that too much has been made, in the context of subsistence, of the kind of skill and labour which must be expended by an author for a work to be an "original" work. The requirement of the Act is only that the work originates with an author or joint authors from some independent intellectual effort. Be that as it may, as noted previously, since the subsistence of copyright need not be considered in this appeal, the relevance of skill and labour to that inquiry need not be considered further".
 >
 >
-> "Rewarding skill and labour in respect of compilations without any real consideration of the productive effort directed to coming up with a particular form of expression of information can lead to error. The error is of a kind which might enable copyright law to be employed to achieve anti-competitive behaviour of a sort not contemplated by the balance struck in the Act between the rights of authors and then entitlements of the reading public."
+> "Rewarding skill and labour in respect of compilations without any real consideration of the productive effort directed to coming up with a particular form of expression of information can lead to error. The error is of a kind which might enable copyright law to be employed to achieve anti-competitive behaviour of a sort not contemplated by the balance struck in the Act between the rights of authors and the entitlements of the reading public."
 
 
-Gummow Hayne and Heydon JJ stated (at [157]-[160]):
+Gummow, Hayne and Heydon JJ stated (at [157]-[160]):
 
-> "The issue requiring the comparison between what was taken and the whole of the work in suit may be distorted by a mediation, inspired by* Desktop Marketing*, upon the protection given by the Act against misappropriation of any investment of skill and labour by the author. In the present case, the temptation then is to classify the slivers [of information] each as original literary works…
+> "The issue requiring the comparison between what was taken and the whole of the work in suit may be distorted by a mediation, inspired by *Desktop Marketing*, upon the protection given by the Act against misappropriation of any investment of skill and labour by the author. In the present case, the temptation then is to classify the slivers [of information] each as original literary works…
 >
 >
 > … the more remote the level of abstraction of the "interest", the greater the risk of protecting the “ideas” of the author rather than their fixed expression.”
@@ -592,13 +601,15 @@ An important obiter remark was made by Gummow, Hayne and Heydon JJ immediately f
 > "One final point should be made. This concerns the submission by the Digital Alliance that this Court consider the Full Court’s decision in Desktop Marketing and, to the contrary of Desktop Marketing, affirm that there must be some “creative spark" or exercise of “skill and judgment” before a work is sufficiently “original” for the subsistence of copyright.
 >
 >
-> It is by no means apparent that the law even before the 1911 Act was to any different effect to that for which the Digital Alliance contents. It may be that the reasoning in Desktop Marketing with respect to compilations is out of line with the understanding of copyright law over many years. These reasons explain the need to treat with some caution the emphasis in Desktop Marketing upon "labour and expense" per se and upon misappropriation. However, in the light of the admission of Ice that the Weekly Schedule was an original literary work, this is not an appropriate occasion to take any further the subject of originality in copyright works.”
+> It is by no means apparent that the law even before the 1911 Act was to any different effect to that for which the Digital Alliance contends. It may be that the reasoning in Desktop Marketing with respect to compilations is out of line with the understanding of copyright law over many years. These reasons explain the need to treat with some caution the emphasis in Desktop Marketing upon "labour and expense" per se and upon misappropriation. However, in the light of the admission of Ice that the Weekly Schedule was an original literary work, this is not an appropriate occasion to take any further the subject of originality in copyright works.”
 
-#####  _Telstra v Phone Directories_ [2010] FCAFC 149
+##### _Telstra Corporation Ltd v Phone Directories Company Pty Ltd_ [2010] FCAFC 149; (2010) 194 FCR 142
 
-In the case of [Telstra v Phone Directories](http://classic.austlii.edu.au/au/cases/cth/FCAFC/2010/149.html), the question again arose as to whether copyright subsists in Telstra's White Pages and Yellow Pages directories.
+In the case of [_Telstra Corporation Ltd v Phone Directories Company Pty Ltd_](http://classic.austlii.edu.au/au/cases/cth/FCAFC/2010/149.html),[^telstra_pdc] the question again arose as to whether copyright subsists in Telstra's White Pages and Yellow Pages directories.
 
-At first instance, Gordon J, consistent with IceTV, rejected the notion that skill, labour or expense alone can give rise to copyright protection. There must be something more, and that something more is the exercise of "independent intellectual effort" and /or “sufficient effort of a literary nature”.
+[^telstra_pdc]: _Telstra Corporation Ltd v Phone Directories Company Pty Ltd_ [2010] FCAFC 149; (2010) 194 FCR 142.
+
+At first instance, Gordon J, consistent with *IceTV*, rejected the notion that skill, labour, or expense alone can give rise to copyright protection. There must be something more, and that something more is the exercise of "independent intellectual effort" and/or “sufficient effort of a literary nature”.
 
 Ultimately, the case turned on two factors:
 
@@ -619,7 +630,7 @@ The Full Federal Court upheld the decision at first instance and dismissed the a
 
     * However, the skill and labour exerted was aimed predominantly in creating the database. It was not aimed at producing the actual final expression in any way that could be said to originate in the intellectual effort of an individual.
 
-    * Critically, the final form of the directories were generated by a computer program.
+    * Critically, the final form of the directories was generated by a computer program.
 
     * Skill and labour not directed to the creation of the final expression generally do not count towards originality.
 
@@ -663,7 +674,7 @@ For unpublished works, the author must be a qualified person at the time it was 
 
 ### Published Works
 
-In terms of published works, the work must meet a specific criteria.[^AUTOREPLACEDCAs322ENDREPLACE]
+For published works, specific connecting criteria must be met.[^AUTOREPLACEDCAs322ENDREPLACE]
 
 
 [^AUTOREPLACEDCAs322ENDREPLACE]: _CA_ s 32(2)
