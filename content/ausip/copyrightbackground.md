@@ -26,17 +26,17 @@ Copyright is the area of law that protects creative works. It is different from 
 
 ### Copyright protects expression, not ideas.
 
-Copyright protects the way that something is expressed, not the idea behind it. So it will not protect the idea of a story about a boy wizard going to a magical school, but it will protect that way that JK Rowling has written her particular Harry Potter story.
+Copyright protects the way that something is expressed, not the idea behind it. So it will not protect the idea of a story about a boy wizard going to a magical school, but it will protect the way that JK Rowling has written her particular Harry Potter story.
 
 ### Copyright is automatic.
 
-Copyright arises automatically, upon creation, as soon as something is fixed in material form (written down, typed, recorded, etc.).  There is no need to register for copyright protection, and there is no need to use the © symbol next to the protected work. For most works, copyright protection lasts for the lifetime of the author, plus an additional 70 years. After this expiration period of 70 years, the material will enter into the public domain and is free to use legally.
+Copyright arises automatically, upon creation, as soon as something is fixed in material form (written down, typed, recorded, etc.). There is no need to register for copyright protection, and there is no need to use the © symbol next to the protected work. For most works, copyright protection lasts for the lifetime of the author, plus an additional 70 years. Once that term expires, the material enters the public domain and is free to use.
 
 ### In general, the creator is the first owner of copyright.
 
 The first owner of copyright is the person who created the work, unless the work was made by an employee within the course of their employment, in which case the employer is the copyright owner.
 
-Copyright ownership can be transferred to someone else (this is called an assignment), and under [s 196(3) of the *Copyright Act 1968* (Cth)](https://www.legislation.gov.au/C1968A00063/latest/text) an assignment does not have effect unless it is in writing and signed by or on behalf of the assignor. (This is one reason why it is important to always read contracts carefully before signing).
+Copyright ownership can be transferred to someone else (this is called an assignment), and under [s 196(3) of the *Copyright Act 1968* (Cth)](https://www.legislation.gov.au/C1968A00063/latest/text) an assignment does not have effect unless it is in writing and signed by or on behalf of the assignor. (This is one reason why it is important to read contracts carefully before signing.)
 
 Where there is more than one creator, ownership will depend on whether the contributions are separable. If one person writes chapters 1 – 3, and another person writes chapters 4 – 6, then they will each own copyright in the chapters that they wrote. But if the contributions are not separable, the contributors will own copyright together as joint owners, and should make any decisions about the copyrighted work together.
 
@@ -44,7 +44,7 @@ Where there is more than one creator, ownership will depend on whether the contr
 
 There are: literary works, artistic works, musical works, and dramatic works; and sound recordings, films, TV and radio broadcasts, and published editions. (“Published edition” is a limited form of copyright, owned by a publisher, that protects the layout and formatting of printed pages, but not the words).
 
-This is relevant because a single object may have several layers of copyright, possibly owned and controlled by different people. For example, a magazine or newspaper article will likely comprise of: the written article (literary work), photographs or illustrations (artistic works) and a particular layout (published edition). Or a song may consist of lyrics (literary work), musical composition (musical work) and be recorded in a sound recording.
+This is relevant because a single object may have several layers of copyright, possibly owned and controlled by different people. For example, a magazine or newspaper article will likely comprise the written article (a literary work), photographs or illustrations (artistic works), and a particular layout (a published edition). Or a song may consist of lyrics (a literary work) and a musical composition (a musical work) embodied in a sound recording.
 
 ### Copyright owners have exclusive rights.
 
@@ -79,13 +79,15 @@ There is no ‘fair use’ in Australia. ‘Fair use’ is the name of the legal
 
 ### Moral rights are granted to individual creators.
 
-In addition to exclusive economic rights, a creator of a work will also have moral rights. Moral rights can only be held by persons (not corporations) and they cannot be transferred – they always stay with the creator, even if the economic rights (or ‘copyright’ as a whole) is assigned to someone else.
+In addition to exclusive economic rights, a creator of a work will also have moral rights. Moral rights can only be held by individual persons (not corporations) and cannot be transferred—they always stay with the creator, even if the economic rights (or ‘copyright’ as a whole) are assigned to someone else.
 
-There are three moral rights: (1) the right to be attributed as the creator of the work; (2) the right not to be falsely attributed; and (3) the right of integrity of authorship, which is the right not to have the work subject to derogatory treatment.  “Derogatory treatment” is defined to mean the doing of something to the work that results in the material distortion of, the mutilation of, or a material alteration to the work that is prejudicial to the author’s honour or reputation. This sounds very broad, and while moral rights litigation remains less common than economic infringement claims, Australian courts have enforced attribution and integrity rights.
+There are three moral rights: (1) the right to be attributed as the creator of the work; (2) the right not to be falsely attributed; and (3) the right of integrity of authorship, which is the right not to have the work subjected to derogatory treatment. “Derogatory treatment” is defined to mean the doing of something to the work that results in a material distortion of, the mutilation of, or a material alteration to the work that is prejudicial to the author’s honour or reputation. While moral rights litigation remains less common than economic infringement claims, Australian courts have enforced attribution and integrity rights.
 
-All moral rights are subject to a reasonableness requirement that will take into account the context of the use. For example, a reasonable attribution for use of an image on a billboard will likely be different to a reasonable attribution for use of a work in the citations of a book.
+All moral rights are subject to a reasonableness defence that takes into account the context of the use. For example, a reasonable attribution for use of an image on a billboard will likely differ from a reasonable attribution for use of a work in the citations of a book.
 
-Australian copyright law is also built around individual authorship and finite terms, leaving gaps in protecting communal Indigenous Cultural and Intellectual Property (ICIP). Ethical frameworks such as the [AIATSIS Code of Ethics for Aboriginal and Torres Strait Islander Research (2020)](https://aiatsis.gov.au/research/ethical-research/code-ethics) require ICIP agreements and consent in publicly funded research, and under the 2023 National Cultural Policy *Revive* the Commonwealth committed to developing [stand-alone First Nations ICIP legislation](https://www.arts.gov.au/what-we-do/indigenous-arts-and-languages/protecting-first-nations-traditional-knowledge-and-traditional-cultural-expressions) (see [Introduction to IP](/ausip/intro-ip/) and [Moral Rights and Performers Rights](/ausip/moralrights/)).
+Australian copyright law is also built around individual authorship and finite terms, leaving significant gaps in protecting communal Indigenous Cultural and Intellectual Property (ICIP). In *Bulun Bulun v R & T Textiles Pty Ltd*, the Federal Court declined to treat communal traditional ownership under Indigenous customary law as statutory joint authorship under the *Copyright Act 1968* (Cth) where the physical artwork had been painted solely by the individual artist, though it recognised that an Indigenous artist authorised under customary law to depict sacred ritual knowledge owed fiduciary obligations to their clan to preserve the integrity of the work and enforce copyright against third-party infringement where necessary.[^bulun_bulun] Ethical frameworks such as the [AIATSIS Code of Ethics for Aboriginal and Torres Strait Islander Research (2020)](https://aiatsis.gov.au/research/ethical-research/code-ethics) require ICIP agreements and consent in publicly funded research, and under the 2023 National Cultural Policy *Revive* the Commonwealth committed to developing [stand-alone First Nations ICIP legislation](https://www.arts.gov.au/what-we-do/indigenous-arts-and-languages/protecting-first-nations-traditional-knowledge-and-traditional-cultural-expressions) (see [Introduction to IP](/ausip/intro-ip/) and [Moral Rights and Performers Rights](/ausip/moralrights/)).
+
+[^bulun_bulun]: _Bulun Bulun v R & T Textiles Pty Ltd_ [1998] FCA 1082; (1998) 86 FCR 244.
 
 
 ## What does copyright protect?
@@ -102,7 +104,7 @@ The main objective of copyright law is to protect and promote creativity in our 
 
 Copyright law also protects:
 
-* cinematograph films which includes visual images and sounds in a film;
+* cinematograph films, which include the visual images and sounds embodied in a film;
 
 * broadcasts by television and radio broadcasters; and
 
@@ -112,7 +114,7 @@ Copyright law also protects:
 
 ### It's important to remember that ideas are not protected by copyright.
 
-Unless an idea is given some form of literary, dramatic, artistic or musical expression, it cannot be protected under the copyright law.
+Unless an idea is given some form of literary, dramatic, artistic, or musical expression, it cannot be protected under copyright law.
 
 There is no system to register copyright in Australia. Copyrightable work does not require registration for protection under the law. Copyright protection is free and automatic.
 
@@ -145,13 +147,13 @@ In the UK, prior to formal copyright legislation being passed, copying restricti
 
 Over the next 10 years the Stationers repeatedly advocated bills to re-authorise the old licensing system, but Parliament declined to enact them. Faced with this failure, the Stationers decided to emphasise the benefits of licensing to authors rather than publishers, and the Stationers succeeded in getting Parliament to consider a new bill. This new bill became the _Statute of Anne 1709_.
 
-_Statute of Anne 1709_ was passed in 1710.  This was the first statute to regulate copyright through the government and courts, rather than through private parties. One of the foundations of this statute was the prescribed copyright term of 14 years, with a provision for renewal for a similar term, during which only the author (and the printers they chose to license their works) could publish the author's creations. Following this, the copyright in the works would expire, with the material falling into the public domain. The _Statute of Anne_ remained in force until the _Copyright Act 1842_ replaced it. The statute was an influence on copyright law in several other nations, including the United States, and even in the 21st century is considered to support the utilitarian justification for copyright law.
+The _Statute of Anne 1709_ was passed in 1710. This was the first statute to regulate copyright through the government and courts, rather than through private parties. One of the foundations of this statute was the prescribed copyright term of 14 years, with a provision for renewal for a similar term, during which only the author (and the printers they chose to license their works) could publish the author's creations. Following this, the copyright in the works would expire, with the material falling into the public domain. The _Statute of Anne_ remained in force until the _Copyright Act 1842_ replaced it. The statute was an influence on copyright law in several other nations, including the United States, and even in the 21st century is considered to support the utilitarian justification for copyright law.
 
-In 1828, the UK enacted the _Australian Courts Act 1828_ (UK) which in effect caused all the Acts (that were in force at the time) in the UK to be enforced within Australia. The UK copyright law was among these laws.
+In 1828, the UK enacted the _Australian Courts Act 1828_ (UK), which caused UK statutes then in force (so far as applicable) to apply in the Australian colonies, including UK copyright legislation.
 
-Throughout the early 1900’s Australia had two copyright acts, the _Copyright Act 1905_ (Cth), which was the first copyright statute and the _Copyright Act 1912_ (Cth), this was the second copyright statute which repealed all other related legislation and adopted the _Copyright Act 1911_ (UK).
+In the early 1900s, Australia enacted two federal copyright statutes: the _Copyright Act 1905_ (Cth), its first Commonwealth copyright statute, and the _Copyright Act 1912_ (Cth), which repealed earlier copyright legislation and applied the _Copyright Act 1911_ (UK) in Australia.
 
-In 1959 the Spicer Report was released which proposed significant changes to Australia’s copyright law. The purpose of these changes was to enable the ratification of the _Brussels Act_ of the _Berne Convention_. The Spicer Report led to the enactment of the _Copyright Act 1968_ (Cth), which remains in force today. This _Act_ has been updated a number of times to account for new purposes, development in international laws and trade agreements.
+In 1959, the Spicer Report proposed significant changes to Australia’s copyright law to enable ratification of the _Brussels Act_ of the _Berne Convention_. The Spicer Report led to the enactment of the _Copyright Act 1968_ (Cth), which remains in force today and has been amended repeatedly to account for technological change, developments in international law, and bilateral and multilateral trade agreements.
 
 
 ## The Historical Development of Copyright Law
@@ -168,12 +170,12 @@ Below is a brief timeline of the developments of copyright law in Australia from
 | 1643 | The Licensing Order | The Ordinance for the Regulating of Printing also known as the Licensing Order of 1643 instituted pre-publication censorship upon Parliamentary England. |
 | 1709 | The _Statute of Anne_ | The _Statute of Anne_ was the first statute to regulate copyright (by the government and courts), as opposed to private parties. |
 | 1828 | _Australian Courts Act 1828_ (UK) | The UK statutes were received into Australian colonies.|  
-| 1883 | Ownership in copyright | As a result of changes to copyright law to include photographs the question of who was the owner of the copyright in the photograph and under what circumstances became an issue for the court to decide. [^NOTTAGE]|
-| 1886 | The _Berne Convention_ | _The Berne Convention for the Protection of Literary and Artistic Works_ is agreed, following a campaign by French writer Victor Hugo. The aim is to give creators the right to control and receive payment for their creative works on an international level.|
+| 1883 | Ownership in copyright | As a result of changes to copyright law to include photographs, the question of who was the owner of the copyright in the photograph and under what circumstances became an issue for the court to decide.[^NOTTAGE]|
+| 1886 | The _Berne Convention_ | _The Berne Convention for the Protection of Literary and Artistic Works_ was agreed following a campaign by French writer Victor Hugo. Its aim is to give creators the right to control and receive payment for their creative works internationally.|
 | 1901 | The _Australian Constitution_ | Australia became a nation. |
 | 1905 | _Copyright Act 1905_ (Cth) | The first Commonwealth copyright statute. |
-| 1912 | _Copyright Act 1912_ (Cth) | The second Commonwealth copyright statute which adopted the _Copyright Act 1911_ (UK). |
-| 1937 | Limitations to rights over intangible property | The High Court of Australia considered the case of _[Victoria Park Racing & Recreation Grounds Co Ltd v Taylor](http://classic.austlii.edu.au/au/cases/cth/HCA/1937/45.html)_ [^VP479] The case considered property rights. One aspect of the case considered whether copyright law had been breached with respect to facts. It was held that, "[t]he law of copyright does not operate to give any person an exclusive right to state or to describe particular facts. A person cannot by first announcing that a man fell off a bus or that a particular horse won a race prevent other people from stating those facts".[^VP]|
+| 1912 | _Copyright Act 1912_ (Cth) | The second Commonwealth copyright statute, which adopted the _Copyright Act 1911_ (UK). |
+| 1937 | Limitations to rights over intangible property | The High Court of Australia considered the case of _[Victoria Park Racing & Recreation Grounds Co Ltd v Taylor](http://classic.austlii.edu.au/au/cases/cth/HCA/1937/45.html)_.[^VP479] The case considered property rights, including whether copyright law protected facts. It was held that "[t]he law of copyright does not operate to give any person an exclusive right to state or to describe particular facts. A person cannot by first announcing that a man fell off a bus or that a particular horse won a race prevent other people from stating those facts".[^VP]|
 | 1956| _Copyright Act 1956_ (UK) | This Act did not apply to Australia. |
 | 1968 | _Copyright Act 1968_ (Cth) | The _British Copyright Act 1911_ continued to apply in Australia until the _Copyright Act 1968_ (Cth) came into force on 1 May 1969.|
 | 1995 | _Trade-Related Aspects of Intellectual Property Rights_ (_TRIPS_) | The _TRIPS_ agreement entered into force on 1 January 1995, prescribing minimum standards for intellectual property, including copyright law. |  
@@ -181,7 +183,7 @@ Below is a brief timeline of the developments of copyright law in Australia from
 | 2016 | _Marrakesh Treaty_ [2016] ATS 19 | Adopted 27 June 2013 and entered into force for Australia on 30 September 2016 (ratified 10 December 2015), facilitating accessible-format copies for persons with print or visual disabilities.|
 | 2017 | The _Copyright Amendment (Disability Access and Other Measures) Act 2017_ (Cth) | [Assented to on 22 June 2017](https://www.legislation.gov.au/C2017A00049/latest/details) (No 49 of 2017), streamlining disability access (s 113E fair dealing and s 113F disability organisations), consolidating library, archive, and key cultural institution exceptions (ss 113G–113M), replacing educational licences with s 113P, and harmonising unpublished and orphan-work copyright terms from 1 January 2019.|
 | 2020–2025 | Post-2019 Australian Free Trade Agreements | Australia brought into force IP chapters across [A-HKFTA](https://www.dfat.gov.au/trade/agreements/in-force/a-hkfta/a-hkfta-text/Pages/a-hkfta-chapter-14-intellectual-property) (2020), [PAFTA](https://www.dfat.gov.au/trade/agreements/in-force/pafta/full-text/Pages/chapter-17-intellectual-property) (2020), [RCEP](https://www.dfat.gov.au/trade/agreements/in-force/rcep/news) ([2022] ATS 1), [A-UKFTA](https://www.dfat.gov.au/trade/agreements/in-force/aukfta/official-text/australia-uk-fta-chapter-15-intellectual-property) ([2023] ATS 1), the [AANZFTA Second Protocol](https://www.dfat.gov.au/news/aanzfta-upgrade-enters-force) (2025), and [UAE-CEPA](https://www.dfat.gov.au/trade/agreements/in-force/australia-uae-comprehensive-economic-partnership-agreement-cepa) (2025), reaffirming TRIPS standards, life-plus-70 terms, resale royalty reciprocity, and First Nations cooperation.|
-| 2026 | [_Copyright Amendment Act 2026_ (Cth)](https://www.legislation.gov.au/C2026A00029/asmade/text) | No 29 of 2026 (commenced 2 April 2026), introducing Australia's orphan works limited-remedies scheme (Part V Div 2AAA), extending s 28 to remote and hybrid educational instruction, and fixing Crown copyright duration at 50 years.|
+| 2026 | [_Copyright Amendment Act 2026_ (Cth)](https://www.legislation.gov.au/C2026A00029/asmade/text) | No 29 of 2026 (commenced 2 April 2026), introducing Australia's prospective orphan works limited-remedies scheme (Part V Div 2AAA), extending s 28 to remote and hybrid educational instruction, and confirming across existing and future material that the 50-year Crown copyright duration in s 180 applies even where copyright is assigned or varied by a s 179 agreement.|
 
 ### International Neighbouring-Rights Treaties and AI Policy
 
@@ -200,21 +202,18 @@ In recent copyright policy debates, Australia has declined to adopt an open-ende
 
 ## A Practical Structure for Approaching Copyright Questions
 
-There are six basic issues that must be considered in approaching copyright and related rights.
+There are six basic issues that must be considered in approaching copyright and related rights:
 
-1. Subsistence  - This asks whether the subject matter is protected by copyright?
+1. **Subsistence** — Is the subject matter protected by copyright?
 
-2. Ownership    - Who owns the copyright?
+2. **Ownership** — Who owns the copyright?
 
-3. Infringement - Have any of the exclusive rights of the copyright owner been infringed?
+3. **Infringement** — Have any of the exclusive rights of the copyright owner been infringed?
 
-4. Defences     - Do any defences apply to the alleged infringement?
+4. **Defences** — Do any exceptions or defences apply to the alleged infringement?
 
-5. Remedies     - What remedies are available?
+5. **Remedies** — What remedies are available?
 
-6. Related Rights  - This asks whether there are any related rights associated with the copyright. For example moral rights, anti-circumvention and designs.
+6. **Related Rights** — Are there any related rights associated with the material, such as moral rights, anti-circumvention protections, or registered designs?
 
 Each of these issues will be discussed in detail in the following chapters.
-
-
-{: .no_toc }
