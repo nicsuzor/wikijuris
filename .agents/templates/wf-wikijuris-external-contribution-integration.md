@@ -1,5 +1,6 @@
 ---
 title: wf-wikijuris-external-contribution-integration
+alias: [external-contribution]
 type: template
 description: "Worker: integrate an external contribution batch into the WikiJuris textbook -- attribution, editorial conformance to docs/agents/INSTRUCTIONS.md, primary-source fact-check, and a clean contribution branch for editorial sign-off."
 tags: [textbook, wikijuris, workflow, content-pipeline]
@@ -15,7 +16,7 @@ Integrates an externally authored contribution batch (Word, spreadsheet, video o
 
 ## Preconditions
 
-- Clean checkout of `nicsuzor/wikijuris` on `main` in sync with `origin`.
+- Clean checkout of `nicsuzor/wikijuris` branching from `main` in sync with `origin` (`main` equals the live deployed site at `wikijuris.net`).
 - Guidelines path resolved from `AGENTS.md` (`docs/agents/INSTRUCTIONS.md`); read in full at the working commit before touching content, with the commit SHA recorded. Do not edit `AGENTS.md`.
 - `content/ausip/credits.md` and `content/cyberlaw/credits.md` reachable; `pandoc`, `python-docx`, `openpyxl`, and the Jekyll build available.
 
@@ -40,9 +41,9 @@ Save raw files to `incoming/{batch_id}/` with a manifest (files, formats, contri
 ## Integration and close-out
 
 - Curate to `incoming/working/{batch_id}-{item_id}-curated.md`; move non-integrated material to `-leftovers.md`, and draft substantive leftovers as GitHub issue text.
-- Work only on `contrib/{batch_id}-{topic}`, never `main`. Integrate into `content/ausip/` or `content/cyberlaw/`, update `credits.md`, commit per the Git Workflow section of `docs/agents/INSTRUCTIONS.md`, and push `contrib/{batch_id}-{topic}` to `origin`. Ensure valid `just-the-docs` front matter and confirm tables and cross-references render.
-- Move originals to `incoming/processed/{batch_id}/`. Keep working verification ledgers and logs in the task report or PR description rather than leaving them untracked in the repository or an interactive scratch folder; leave `incoming/working/` empty for this batch.
+- Work only on `contrib/{batch_id}-{topic}` (or an approved staging branch), never directly on `main`. Because `main` equals the live deployed textbook (`wikijuris.net`), complete all integration, verification, Jekyll build checks, privacy scrubbing, and any `beta.wikijuris.net` preview (`wrangler deploy -e dev`) on the branch *before* any merge to `main`. Integrate into `content/ausip/` or `content/cyberlaw/`, update `credits.md`, commit per the Git Workflow section of `docs/agents/INSTRUCTIONS.md`, and push `contrib/{batch_id}-{topic}` to `origin`. Ensure valid `just-the-docs` front matter and confirm tables and cross-references render.
+- Move originals to `incoming/processed/{batch_id}/`. Keep working verification ledgers and logs outside the repository or in the PR comment summary rather than leaving them untracked in the repository or an interactive scratch folder; leave `incoming/working/` empty for this batch.
 
 ## Output
 
-The pushed GitHub contribution branch (`contrib/{batch_id}-{topic}`) with integrated content and credits, plus a PR description draft for the repository editor (using plain "check" rather than "gate"): attribution result, conformance list with the guidelines SHA, red-flag hits, fact-check counts, files changed, clean-up confirmation, and leftover issue drafts. Opening PRs/issues and merging remain the repository editor's decision.
+The pushed GitHub contribution branch (`contrib/{batch_id}-{topic}`) with integrated content and credits, plus a PR description draft for the repository editor (using plain "check" rather than "gate"): attribution result, conformance list with the guidelines SHA, red-flag hits, fact-check counts, files changed, clean-up confirmation, leftover issue drafts, and readiness notes for beta preview (`wrangler deploy -e dev`). Opening PRs/issues and approving merge into `main`—which triggers immediate live deployment (`wrangler deploy -e wiki`)—belong solely to the repository editor.

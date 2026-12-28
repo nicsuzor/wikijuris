@@ -15,7 +15,7 @@ grand_parent: Australian IP Law
 1. Table of Contents
 {:toc}
 
-In order to register a patent the invention must meet a strict criteria. This chapter will discuss the requirements of patentability. All sections within this chapter are referring to the *_Patents Act 1990_* (Cth) unless otherwise noted.
+To obtain a valid patent, an invention must satisfy strict statutory criteria. This chapter discusses the substantive and procedural requirements of patentability. All section references in this chapter are to the _Patents Act 1990_ (Cth) (_PA_) unless otherwise noted. For ownership, licensing, infringement, defences, and remedies, see [Patent Ownership, Exploitation, and Infringement](/ausip/patent-infringement/).
 
 ## Definitions
 
@@ -23,107 +23,113 @@ In order to register a patent the invention must meet a strict criteria. This ch
 |------|------|
 | Priority date | The date at which the novelty and inventiveness of the invention are assessed against the prior art base - usually the date the patent application is filed.[^AUTOREPLACEDPAs43ENDREPLACE] |
 | Prior art base | Publicly available information that describes the state of the art (state of existing known technology - latest and greatest) |
-| Novel | Has not been disclosed publicly in a document or used in the public in a way observable by members of the public, or two or more documents or acts which together disclose the invention.[^AUTOREPLACEDPAs7ENDREPLACE] |
+| Novel | Has not been disclosed publicly in a document or used in the public in a way observable by members of the public, or two or more related documents or acts if a person skilled in the relevant art would treat them as a single source of that information (or in an earlier-priority specification published later).[^pa-s7-1] |
 | Inventive | Not obvious to a person skilled in the relevant art (or field of technology) |
 | Patent area | Australia and the Australian continental shelf.[^AUTOREPLACEDSch1ENDREPLACE] |
-| Complete specification | is made open to public inspection ('OPI') 18 months after filing.[^AUTOREPLACEDPAss5455ENDREPLACE] |
+| Complete specification | Made open to public inspection ('OPI') 18 months after filing or the earliest priority date, whichever is earlier.[^pa-s54-3] |
 
 
 [^AUTOREPLACEDPAs43ENDREPLACE]: _PA_ s 43
-[^AUTOREPLACEDPAss5455ENDREPLACE]: _PA_ ss 54-55
-[^AUTOREPLACEDPAs7ENDREPLACE]: _PA_ s 7
+[^pa-s54-3]: _PA_ ss 54(3), 55(1); _Patents Regulations 1991_ (Cth) regs 4.2(3), 4.3.
+[^pa-s7-1]: _PA_ s 7(1)(a)–(c).
 [^AUTOREPLACEDSch1ENDREPLACE]: Sch 1
 
 ## The Requirements of Patentability
 
-In order to be patentable, an invention is required to meet the specifications found in s 18 of the _Act_. An invention is patentable if it is “manner of manufacture” within the meaning of s 6 of the _Statute of Monopolies_ (i.e. is patentable subject matter, being either a product or process). The invention must be novel[^AUTOREPLACEDPAs7ENDREPLACE] and must involve an inventive step (for standard patents) or an innovative step (for innovation patents). The inventiveness and novelty of the invention are compared against the prior art base as it existed at the priority date. The invention must be useful which means it must work or be possible. The final requirement is that the inventions must not have been secretly used before the priority date.
+To be patentable, an invention must satisfy the requirements set out in s 18 of the _Act_. An invention is patentable if, so far as claimed in any claim, it is a 'manner of manufacture' within the meaning of s 6 of the _Statute of Monopolies_ (that is, patentable subject matter, whether a product or a process). When compared with the prior art base as it existed before the priority date of the claim, the invention must be novel[^pa-s7] and must involve an inventive step (for standard patents) or an innovative step (for innovation patents, which were phased out from 26 August 2021 under s 52(3) and ss 101B(2)(ha), 101E(1)(a)(viiia)). The invention must also be useful, and must not have been secretly used in the patent area before the priority date by or on behalf of the patentee or nominated person.
 
-[^AUTOREPLACEDPAs7ENDREPLACE]: _PA_ s 7
+[^pa-s7]: _PA_ s 7.
 
-Before they are fully registered, Patents are examined by IP Australia to decide whether the inventions are eligible for a patent. IP Australia bases their decision on the above specifications.[^AUTOREPLACEDPAs18ENDREPLACE]
+Before a standard patent is granted, IP Australia substantively examines the application to determine whether the claimed invention satisfies these statutory requirements.[^AUTOREPLACEDPAs18ENDREPLACE]
 
-[^AUTOREPLACEDPAs18ENDREPLACE]: _PA_ s 18
+[^AUTOREPLACEDPAs18ENDREPLACE]: _PA_ ss 18, 45.
 
 ### Express Exclusion From Patentability - Non-patentable Subject Matter
 
-There are a few categories of subject matter that are considered not patentable. These categories include:
+There are statutory exclusions from patentability and discretionary grounds on which the Commissioner may refuse an application or grant:
 
-1. Human beings and biological processes;[^AUTOREPLACEDReLuminisPtyLtdFertilitiescentrumAB200462IPR420ENDREPLACE]
+1. Human beings and the biological processes for their generation (general exclusion);[^AUTOREPLACEDReLuminisPtyLtdFertilitiescentrumAB200462IPR420ENDREPLACE]
 
-2. Plants and animals;[^AUTOREPLACEDPAs183ENDREPLACE]
+2. Plants and animals and the biological processes for their generation (exclusion for phased-out innovation patents only, excluding microbiological processes and products);[^AUTOREPLACEDPAs183ENDREPLACE]
 
-3. Products that would be contrary to law;[^pa501a] and
+3. Inventions whose use would be contrary to law (Commissioner's discretionary refusal power);[^pa501a] and
 
-4. Mere mixtures.[^Wrigley]
-
-
-[^AUTOREPLACEDPAs183ENDREPLACE]: _PA_ s 18(3)
-[^pa501a]: _PA_ s 50(1)(a)
-[^AUTOREPLACEDReLuminisPtyLtdFertilitiescentrumAB200462IPR420ENDREPLACE]: __Re Luminis Pty Ltd & Fertilitiescentrum AB__(2004) 62 IPR 420
-[^Wrigley]: See _WM Wrigley Jr Co v Cadbury Schweppes Pty Ltd_ (2005) 66 IRP 298 [315]
-
-According to s 18 of the _Act_ (2): Human beings, and the biological processes for their generation, are not patentable inventions. This means that generally, methods of in vitro fertilisation are excluded from patentability.
-
-According to s 18 of the _Act_ (3): For the purposes of an innovation patent, plants and animals, and the biological processes for the generation of plants and animals, are not patentable inventions.
-
-There are also twos area where there is scope to exclude inventions from patentability found in the _TRIPS_ Agreement. First _TRIPS_ excludes inventions to "...protect human, animal or plant life, or health, or to avoid serious prejudice to the environment".[^AUTOREPLACEDTRIPSart272ENDREPLACE] The second area allows for exclusions with respect to medical treatments, plants and animals.[^AUTOREPLACEDTRIPSart273ENDREPLACE]
+4. Substances capable of being used as food or medicine that are a mere mixture of known ingredients, or processes producing such substances by mere admixture (Commissioner's discretionary refusal power).[^Wrigley]
 
 
-[^AUTOREPLACEDTRIPSart272ENDREPLACE]: _TRIPS_ art 27(2)
+[^AUTOREPLACEDPAs183ENDREPLACE]: _PA_ s 18(3)–(4).
+[^pa501a]: _PA_ s 50(1)(a).
+[^AUTOREPLACEDReLuminisPtyLtdFertilitiescentrumAB200462IPR420ENDREPLACE]: _Re Luminis Pty Ltd & Fertilitiescentrum AB_ (2004) 62 IPR 420.
+[^Wrigley]: _PA_ s 50(1)(b); see _WM Wrigley Jr Co v Cadbury Schweppes Pty Ltd_ (2005) 66 IPR 298 [315].
 
-[^AUTOREPLACEDTRIPSart273ENDREPLACE]: _TRIPS_ art 27(3)
+Under s 18(2) of the _Act_, human beings, and the biological processes for their generation, are not patentable inventions. This means that generally, methods of in vitro fertilisation are excluded from patentability.
+
+Under s 18(3) of the _Act_, for the purposes of an innovation patent (phased out from 26 August 2021 under s 52(3) and ss 101B(2)(ha), 101E(1)(a)(viiia)), plants and animals, and the biological processes for the generation of plants and animals, are not patentable inventions. However, s 18(4) provides that s 18(3) does not apply if the invention is a microbiological process or a product of such a process. (For Australia's _sui generis_ protection of new plant varieties, see [Plant Breeders' Rights](/ausip/plant_breeders_rights/).)
+
+There are also two areas where the _TRIPS Agreement_ permits WTO members to exclude inventions from patentability. First, _TRIPS_ permits members to exclude inventions whose commercial exploitation must be prevented to "...protect ordre public or morality, including to protect human, animal or plant life or health or to avoid serious prejudice to the environment".[^trips-art27-2] Second, _TRIPS_ permits exclusions with respect to diagnostic, therapeutic, and surgical methods for treating humans or animals, and plants and animals (other than micro-organisms and microbiological processes).[^trips-art27-3]
+
+
+[^trips-art27-2]: [_TRIPS Agreement_](https://www.wto.org/english/docs_e/legal_e/27-trips_04c_e.htm) art 27(2).
+
+[^trips-art27-3]: [_TRIPS Agreement_](https://www.wto.org/english/docs_e/legal_e/27-trips_04c_e.htm) art 27(3).
 
 
 ### "Invention"
 
-The opening words of s 18 (1): “an invention is a patentable invention for the purposes of a standard patent if the invention…”
-‘Invention’ is defined in Schedule 1: ‘[I]nvention means any manner of new manufacture the subject of letters patent and grant of privilege within s 6 of the Statute of Monopolies, and includes an alleged invention.’
+Section 18(1) opens with the words 'an invention is a patentable invention for the purposes of a standard patent if the invention, so far as claimed in any claim...'. In Schedule 1, 'invention' is defined to mean 'any manner of new manufacture the subject of letters patent and grant of privilege within section 6 of the Statute of Monopolies, and includes an alleged invention'.
 
-The word 'new' does not appear in s 18, only in the definition of invention. In s 18, an invention is considered patentable if it is a manner of manufacture, but according to the definitions in Schedule 1, the invention must be a manner of “new” manufacture. Despite the wording, this difference does not create an additional element of patentability. Instead, the wording of s 18 is considered to override any discrepancy and there is no need to incorporate the 'new' aspect of manner of manufacture.[^Lockwood].
+Although the word 'new' does not appear in s 18(1)(a) itself, the High Court held in _NV Philips Gloeilampenfabrieken v Mirabella International Pty Ltd_ that the opening words of s 18(1), read with the Schedule 1 definition of 'invention', impose a threshold requirement of inventiveness.[^mirabella] If it is apparent on the face of the specification itself that the claimed subject matter lacks the necessary quality of inventiveness to be a proper subject of letters patent under the _Statute of Monopolies_ (for example, where the specification shows no more than a new use of a known product for a purpose for which its known properties make it suitable), the claim fails at the threshold under s 18(1) without needing to assess novelty or inventive step against the external prior art base under s 7—a distinct inquiry confirmed in _Lockwood Security Products Pty Ltd v Doric Products Pty Ltd (No 2)_.[^Lockwood]
 
-
-[^Lockwood]: Lockwood Security Products Pty Ltd v Doric Products Pty Ltd (No 2)(2007) 235 CLR 173, 211
+[^mirabella]: _NV Philips Gloeilampenfabrieken v Mirabella International Pty Ltd_ [1995] HCA 15; (1995) 183 CLR 655.
+[^Lockwood]: _Lockwood Security Products Pty Ltd v Doric Products Pty Ltd (No 2)_ [2007] HCA 21; (2007) 235 CLR 173, 211.
 
 ## Requirement 1: Manner of Manufacture (Patentable Subject Matter)
 
-In order to be a patentable invention, the invention must be a manner of manufacture.[^AUTOREPLACEDs6StatuteofMonopoliesENDREPLACE] Whilst the statute does not expressly outline what a manner of manufacture is, there are express provisions which state what the invention must not be, including contrary to law, harmful to trade or generally inconvenient.
+To be a patentable invention, the claimed subject matter must be a manner of manufacture within the meaning of s 6 of the _Statute of Monopolies_.[^AUTOREPLACEDs6StatuteofMonopoliesENDREPLACE] While the statute does not exhaustively define 'manner of manufacture', s 6 expressly excludes grants that are contrary to law, mischievous to the State, hurtful of trade, or generally inconvenient.
 
-[^AUTOREPLACEDs6StatuteofMonopoliesENDREPLACE]: s 6 _Statute of Monopolies_
+[^AUTOREPLACEDs6StatuteofMonopoliesENDREPLACE]: _Statute of Monopolies 1623_ s 6.
 
+In _National Research Development Corporation v Commissioner of Patents_ (_NRDC_),[^AUTOREPLACED1959102CLR252269ENDREPLACE] the High Court explained that:
 
-The meaning of manner of manufacture has been debated by the Australian High Court. In the case of _National Research Development Corporation v Commissioner of Patents_[^AUTOREPLACED1959102CLR252269ENDREPLACE] it was concluded that:
+[^AUTOREPLACED1959102CLR252269ENDREPLACE]: _National Research Development Corporation v Commissioner of Patents_ [1959] HCA 67; (1959) 102 CLR 252, 269.
 
-[^AUTOREPLACED1959102CLR252269ENDREPLACE]:  (1959) 102 CLR 252, [269]
-
->the correct inquiry to determine manner of manufacture is 'not into the meaning of a word so much as the breadth of the concept which the law has developed by its consideration of the text and purpose of the _Statute of Monopolies_.
-
+> the correct inquiry to determine manner of manufacture is 'not into the meaning of a word so much as into the breadth of the concept which the law has developed by its consideration of the text and purpose of the _Statute of Monopolies_.'
 
 **Video overview by Natalie McIntosh on [Manner of Manufacture](https://www.youtube.com/watch?v=NAU_p4ZDCsc).**
 
-The _Patents Act 1990_ (Cth) incorporates the guidelines for manner of manufacture within s 18. Pursuant to s18 of the _Act_ an invention is to be a manner of manufacture within the meaning of s 6 of the _Statute of Monopolies_.
+Section 18(1)(a) of the _Patents Act 1990_ (Cth) incorporates this common-law concept directly by requiring that the invention be a manner of manufacture within the meaning of s 6 of the _Statute of Monopolies_.
 
 <div markdown="block" class="box  case">
-##### _National Research Development Corporation v Commissioner of Patents_ (NRDC) (1959) 102 CLR 252
-Facts: Appeal to High Court from a rejection by the Deputy Commissioner.  The patent in question was a process involving a method of mixing known chemicals together and applying the mix to crops (alfalfa) in specific quantities to eliminate weeds, but not the crops. A patent over the method of producing a weedicide is not a patent for a product, it is a patent for the process of creating that product. The application had been rejected because the method was considered to be merely a new use of a known substance and did not result in the creation of a physical or tangible ‘vendible product’.  Vendible product concept comes from cases before *NRDC*.
+##### _National Research Development Corporation v Commissioner of Patents_ (_NRDC_) (1959) 102 CLR 252
+**Facts:** Appeal to the High Court from a rejection by the Deputy Commissioner. The patent application claimed a selective agricultural process applying specific known chemicals to crops (such as lucerne/alfalfa) to eradicate weeds without harming the crop. The claims covered the method of selective weed eradication rather than a newly synthesised chemical compound. The Deputy Commissioner had rejected the process claims on the view that they merely put a known substance to a new use and did not produce a physical or tangible 'vendible product' in the narrow pre-_NRDC_ sense.
 
-General principles outlined by the case:
+General principles established by the High Court:
 
-* The term, ‘manner of manufacture’, is a dynamic concept whose meaning has evolved over time since it first appeared in Statute of Monopolies. Has common law meaning,  and is not interpreted literally.
+* 'Manner of manufacture' is a dynamic concept whose reach has evolved since 1623; it carries a conceptual common-law meaning rather than a literal dictionary meaning.
 
-* Patentable subject matter is broad and flexible.  The principles are to be applied flexibly as technological developments and inventions are excitingly unpredictable. The concept of patentability must accommodate inventions not yet envisaged.
+* Patentable subject matter is broad and flexible, capable of accommodating unpredictable technological developments not envisaged when the _Statute of Monopolies_ was enacted.
 
-* Invention must be a vendible product - a product means every end produced; 'vendible' means an artificially produced state of affairs. This is very broad. A process is a vendible product where it offers an advantage to the useful arts in material form, as opposed to fine arts (which are protected by copyright).
+* The requirement of a 'vendible product' uses 'product' to cover any artificially created state of affairs, and 'vendible' to denote utility in practical affairs: a process qualifies where it produces a physical phenomenon or observable effect offering an advantage in the useful arts (as distinct from the fine arts, which belong to copyright).
 
-* Must be of economic significance - i.e. its value to the country must be in the field of an economic endeavour. It must have an industrial, commercial or trading character.
+* That state of affairs must possess economic significance—its value to the country must lie in the field of economic endeavour, bearing an industrial, commercial, or trading character.
 
-* Cannot be a mere discovery, idea, scientific theory or law of nature.
+* A mere discovery, abstract idea, scientific theory, or law of nature is not patentable.
 
-**The Courts Decision**: The process of mixing the known chemicals together to produce new effects was a 'manner of manufacture' and valid subject matter for a patent. While the chemicals were not new, the effects of mixing them not known before in the context of alfalfa and the weeds that commonly hinder its growth. The invention was a new process that produced a vendible product (alfalfa output in the absence of weeds).
+**Held:** The selective weed-control process was a patentable 'manner of manufacture'. Although the chemical compounds were already known, their selective herbicidal properties in protecting crops had not previously been known, and applying them produced an artificially created, economically valuable state of affairs (weed-free crop growth).
 </div>
+
+In [_D'Arcy v Myriad Genetics Inc_ [2015] HCA 35](https://www.hcourt.gov.au/sites/default/files/eresources/2015/HCA/35.pdf); (2015) 258 CLR 334, the High Court clarified that the two _NRDC_ factors (a product made or process producing an outcome as a result of human action, and economic utility) are necessary, and ordinarily sufficient within established boundaries, but are **not always sufficient** when a new class of claim involves a significant extension of the concept of 'manner of manufacture'.[^myriad-28] In such cases, courts also weigh purposive and institutional factors, including consistency with the purposes of the _Act_, potential chilling effects beyond the claimed monopoly, coherence of inherent patentability law, international obligations, and whether extending patentability involves law-making better left to Parliament.
+
+### The "Generally Inconvenient" Proviso
+
+Section 6 of the _Statute of Monopolies_ excludes grants that are "contrary to the law, nor mischievous to the State, by raising prices of commodities at home, or hurt of trade, or generally inconvenient". In _D'Arcy v Myriad Genetics Inc_, the plurality noted that policy-informed factors may also inform the "generally inconvenient" proviso, while deciding the case through the case-by-case development of "manner of manufacture" without needing to rely separately on that proviso.[^myriad-23]
+
+[^myriad-28]: _D'Arcy v Myriad Genetics Inc_ [2015] HCA 35; (2015) 258 CLR 334, [28] (French CJ, Kiefel, Bell and Keane JJ).
+[^myriad-23]: _D'Arcy v Myriad Genetics Inc_ [2015] HCA 35; (2015) 258 CLR 334, [23], [28].
 
 ### Patentable Subject Matter: Computer Software
 
-In relation to computer software, copyright protects against the reproduction of a computer program in material form, but does not prevent independent creation. Patent protection for computer software provides protection against independent creation and for the means by which a result is obtained.
+In relation to computer software, [copyright](/ausip/copyrightsubsp3/#copyright-protection-for-software-and-databases) protects against the reproduction of a computer program in material form, but does not prevent independent creation. Patent protection for computer software provides protection against independent creation and for the means by which a result is obtained.
 
 
 <div markdown="block" class="box  case">
@@ -136,7 +142,7 @@ Held:  producing an improved curve image is commercially useful in the field of 
 </div>
 
 <div markdown="block" class="box  case">
-##### _CCOM Pty Ltd v Jiejing Pty Ltd_ [1994] FCA 902
+##### _CCOM Pty Ltd v Jiejing Pty Ltd_ [[1994] FCA 1168](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1994/1168.html); (1994) 51 FCR 260
 
 Facts: Chinese language word processor. Based on an algorithm. Involved using ordinary English keyboard but placing parts of common Chinese characters on keys.
 
@@ -144,17 +150,24 @@ Held: This is patentable subject matter.  Computer software can be protected by 
 </div>
 
 <div markdown="block" class="box  case">
-#### _Commissioner of Patents v Rokt_ [2020] FCAFC 86
-Ordinary algorithms that just 'computerize' another task are not patentable.
+##### _Commissioner of Patents v Rokt Pte Ltd_ [2020] FCAFC 86
+**Facts:** The patent application claimed a computer-implemented digital advertising system that tracked user interactions and dynamically inserted intermediate engagement offers on webpages to improve advertising click-through rates.
+
+**Held:** Allowing the Commissioner's appeal, the Full Federal Court held that the claimed invention was an unpatentable marketing or business scheme rather than a manner of manufacture, because conventional computer and networking hardware merely served as the vehicle for implementing the advertising scheme without any technical innovation lying in the computerisation itself (to be read alongside the subsequent _Aristocrat_ decisions below).
+
 **Video overview by Henry Bakker on [Commissioner of Patents v Rokt](https://youtu.be/Y40OKAkwWTA)**
 </div>
 
-### Patentable Subject Matter: Business Methods
+### Patentable Subject Matter: Computer-Implemented Inventions and Business Methods
 
-The development of technology and innovative business practices lead to question of whether business methods could be considered patentable subject matter. This was a very controversial area of patent law. The current position appears to be that the invention must produce a physical effect in the sense of a concrete effect or phenomenon or manifestation or transformation.[^AUTOREPLACEDGrantvCommissionerofPatents2006154FCR62ENDREPLACE]
+Whether computer-implemented inventions and business methods constitute a 'manner of manufacture' under s 18(1)(a) has been heavily litigated. Earlier authority asked whether a claimed business or financial method produced a concrete, tangible, physical, or observable effect as opposed to an abstract scheme.[^grant-2006] Over the following decade, a consistent line of Full Federal Court decisions—including _Research Affiliates LLC v Commissioner of Patents_, _Commissioner of Patents v RPL Central Pty Ltd_, _Encompass Corporation Pty Ltd v InfoTrack Pty Ltd_ (an expanded five-judge bench), _Commissioner of Patents v Rokt Pte Ltd_, and _Repipe Pty Ltd v Commissioner of Patents_—held that financial indices, career-assessment questionnaires, data-visualisation queries, digital advertising schemes, and workplace health-and-safety workflows merely implemented using generic computer functions are not patentable unless the invention lies in the computerisation itself or improves the functioning of the computer rather than using the computer as an intermediary.[^fcafc-cii-line]
 
+The modern framework has been reshaped by the _Aristocrat_ litigation and updated examination practice. In [_Aristocrat Technologies Australia Pty Ltd v Commissioner of Patents_ [2022] HCA 29](https://www.hcourt.gov.au/sites/default/files/eresources/2022/HCA/29.pdf); (2022) 274 CLR 115, six Justices of the High Court divided equally 3:3 (affirming the Full Court order on those innovation patents under s 23(2)(a) of the _Judiciary Act 1903_ (Cth)), while all six rejected the lower court's rigid two-step test requiring an advance in computer technology.[^aristocrat-2022] Following remitter on residual claims, the Full Federal Court unanimously upheld the patentability of Aristocrat's electronic gaming machine claims as producing an artificial state of affairs and a useful result rather than a mere abstract game rule implemented on generic computer hardware (_Aristocrat Technologies Australia Pty Ltd v Commissioner of Patents_ [2025] FCAFC 131), and on 5 February 2026 the High Court refused the Commissioner's application for special leave in [_Commissioner of Patents v Aristocrat Technologies Australia Pty Ltd_ [2026] HCADisp 15](https://www.hcourt.gov.au/sites/default/files/eresources/2026-02-05/HCA/CoP%20v%20Aristocrat%20Techn%20Aust%20PL%20%28S153-2025%29%20%5B2026%5D%20HCADisp%2015.pdf). As summarised in IP Australia's _Patent Manual of Practice and Procedure_ (updated in March and July 2026), examiners assess whether the claimed invention, properly characterised as a matter of substance, is merely an abstract idea manipulated on a computer (unpatentable) or an abstract idea implemented on a computer to produce an artificial state of affairs and a useful result (patentable).[^patent-manual-cii]
 
-[^AUTOREPLACEDGrantvCommissionerofPatents2006154FCR62ENDREPLACE]: _Grant v Commissioner of Patents (2006) 154 FCR 62_
+[^grant-2006]: _Grant v Commissioner of Patents_ [2006] FCAFC 120; (2006) 154 FCR 62.
+[^fcafc-cii-line]: _Research Affiliates LLC v Commissioner of Patents_ [2014] FCAFC 150; (2014) 227 FCR 378; _Commissioner of Patents v RPL Central Pty Ltd_ [2015] FCAFC 177; (2015) 238 FCR 27; _Encompass Corporation Pty Ltd v InfoTrack Pty Ltd_ [2019] FCAFC 161; _Commissioner of Patents v Rokt Pte Ltd_ [2020] FCAFC 86; _Repipe Pty Ltd v Commissioner of Patents_ [2021] FCAFC 223.
+[^aristocrat-2022]: _Aristocrat Technologies Australia Pty Ltd v Commissioner of Patents_ [2022] HCA 29; (2022) 274 CLR 115; _Commissioner of Patents v Aristocrat Technologies Australia Pty Ltd_ [2026] HCADisp 15.
+[^patent-manual-cii]: IP Australia, [_Patent Manual of Practice and Procedure_](https://manuals.ipaustralia.gov.au/patent/5.6.8.6-computer-implemented-inventions-schemes-and-business-methods), s 5.6.8.6 ('Computer Implemented Inventions', 3 July 2026), applying _Aristocrat Technologies Australia Pty Ltd v Commissioner of Patents_ [2025] FCAFC 131, [131]; see also [IP Australia consultation (March 2026)](https://consultation.ipaustralia.gov.au/policy/ip-australia-patents-manual-update-march-2026/).
 
 {: .help }
 > Video unavailable. Please help by creating a new video on Business Method Patents.
@@ -171,7 +184,7 @@ Held: The Court held that the invention was patentable subject matter as there i
 </div>
 
 <div markdown="block" class="box  case">
-##### _Welcome Real-Time v Catuity_ (2001) FCA 445 (Heerey J)
+##### _Welcome Real-Time SA v Catuity Inc_ [[2001] FCA 445](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2001/445.html); (2001) 113 FCR 110 (Heerey J)
 
 Facts: Patent for a method of operating a customer loyalty scheme by configuring a smart card.
 
@@ -184,9 +197,9 @@ Held: In terms of the business methods exception, this case found the State Stre
 
 Facts:  Involved a method of structuring a financial transaction with the aim of protecting an individual’s assets - a person creates a trust, the person makes a gift of money to the trust, the trust makes a loan of money to the person, the trust secures the loan by taking a charge over an asset held by the person. This thus gave priority in the person's bankruptcy.
 
-Held: the physicality requirement was introduced - the invention must involve a physical effect in the sense of a concrete effect or phenomenon or manifestation or transformation ([30], [32], [47]). The method here had no concrete, tangible, physical or observable effect - it was a mere scheme, an abstract idea, mere intellectual information (30], [32], [33], [47]). Therefore, it was not patentable subject matter.
+Held: the physicality requirement was introduced - the invention must involve a physical effect in the sense of a concrete effect or phenomenon or manifestation or transformation ([30], [32], [47]). The method here had no concrete, tangible, physical or observable effect - it was a mere scheme, an abstract idea, mere intellectual information ([30], [32], [33], [47]). Therefore, it was not patentable subject matter.
 
-The court observed that a method merely because a method is a business method does not prevent it from being patentable subject matter ([26]). However, things such as legal advice, schemes, arguments and the like are not manners of manufacture ([34]).
+The court observed that a method is not excluded from patentable subject matter merely because it is a business method ([26]). However, things such as legal advice, schemes, arguments and the like are not manners of manufacture ([34]).
 </div>
 
 
@@ -209,41 +222,54 @@ Burger CJ:
 
 </div>
 
+### Inventorship and Artificial Intelligence
+
+Under s 15(1) of the _Act_, a patent for an invention may only be granted to a person who is the inventor or a person who derives title from the inventor. An artificial intelligence system cannot be named as an inventor on an Australian patent application: in _Commissioner of Patents v Thaler_ [2022] FCAFC 62, a five-judge Full Federal Court unanimously held that an 'inventor' under s 15(1) must be a natural human person capable of holding and assigning legal rights, rejecting an application naming the AI system DABUS as the sole inventor, and the High Court refused special leave to appeal on 11 November 2022.[^thaler-hca] (For the parallel human-authorship requirement in copyright law, see [Artificial Intelligence](/cyberlaw/artificial_intelligence/#authorship).)
+
+[^thaler-hca]: _Commissioner of Patents v Thaler_ [2022] FCAFC 62; [_Thaler v Commissioner of Patents_ [2022] HCATrans 199](https://www.hcourt.gov.au/sites/default/files/assets/library/hcabulletin/HighCourtBulletin2022_November.pdf) (High Court Bulletin [2022] HCAB 9, refusing special leave).
+
 ### Patentable Subject Matter: Treating the Human Body
 
-The way in which medical technology can be used to treat humans has long been a contentious issue. The treatment of the human body has been considered to be patentable subject matter. This issue was considered in the case of _Apotex Pty Ltd v Sanofi-Aventis_[^AUTOREPLACED2013HCA50ENDREPLACE] where the court was asked to considered whether methods of medical treatment were excluded from scope of patentable subject matter. The court held that they were not excluded.
+The way in which medical technology can be used to treat humans has long been a contentious issue. In [_Apotex Pty Ltd v Sanofi-Aventis Australia Pty Ltd_ [2013] HCA 50](https://www.hcourt.gov.au/sites/default/files/eresources/2013/HCA/50.pdf); (2013) 253 CLR 284,[^sanofi-2013] a 4:1 majority of the High Court held that methods of medical treatment of the human body (such as using a known pharmaceutical for a new therapeutic purpose) are a patentable manner of manufacture, while reserving whether the physical activities or procedures of doctors and surgeons when physically treating patients are excluded as essentially non-economic.[^sanofi-287]
 
-[^AUTOREPLACED2013HCA50ENDREPLACE]: [2013] HCA 50
+[^sanofi-2013]: _Apotex Pty Ltd v Sanofi-Aventis Australia Pty Ltd_ [2013] HCA 50; (2013) 253 CLR 284.
+[^sanofi-287]: _Apotex Pty Ltd v Sanofi-Aventis Australia Pty Ltd_ [2013] HCA 50; (2013) 253 CLR 284, [287] (Crennan and Kiefel JJ); see also [43]–[49] (French CJ).
 
 <div markdown="block" class="box  case">
-##### _Apotex Pty Ltd v Sanofi-Aventis_ [2013] HCA 50  
+##### _Apotex Pty Ltd v Sanofi-Aventis Australia Pty Ltd_ [[2013] HCA 50](https://www.hcourt.gov.au/sites/default/files/eresources/2013/HCA/50.pdf); (2013) 253 CLR 284
 
 The 4:1 majority of this case confirms that methods of medical treatment are patentable.
 
 Facts: The patent was titled 'pharmaceutical for the treatment of skin disorders'. This patent contained a single claim for a method of preventing or treating psoriasis by administering a pharmaceutical composition containing the active ingredient leflunomide. Leflunomide (and other therapeutic uses other than psoriasis) was the subject of an earlier Sanofi-Aventis patent, which expired in 2004. Apotex marketed a generic version of leflunomide for treatment of psoriatic arthritis and rheumatoid arthritis. Sanofi then sued Apotex for infringement. Apotex counter-sued saying Sanofi’s patent was invalid.
 
-Issue:  Are methods of medical treatment for some reason excluded from scope of patentable subject matter?
+Issue: Are methods of medical treatment for some reason excluded from scope of patentable subject matter?
 
-Held: Patent at issue is valid – no exception for methods of medical treatment. For policy reasons, some earlier courts said should not be patentable so they are more available to people – however counter-argument for incentive principle. The court held that the patent had not infringed because s117 (contributory infringement by supply of products) could not be made out.
+Held: Claim 1 was valid as a patentable manner of manufacture; earlier courts had debated excluding medical treatments on public-policy grounds to keep treatments widely available, against the counter-argument that patent protection supports pharmaceutical research incentives. The High Court held that methods of medical treatment are patentable subject matter (while reserving whether a doctor's or surgeon's physical procedures when treating a patient are essentially non-economic and outside s 18(1)(a)), and allowed Apotex's appeal on infringement because supplying leflunomide with approved instructions excluding psoriasis did not infringe under s 117.
 </div>
 
 ### Patentable Subject Matter: Genes
 
-One of the most contentious areas within patent law is the patentability of genes or the process of isolating genes. In the seminal case of _D’Arcy v Myriad Genetics Inc_[^AUTOREPLACED2015HCA35ENDREPLACE] the court was asked to consider whether the process of chemically isolating genes amounted to patentable subject matter. The court held that this process was not patentable subject matter.
+One of the most contentious areas within patent law is the patentability of isolated human genes. In [_D’Arcy v Myriad Genetics Inc_ [2015] HCA 35](https://www.hcourt.gov.au/sites/default/files/eresources/2015/HCA/35.pdf); (2015) 258 CLR 334,[^myriad-2015] the High Court unanimously held that claims to isolated naturally occurring nucleic acid sequences (BRCA1 DNA or RNA) are not a patentable manner of manufacture, because the substance of the claim lies in the genetic information embodied in the sequence rather than a product made by human action.
 
-[^AUTOREPLACED2015HCA35ENDREPLACE]: [2015] HCA 35
+[^myriad-2015]: _D'Arcy v Myriad Genetics Inc_ [2015] HCA 35; (2015) 258 CLR 334.
 
 
 <div markdown="block" class="box  case">
-##### _D’Arcy v Myriad Genetics Inc_
+##### _D’Arcy v Myriad Genetics Inc_ [[2015] HCA 35](https://www.hcourt.gov.au/sites/default/files/eresources/2015/HCA/35.pdf); (2015) 258 CLR 334
 
-Facts:  This case concerns a product, namely nucleic acid sequences (DNA or RNA) that have been isolated from the cell nucleus of a BRCA1 human gene.  BRCA1 – breast and ovarian cancer disposing gene. Mutations indicate a predisposition to breast or ovarian cancer. The purpose of a cancer screening test is to compare a health genetic sequence to a patient’s sequence to make a diagnosis. This process costs approximately $3,000 in US, comparatively this process is free in AU). In order to diagnose the gene has to first be chemically isolated by separating it from the cellular environment in which it naturally exists.
+Facts: This case concerned product claims to isolated nucleic acid sequences (DNA or RNA) coding for a mutant or polymorphic BRCA1 polypeptide associated with susceptibility to breast and ovarian cancer. To carry out diagnostic testing, the genetic sequence had been chemically isolated from the cellular environment in which it naturally occurs. In the United States, the Supreme Court similarly held in _Association for Molecular Pathology v Myriad Genetics, Inc_ 186 L Ed 2d 124 (2013); 133 S Ct 2107 that isolated naturally occurring DNA is unpatentable as a product of nature.
 
-Held: isolation of genes not patentable
+Held: Unanimously allowing the appeal and revoking claims 1–3: isolated naturally occurring nucleic acid sequences are not a patentable manner of manufacture under s 18(1)(a).
 
-**Video overview by Nicholas Chinon [D'Arcy v Myriad Genetics](https://www.youtube.com/watch?v=WOc-qXrC-TM).**
+**Video overview by Nicholas Chin on [D'Arcy v Myriad Genetics](https://www.youtube.com/watch?v=WOc-qXrC-TM).**
 
 </div>
+
+By contrast, in _Ariosa Diagnostics, Inc v Sequenom, Inc_ [2021] FCAFC 101, the Full Federal Court distinguished _Myriad_ and upheld claims to a non-invasive prenatal diagnostic method for detecting cell-free fetal DNA (cffDNA) in maternal serum or plasma samples. Whereas _Myriad_ claimed isolated nucleic acid products defined by naturally occurring genetic information, _Ariosa_ applied a practical laboratory method that detected and utilised a natural biological phenomenon to produce an artificial, economically useful diagnostic outcome.[^ariosa-2021]
+
+[^ariosa-2021]: _Ariosa Diagnostics, Inc v Sequenom, Inc_ [2021] FCAFC 101; IP Australia, _Patent Manual of Practice and Procedure_, s 5.6.8.11 ('Nucleic Acids and Genetic Information', updated 9 December 2026).
+
+See also [Genetic Resources](/ausip/genetic_resources/) on international and Australian access, benefit-sharing, and disclosure-of-origin rules affecting inventions involving biological or genetic materials and associated traditional knowledge.
 
 ## Requirement 2: Novelty
 
@@ -253,10 +279,6 @@ In order to be patentable the invention must be new. This requires the invention
 
 Novelty is required by ss 18(1)(b)(i), 18(1A)(b)(i) and 7(1) of the _Act_.
 
-{: .help }
-> Video unavailable. Please help by creating a new video on The test of Novelty in patent law.
-
-
 **Video overview by Jess Smith on [Novelty](https://www.youtube.com/watch?v=K5mZI8syVcA).**
 
 The concepts of priority date and prior art base will be considered in turn.  
@@ -265,33 +287,40 @@ The concepts of priority date and prior art base will be considered in turn.
 
 The priority date is the date at which the novelty and inventiveness of the invention are assessed against the prior art base. The priority date is defined in section 43(2), and is generally the date that the patent specification is filed.
 
-Filing a provisional application creates an earlier priority date, by filing a simplified version of the patent specification, with the complete application required to be filed within 12 months. If this does not occur, the provisional application will lapse and another application cannot be made. A provisional application may be desirable where a competitor is working on a similar invention and you want to get a patent first. A priory date will be the date that the provisional application is filed (so long as it discloses the invention in the claim in a manner that is clear enough and complete enough for the invention to be performed by a person skilled in the relevant art (section 43(2A)(b), reg. 3.13C), which is a requirement for a specification in a provisional application in any case (section 40(1), 29(3)).
+Filing a provisional application creates an earlier priority date by lodging a provisional specification, with the complete application required to be filed within 12 months (ss 38, 142(1)). If a complete application is not filed within that period (unless extended), the provisional application lapses and cannot supply a priority date (although a new provisional or complete application may still be filed if the invention has not been publicly disclosed, receiving the new filing date). A provisional application is useful where an applicant wishes to establish an early priority date while continuing development. Under post-_Raising the Bar_ priority rules, a claim takes the filing date of an earlier provisional or basic priority document only if that document discloses the claimed invention in a manner that is clear enough and complete enough for it to be performed by a person skilled in the relevant art (s 43(2A)(b), reg 3.13C; see also ss 40(1), 29(3)). Where a priority document fails to provide an enabling disclosure supporting the breadth of the later claims, priority is lost and cannot be salvaged through narrow 'obvious mistake' amendment provisions, as illustrated in CRISPR-Cas9 gene-editing opposition proceedings in _ToolGen Incorporated v Fisher (No 2)_ [2023] FCA 794.[^toolgen-2023]
 
-A foreign application can be made either provisional or complete via The Paris Convention or the PCT. This will be discussed below in Patent Protection Overseas.
+[^toolgen-2023]: _ToolGen Incorporated v Fisher (No 2)_ [2023] FCA 794 (addressing priority entitlement under _PA_ s 43 and amendment limits under s 102(2)(b) and _Patents Regulations 1991_ (Cth) reg 10.2).
+
+A foreign application may also establish a convention or international priority date under the Paris Convention or the _Patent Cooperation Treaty_ (_PCT_), discussed below under Patent Protection Overseas.
 
 ### Prior Art Base
 
-Historically, the prior art base was confined to documents and acts that were made available within Australia.[^AUTOREPLACEDPatentsAct1952CthENDREPLACE] The Patents Amendment Act 2001 (Cth) extended the breadth of the prior art base to include a worldwide comparison of all documents and acts available.
+Historically, the prior art base was confined to documents and acts made publicly available within Australia.[^AUTOREPLACEDPatentsAct1952CthENDREPLACE] The _Patents Amendment Act 2001_ (Cth) (No 160 of 2001, Schedule 1 commencing 1 April 2002) expanded the prior art base to include acts done anywhere in the world as well as documents published worldwide (and s 7(1)(c) includes prior art information in an earlier-priority Australian complete specification published on or after the priority date).
 
-[^AUTOREPLACEDPatentsAct1952CthENDREPLACE]:  _Patents Act 1952_ Cth
+[^AUTOREPLACEDPatentsAct1952CthENDREPLACE]: _Patents Act 1952_ (Cth).
 
 **Video overview by Tracey Bryan on [Prior Art Base](https://www.youtube.com/watch?v=QaJdiagcO_o).**
 
-One of the key ways to determine if a patent has been anticipated by content within the prior art base is to apply the reverse infringement test. The reverse infringement test was established in _Meyers Taylor Pty Ltd v Vicarr Industries Ltd_.[^AUTOREPLACED1977137CLR228ENDREPLACE]His Honour Aickin J stated at 235:
+One of the key ways to determine if a patent has been anticipated by content within the prior art base is to apply the reverse infringement test. The reverse infringement test was established in _Meyers Taylor Pty Ltd v Vicarr Industries Ltd_.[^AUTOREPLACED1977137CLR228ENDREPLACE] His Honour Aickin J stated at 235:
 
  > “The basic test for anticipation… is the same as that for infringement… whether the alleged anticipation would, if the patent were valid, constitute an infringement.”
 
-The prior art must disclose all the essential features of the invention as claimed.[^Nicaro517] It is not permissible to “mosaic” the prior art information to invalidate a patent.[^Minesota] However, reading together different publications is permissible where it is plain there is incorporation by reference, for example because an invention may involve putting things that exist together in a new way that hasn’t been done before.[^Nicaro]
+* Where a prior disclosure would infringe if the patent were valid, it anticipates the claim; an invention also lacks novelty where a prior art disclosure gives clear and unmistakable directions that enable a person skilled in the relevant art to perform the claimed invention.
+* Anticipation by inevitable result occurs where following a prior publication's clear directions inevitably yields what is claimed, even if the prior document did not explicitly recognise that inherent mechanism or property.[^novozymes-damorgold]
+* Similarly, prior public use, sale, or display destroys novelty where a skilled person inspecting the article could discern or reverse-engineer all essential features of the claim.[^novozymes-damorgold] The prior art must disclose all essential features of the invention as claimed.[^Nicaro517]
+* It is not permissible to 'mosaic' unrelated pieces of prior art information to destroy novelty,[^Minesota] although different publications or acts may be read together where there is clear incorporation by reference or where a person skilled in the relevant art would treat related documents or acts as a single source of information (s 7(1)(b)).[^Nicaro]
 
-[^AUTOREPLACED1977137CLR228ENDREPLACE]:  (1977) 137 CLR 228
+[^AUTOREPLACED1977137CLR228ENDREPLACE]: _Meyers Taylor Pty Ltd v Vicarr Industries Ltd_ [1977] HCA 19; (1977) 137 CLR 228.
 
-[^Nicaro517]: _Nicaro Holdings Pty Ltd v Martin Engineering Co* (1990)_ 91 ALR 513 at 517
+[^novozymes-damorgold]: _Novozymes A/S v Danisco A/S_ [2013] FCAFC 6; _Damorgold Pty Ltd v JAI Products Pty Ltd_ [2015] FCAFC 31; see also _AstraZeneca AB v Apotex Pty Ltd_ [2014] FCAFC 99; (2014) 226 FCR 324.
 
-[^Minesota]: _Minnesota Mining & Manufacturing Co v Beiersdorf (1980)_ 144 CLR 253
+[^Nicaro517]: _Nicaro Holdings Pty Ltd v Martin Engineering Co_ (1990) 91 ALR 513, 517.
 
-[^Nicaro]: _Nicaro Holdings Pty Ltd v Martin Engineering (1990)_ 91 ALR 513
+[^Minesota]: _Minnesota Mining & Manufacturing Co v Beiersdorf (Australia) Ltd_ (1980) 144 CLR 253.
 
-An inventor who discloses his/her invention to the public before the priority date will anticipate his or her own invention. This may result in the invention lacking novelty. However, disclosure of an invention to a person who is subject to an obligation of confidence will not destroy novelty.  There is also a grace period where an applicant can file a complete patent application within 12 months of the disclosure and still be granted a patent.[^pa24]
+[^Nicaro]: _Nicaro Holdings Pty Ltd v Martin Engineering Co_ (1990) 91 ALR 513.
+
+An inventor who discloses his/her invention to the public before the priority date will anticipate his or her own invention. This may result in the invention lacking novelty. However, disclosure of an invention to a person who is subject to an [obligation of confidence](/ausip/breach-of-confidence/) will not destroy novelty.  There is also a grace period where an applicant can file a complete patent application within 12 months of the disclosure and still be granted a patent.[^pa24]
 
 [^pa24]: _PA_ s 24
 
@@ -299,48 +328,44 @@ An inventor who discloses his/her invention to the public before the priority da
 
 ### Disregarding Certain Types of Public Information
 
-Section 24 of the _Act_ states that a person making a decision can disregard certain types of information made publicly available through any publication or use of an invention, provided the patent application is made within 12 months of such publication. This section applies to both the question of novelty an inventive/innovative step.
+Section 24 of the _Act_ and regs 2.2–2.2D of the _Patents Regulations 1991_ (Cth) provide a 12-month grace period under which specified information made publicly available is disregarded when assessing novelty and inventive/innovative step, provided a complete patent application is made within the prescribed period (ordinarily 12 months).[^pa24]
 
-This is invoked where an inventor, patentee or predecessor in title self-publishes the patent. This covers circumstances where an inventor has inadvertently disclosed their invention prior to seeking patent protection. A complete patent application must be filed within 12 months of the disclosure.
+Following the _Intellectual Property Laws Amendment (Raising the Bar) Act 2012_ (Cth) (commencing 15 April 2013), reg 2.2C establishes a general 12-month grace period covering **any** public disclosure made by, or with the consent of, the nominated person, patentee, or predecessor in title—not only specific categories. This is particularly important where an inventor inadvertently publishes or commercially discloses an invention before seeking patent protection, provided a complete application is filed within 12 months of the disclosure.
 
-This is enlivened, for example, when scientists working at Universities wanting to disseminate their work and then get a patent after. This won't destroy novelty so long as the application is made within the 12 month period. If the application is made outside of this time frame the novelty may be considered destroyed.
+Section 24 and regs 2.2–2.2D also specifically cover:
 
-This provision also applies where:
+* Showing, using, or publishing at a recognised international exhibition (reg 2.2);
+* Publication or reading of a paper written by the inventor before a learned society (reg 2.2A);
+* Working the invention in public for the purpose of a reasonable trial where the nature of the invention makes public working reasonably necessary (reg 2.2B); and
+* Information made publicly available without the consent of the nominated person, patentee, or predecessor in title (s 24(1)(b), reg 2.2D).
 
-*	The patentee shows, uses or publishes at a recognised exhibition or publication at such an event. The specifics of this are found in the regulations;
+The 'reasonable trial' grace period is construed strictly: in _Fuchs Lubricants (Australasia) Pty Ltd v Quaker Chemical (Australasia) Pty Ltd_ [2021] FCAFC 65, the Full Federal Court held that preliminary oral disclosures and product demonstrations occurring before and outside the actual physical trial fell outside the reasonable-trial grace period (under s 24(1)(a) and reg 2.2C(3)) and therefore destroyed novelty where the application had not been filed within 12 months of those earlier disclosures.[^fuchs-2021]
 
-*	Publication or reading of a paper written by inventor before a learned society;
-
-*	Working the invention in public for purpose of reasonable trial where type of invention makes it reasonably necessary for the working to be in public. For example, testing a rail car has to be done in public, cannot do so in enclosed environment; and
-
-*	Information made publicly available without the consent of patentee.
-
-The specifics relating to this provision can be found in the _Patents Regulations 1991_.
+[^fuchs-2021]: _Fuchs Lubricants (Australasia) Pty Ltd v Quaker Chemical (Australasia) Pty Ltd_ [2021] FCAFC 65.
 
 ## Requirement 3: Inventive step
 
-A patent must involve an inventive step. According to ss 18(1)(b)(ii) and 7(2) of the _Act_, this means that the invention would not have been *obvious* to a person skilled in the relevant art in the light of the common general knowledge as it existed before the priority date. The threshold for this test is relatively low - ‘if it would not have been obvious’.
+A standard patent must involve an inventive step. Under ss 18(1)(b)(ii) and 7(2)–(3) of the _Act_ (as amended by the _Raising the Bar Act 2012_, commencing 15 April 2013), an invention is taken to involve an inventive step unless it would have been *obvious* to a person skilled in the relevant art in the light of the common general knowledge as it existed (whether in or out of the patent area) before the priority date of the relevant claim, considered separately or together with: (a) any single piece of prior art information (s 7(3)(a)), or (b) a combination of any two or more pieces of prior art information that the skilled person could, before the priority date, reasonably be expected to have combined (s 7(3)(b)).[^astrazeneca-2015] Unlike pre-2013 law, common general knowledge is no longer restricted to Australia, and s 7(3) no longer limits prior art information to documents that the skilled person could reasonably be expected to have "ascertained, understood and regarded as relevant". The threshold for this test is relatively low — 'if it would not have been obvious'.
 
-“Obvious” has the ordinary English meaning of “very plain”.[^Aktie] A “scintilla of inventiveness” (very small amount) is sufficient to support an inventive step.[^Meyers] It is necessary to guard against the use of hindsight - an invention always seems more obvious when you know about it.
+[^astrazeneca-2015]: [_AstraZeneca AB v Apotex Pty Ltd_ [2015] HCA 30](https://www.hcourt.gov.au/sites/default/files/eresources/2015/HCA/30.pdf); (2015) 257 CLR 356 (also holding under pre-2013 law that a patent specification's starting point cannot supply missing common general knowledge).
 
-[^Aktie]: Aktiebolaget Hässle v Alphapharm Pty Ltd (2002) 212 CLR 411, 426 [30]
+'Obvious' carries its ordinary English meaning of 'very plain'.[^Aktie] A 'scintilla of inventiveness' (a small degree of invention) is sufficient to support an inventive step.[^Meyers] Courts strictly guard against ex post facto hindsight analysis or reading the specification in reverse so as to frame the problem artificially from the patentee's own solution.[^inv-step-fcafc] At the same time, where a skilled team follows routine steps along a conventional pharmaceutical optimisation and clinical trial pathway, the general commercial or clinical risk of failure in drug development does not by itself render the resulting dosage regimen inventive, as the Full Federal Court confirmed in _Sandoz AG v Bayer Intellectual Property GmbH_ [2024] FCAFC 135 (invalidating secondary rivaroxaban patents and clarifying prior-art combination principles under s 7(3)).[^sandoz-bayer-2024]
 
-[^Meyers]: Meyers Taylor Pty Ltd v Vicarr Industries Ltd (1977) 137 CLR 28, 249 (Aicken J
+[^Aktie]: _Aktiebolaget Hässle v Alphapharm Pty Ltd_ (2002) 212 CLR 411, 426 [30].
+
+[^Meyers]: _Meyers Taylor Pty Ltd v Vicarr Industries Ltd_ (1977) 137 CLR 228, 249 (Aickin J).
+
+[^inv-step-fcafc]: _AstraZeneca AB v Apotex Pty Ltd_ [2015] HCA 30; (2015) 257 CLR 356; _Generic Health Pty Ltd v Bayer Pharma AG_ [2014] FCAFC 73; _Nichia Corporation v Arrow Electronics Australia Pty Ltd_ [2019] FCAFC 2.
+
+[^sandoz-bayer-2024]: _Sandoz AG v Bayer Intellectual Property GmbH_ [2024] FCAFC 135.
 
 **Video overview by Shiva Abassi  on [Inventive Step](https://www.youtube.com/watch?v=Pvi38hb98hY).**
-
-{: .help }
-> Video unavailable. Please help by creating a new video on Inventive Step.
-
 
 A 'person skilled in the relevant art' is a hypothetical “non-inventive” person who possesses “ordinary skill” who works in the art or science of the invention.[^Lundbeck] This can be a team of researchers.[^Aktie30]
 
 [^Lundbeck]: H Lundbeck A/S v Alphapharm Pty Ltd (2009) 177 FCR 151, 190, [173] per Bennett J
 
 [^Aktie30]: Aktiebolaget Hässle v Alphapharm Pty (2002) 212 CLR 411, 426 [30]
-
-{: .help }
-> Video unavailable. Please help by creating a new video on A person skilled in the art.
 
 **Video overview by Nathan Dowrick on [A person skilled in the art](https://www.youtube.com/watch?v=s1ER6lusqV0).**
 
@@ -350,42 +375,52 @@ Common general knowledge is the body of knowledge known or used by all those in 
 [^AUTOREPLACEDMinnesotaMiningManufacturingCoand3MAustraliaPtyLtdvBeiersdorf198029ALR29ENDREPLACE]: _Minnesota Mining & Manufacturing Co and 3M Australia Pty Ltd v Beiersdorf (1980)_ 29 ALR 29
 
 
+### Innovative Step (Phased-Out Innovation Patents)
+
+For innovation patents (closed to new applications with a patent date on or after 26 August 2021 under s 52(3), and requiring every claim in any divisional or converted filing to carry a priority date before 26 August 2021 under ss 101B(2)(ha) and 101E(1)(a)(viiia)), ss 18(1A)(b)(ii) and 7(4) required an **innovative step** rather than an inventive step. Under s 7(4), an invention involves an innovative step unless it would, to a person skilled in the relevant art in the light of the common general knowledge, only vary from the prior art in ways that make no substantial contribution to the working of the invention.
+
 <div markdown="block" class="box  case">
 ##### _Dura-Post (Aust) Pty Ltd v Delnorth Pty Ltd_ [2009] FCAFC 81
 
-Facts: Concerned improved flexible roadside posts. Utilised sheet spring steel to overcome the problems of resilience and durability in existing flexible roadside posts. Stopped them from just cracking and breaking when hit. * Held: Innovation patents were designed for patenting improvements. The poles were patentable. The court held that the process to identify inventive step is to:
+**Facts:** Concerned improved flexible roadside guide posts utilizing sheet spring steel to overcome cracking and durability limitations in existing roadside posts when struck by vehicles.
 
-  * Compare invention claim by claim with each prior disclosure;
-  * Identify variations between invention and each prior disclosure; and
-  * Determine whether variations make a substantial contribution to the invention as claimed.
+**Held:** Innovation patents were designed to protect lower-level incremental improvements, and the claims satisfied s 7(4). The Full Federal Court held that assessing **innovative step** under s 7(4) requires the court to:
 
-The question of whether an invention makes a substantial contribution as claimed has not been explained in greater detail. It is a factual enquiry that requires the perspective of a person skilled in the art having regard to relevant common general knowledge. It is decided on a case by case basis.
+  * Compare the claimed invention claim by claim with each piece of prior art information;
+  * Identify the variations between the claimed invention and each prior disclosure; and
+  * Determine whether those variations make a substantial contribution to the working of the invention as claimed.
+
+Whether a variation makes a 'substantial' (meaning 'real' or 'of substance') contribution to how the invention works is a practical factual inquiry assessed from the perspective of a person skilled in the relevant art in light of common general knowledge.
 
 **Video overview by Daniel G on [Dura-Post (Aust) Pty Ltd v Delnorth Pty Ltd](https://www.youtube.com/watch?v=1h4P4FvVCw8).**
 </div>
 
+Subsequent decisions clarified that a substantial contribution to the working of the invention does not require a non-obvious or inventive advance over the prior art, although s 7(4) still does not rescue a mere collocation of known integers operating without a new working interrelationship.[^innov-step-cases]
+
+[^innov-step-cases]: _Vehicle Monitoring Systems Pty Ltd v SARB Management Group Pty Ltd_ [2013] FCA 395; _Product Management Group Pty Ltd v Blue Gentian LLC_ [2015] FCAFC 179; IP Australia, _Patent Manual of Practice and Procedure_, s 5.6.15.5 ('Determining Innovative Step', updated 10 November 2026).
+
 ## Requirement 4: Usefulness
 
-An invention must be 'useful' to be eligible for a patent.[^PA181C]
-Pursuant to s 18(1)(c) (which still apply post-Raising the Bar) an invention must operate as claimed or produce the claimed result if the steps are followed by a person skilled in the art.
-As a result of the Raising the Bar Amendments,  ss 18(1)(c) and 18(1A)(c) were added which inserted a new definition of 'useful' in s 7A.
+An invention must be 'useful' to be eligible for a patent.[^PA181C] Under s 18(1)(c) (which continues to operate alongside s 7A after the _Raising the Bar_ reforms), inutility is assessed by construing the specification as a whole as a skilled reader would to identify the promised result of the invention, and asking whether following the teaching of the specification attains that promise across the full scope of the claim (without artificially elevating general background objects into a composite promise).[^utility-fcafc]
 
-7A Meaning of useful:
+In addition, the _Raising the Bar_ amendments inserted s 7A (commencing 15 April 2013), defining 'useful' for ss 18(1)(c) and 18(1A)(c):
 
-  * (1)  For the purposes of this _Act_, an invention is taken not to be useful unless a specific, substantial and credible use for the invention (so far as claimed) is disclosed in the complete specification.
-  * (2)  The disclosure in the complete specification must be sufficient for that specific, substantial and credible use to be appreciated by a person skilled in the relevant art.
-  * (3)  Subsection (1) does not otherwise affect the meaning of the word useful in this _Act_.
+* **s 7A(1)**: An invention is taken not to be useful unless a specific, substantial and credible use for the invention (so far as claimed) is disclosed in the complete specification.
+* **s 7A(2)**: The disclosure in the complete specification must be sufficient for that specific, substantial and credible use to be appreciated by a person skilled in the relevant art.
+* **s 7A(3)**: Subsection (1) does not otherwise affect the meaning of the word _useful_ in the _Act_.
 
-[^PA181C]: s 18(1)(c)
+[^PA181C]: _PA_ ss 7A, 18(1)(c), 18(1A)(c).
+[^utility-fcafc]: _Artcraft Urban Group Pty Ltd v Streetworx Pty Ltd_ [2016] FCAFC 29; _ESCO Corporation v Ronneby Road Pty Ltd_ [2018] FCAFC 46.
 
 <div markdown="block" class="box tip">
-##### The Raising the Bar Amendments in 2012 changed the law
+##### The Raising the Bar Amendments (commenced 15 April 2013)
 
-Prior to 2012 amendments, the term useful was not as clearly defined as it is today. When reading older cases, keep in mind that the tests for patentability are now slightly more stringent. Before 2012, an invention was required to operate as claimed or produce the claimed result if the steps are followed by a person skilled in the art. Patentability did not depend on whether the end product was commercially viable.[^Rehm]
+Prior to the _Intellectual Property Laws Amendment (Raising the Bar) Act 2012_ (Cth) (which commenced on 15 April 2013), the term 'useful' was not as strictly defined. Under pre-2013 law, an invention only needed to operate as claimed or produce the claimed result if the steps were followed by a person skilled in the art, and patentability did not depend on whether the end product was commercially viable.[^Rehm]
 
-The Raising the Bar Amendments bring Australian law mostly in line with that of the US. Note however that in the US there is no requirement for ‘specific, substantial and credible use’ to be considered at registration, as these grounds will not be examined before a patent is granted. These grounds may however be raised in post-grant challenges to a patent’s validity.
+The _Raising the Bar Act_ aligned Australian utility standards more closely with the United States, where USPTO examiners similarly examine patent applications prior to grant for specific, substantial, and credible utility under 35 USC § 101.[^uspto-mpep-2107]
 
 [^Rehm]: _Rehm Pty Ltd v Websters Security System (International) Pty Ltd_ (1988) 11 IPR 289, 307-8; _Rescare Ltd v Anaesthetic Supplies_ (1992) 25 IPR 119, 142
+[^uspto-mpep-2107]: USPTO, [_Manual of Patent Examining Procedure_](https://www.uspto.gov/web/offices/pac/mpep/s2107.html), s 2107 ('Guidelines for Examination of Applications for Compliance with the Utility Requirement').
 </div>
 
 ## Requirement 5: Prohibition on Secret Use
@@ -400,91 +435,96 @@ Secret use and public use are mutually exclusive - i.e. secret use will not affe
 > Video unavailable. Please help by creating a new video on Secret Use.
 
 
-Pursuant to s 9 of the _Act_ the following acts are not considered to be secret use of the invention:
+Pursuant to s 9 of the _Act_, the following acts are taken not to be secret use of the invention in the patent area:
 
-*	Use for the purpose of reasonable trial or experiment only;
+* Use for the purpose of reasonable trial or experiment only (s 9(a));
+* Use occurring solely in the course of a confidential disclosure of the invention, and used only for that purpose (s 9(b));
+* Any other use for any purpose other than the purpose of trade or commerce (s 9(c));
+* Use by or on behalf of the Commonwealth, a State, or a Territory where the patentee, nominated person, or predecessor in title has disclosed the invention, so far as claimed, to the Commonwealth, State, or Territory (s 9(d)); and
+* Any use by or with the authority of the patentee, nominated person, or predecessor in title where a complete application for the invention is made within the prescribed 12-month grace period after the first use that would otherwise have constituted secret use (s 9(e); _Patents Regulations 1991_ (Cth) reg 1.6, introduced by the _Raising the Bar_ amendments from 15 April 2013).[^pa-s9]
 
-*	Use occurring solely in the course of a confidential disclosure of the invention;
-
-*	Any other use for any purpose other than the purpose of trade or commerce; and
-
-*	Any use of the invention by or on behalf of the Commonwealth, a State, or a Territory.
-
-There is a new 12 months grace period in respect of secret use.[^AUTOREPLACEDPAs9ENDREPLACE] The grace period provisions in s 24 apply to any secret use of the invention made within 12 months of filing a complete application (as opposed to a provisional application). In other words, secret use will be treated in the same way as public use as far as the grace period is concerned.
-
-[^AUTOREPLACEDPAs9ENDREPLACE]: _PA_ s 9
-
+[^pa-s9]: _PA_ s 9(a)–(e); _Patents Regulations 1991_ (Cth) reg 1.6.
 
 <div markdown="block" class="box  case">
 ##### _Azuko Pty Ltd v Old Digger Pty Ltd_ (2001) 52 IPR 75
 
-**Facts:** Concerned a hammer used in mining for exploratory drilling. A friend of the inventor, who had tested the hammers inventor, ordered a number from the inventor. However, the inventor had not accepted the order. It also decided that the manufacture of 15 to 20 hammers was reasonable in order to conduct trials to determine their commercial viability.
+**Facts:** Concerned a down-the-hole hammer used in mining for exploratory drilling. Before the priority date, the inventor manufactured 15 to 20 hammers in saleable commercial condition and received an order for five or six hammers from an acquaintance who had tested an earlier prototype, although the order had not yet been formally accepted.
 
-**Held:** Has the patentee obtained a commercial benefit before the priority date? One instance is sufficient, no matter how close to the priority date it occurs. Rationale: Prevents a patentee gaining a longer monopoly than the statutory period. Production of 15 – 20 hammers in condition for commercial sale and order having been received for 5-6 cannot be considered a matter of trial and experiment, this indicates trial and experiment had been concluded earlier and commercial product had commenced since.  Lack of evidence as to any trials or experiments on hammers, so inference drawn is that this wasn’t occurring.
-
-**Video overview by Sam D'Arro on [Secret use in Azuko Pty Ltd v Old Differ](https://www.youtube.com/watch?v=fmxgvofZOks).**
-
-
-{: .help }
-> Video unavailable. Please help by creating a new video on Azuko Pty Ltd v Old Digger.
-
+**Held:** The inquiry focuses on whether the patentee derived a commercial benefit from the invention before the priority date—a single commercial transaction suffices, regardless of how close to the priority date it occurred, because pre-priority commercial exploitation would otherwise extend the effective 20-year statutory monopoly. Producing 15 to 20 hammers ready for commercial sale after receiving a customer order, without evidence of ongoing technical trials or testing, demonstrated that genuine trial and experimentation had ended and commercial exploitation had begun.
 
 </div>
 
+{: .help }
+> The video overview by Sam D'Arro on _Azuko Pty Ltd v Old Digger_ is unavailable. Please help by creating a new video on _Azuko Pty Ltd v Old Digger_.
+
+By contrast, in _SNF (Australia) Pty Limited v BASF Australia Ltd_ [2019] FCA 425, large-scale industrial mineral slurry treatment trials conducted at operating mine sites before the priority date were held to fall within the s 9(a) reasonable-trial-and-experiment exception, because evaluating the process genuinely required full-scale industrial testing rather than commercial marketing.[^snf-basf-2019]
+
+[^snf-basf-2019]: _SNF (Australia) Pty Limited v BASF Australia Ltd_ [2019] FCA 425.
 
 ## Patent Applications: Description and Claim Requirements
 
 ### What does a Patent Contain?
 
-A patent contains three key parts. These include:
+A complete patent application ordinarily contains three main technical components:
 
-1.	Abstract – briefly described invention and field or area it applies.
+1. **Abstract** — briefly summarises the invention and its technical field.
+2. **Description** — explains the invention in sufficient detail to enable a skilled person to perform it, including the best method known to the applicant.
+3. **Claims** — define the legal boundaries of the exclusive monopoly claimed.
 
-2.	Description (including the best known method of performing the invention).
+Patent attorneys in Australia have an exclusive statutory right to carry on business preparing patent specifications for gain; outside the applicant or inventor acting personally (and statutory corporate/employee exceptions), legal practitioners who are not registered patent attorneys are generally prohibited from preparing patent specifications unless acting under the instructions of a registered patent attorney.
 
-3.	Claims (define the scope of the monopoly claimed).
+Section 40 of the _Patents Act 1990_ (Cth) sets out the internal specification and claim requirements:
 
-Patent attorneys in Australia have exclusive monopoly on the right to draft a patent application; only inventor, applicant or an attorney can draft application. Lawyers are excluded from drawing patent applications: they don’t have the requisite qualifications; patent attorneys require science degrees and other attorney studies.
+* **Provisional specification (s 40(1))**: Must disclose the invention in a manner which is clear enough and complete enough for the invention to be performed by a person skilled in the relevant art.[^AUTOREPLACEDPAs401ENDREPLACE]
+* **Complete specification (s 40(2))**: Must (a) disclose the invention in a manner which is clear enough and complete enough for the invention to be performed by a person skilled in the relevant art (replacing the pre-_Raising the Bar_ obligation to 'describe the invention fully'); (aa) disclose the best method known to the applicant of performing the invention; and (b)–(c) end with a claim or claims defining the invention (up to five claims for a phased-out innovation patent).[^AUTOREPLACEDPAs402ENDREPLACE]
+* **Clarity, succinctness, and support (s 40(3))**: The claim or claims must be clear and succinct and supported by matter disclosed in the specification (replacing the pre-_Raising the Bar_ requirement that claims be 'fairly based on the matter described' in the specification). The scope of the monopoly claimed must correspond to the technical contribution to the art disclosed in the specification; each claim is assessed on its own merits so invalidity of one claim does not automatically invalidate narrower supported claims.
+* **Omnibus claims (s 40(3A))**: Claims must not rely on references to descriptions, drawings, graphics, or photographs unless absolutely necessary to define the invention.
+* **Unity of invention (s 40(4))**: The claim or claims must relate to one invention only.
 
-The specification in s 40 of the _Patents Act 1990_ (Cth) provides that:
+[^AUTOREPLACEDPAs401ENDREPLACE]: _PA_ s 40(1).
+[^AUTOREPLACEDPAs402ENDREPLACE]: _PA_ s 40(2)(a), (aa), (b), (c).
 
-A provisional specification must disclose the invention in a manner which is clear enough and complete enough for the invention to be performed by a person skilled in the relevant art.[^AUTOREPLACEDPAs401ENDREPLACE]
+### Post-Raising the Bar Sufficiency, Support, Best Method, and Amendments
 
+Federal Court decisions under the post-15 April 2013 _Raising the Bar_ provisions have strictly enforced the alignment between disclosure and claim breadth:
 
-[^AUTOREPLACEDPAs401ENDREPLACE]: _PA_ s 40(1)
+* **Sufficiency (s 40(2)(a)) and claim support (s 40(3))**: The specification must enable the person skilled in the art to perform the invention across the full breadth of each claim without undue burden or further invention, and the technical contribution disclosed must justify the width of the monopoly claimed. Broad claims covering unenabled variants have been invalidated across vaccine compositions (_Merck Sharp & Dohme Corp v Wyeth LLC (No 3)_ [2020] FCA 1477), mechanical mining safety anchors framed in broad functional terms beyond the single disclosed steel-strand embodiment (_Jusand Nominees Pty Ltd v Rattlejack Innovations Pty Ltd_ [2023] FCAFC 178), and veterinary pharmaceutical formulations leaving substantial research and testing gaps (_Zoetis Services LLC v Boehringer Ingelheim Animal Health USA Inc_ [2024] FCAFC 145).[^s40-support-line]
+* **Best method (s 40(2)(aa))**: An applicant must disclose the best method known to it of performing the invention as at the filing date, including critical manufacturing or operational parameters and superior practical embodiments known to the applicant.[^s40-best-method] However, in _The NOCO Company v Brown and Watson International Pty Ltd_ [2026] FCAFC 44, the Full Federal Court held that under s 79B and _Patents Regulations 1991_ (Cth) reg 6A.1 a divisional application may validly inherit its parent's priority date and cure an earlier best-method failure by disclosing the best method known when filing (or amending) the divisional specification, even where the parent patent itself was invalid under s 40(2)(aa).[^noco-2026]
+* **Specification amendments and added matter (s 102(1))**: Under post-_Raising the Bar_ s 102(1), an amendment of a complete specification is not allowable if, as a result of the amendment, the specification would claim or disclose matter that extends beyond that disclosed in the complete specification as filed (together with prescribed documents), strictly barring 'intermediate generalisations' not directly and unambiguously derivable from the original filing (_Commonwealth Scientific and Industrial Research Organisation v BASF Plant Science GmbH_ [2020] FCA 328).[^csiro-basf-2020]
 
-It also must be a complete specification which includes:[^AUTOREPLACEDPAs402ENDREPLACE]
+[^s40-support-line]: _Merck Sharp & Dohme Corp v Wyeth LLC (No 3)_ [2020] FCA 1477; _Jusand Nominees Pty Ltd v Rattlejack Innovations Pty Ltd_ [2023] FCAFC 178; _Zoetis Services LLC v Boehringer Ingelheim Animal Health USA Inc_ [2024] FCAFC 145.
+[^s40-best-method]: _Les Laboratoires Servier v Apotex Pty Ltd_ [2016] FCAFC 27; _Sandvik Intellectual Property AB v Quarry Mining & Construction Equipment Pty Ltd_ [2017] FCAFC 138; _GlaxoSmithKline Consumer Healthcare Investments (Ireland) (No 2) Ltd v Generic Partners Pty Ltd_ [2018] FCAFC 71.
+[^noco-2026]: _The NOCO Company v Brown and Watson International Pty Ltd_ [2026] FCAFC 44; IP Australia, _Patent Manual of Practice and Procedure_, s 5.6.7.5 ('Best Method', updated 19 October 2026).
+[^csiro-basf-2020]: _Commonwealth Scientific and Industrial Research Organisation v BASF Plant Science GmbH_ [2020] FCA 328.
 
+### Microorganism Deposits Under the Budapest Treaty
 
-[^AUTOREPLACEDPAs402ENDREPLACE]: _PA_ s 40(2)
+Where a specification relates to a micro-organism that is not reasonably available to a person skilled in the relevant art, sufficiency under s 40(1)–(2)(a) may be satisfied by complying with the deposit requirements under ss 6 and 41 of the _Act_. Under the [_Budapest Treaty on the International Recognition of the Deposit of Microorganisms_ (1977)](https://www.wipo.int/en/web/treaties/registration/budapest/summary_budapest), to which Australia is a party, a single deposit of biological material with a recognised International Depositary Authority satisfies deposit requirements across contracting states, provided the deposit is made on or before filing and the specification includes the prescribed characteristics and depositary institution details.[^budapest]
 
-  * Disclosure of the  invention in a manner which is clear enough and complete enough for the invention to be performed by a person skilled in the relevant art (note pre-Raising the Bar, a specification had to 'describe the invention fully'); and
-  * Disclosure of the best method known to the applicant of performing the invention; and
-  * End with a claim or claims.
+[^budapest]: _PA_ ss 6, 41; _Budapest Treaty on the International Recognition of the Deposit of Microorganisms for the Purposes of Patent Procedure_ (1977).
 
-Section 40(3) of the _Act_ further outlines that the claim or claims must be clear and succinct and supported by matter disclosed in the specification - has to be some correlation between what is disclosed in the specification and what is claimed, if the claims try to gain monopoly in areas beyond the disclosure, will fail – however, if one claim is invalid it is not fatal to all, each is considered on its merits (note pre-Raising the Bar, claim has to be 'fairly based on the matter described' in the specification). Aim of this requirement is to ensure the claim is not broader than the contribution to the art described in the specification.
+### Selection and Combination Patents
 
-Lastly, s 40(4) notes that the claim or claims must relate to one invention only.
+Patent specifications frequently claim combinations of known integers or selections from a broader known class. A **combination patent** is valid only where the integers interact to produce a new, synergistic working interrelationship rather than a mere collocation of known parts performing their separate functions. Similarly, a **selection patent** covering members chosen from a previously disclosed class must satisfy novelty and inventive step by identifying a real, unexpected advantage shared by the selected members across the claimed sub-class.
 
 ### Claim Construction
 
-Claims are used to define the limitations of the patent monopoly. The patent specification is intended to be given a purposive construction as opposed to a pure literal construction.   
+Claims define the outer boundaries of the patent monopoly. Australian courts give patent specifications a purposive construction rather than a purely literal one.
 
-Principles in constructing claims:
+Core principles of claim construction include:
 
-* Claims define the invention subject of the patent.
-* Must be construed according to their terms, on ordinary principles of construction of written documents.
-* It is not legitimate to confine the scope of claims by reference to limitations found in the body of the specification but which are not expressly or by proper inference reproduced in the claim themselves.
-* Don’t expand or narrow the boundaries of monopoly as fixed by the words of a claim by adding to those words, glosses or interpretations draw from other parts of the specification.
-* Construction – read specification as a whole.
-* In some cases, the meaning of words use may be qualified or defined by what is said in the body of the specification.
-* If an expression used in a claim is not clear or is ambiguous it is permissible to resort to the body of the specification to define or clarify words used in the claim.
-* A patent specification should be given a purposive construction rather than a purely literal one.
-* If it is possible to ascertain what the invention is from a fair reading of the specification as a whole it will be invalid.
-* But the specification must be construed in light of the common general knowledge in the art as it existed before the priority date.[^AUTOREPLACEDSeeDcorCorporationPtyLtdvDartIndustriesPtyLtd198813IPR385400CatnicComponentsLtdvHillSmithLtd1982RPC183ENDREPLACE]
+* The claims define the invention that is the subject of the patent.
+* Claims must be construed according to their terms, applying ordinary principles of construction for written documents.
+* It is not legitimate to confine the scope of unambiguous claims by importing limitations from the body of the specification that are not expressly or by proper inference reproduced in the claims themselves.
+* Courts must neither expand nor narrow the boundaries of the monopoly fixed by the words of a claim by adding glosses drawn from other parts of the specification.
+* The specification must be read as a whole, and in appropriate cases the meaning of terms used in the claims may be defined or qualified by the body of the specification (acting as its own dictionary).
+* Where an expression in a claim is ambiguous or unclear, resort may be had to the body of the specification to clarify its meaning.
+* A patent specification must be given a purposive construction rather than a purely literal one.
+* If it is **not** possible to ascertain what the invention is from a fair reading of the specification as a whole, the claim is invalid.
+* The specification must be construed through the eyes of the person skilled in the art in light of the common general knowledge as it existed before the priority date.[^AUTOREPLACEDSeeDcorCorporationPtyLtdvDartIndustriesPtyLtd198813IPR385400CatnicComponentsLtdvHillSmithLtd1982RPC183ENDREPLACE]
 
 
-[^AUTOREPLACEDSeeDcorCorporationPtyLtdvDartIndustriesPtyLtd198813IPR385400CatnicComponentsLtdvHillSmithLtd1982RPC183ENDREPLACE]: See *Décor Corporation Pty Ltd v Dart Industries Pty Ltd* (1988) 13 IPR 385, 400, Catnic Components Ltd v Hill & Smith Ltd [1982] RPC 183
+[^AUTOREPLACEDSeeDcorCorporationPtyLtdvDartIndustriesPtyLtd198813IPR385400CatnicComponentsLtdvHillSmithLtd1982RPC183ENDREPLACE]: See _Décor Corporation Pty Ltd v Dart Industries Inc_ (1988) 13 IPR 385, 400; _Catnic Components Ltd v Hill & Smith Ltd_ [1982] RPC 183.
 
 ## Patent Application Process
 
@@ -494,59 +534,68 @@ The patent application process is complicated and involves many steps which are 
 
 	* The filing of a provisional patent application creates a priority date;
 
-	* If a provisional application is filed a complete application within 12 months of filing provisional application.[^AUTOREPLACEDPAs38ENDREPLACE]
+	* If a provisional application is filed, a complete application must be filed within 12 months of filing the provisional application.[^pa-s38]
 
 2.  Complete application filed:
 
-	* The filing date becomes the date of the patent;[^AUTOREPLACEDPAs65ENDREPLACE]
+	* The filing date becomes the date of the patent;[^pa-s65]
 
-	* Once the completed application has been filed time starts running;[^AUTOREPLACEDPAss67and68ENDREPLACE]
+	* Once the complete application has been filed, the patent term runs from that date;[^pa-ss67-68]
 
-	* At this point the patent becomes open to public inspection ('OPI') 18 months after the priority date.[^AUTOREPLACEDPAs55Reg412ENDREPLACE]
+	* At 18 months after the filing date or earliest priority date (whichever is earlier), the patent specification becomes open to public inspection ('OPI').[^pa-s54-reg42]
 
 3. Examination
 
-	* Application must request an examination within 5 years of lodging a complete application;[^AUTOREPLACEDPAs44Reg315ENDREPLACE]
+	* The applicant must request an examination within 5 years of lodging a complete application;[^pa-s44-reg315]
 
-	* Applicant has 21 months to address examiners objections;
+	* The applicant has 12 months from the first examination report to gain acceptance (for examination requested on or after 15 April 2013 under reg 13.4(1)(b); 21 months applied only to pre-15 April 2013 requests);[^pr-reg13-4]
 
-	* Re-examination can occur at the Registrars discretion.[^AUTOREPLACEDPAs97ENDREPLACE]
+	* Re-examination can occur at the Commissioner's discretion.[^pa-s97]
 
 4. Acceptance and publication
 
-	* Can appeal to the Federal court if rejected;[^AUTOREPLACEDPAs51ENDREPLACE]
+	* The applicant can appeal to the Federal Court if rejected (with merits review of specified administrative decisions lying to the Administrative Review Tribunal under s 224);[^pa-s51]
 
-	* Once accepted, becomes open to public inspection;[^AUTOREPLACEDPAs55ENDREPLACE]
+	* Once accepted under s 49, a notice of acceptance is published in the Official Journal (opening the opposition period under s 59), whereas the specification ordinarily becomes open to public inspection earlier at 18 months under s 54(3) and reg 4.2(3);[^pa-s49-5]
 
-	* The application has the same rights he or she would have if a patent had been granted on the day the specification becomes open to public inspection.[^AUTOREPLACEDPAs57ENDREPLACE]
+	* The applicant has the same rights to sue for infringement occurring from the day the specification becomes open to public inspection as if a patent had been granted on that day (enforceable only once granted).[^pa-s57]
 
 5. Opposition
 
-	* The validity of a patent is not guaranteed;[^AUTOREPLACEDPAs20ENDREPLACE]
+	* The validity of a patent is not guaranteed;[^pa-s20]
 
 	* Opposition to the grant of a patent can occur on the grounds set out in s 59.
 
 6. Patent granted
 
-	* Infringement proceedings can be brought;[^AUTOREPLACEDPAs120ENDREPLACE]
+	* Infringement proceedings can be brought;[^pa-s120]
 
-	* Defendant can bring a counter-claim for revocation of the patent.[^AUTOREPLACEDPAs121ENDREPLACE]
+	* Defendant can bring a counter-claim for revocation of the patent.[^pa-s121]
 
-For more information see [IP Australia’s Patent Application Guide](https://www.ipaustralia.gov.au/sites/g/files/net856/f/patent_application_guide.pdf)
+For more information see [IP Australia's standard patent application guide](https://www.ipaustralia.gov.au/patents/how-to-apply-for-a-standard-patent).
 
 
-  [^AUTOREPLACEDPAs20ENDREPLACE]: _PA_ s 20
-  [^AUTOREPLACEDPAs65ENDREPLACE]: _PA_ s 65
-  [^AUTOREPLACEDPAss67and68ENDREPLACE]: _PA_ ss 67 and 68
-  [^AUTOREPLACEDPAs55Reg412ENDREPLACE]: _PA_ s 55; Reg 4.12
-  [^AUTOREPLACEDPAs97ENDREPLACE]: _PA_ s 97
-  [^AUTOREPLACEDPAs51ENDREPLACE]: _PA_ s 51
-  [^AUTOREPLACEDPAs44Reg315ENDREPLACE]: _PA_ s 44, Reg 3.15
-  [^AUTOREPLACEDPAs55ENDREPLACE]: _PA_ s 55
-  [^AUTOREPLACEDPAs57ENDREPLACE]: _PA_ s 57
-  [^AUTOREPLACEDPAs120ENDREPLACE]: _PA_ s 120
-  [^AUTOREPLACEDPAs38ENDREPLACE]: _PA_ s 38
-  [^AUTOREPLACEDPAs121ENDREPLACE]: _PA_ s 121
+[^pa-s20]: _PA_ s 20.
+[^pa-s65]: _PA_ s 65.
+[^pa-ss67-68]: _PA_ ss 67, 68.
+[^pa-s54-reg42]: _PA_ ss 54(3), 55(1); _Patents Regulations 1991_ (Cth) regs 4.2(3), 4.3.
+[^pa-s97]: _PA_ s 97.
+[^pa-s51]: _PA_ ss 51, 224.
+[^pa-s44-reg315]: _PA_ s 44; _Patents Regulations 1991_ (Cth) reg 3.15.
+[^pr-reg13-4]: _Patents Regulations 1991_ (Cth) reg 13.4(1)(b).
+[^pa-s49-5]: _PA_ ss 49(5), 59.
+[^pa-s57]: _PA_ s 57.
+[^pa-s120]: _PA_ s 120.
+[^pa-s38]: _PA_ s 38.
+[^pa-s121]: _PA_ s 121.
+
+### Divisional Applications, Patents of Addition, Withdrawal, Lapsing, and Ceasing
+
+* **Divisional applications (ss 79B–79C)**: Before a complete application lapses, is refused, or is withdrawn (or within the prescribed period), an applicant may file a divisional application for an invention disclosed in the earlier parent specification (s 79B), inheriting the parent's priority date for matter enabled and supported by the parent disclosure—including where the divisional filing cures a best-method defect that rendered the parent invalid under s 40(2)(aa) (_The NOCO Company v Brown and Watson International Pty Ltd_ [2026] FCAFC 44). Under s 79C, a patentee of an innovation patent could file a divisional innovation patent after grant, subject to the 26 August 2021 phase-out cutoffs requiring both a parent patent date and claim priority dates before 26 August 2021 (ss 52(3), 101B(2)(ha), 101E(1)(a)(viiia)).
+* **Patents of addition (ss 80–84)**: An applicant or patentee of a main standard patent may apply for a patent of addition covering an improvement in or modification of the main invention (s 81), which cannot be granted before the main patent and runs for the unexpired term of the main patent (s 83). Patents of addition do not apply to innovation patents (s 80).
+* **Withdrawal, lapsing, and ceasing (ss 141–143)**: A non-PCT application may be voluntarily withdrawn in writing (requiring the Commissioner's consent if opposed under s 59) (s 141). An application lapses if examination is not requested within time, continuation fees are unpaid, or the application is not accepted within the prescribed acceptance period (s 142). Once granted, a patent ceases if renewal fees are not paid or prescribed documents are not filed (s 143).[^pa-div-add]
+
+[^pa-div-add]: _PA_ ss 52(3), 79B–79C, 80–84, 101B(2)(ha), 101E(1)(a)(viiia), 141–143; _Patents Regulations 1991_ (Cth) reg 6A.1; _The NOCO Company v Brown and Watson International Pty Ltd_ [2026] FCAFC 44.
 
 
 ## International Patents
@@ -570,8 +619,8 @@ In the case of _Norbert Steinhardt and Son Ltd v Meth_ Fullagar J stated:[^AUTOR
 
 ### Patent Protection Overseas
 
-If a patentee wants to extend the protection of their invention outside of Australia they have two choices: first to file patent applications in each country they seek protection within, or to file a single international application under the _Patent Cooperation Treaty_ (_PCT_). The _PCT_ is governed by the _World Intellectual Property Organisation_ (_WIPO_). The Paris Convention also assists in the filing of applications as it allows applications to be filed in many countries at about the same time. This overcomes the difficulties of novelty that occurs where there is a patent filed in another country prior to filing in Australia. In instances such as this, the Australian application would lack novelty due to disclosure of the patent in other countries. A Paris Convention application overcomes this by allowing later applications in Paris Convention Countries without destroying novelty.
+To obtain patent protection outside Australia, an applicant has two main pathways: filing separate national patent applications directly in each target country, or filing a single international application under the _Patent Cooperation Treaty_ (_PCT_), administered by the World Intellectual Property Organization (WIPO). Under the _Paris Convention for the Protection of Industrial Property_, an applicant who files a basic application in one contracting state may file corresponding applications in other Paris Convention countries within 12 months while claiming the original filing date as the priority date, preventing intervening disclosures from destroying novelty.
 
-The _PCT_ facilitates the filing of a patent application in a number of countries simultaneously, however the result is still multiple patent applications in multiple countries. A _PCT_ application is subject the examination processes and standards of each of the countries. The _PCT_ allows applicants to file one application for many countries. This is one single application, which split into multiple applications for each jurisdiction. Filing in this way may create a priority date. This can be used in conjunction with national applications. E.g. might file _PCT_ for inventions in 3 countries and a national application in Australia – Paris Convention makes this possible. The _PCT_ makes the process of applying for patents in multiple countries easier.
+A _PCT_ application streamlines multi-country filing through a single international phase, after which the application enters the 'national phase' in each designated jurisdiction where protection is sought. Each national-phase application is then examined and granted or refused under that jurisdiction's domestic patent law (noting that in Australia, under the _Intellectual Property Laws Amendment (PCT Translations and Other Measures) Regulations 2019_ (Cth), routine certificates of verification are no longer required for English translations of PCT specifications entering the Australian national phase). Applicants may combine _PCT_ filings with direct Paris Convention national filings depending on their commercial footprint.
 
-For more information see [WIPO Patent Cooperation Treaty Applicant’s Guide](http://www.wipo.int/pct/en/appguide/index.jsp)
+For more information see [WIPO Patent Cooperation Treaty Applicant’s Guide](https://www.wipo.int/en/web/pct-system/guide/index).
