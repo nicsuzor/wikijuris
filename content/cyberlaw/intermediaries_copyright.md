@@ -14,7 +14,7 @@ parent: Governing the Internet
 
 In this Chapter, we will focus on the liability of online intermediaries for the infringing acts of their users, principally intermediaries who provide software or services that facilitate copyright infringement. It explains the Australian position on copyright authorisation followed by the United States (US) position on intermediary liability. We will generally assume that there has been primary infringement by the users. You are not expected to know the general principles of copyright in detail, and you do not need to know the rules for establishing primary infringement. The Chapter also outlines intermediary liability for direct infringement.
 
-# Copyright Authorisation (the Australian Position)
+## Copyright Authorisation (the Australian Position)
 
 **Video Overview by [Kylie Pappalardo](https://www.youtube.com/watch?v=qIIVG11mF5s)**
 
@@ -71,7 +71,7 @@ This subsection was designed to codify the principles set out in Justice Gibbs�
 
 It is also useful to be aware of sections [39B and 112E](https://www.legislation.gov.au/C1968A00063/latest/text) of the _Copyright Act 1968_ (Cth). These are known as the 'mere conduit' provisions. They ensure that “A person (including a carrier or carriage service provider) who provides facilities for making, or facilitating the making of, a communication is not taken to have authorised any infringement of copyright ... merely because another person uses the facilities so provided to do something the right to do which is included in the copyright.” So, an important question for our purposes is when an online intermediary will be held to do more than 'merely' provide facilities.
 
-# The Digital Agenda Cases
+## The Digital Agenda Cases
 
 Two leading decisions applied s 101(1A) to online file sharing and hyperlink aggregation: _Universal Music Australia Pty Ltd v Sharman License Holdings Ltd_ [2005] FCA 1242 and _Cooper v Universal Music Australia Pty Ltd_ [2006] FCAFC 187; (2006) 237 ALR 714. We will consider these cases in turn:
 
@@ -119,7 +119,7 @@ The appellants attempted to rely on the s 112E qualification to s 101(1). Howeve
 
 </div>
 
-# The Intervening Years: BitTorrent
+## The Intervening Years: BitTorrent
 
 **Video Overview of BitTorrent by [Lindsay Mengel](https://www.youtube.com/watch?v=o2Lxvx8PzJ0)** *(Jordan Bell overview video unavailable)*
 
@@ -254,12 +254,12 @@ The Court would have allowed recovery of damages under (a) and (d). The Court re
 
 DBC failed to provide a letter limited to the heads of damage under (a) and (d) by the date set by the court, and consequently this action was terminated. The result was that DBC was not provided access to account holder details in this case.
 
-For preliminary discovery and pre-trial remedies in Australian copyright law, see also [Australian IP Law: Copyright Remedies](/ausip/copyrightremedies/).
+For preliminary discovery and pre-trial remedies in Australian copyright law, see also [Australian IP Law: Copyright Remedies](/ausip/copyrightremedies/), and for notice-and-takedown safe harbours and graduated-response schemes affecting ISPs, see [Copyright Safe Harbours](/cyberlaw/intermediaries_safe_harbours/) and [Graduated Response](/cyberlaw/graduated_response/).
 
 </div>
 
 
-# Intermediary Copyright Liability – The US Position
+## Intermediary Copyright Liability – The US Position
 
 **Video Overview of the US Position by [Kylie Pappalardo](https://www.youtube.com/watch?v=G-jD1WDw_34)**
 
@@ -366,13 +366,13 @@ The court set aside the summary judgment and remanded the case to trial. Grokste
 
 </div>
 
-# Direct Infringement by Intermediaries
+## Direct Infringement by Intermediaries
 
 **Video Overview by [Kylie Pappalardo](https://www.youtube.com/watch?v=Nr3Mjik4960)**
 
 As services on the internet evolve, we are increasingly facing a new type of copyright liability question. What happens when the intermediary performs the infringing act on behalf of users? For example, cloud computing services make copies of items that users upload in order to store them (think about Dropbox).
 
-Australian courts have been reluctant to extend fair dealing exceptions to intermediaries acting on behalf of users. The established case in this area is _De Garis v Neville Jeffress Pidler Pty Ltd_, and the question was examined in the digital environment in _Singtel Optus Pty Ltd v National Rugby League Investments Pty Ltd (No 2)_ [2012] FCA 34 (reversed on appeal in _National Rugby League Investments Pty Ltd v Singtel Optus Pty Ltd_ [2012] FCAFC 59).
+Australian courts have been reluctant to extend fair dealing exceptions to intermediaries acting on behalf of users. The established case in this area is _De Garis v Neville Jeffress Pidler Pty Ltd_, and the question was examined in the digital environment in _Singtel Optus Pty Ltd v National Rugby League Investments Pty Ltd (No 2)_ [2012] FCA 34 (reversed on appeal in _National Rugby League Investments Pty Ltd v Singtel Optus Pty Ltd_ [2012] FCAFC 59); for the fair dealing exceptions under Australian copyright law, see [Australian IP Law: Copyright Defences](/ausip/copyrightdefences/).
 
 Contrast the Australian position with that of the courts in Canada (below).
 
@@ -417,7 +417,7 @@ Relevant to the court’s finding was that the library had an access policy whic
 
 </div>
 
-# Recent developments
+## Recent developments
 
 ## European Copyright Directive: the 'link tax' (Article 15)
 

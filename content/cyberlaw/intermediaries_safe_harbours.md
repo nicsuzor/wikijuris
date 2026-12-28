@@ -17,7 +17,7 @@ parent: Governing the Internet
 
 ## Chapter Overview
 
-This Chapter provides a brief history of the development of safe harbour protections in the United States (US) and Australia. It then outlines the four main copyright safe harbours in Australia, which are in the _Copyright Act 1968_ (Cth) and only apply to Carriage Service Providers (CSPs) and certain cultural institutions and organisations assisting persons with a disability. In contrast, the US scheme applies more broadly to online service providers. The Chapter explains that each safe harbour has particular conditions, and that Australian safe harbours provide limited immunity for the eligible service providers. It concludes by outlining other Australian safe harbours and some US case law.
+This Chapter provides a brief history of the development of safe harbour protections in the United States (US) and Australia. It then outlines the four main copyright safe harbours in Australia, which are in the _Copyright Act 1968_ (Cth) and only apply to Carriage Service Providers (CSPs) and certain cultural institutions and organisations assisting persons with a disability. In contrast, the US scheme applies more broadly to online service providers. The Chapter explains that each safe harbour has particular conditions, and that Australian safe harbours provide limited immunity for the eligible service providers. It concludes by outlining other Australian safe harbours and some US case law. It also examines Australia's no-fault s 115A site-blocking and search-engine de-indexing injunctions, building on the authorisation framework in [Intermediary Liability for Copyright](/cyberlaw/intermediaries_copyright/).
 
 ## A Legislative Bargain
 
@@ -296,7 +296,7 @@ Section 235 of the _Online Safety Act 2021_ (Cth) provides that a law of a State
 
 This provision was formerly contained in Schedule 5, clause 91 of the _Broadcasting Services Act 1992_ (Cth).
 
-Although on its face the provision appears to protect intermediaries against liability for content available on their services that was provided by third parties, its application in practice is limited. Because protection under the provision depends largely on whether the intermediary has actual knowledge of the content, protection is lost once the intermediary is given notice of the content. Rights holders can therefore prevent intermediaries from relying on this clause by providing written notice before instituting legal action.
+Although on its face the provision appears to protect intermediaries against liability for content available on their services that was provided by third parties, its application in practice is limited. Because protection under the provision depends largely on whether the intermediary has actual knowledge of the content, protection is lost once the intermediary is given notice of the content. Rights holders can therefore prevent intermediaries from relying on this clause by providing written notice before instituting legal action. For how notice-based liability operates in defamation and online-safety regulation, see [Intermediary Liability for Defamation](/cyberlaw/intermediaries_defamation/) and [Office of the eSafety Commissioner](/cyberlaw/esafety_commission/).
 
 ## 'Mere Conduits': Sections 39B & 112E
 
@@ -308,7 +308,7 @@ While the wording may appear to offer a significant defence to ISPs, judicial in
 
 **Video Overview by Nic Suzor: [The Future of Notice and Takedown](https://www.youtube.com/watch?v=tNepvFX2J6w)**
 
-# Site blocking & De-indexing Orders: Section 115A of the Copyright Act
+## Site blocking & De-indexing Orders: Section 115A of the Copyright Act
 
 **Video Overview by [Kylie Pappalardo](https://www.youtube.com/watch?v=3hWe0YJ_hds)** 
   
@@ -374,6 +374,6 @@ Since s 115A commenced, the Federal Court has developed a substantial body of si
 
 ## Comparative Context
 
-The scheme is inspired by UK legislation that enables courts to enjoin ISPs to block certain websites. Similar schemes exist in other jurisdictions — although, notably, other jurisdictions have found that they are disproportionate. The lack of evidence that the schemes worked led the European Court of Justice to strike down website blocking in the Netherlands.[^AUTOREPLACEDREINvZIGGO2012translationprovidedbyhttppiratepartyorgaumediadocumentsECLI_NL_GHDHA_2014_88_ENG_Ziggo_v_BREINpdfAUTOREPLACED] An order requiring ISPs to block access to The Pirate Bay was overturned on appeal, and the court noted that rates of infringement had actually increased following the imposition of the block. The inference drawn by the court was that the measure could not have been proportionate, since it necessarily imposed a cost on freedom of speech for little ascertainable benefit.
+The scheme is inspired by UK legislation that enables courts to enjoin ISPs to block certain websites (for comparative UK trade mark website-blocking injunctions, see [Intermediary Liability for Trade Mark Infringement](/cyberlaw/intermediaries_tm/)). Similar schemes exist in other jurisdictions — although, notably, other jurisdictions have found that they are disproportionate. The lack of evidence that the schemes worked led the European Court of Justice to strike down website blocking in the Netherlands.[^AUTOREPLACEDREINvZIGGO2012translationprovidedbyhttppiratepartyorgaumediadocumentsECLI_NL_GHDHA_2014_88_ENG_Ziggo_v_BREINpdfAUTOREPLACED] An order requiring ISPs to block access to The Pirate Bay was overturned on appeal, and the court noted that rates of infringement had actually increased following the imposition of the block. The inference drawn by the court was that the measure could not have been proportionate, since it necessarily imposed a cost on freedom of speech for little ascertainable benefit.
 
 [^AUTOREPLACEDREINvZIGGO2012translationprovidedbyhttppiratepartyorgaumediadocumentsECLI_NL_GHDHA_2014_88_ENG_Ziggo_v_BREINpdfAUTOREPLACED]: _BREIN v Ziggo_ (2012), translation provided by <https://pirateparty.org.au/media/documents/ECLI_NL_GHDHA_2014_88_ENG_Ziggo_v_BREIN.pdf>.
