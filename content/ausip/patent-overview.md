@@ -26,7 +26,7 @@ A patent is a legally enforceable right in a new and useful invention, product o
 
 ## What is a Patent?
 
-Patents are governed by the _Patents Act 1990_ (Cth) (_PA_). A patent is a grant by the Crown (the Commonwealth government), which gives the patentee the exclusive rights, during the term of the patent, to exploit the invention and to authorise another person to exploit the invention.[^pa13] Under Schedule 1, 'exploit' includes: in relation to a product, making, hiring, selling or otherwise disposing of the product, offering to do any of those things, using or importing it, or keeping it for any of those purposes; and in relation to a method or process, using the method or process or doing any of those product acts in respect of a product resulting from that use. These exclusive rights apply throughout the patent area (Australia and the Australian continental shelf) for the duration of the patent. The period of protection provided by the patent depends on the type of patent.
+Under the _PA_, a patent is a grant by the Crown (the Commonwealth government), which gives the patentee the exclusive rights, during the term of the patent, to exploit the invention and to authorise another person to exploit the invention.[^pa13] Under Schedule 1, 'exploit' includes: in relation to a product, making, hiring, selling or otherwise disposing of the product, offering to do any of those things, using or importing it, or keeping it for any of those purposes; and in relation to a method or process, using the method or process or doing any of those product acts in respect of a product resulting from that use. These exclusive rights apply throughout the patent area (Australia and the Australian continental shelf) for the duration of the patent. The period of protection provided by the patent depends on the type of patent.
 
 [^pa13]: _Patents Act 1990_ (Cth) s 13(1), sch 1 (definitions of 'exploit' and 'patent area').
 
@@ -45,11 +45,11 @@ IP Australia administers the patent system under the _PA_, including maintaining
 
 ## Examples of Granted Patents
 
-There are many famous and notable products which were granted patents. These products include:
+Notable inventions that have been the subject of patents include:
 
-* Ball point pen;
+* Ballpoint pen;
 * Victa lawn mower;
-* Computer software;
+* Computer-implemented inventions (where the claimed invention satisfies the manner-of-manufacture requirement discussed in [Patent Registration](/ausip/patent-registration/));
 * Synthetic genes (though in [_D'Arcy v Myriad Genetics Inc_ [2015] HCA 35](https://www.hcourt.gov.au/sites/default/files/eresources/2015/HCA/35.pdf); (2015) 258 CLR 334, the High Court held that claims to isolated naturally occurring nucleic acid sequences are not a patentable manner of manufacture);[^myriad_ov]
 * Orbital engine;
 * Cochlear's Bionic Ear;
@@ -61,15 +61,15 @@ Annotated drawings often form part of patents.
 
 # Kinds of Patents & Duration
 
-Australian patent law historically provided for two types of patents: a **standard patent** and an **innovation patent**. Standard patents remain available, whereas new innovation patents were phased out from 26 August 2021 under s 52(3) of the _PA_ (inserted by the _Intellectual Property Laws Amendment (Productivity Commission Response Part 2 and Other Measures) Act 2020_ (Cth) Schedule 1 Part 2).[^pa52_3] No new innovation patent application with a patent date on or after 26 August 2021 can be accepted, though existing grants—together with valid divisional or converted applications derived from parent filings dated before 26 August 2021—continue for their eight-year maximum term, expiring at the latest on 25 August 2029.
+Australian patent law historically provided for two types of patents: a **standard patent** and an **innovation patent**. Standard patents remain available, whereas new innovation patents were phased out from 26 August 2021 under s 52(3) of the _PA_ (inserted by the _Intellectual Property Laws Amendment (Productivity Commission Response Part 2 and Other Measures) Act 2020_ (Cth) Schedule 1 Part 2).[^pa52_3] No innovation patent can be granted on an application with a patent date on or after 26 August 2021 (s 52(3)), and any divisional or converted innovation patent derived from an earlier parent application can pass substantive examination and certification only if every claim in its complete specification also has a priority date before 26 August 2021 (ss 101B(2)(ha), 101E(1)(a)(viiia)). Existing pre-cutoff grants continue for their eight-year maximum term, expiring at the latest on 25 August 2029.
 
-[^pa52_3]: _Patents Act 1990_ (Cth) s 52(3); _Intellectual Property Laws Amendment (Productivity Commission Response Part 2 and Other Measures) Act 2020_ (Cth) sch 1 pt 2.
+[^pa52_3]: _Patents Act 1990_ (Cth) ss 52(3), 101B(2)(ha), 101E(1)(a)(viiia); _Intellectual Property Laws Amendment (Productivity Commission Response Part 2 and Other Measures) Act 2020_ (Cth) sch 1 pt 2.
 
 ## Standard Patents
-A standard patent requires an inventive step.
-An inventive step means that the invention is not an obvious thing to do for someone with knowledge and experience in the technological field of the invention. The invention must differ from existing technology.
-A standard patent will only be granted after a period of examination to ensure the patent meets the legislative requirements (ss 44–45, 61), including preliminary search and opinion powers (s 43A) and power to revoke acceptance prior to grant (s 50A). This process can take from six months to several years depending on the technology and examination requests.
-The period of protection afforded by a standard patent is 20 years from the date of the patent (or up to 25 years for eligible pharmaceutical patents).[^pa67]
+
+A standard patent requires an inventive step, meaning that the invention is not obvious to a person skilled in the relevant technological field and differs from existing technology.
+
+A standard patent is granted only after substantive examination confirms that the application meets the legislative requirements (ss 44–45, 61), subject to preliminary search and opinion powers (s 43A) and the Commissioner's power to revoke acceptance prior to grant (s 50A). Examination can take from six months to several years depending on the technology and examination requests. The period of protection afforded by a standard patent is 20 years from the date of the patent (or up to 25 years for eligible pharmaceutical patents).[^pa67]
 
 [^pa67]: _Patents Act 1990_ (Cth) s 67.
 
@@ -83,23 +83,30 @@ An extension of up to five years can be sought for eligible pharmaceutical paten
 
 Not all pharmaceutical patents qualify for an extension, and the extension is not automatically five years. Under s 77, the extension equals the period from the date of the patent to the earliest first regulatory approval date reduced (not below zero) by five years, capped at a maximum extension of five years.[^pa77] Four statutory conditions under s 70(2)–(4) must be satisfied:
 
-1. Either (a) one or more pharmaceutical substances per se must in substance be disclosed in the complete specification and in substance fall within the scope of the claim or claims, or (b) one or more pharmaceutical substances produced by a process involving the use of recombinant DNA technology must in substance be disclosed and fall within the claim or claims.[^pa70_2] A pharmaceutical substance per se must be unqualified by process, temporal, or environmental components.[^LTS] In [_Otsuka Pharmaceutical Co Ltd v Sun Pharma ANZ Pty Ltd_ [2026] HCA 49](https://www.hcourt.gov.au/sites/default/files/eresources/2026-12-10/HCA/Otsuka%20Pharmaceutical%20Co%20Ltd%20v%20Sun%20Pharma%20ANZ%20Pty%20Ltd%20%28S20-2026%29%20%5B2026%5D%20HCA%2049.pdf), the High Court unanimously held that a pharmaceutical formulation combining an active pharmaceutical ingredient with inert excipients is not a 'pharmaceutical substance' or a 'pharmaceutical substance per se' under s 70(2)(a), because inert excipients lack therapeutic use and physiological interaction.[^otsuka_hca]
+1. Either (a) one or more pharmaceutical substances per se must in substance be disclosed in the complete specification and in substance fall within the scope of the claim or claims, or (b) one or more pharmaceutical substances produced by a process involving the use of recombinant DNA technology must in substance be disclosed and fall within the claim or claims.[^pa70_2] A pharmaceutical substance per se must be unqualified by process, temporal, or environmental components.[^LTS] Swiss-style method-of-manufacture claims are neither claims to a pharmaceutical substance per se nor claims to a substance produced by a process involving recombinant DNA technology, and are therefore ineligible for a patent term extension under s 70(2).[^abbvie] In [_Otsuka Pharmaceutical Co Ltd v Sun Pharma ANZ Pty Ltd_ [2026] HCA 49](https://www.hcourt.gov.au/sites/default/files/eresources/2026-12-10/HCA/Otsuka%20Pharmaceutical%20Co%20Ltd%20v%20Sun%20Pharma%20ANZ%20Pty%20Ltd%20%28S20-2026%29%20%5B2026%5D%20HCA%2049.pdf), the High Court unanimously affirmed the Full Federal Court and held that a pharmaceutical formulation combining an active pharmaceutical ingredient with inert excipients is neither a 'pharmaceutical substance' nor a 'pharmaceutical substance per se' under s 70(2)(a), because inert excipients lack therapeutic use and physiological interaction.[^otsuka_hca]
 
 [^pa70_2]: _Patents Act 1990_ (Cth) s 70(2)(a)–(b).
 [^LTS]: _LTS Lohmann Therapie-Systeme GmbH & Co KG_ [[2002] APO 12](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/APO/2002/12.html).
-[^otsuka_hca]: _Otsuka Pharmaceutical Co Ltd v Sun Pharma ANZ Pty Ltd_ [2026] HCA 49, [70] (Gageler CJ and Jagot J), [136] (Gordon, Edelman and Steward JJ).
+[^abbvie]: _Commissioner of Patents v AbbVie Biotechnology Ltd_ [2017] FCAFC 129; (2017) 253 FCR 436.
+[^otsuka_hca]: _Otsuka Pharmaceutical Co Ltd v Sun Pharma ANZ Pty Ltd_ [2026] HCA 49, [70] (Gageler CJ and Jagot J), [136] (Gordon, Edelman and Steward JJ), affirming _Otsuka Pharmaceutical Co Ltd v Sun Pharma ANZ Pty Ltd_ [2025] FCAFC 161; (2025) 313 FCR 1.
 
-2. Goods containing, or consisting of, at least one of those substances must be included in the Australian Register of Therapeutic Goods (ARTG).[^pa70_3a] A substance can be included in the ARTG if it is included in some way. The substance does not have to be explicitly named as an active ingredient to be considered 'included' and can be an impurity, which has been noted. Under s 70(5A) (inserted by the _Intellectual Property Laws Amendment Act 2015_ (Cth)), an ARTG inclusion sought solely for exporting goods to address a public health problem in an eligible importing country under Part 3 Chapter 12 is disregarded when determining the first regulatory approval date.[^pa70_5a]
+2. Goods containing, or consisting of, at least one of those substances must be included in the Australian Register of Therapeutic Goods (ARTG).[^pa70_3a] A claimed pharmaceutical substance satisfies s 70(3)(a) where it is demonstrated to be contained within ARTG-registered goods even if it is not listed as a named active ingredient—such as an active metabolite or minor impurity[^merck_arrow]—or where the registered goods contain a solvate form incorporating the claimed base compound.[^pharmacor] Under s 70(5A) (inserted by the _Intellectual Property Laws Amendment Act 2015_ (Cth)), an ARTG inclusion sought solely for exporting goods to address a public health problem in an eligible importing country under Part 3 of Chapter 12 is disregarded when determining the first regulatory approval date.[^pa70_5a]
 
 3. The period beginning on the date of the patent and ending on the first regulatory approval date for the substance must be **at least 5 years**.[^pa70_3b]
 
 4. The term of the patent must not have been previously extended under Part 3 of Chapter 6.[^pa70_4]
 
+For the purposes of ss 70(3) and 77, the relevant earliest 'first regulatory approval date' is determined across all goods on the ARTG containing any pharmaceutical substance in substance disclosed and claimed in the patent—including an earlier product registered by an unrelated third-party competitor,[^ono] or an earlier-approved substance where the patent claims multiple pharmaceutical substances with different ARTG registration dates (which results in a zero extension if the earlier substance was approved less than five years after the date of the patent).[^msd_sandoz]
+
 [^pa77]: _Patents Act 1990_ (Cth) s 77(1)–(2).
 [^pa70_3a]: _Patents Act 1990_ (Cth) s 70(3)(a).
+[^merck_arrow]: _Merck & Co Inc v Arrow Pharmaceuticals Ltd_ [2003] FCA 1344; (2003) 59 IPR 226.
+[^pharmacor]: _AstraZeneca AB v Pharmacor Pty Ltd (No 5)_ [2026] FCA 1818; IP Australia, [_Patent Manual of Practice and Procedure_](https://manuals.ipaustralia.gov.au/patent/7.12.1.7-included-in-the-goods), s 7.12.1.7 ('Included in the Goods', 18 December 2026).
 [^pa70_5a]: _Patents Act 1990_ (Cth) s 70(5A); _Intellectual Property Laws Amendment Act 2015_ (Cth) sch 1.
 [^pa70_3b]: _Patents Act 1990_ (Cth) s 70(3)(b).
 [^pa70_4]: _Patents Act 1990_ (Cth) s 70(4).
+[^ono]: _Commissioner of Patents v Ono Pharmaceutical Co Ltd_ [2022] FCAFC 39; (2022) 291 FCR 1.
+[^msd_sandoz]: _Merck Sharp & Dohme Corp v Sandoz Pty Ltd_ [2022] FCAFC 40; (2022) 291 FCR 26.
 
 There are specific limits on the patentee's exclusive rights during the extended term of the patent. Under s 78, the patent is not infringed if a person exploits the pharmaceutical substance for a purpose other than therapeutic use (s 78(a)), or if a person exploits any form of the invention other than the pharmaceutical substance per se or recombinant-DNA pharmaceutical substance (s 78(b)).[^pa78]
 
@@ -111,14 +118,15 @@ There are specific limits on the patentee's exclusive rights during the extended
 
 ## Innovation Patents
 
-Innovation patents have been phased out under s 52(3) of the _PA_ (inserted by the _Intellectual Property Laws Amendment (Productivity Commission Response Part 2 and Other Measures) Act 2020_ (Cth)), which prevents the grant of any innovation patent with a patent date on or after 26 August 2021. While new innovation patents cannot be filed, pre-cutoff grants—together with divisional or converted applications filed from an earlier parent or standard application dated before 26 August 2021—continue until expiry on or before 25 August 2029.
+Innovation patents have been phased out under s 52(3) of the _PA_ (inserted by the _Intellectual Property Laws Amendment (Productivity Commission Response Part 2 and Other Measures) Act 2020_ (Cth) Schedule 1 Part 2), which prevents the grant of any innovation patent with a patent date on or after 26 August 2021. While new standalone innovation patents cannot be filed, pre-cutoff grants—together with divisional or converted innovation patents derived from an earlier parent or standard application dated before 26 August 2021 whose claims each carry a priority date before 26 August 2021 (ss 101B(2)(ha), 101E(1)(a)(viiia))—continue until expiry on or before 25 August 2029.
 
-An innovation patent was suitable for inventions of incremental advancement with a short market life. An innovation patent required an innovative step, which involved a lesser threshold than the inventive step required for a standard patent. An innovative step is one where the invention differs from existing technology in a way that makes a substantial contribution to the working of the invention.
+An innovation patent was designed for incremental advances with a short commercial life. It required an innovative step, a lower threshold than the inventive step required for a standard patent: an invention involves an innovative step unless its variations from the prior art make no substantial contribution to the working of the invention.
 
-The maximum duration of an innovation patent is eight years from the date of the patent.[^PA68] Innovation patents were granted rapidly after passing a formalities check under s 52 of the _PA_, without substantive examination before grant, although an innovation patent cannot be enforced in infringement proceedings unless it has undergone substantive examination and been certified under ss 101E and 120(1A).[^pa_innov_enf]
+The maximum duration of an innovation patent is eight years from the date of the patent.[^PA68] Innovation patents were granted rapidly after passing a formalities check under s 52 of the _PA_, without substantive examination before grant, although an innovation patent cannot be enforced in infringement proceedings unless it has undergone substantive examination and been certified under ss 101E and 120(1A).[^pa_innov_enf] Furthermore, pecuniary remedies for infringement of a certified innovation patent run only from the date the innovation patent was granted, not from an earlier filing or publication date.[^coretell]
 
 [^PA68]: _Patents Act 1990_ (Cth) s 68.
-[^pa_innov_enf]: _Patents Act 1990_ (Cth) ss 52, 101E, 120(1A).
+[^pa_innov_enf]: _Patents Act 1990_ (Cth) ss 52, 101B(2)(ha), 101E, 120(1A).
+[^coretell]: _Coretell Pty Ltd v Australian Mud Company Pty Ltd_ [2017] FCAFC 54; (2017) 250 FCR 155.
 
 **Video overview by Maddison D on [The Difference Between a Standard Patent and an Innovation Patent](https://www.youtube.com/watch?v=G77xPOYJZng).**
 
@@ -128,7 +136,7 @@ For current official guidance on patent types, see [IP Australia's overview of p
 
 | Feature | Standard Patent | Innovation Patent (Phased Out 26 August 2021) |
 | :--- | :--- | :--- |
-| Availability | Available for new applications (PA s 29). | Closed to new filings with a patent date on or after 26 August 2021 (PA s 52(3)), except divisionals or conversions from earlier applications. |
+| Availability | Available for new applications (PA s 29). | Closed to new filings with a patent date on or after 26 August 2021 (PA s 52(3)); divisional or converted filings also require every claim to have a priority date before 26 August 2021 (ss 101B(2)(ha), 101E(1)(a)(viiia)). |
 | Threshold requirement | New, useful, and involves an inventive step (PA s 18(1)). | New, useful, and involves an innovative step (PA s 18(1A)). |
 | Claims and contents | Title, description, any number of claims, drawings (if applicable), and abstract. | Title, description, up to five claims, drawings (if applicable), and abstract (PA s 40(2)(c)). |
 | Grant requirement | Granted after substantive examination shows compliance with the _PA_ (ss 44–45, 61). | Granted after passing a formalities check (PA s 52). |
@@ -141,17 +149,15 @@ Duration of protection for both types of patents is measured from the date of th
 [^pa65]: _Patents Act 1990_ (Cth) s 65.
 
 
-### Rationale of the Patent System ###
+### Rationale of the Patent System
 
-It is usually accepted that there are two main goals of the patent system. First, to encourage innovation: patents enable inventors a period of monopoly in which to exploit their invention and recoup their costs. This is not a reward for an inventor’s natural rights, but rather so that the public may ultimately benefit from the technological advancement that invention brings. Exclusivity is, in this sense, a necessary evil - it restricts the use of new inventions in order to encourage them.
+It is generally accepted that the patent system serves two main goals. First, it encourages innovation: patents give inventors a limited period of exclusivity in which to exploit their invention and recoup research and development costs. This is not a reward for an inventor's natural rights, but a statutory bargain designed so that the public ultimately benefits from technological advancement. Exclusivity, in this sense, restricts the unauthorised use of new inventions in the short term in order to encourage their creation.
 
-The second goal of the patent system is to disseminate new knowledge. Inventors are encouraged, through a statutory monopoly, to publish a full description of their new inventions and explain, in the patent specification, exactly how it works. The patent system is designed so that the incentive to publish (and gain protection) is greater than the inventor's incentive to keep new inventions secret.
+The second goal of the patent system is to disseminate new knowledge. Inventors are encouraged, in exchange for a time-limited statutory monopoly, to publish a full description of their new inventions and explain in the patent specification how to perform them. The patent system is designed so that the incentive to publish and obtain statutory protection outweighs the incentive to keep new inventions secret.
 
 **Video overview by Brandon Vagnini on [The Goals of The Patent System](https://www.youtube.com/watch?v=G2qWEp0hsyc).**
 
-
-
-### Overview of Patent Law ###
+### Overview of Patent Law
 
 The object of patent law, now articulated in s 2A of the _PA_, is to promote economic wellbeing through technological innovation and the transfer and dissemination of technology, balancing over time the interests of producers, owners, users, and the public. For an invention to be patentable, the following elements must be met:
 
@@ -160,31 +166,29 @@ The object of patent law, now articulated in s 2A of the _PA_, is to promote eco
 * Specific practical application
 * Not an excluded category of subject matter
 * Novel (not publicly available)
-* Inventive step (for standard patents) - not obvious to a person skilled in the art
-* Innovative step (which applied for the now phased-out innovation patents) - makes a substantial contribution to the working of an invention, according to a person skilled in the art
-* Useful - must work according to specification (does not require commercial viability)
-* No secret use - i.e. no commercial use of the invention, although testing is allowed.
-* Invention must be disclosed in the patent application.
+* Inventive step (for standard patents) — not obvious to a person skilled in the art
+* Innovative step (which applied for the now phased-out innovation patents) — makes a substantial contribution to the working of the invention, according to a person skilled in the art
+* Useful — must work according to the specification (does not require commercial viability)
+* No secret use — no disqualifying pre-priority commercial use of the invention (subject to reasonable trial and grace-period exceptions)
+* Adequate disclosure and claim support in the patent specification.
 
-Patent law seeks to achieve a balance between the private right to exploit an invention (an incentive granted by the State so that the public can benefit from new inventions), with the public benefit of adding to the store of public knowledge and increasing public access to new products and processes.
+Patent law seeks to balance the private right to exploit an invention (an incentive granted by the State so that the public can benefit from new inventions) against the public benefit of adding to the store of public knowledge and promoting access to new products and processes.
 
-### Origins of Patent Law ###
+### Origins of Patent Law
 
+Patents were systematically granted in Venice from 1450, where the Republic issued a decree requiring new and inventive devices to be communicated to the state in order to obtain legal protection against imitators. King Henry II of France introduced the practice of publishing the description of an invention in a patent in 1555. Patents were granted by the monarchy and by other institutions such as the _Maison du Roi_ and the Parlement of Paris, with novelty examined by the French Academy of Sciences.
 
-Patents were systematically granted in Venice from 1450, where they issued a decree by which new and inventive devices had to be communicated to the Republic in order to obtain legal protection against potential infringers. King Henry II of France introduced the concept of publishing the description of an invention in a patent in 1555. Patents were granted by the monarchy and by others institutions like the "Maison du Roi" and the Parliament of Paris. The novelty of the invention was examined by the French Academy of Sciences.
+By the 16th century, the English Crown habitually granted letters patent for monopolies to favoured persons or those prepared to pay for them. This prerogative power was used to raise Crown revenue and was widely abused through grants over everyday commodities such as salt. Consequently, the English courts began to limit the circumstances in which monopolies could validly be granted.
 
-By the 16th century, the English Crown would habitually grant letters patent for monopolies to favoured persons (or people who were prepared to pay for them). This power was used to raise money for the Crown, and was widely abused, as the Crown granted patents in respect of all sorts of common goods (salt, for example).  Consequently, the Court began to limit the circumstances in which they could be granted.
+### Statute of Monopolies
 
-### Statute of Monopolies ###
-
-
-After public outcry, James I of England was forced to revoke all existing monopolies and declare that they were only to be used for "projects of new invention".  This was incorporated into the Statute of Monopolies in which Parliament restricted the Crown's power explicitly so that the King could only issue letters patent to the inventors or introducers of original inventions for a fixed number of years. According to  s6 of the _Statute of Monopolies_,  all existing monopolies and dispensations were voided with the exception of:
+After public outcry, James I of England was forced to revoke existing monopolies and declare that grants would be confined to 'projects of new invention'. Parliament codified this restriction in the _Statute of Monopolies 1623_, limiting the Crown's power so that letters patent could issue only for new manufactures for a fixed term. Under s 6 of the _Statute of Monopolies_, all existing monopolies and dispensations were declared void, subject to an exception for:
 
 > ...the sole working or making of any manner of new manufactures within this realm to the true and first inventor and inventors of such manufactures which others at the time of making such letters patent and grants shall not use...
 
-The _Statute of Monopolies_ voided monopolies on the principle that monopolies are generally anti-competitive. The main exception to this principle is that sometimes monopolies are required in order to encourage new inventions or products. So while the _Statute of Monopolies_ declared that all monopolies were void, s 6 specifically excluded any patent or grant of privilege that was limited in duration (14 years, the duration of two periods of apprenticeship), covered any new manner of manufacture (new product or process), was territorially limited, and was granted to the 'true and first inventor' (historically encompassing introducers of foreign inventions into the realm as well as originators, unlike modern Australian law under _PA_ s 15). Section 6 imposed further restrictions that the patent granted could not be contrary to law, nor mischievous to the State by raising prices of commodities at home, or hurt of trade, or 'generally inconvenient'.
+The _Statute of Monopolies_ voided monopolies on the principle that monopolies are generally anti-competitive, while recognising a targeted exception where temporary exclusivity is warranted to encourage new inventions. Section 6 therefore preserved grants of privilege that were limited in duration (14 years, equivalent to two periods of apprenticeship), covered a manner of new manufacture (a new product or process), were territorially limited, and were granted to the 'true and first inventor' (historically encompassing introducers of foreign inventions into the realm as well as originators, unlike modern Australian law under _PA_ s 15). Section 6 imposed further provisos that a grant could not be contrary to law, nor mischievous to the State by raising prices of commodities at home, or hurt of trade, or 'generally inconvenient'.
 
-The Statute of Monopolies became the foundation for later developments in patent law in England and elsewhere. The English patent system evolved from its early medieval origins into the first modern patent system that recognised intellectual property in order to stimulate invention; this was one of the crucial legal foundations upon which the Industrial Revolution could emerge and flourish.
+The _Statute of Monopolies_ became the foundation for modern patent law in England and throughout the common-law world, establishing an early statutory framework for stimulating technical invention during the emergence of the Industrial Revolution.
 
 ### Development of Patent Law in Australia
 
