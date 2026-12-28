@@ -17,7 +17,7 @@ grand_parent: Australian IP Law
 1. Table of Contents
 {:toc}
 
-Copyright law does not permit unauthorized use of copyrighted works. However, owners of copyright do not get total control over how their works can be reused. There are exceptions to copyright infringement that are designed to promote education, critique, and creativity. Under Australian law, the use of copyrighted material without the permission of the owner is permitted if it falls within one of the statutory fair dealing exceptions or another specific statutory exception.
+Copyright law does not permit unauthorised use of copyrighted works. However, owners of copyright do not get total control over how their works can be reused. There are exceptions to copyright infringement that are designed to promote education, critique, and creativity. Under Australian law, the use of copyrighted material without the permission of the owner is permitted if it falls within one of the statutory fair dealing exceptions or another specific statutory exception.
 
 To fall within a fair dealing exception, the dealing must be fair and must be for one of the following statutory purposes:
 
@@ -46,7 +46,7 @@ Statutory exceptions include:
 
 * Specific royalty-free exceptions.
 
-* Statutory licenses.
+* Statutory licences.
 
 Each of these will be discussed below.
 
@@ -73,7 +73,7 @@ The fair dealing provisions intend to mark out areas of free use of copyright ma
 
 ## What is 'Fair'?
 
-‘Fairness’ will be depend on the circumstances and context of the use - there is no set rule for what makes a use fair. However, you should consider your use holistically, and particularly consider:
+‘Fairness’ depends on the circumstances and context of the use—there is no set rule for what makes a use fair. However, you should consider your use holistically, and particularly consider:
 
 * How much of the existing work are you copying?
 * How is your use likely to impact the market for the original work? (Are consumers likely to purchase your product instead of the original?)
@@ -87,7 +87,7 @@ A use will not be unfair simply because you might have been able to get a licenc
 
 There is no hard and fast rule for how much copying or use is too much under the fair dealing exceptions.
 
-How much of the original work you use may be relevant to fairness, but this depends of the context and the type of work you are using. It is far more reasonable to use the whole of an artistic work, like a picture, for example, than it is to use the whole of a literary work, like a book.
+How much of the original work you use may be relevant to fairness, but this depends on the context and the type of work you are using. It is far more reasonable to use the whole of an artistic work, like a picture, for example, than it is to use the whole of a literary work, like a book.
 
 <div markdown="block" class="box tip">
 
@@ -99,7 +99,7 @@ It is also important to know that the fair dealing for research or study operate
 
 </div>
 
-### Does “fair use” and “fair dealing” mean the same thing?
+### Do “fair use” and “fair dealing” mean the same thing?
 
 No, they are **NOT** the same. “Fair use” is a concept under the laws of the United States whereas the Australian law only recognises “fair dealing”. These are different concepts, with different scope and application.
 
@@ -126,6 +126,8 @@ In determining whether a dealing is for the purpose of "research or study", the 
 
 Held, the purpose of the respondent’s press clipping service was not to conduct research, even though research may have been the purpose of its customers.
 </div>
+
+Similarly, in _Haines v Copyright Agency Ltd_ [1982] FCA 128; (1982) 64 FLR 184, the Full Federal Court confirmed that fair dealing for research or study under s 40 requires the copying to be undertaken for the copier's own research or study rather than institutional copying by teachers or schools for student use (which is instead regulated by the educational statutory licence in Part IVA Division 4).
 
 Several non-exclusive factors may be taken into account in determining whether a dealing for research or study purposes is fair.  
 
@@ -215,6 +217,8 @@ In the Full Court's decision of [TCN Channel Nine Pty Ltd v Network Ten Ltd](htt
 "[I]s the program incorporating the infringing material a genuine piece of criticism or review, or is it something else, such as an attempt to dress up the infringement of another’s copyright in the guise of criticism, and so profit unfairly from another’s work? As Lord Denning said in Hubbard v Vosper [1972] 2 QB 84 at 93, ‘it is not fair dealing for a rival in the trade to take copyright material and use it for its own  benefit’".
 </div>
 
+Courts assess whether a dealing is genuinely for criticism or review objectively in light of the surrounding circumstances, scrutinising uses deployed in rival commercial competition (_Thompson v Eagle Boys Dial-a-Pizza Pty Ltd_ [2001] FCA 741).
+
 ### Reporting of the News
 
 Copyright in a Pt III work or adaptation or a Pt IV audio-visual item is not infringed if it is dealt with for the purpose of, or associated with, the reporting of news in the following:[^AUTOREPLACEDCAss42and103BENDREPLACE]
@@ -228,14 +232,14 @@ Copyright in a Pt III work or adaptation or a Pt IV audio-visual item is not inf
 
 * in a cinematograph film.
 
-This section pertains to music incidentally recorded in the course of reporting news by means of broadcast or film, but does not extend to music added to the soundtrack which does not form part of the news being reported[^AUTOREPLACEDCAs422ENDREPLACE]
+This section pertains to music incidentally recorded in the course of reporting news by means of broadcast or film, but does not extend to music added to the soundtrack which does not form part of the news being reported.[^AUTOREPLACEDCAs422ENDREPLACE]
 
 
 [^AUTOREPLACEDCAs422ENDREPLACE]: _CA_ s 42(2)
 
 The fact that news coverage is interesting or may even be entertaining does not negate the fact that it is news, even though it may sometimes be difficult to draw a distinction between news and entertainment.
 
-News reported with humour may still fall within the ambit of the fair dealing provisions.[^AUTOREPLACEDTCNChannelNinePtyLtdvNetworkTenLtd200255IPR112at66perContiJandat98perHelyJENDREPLACE]
+News reported with humour may still fall within the ambit of the fair dealing provisions.[^AUTOREPLACEDTCNChannelNinePtyLtdvNetworkTenLtd200255IPR112at66perContiJandat98perHelyJENDREPLACE] By contrast, a commercial media-monitoring service supplying article abstracts to paying subscribers does not engage in fair dealing for reporting news under s 42, even where newspaper headlines (which generally lack independent copyright subsistence) and author bylines are reproduced to identify the underlying articles (_Fairfax Media Publications Pty Ltd v Reed International Books Australia Pty Ltd_ [2010] FCA 984).
 
 
 [^AUTOREPLACEDTCNChannelNinePtyLtdvNetworkTenLtd200255IPR112at66perContiJandat98perHelyJENDREPLACE]: _TCN Channel Nine Pty Ltd v Network Ten Ltd_ [[2001] FCA 108](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2001/108.html) at [66] per Conti J; _TCN Channel Nine Pty Ltd v Network Ten Pty Ltd_ [[2002] FCAFC 146](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCAFC/2002/146.html); (2002) 55 IPR 112 at [98] per Hely J
@@ -280,12 +284,12 @@ The provisions of the _Act_ apply where a person or organisation can demonstrate
 
 Defences relating to parody or caricature can be found in other jurisdictions, including the United States (under fair use) and the United Kingdom (fair dealing for caricature, parody or pastiche under [_Copyright, Designs and Patents Act 1988_ (UK) s 30A](https://www.legislation.gov.uk/ukpga/1988/48/section/30A)).
 
-The case of [_TCN Channel Nine Pty Ltd v Network Ten Ltd_ (_Panel case_)](https://www.hcourt.gov.au/sites/default/files/eresources/2004/HCA/14.pdf)[^AUTOREPLACEDTCNChannelNinePtyLtdvNetworkTenLtd2001FCA108NetworkTenPtyLtdvTCNChannelNinePtyLtd2004218CLR273ENDREPLACE] involved parody and satire, however, the case was finalised before defence was introduced in Australian law. Whether this defence would have made a difference is a point of debate.
+The case of [_TCN Channel Nine Pty Ltd v Network Ten Ltd_ (_Panel case_)](https://www.hcourt.gov.au/sites/default/files/eresources/2004/HCA/14.pdf)[^AUTOREPLACEDTCNChannelNinePtyLtdvNetworkTenLtd2001FCA108NetworkTenPtyLtdvTCNChannelNinePtyLtd2004218CLR273ENDREPLACE] involved parody and satire; however, the case was finalised before the defence was introduced in Australian law. Whether this defence would have made a difference is a point of debate.
 
 [^AUTOREPLACEDTCNChannelNinePtyLtdvNetworkTenLtd2001FCA108NetworkTenPtyLtdvTCNChannelNinePtyLtd2004218CLR273ENDREPLACE]: TCN Channel Nine Pty Ltd v Network Ten Ltd [2001] FCA 108; Network Ten Pty Ltd v TCN Channel Nine Pty Ltd (2004) 218 CLR 273
 
 
-Historically parody and satire has been accommodated within copyright law to some degree by:
+Historically, parody and satire were accommodated within copyright law to some degree by:
 
 * The definition of "substantial part": *Joy Music v Sunday Pictorial Newspapers*;[^AUTOREPLACED19601AllER703ENDREPLACE] *AGL Sydney v Shortland County Council*;[^AUTOREPLACED198917IPR99ENDREPLACE] *TCN Channel Nine Pty Ltd v Network Ten*.[^AUTOREPLACED2001108FCR235ENDREPLACE]
 
@@ -310,11 +314,23 @@ Historically parody and satire has been accommodated within copyright law to som
 [^ThePanelNews]:  (2001) 108 FCR 235 at [66] per Conti J
 
 
-#### What is the likely scope of the parody and satire exception?
+#### Scope of the parody and satire exception
 
-The US courts, in interpreting fair use, have traditionally made a distinction between parody and satire: Parody involves some degree of criticism on the subject-matter or author; whereas satire is more directed towards an unrelated target or society at large.
+Australian Federal Court decisions in 2021 clarified how s 41A applies to political and advocacy campaigns:
 
-Parody is generally more likely to be considered fair use.
+{: .example }
+> **_Universal Music Publishing Pty Ltd v Palmer (No 2)_ [2021] FCA 434**
+>
+> During a federal election campaign, political advertisements incorporated an unauthorised re-recorded adaptation of Twisted Sister's song _'We're Not Gonna Take It'_ with altered political lyrics. The Federal Court rejected a s 41A fair dealing defence, finding that the advertisements merely appropriated a popular anthem to promote a campaign slogan rather than engaging in genuine parody or satire, and awarded $500,000 in compensatory damages together with $1,000,000 in additional damages.
+
+{: .example }
+> **_AGL Energy Ltd v Greenpeace Australia Pacific Ltd_ [2021] FCA 625**
+>
+> Greenpeace ran an environmental advocacy campaign reproducing AGL's corporate logo alongside darkly humorous 'brand-jamming' slogans critiquing the company's coal-fired electricity generation. The Federal Court upheld the s 41A fair dealing defence for parody or satire in respect of the satirical advertisements and online materials—holding that critical advocacy and dark humour did not make the dealing unfair where there was no commercial market substitution—while finding infringement in respect of non-satirical protest placards and materials that lacked parodic or satirical treatment.
+
+Before Australian courts construed s 41A, comparative United States fair-use jurisprudence had traditionally distinguished between parody and satire: parody involves some degree of commentary or criticism directed at the underlying work or author, whereas satire uses the work to comment on an unrelated target or society at large (unlike s 41A, which expressly covers both parody and satire).
+
+In US fair-use jurisprudence, parody has generally been more likely than pure satire to qualify as fair use.
 
 Under the fair use doctrine, the courts have regard to four factors:
 
@@ -436,7 +452,7 @@ In addition to allowing private users of copyright to make recordings (as discus
 
 **Books, Newspapers and Periodicals**
 
-The _Act_ also allows for books, newspapers or periodicals that are in a private collections to be reproduced into another format (eg. scanning an article from a magazine onto your personal computer to keep as a reference).[^AUTOREPLACEDCAs43CENDREPLACE]
+The _Act_ also allows books, newspapers or periodicals in a private collection to be reproduced into another format (for example, scanning an article from a magazine onto a personal computer to keep as a reference).[^AUTOREPLACEDCAs43CENDREPLACE]
 
 
 [^AUTOREPLACEDCAs43CENDREPLACE]: _CA_ s 43C
@@ -476,7 +492,7 @@ Private copies of music are permitted to be made only if:[^AUTOREPLACEDCAs109END
 
 [^AUTOREPLACEDCAs109ENDREPLACE]: _CA_ s 109A
 
-* the owner of a copy (the earlier copy ) of a sound recording makes another copy (the later copy ) of the sound recording using the earlier copy; and
+* the owner of a copy (the earlier copy) of a sound recording makes another copy (the later copy) of the sound recording using the earlier copy; and
 
   * the sole purpose of making the later copy is the owner's private and domestic use of the later copy with a device that:
 
@@ -512,7 +528,7 @@ The _Copyright Amendment (Computer Programs) Act 1999_, introduced a new Divisio
 
 The owner or licensee of a computer program does not infringe copyright by making a reproduction of the program:
 
-* in the course of running the program for the purposes for which the program was designed, unless contrary to an express direction or license.[^AUTOREPLACEDCAs47B1and2ENDREPLACE]
+* in the course of running the program for the purposes for which the program was designed, unless contrary to an express direction or licence.[^AUTOREPLACEDCAs47B1and2ENDREPLACE]
 
 
 [^AUTOREPLACEDCAs47B1and2ENDREPLACE]: _CA_ s 47B(1) and (2)
@@ -527,7 +543,7 @@ The owner or licensee of a computer program does not infringe copyright by makin
 
 [^ca_s47c]: _CA_ s 47C
 
-* to obtain information necessary to make independently another program or article to interoperate with the original program any other program, but only to the extent that it is reasonably necessary to obtain such information and to achieve such interoperability; and the information was not readily available to the owner or licensee.[^AUTOREPLACEDCAs47DENDREPLACE]
+* to obtain information necessary to make independently another program or article to interoperate with the original program or any other program, but only to the extent that it is reasonably necessary to obtain such information and to achieve such interoperability; and the information was not readily available to the owner or licensee.[^AUTOREPLACEDCAs47DENDREPLACE]
 
 
 [^AUTOREPLACEDCAs47DENDREPLACE]: _CA_ s 47D
@@ -572,16 +588,20 @@ Sections 43A and 111A exempt temporary reproductions of works or adaptations (s 
 [^ca_temp_comm]: _CA_ ss 43A, 111A
 [^ca_temp_use]: _CA_ ss 43B, 111B
 
+### Public Interest and Equitable Discretion
+
+Australian law does not recognise a general common-law public-interest defence overriding statutory copyright outside the exceptions enacted in the _Copyright Act 1968_ (Cth) (in contrast to public-interest limits on equitable obligations of confidence). In _Commonwealth v John Fairfax & Sons Ltd_ [1980] HCA 44; (1980) 147 CLR 39, however, Mason J observed that equity may in narrow circumstances refuse injunctive relief for copyright infringement where restraint would suppress disclosure of serious iniquity or vital public-interest governmental matters (see also _Collier Constructions Pty Ltd v Foskett Pty Ltd_ (1990) 19 IPR 44).
+
 ### Other Specific, Royalty Free Exceptions
 
 Other specific, royalty-free exceptions include:
 
-The performance of a literary, dramatic or musical work or playing a sound recording or film in the course of non-profit educational instruction will not infringe copyright where the audience is limited to persons taking part in the instruction or directly connected with the place of instruction.[^AUTOREPLACEDCAs28ENDREPLACE] Under amendments made by Schedule 2 of the [_Copyright Amendment Act 2026_ (Cth)](https://www.legislation.gov.au/C2026A00029/asmade/text) (commencing 2 April 2026), s 28(8)–(10) extends this exception beyond physical classrooms to remote and hybrid instruction conducted using technology—provided remote participants take part at the same or substantially the same time as the instruction is given—and treats parents, guardians, or others assisting an instructor or student as taking part in the instruction. Similarly, the public performance of a literary, dramatic or musical work or an adaptation of such a work, by the use of reception equipment or a record, at a "premises where people reside or sleep, as part of the amenities provided exclusively for residents or inmates of the premises or for those residents or inmates and their guests" will not be infringing.[^AUTOREPLACEDCAs46seealsos1061inrespectofsoundrecordingsENDREPLACE]
+The performance of a literary, dramatic or musical work or playing a sound recording or film in the course of non-profit educational instruction will not infringe copyright where the audience is limited to persons taking part in the instruction or directly connected with the place of instruction.[^AUTOREPLACEDCAs28ENDREPLACE] Under amendments made by Schedule 2 of the [_Copyright Amendment Act 2026_ (Cth)](https://www.legislation.gov.au/C2026A00029/asmade/text) (commenced 2 April 2026 and applying prospectively), s 28(8)–(10) extends this exception beyond physical classrooms to remote and hybrid instruction conducted using technology—provided remote participants take part at the same or substantially the same time as the instruction is given—and treats parents, guardians, or others assisting an instructor or student as taking part in the instruction. Similarly, the public performance of a literary, dramatic or musical work or an adaptation of such a work, by the use of reception equipment or a record, at a "premises where people reside or sleep, as part of the amenities provided exclusively for residents or inmates of the premises or for those residents or inmates and their guests" will not be infringing.[^AUTOREPLACEDCAs46seealsos1061inrespectofsoundrecordingsENDREPLACE]
 
 
 [^AUTOREPLACEDCAs28ENDREPLACE]: _CA_ s 28
 
-[^AUTOREPLACEDCAs46seealsos1061inrespectofsoundrecordingsENDREPLACE]: _CA_ s 46 – see also s 106(1) in respect of sound recordings)
+[^AUTOREPLACEDCAs46seealsos1061inrespectofsoundrecordingsENDREPLACE]: _CA_ s 46 – see also s 106(1) in respect of sound recordings
 
 
 It is not an infringement to photograph, paint, draw, film or include in a television broadcast a building, a model of a building, a sculpture or a work of artistic craftsmanship which is permanently displayed in a public place or in premises open to the public.[^AUTOREPLACEDCAss65and66ENDREPLACE]
@@ -607,16 +627,16 @@ Where there is copyright in a building, copyright is not infringed by reconstruc
 
 [^AUTOREPLACEDCAs73ENDREPLACE]: _CA_ s 73
 
-## Statutory Licenses
+## Statutory Licences
 
-Part IVA Division 4 of the _Copyright Act 1968_ (Cth) (s 113P) provides a unified statutory licence regulating copying and communication of copyright material by educational institutions (see also [Assigning and Licensing Copyright](/ausip/assignlicence/)).[^ca_s113p]
+Part IVA Division 4 of the _Copyright Act 1968_ (Cth) (s 113P) provides a unified statutory licence regulating copying and communication of copyright material by educational institutions (see also [Copyright Assignments and Licences](/ausip/assignlicence/)).[^ca_s113p]
 
 The statutory licence allows educational institutions to copy and communicate works and broadcasts for educational purposes, provided a remuneration notice is in force under s 113Q and equitable remuneration is paid to a declared collecting society:
 
 * **Broadcasts (s 113P(2))**: Permits educational institutions to copy and communicate television and radio broadcasts (and works, sound recordings or films included in them). Equitable remuneration is administered by **Screenrights**, the declared collecting society for broadcasts.
-* **Works (s 113P(1))**: Permits educational institutions to copy and communicate literary, dramatic, musical and artistic works (excluding computer programs, compilations of computer programs, works included in a broadcast, and motor vehicle service and repair scheme information under Part IVE of the *Competition and Consumer Act 2010* (Cth)). Equitable remuneration is administered by **Copyright Agency**, the declared collecting society for works (for example, through sector-wide remuneration agreements with Australian universities and schools through 2026).[^ca_edu_agreements]
+* **Works (s 113P(1))**: Permits educational institutions to copy and communicate literary, dramatic, musical and artistic works (excluding computer programs, compilations of computer programs, works included in a broadcast, and motor vehicle service and repair scheme information under Part IVE of the *Competition and Consumer Act 2010* (Cth)). Equitable remuneration is administered by **Copyright Agency**, the declared collecting society for works—determined by the Copyright Tribunal where disputed (as in _Copyright Agency Ltd v University of Adelaide_ [2022] ACopyT 2, which set a $35.1 million annual base valuation for 2019) or fixed by sector-wide remuneration agreements with Australian universities and schools through 2026.[^ca_edu_agreements]
 
-Under amendments inserted by Schedule 1 of the [_Copyright Amendment Act 2026_ (Cth)](https://www.legislation.gov.au/C2026A00029/asmade/text), copying or communicating material covered by a diligent-search orphan works notice under s 116AAE(6) is excluded from s 113P statutory remuneration (s 113Q(2A)–(2D)), bringing those uses within the orphan works limited-remedies scheme in Part V Division 2AAA (see [Remedies for Infringement of Copyright](/ausip/copyrightremedies/)).
+Under amendments inserted prospectively from 2 April 2026 by Schedule 1 of the [_Copyright Amendment Act 2026_ (Cth)](https://www.legislation.gov.au/C2026A00029/asmade/text), copying or communicating material covered by a diligent-search orphan works notice under s 116AAE(6) is excluded from s 113P statutory remuneration (s 113Q(2A)–(2D)), bringing those uses within the orphan works limited-remedies scheme in Part V Division 2AAA (see [Remedies for Infringement of Copyright](/ausip/copyrightremedies/)). Separate Copyright Tribunal and statutory-licensing regimes govern commercial media-monitoring and broadcast licences (_Copyright Agency Ltd v Isentia Pty Ltd_ [2022] FCAFC 163; _Reference by Phonographic Performance Company of Australia Ltd (No 2)_ [2025] ACopyT 3; _Free TV Australia Ltd v Phonographic Performance Company of Australia Ltd_ [2026] ACopyT 1; see [Copyright Assignments and Licences](/ausip/assignlicence/)) and third-party media monitoring or other acts performed for the services of the Commonwealth or a State under s 183 (_Australian News Channel Pty Ltd v Isentia Pty Ltd_ [2025] FCAFC 49; see [Crown Copyright](/ausip/crowncopyright/)).
 
 [^ca_s113p]: _CA_ ss 113P, 113Q(2A)–(2D)
 [^ca_edu_agreements]: See [Copyright Agency and Universities Australia agreement](https://www.copyright.com.au/2023/02/copyright-agency-and-university-sector-reach-agreement-on-copyright-licence-fees/)
@@ -643,9 +663,9 @@ In the US, the fair use exception is based on an assessment of four separate fac
 4. The effect of the use upon the potential market.
 
 
-The four fairness factors enables users of copyright to effectively use works (depending on the purpose, nature, amount and effect on the market) without having to obtain a licence for such use. This allows users to make an argument as to why they should be able to use the material freely.
+The four fairness factors enable users of copyright to make fair uses of works (having regard to purpose, nature, amount, and market effect) without having to obtain a licence for each use.
 
-The main argument supporting the recommendation to adopt a fair use based exception is the benefits derived from using a tried and tested system such as the doctrine of fair use as opposed to applying the current complex fair dealing exceptions found in Australian law.
+Proponents of fair use point to the advantages of adopting a flexible, principles-based exception rather than relying solely on Australia's complex enumeration of purpose-specific exceptions.
 
 Both the ALRC and the PC proposed that the fair use exception was advantageous as it is technologically neutral, promotes the public interest in transformative uses of works and provides breathing room for innovation. It was also proposed that a fair use provision would better align with social norms and consumer expectations. Empirical research published in 2017 into Australian creators' reuse practices found that "the rules of fair dealing are confusing ... with many creators ... believ[ing] Australia already has fair use".[^AUTOREPLACEDPappalardoKylieAufderheidePatriciaStevensJessicaSuzorNicolas2017ImaginationforegoneAqualitativestudyofthereusepracticesofAustraliancreatorsENDREPLACE]
 
@@ -657,13 +677,13 @@ Australian copyright law instead relies on a combination of purpose-specific fai
 
 [^AUTOREPLACEDSeePSamuelsonUnbundlingFairUses200977FordhamLawReview2537ENDREPLACE]: See P Samuelson, 'Unbundling Fair Uses' 2009 77 Fordham Law Review 2537
 
-A key issue with Australia’s current fair dealing exceptions is its inability to recognise and account for transformative uses of copyright law.  A transformative use exception allows for a more technological neutral law. For example, the _Copyright Act_ includes provisions that enable time shifting and format shifting of particular works, however the language used in these provisions is specific about the technologies that are used. Because our law is always drafted in retrospect, it can take quite a long time to adapt to new uses.
+A key criticism of Australia’s current fair dealing regime is its limited capacity to accommodate transformative uses as new technologies emerge. A flexible exception is inherently more technologically neutral. By contrast, several specific exceptions in the _Copyright Act_—such as those permitting private time shifting and format shifting—are tied to particular media and technical processes. Because technology-specific exceptions are drafted retrospectively, statutory law often lags behind ordinary digital practices.
 
-The debate around fair use really centres on core issues of flexibility, simplicity, and future-proofing Australian law, however, opponents of fair use worry that now is not the time to weaken copyright. They worry that copyright owners need to have stronger rights to control the uses of their works and that any weakening of the right might undercut their incentives and the revenues they can receive from selling access to particular works. There’s a different view of how innovation and creativity occurs which underpins a lot of these debates. On one hand creators need to protect their work and argue that the incentive to create new works is based on the premise their work is protected.
+Debate over fair use centres on flexibility, simplicity, and future-proofing Australian copyright law. Opponents of fair use argue that broadening unremunerated exceptions could weaken creators' exclusive rights, reduce licensing revenues, and undermine economic incentives to invest in new creative works. These competing positions reflect differing accounts of how copyright fosters creativity and innovation.
 
-On the other hand, there is a strong social justice component to copyright law. The ability to access and reuse existing culture and knowledge is central to creation and innovation. This argument focuses on an individuals ability to speak and to express themselves and the ability of people to access knowledge. The idea that consumers of information need to be able to exercise their rights to access information underpins the social justice component of copyright law. Fair use provides a fundamental part of the copyright balance by drawing the limitations around what copyright owners can control. This is particularly important in the digital age because nearly everything with copyright material becomes a potential infringement.
+Alongside economic incentives, copyright law engages important human-rights and social-justice considerations. Access to existing culture and knowledge is foundational to freedom of expression, education, and ongoing creative production. Proponents of flexible exceptions argue that clear limits on rightsholders' control are essential in a digital environment where almost every interaction with a work involves a technical reproduction or communication.
 
-In the analogue world, it was never an infringement to read a book or to share a book with a friend. These were in the analogue world, important limits to the monopolies of copyright owners. In the digital world, these acts become infringements. They are reproductions of communications of copyright works. This means that the structure of the balance between rights holders and consumers has once again been shifted. The arguments consumer groups make is that the use is required to restore some of that balance. The argument that the copyright owners make is that the correct balance has also been shifted in the other direction by making infringement much easier and therefore copyright should not be weakened any further and in fact it should be strengthened in order to enable return on investment.
+In the analogue world, reading a book or lending a physical copy to a friend did not implicate any exclusive copyright right; those everyday acts stood naturally outside the copyright owner's statutory monopoly. In the digital environment, equivalent acts routinely generate temporary or permanent reproductions or online communications, shifting the practical boundary between owners and users. Consumer, educational, and digital-rights groups argue that more flexible exceptions are needed to restore that balance, whereas rightsholders contend that digital networks have simultaneously lowered the barriers to large-scale infringement, justifying strong statutory protection to safeguard returns on creative investment.
 
 Australia has not enacted an open-ended fair use exception. Instead, following the 2021 Copyright Access Reforms exposure draft consultations, Parliament enacted targeted amendments in the [_Copyright Amendment Act 2026_ (Cth)](https://www.legislation.gov.au/C2026A00029/asmade/text) introducing the Part V Division 2AAA orphan works limited-remedies scheme and expanding s 28 to remote and hybrid educational instruction.
 
