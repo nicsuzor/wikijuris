@@ -110,33 +110,24 @@ Copyright law also protects:
 
 * sound recordings recorded in a studio or otherwise.
 
-<div markdown="block" class="box warning">
+{: .note }
+> **Ideas and Facts Are Not Protected**
+>
+> Unless an idea is given some form of literary, dramatic, artistic, or musical expression, it cannot be protected under copyright law.
+>
+> There is no system to register copyright in Australia. Copyrightable work does not require registration for protection under the law. Copyright protection is free and automatic.
 
-### It's important to remember that ideas are not protected by copyright.
+{: .note }
+> **Example: a website**
+>
+> Dasha, Sui-Ching and Peter are working together on a website for their employer. They contribute text, photographs and videos to the website. In this example, the text will be protected as a literary work, the photographs will be protected as artistic works, and the videos will be protected as cinematograph films.
 
-Unless an idea is given some form of literary, dramatic, artistic, or musical expression, it cannot be protected under copyright law.
-
-There is no system to register copyright in Australia. Copyrightable work does not require registration for protection under the law. Copyright protection is free and automatic.
-
-</div>
-
-<div markdown="block" class="box tip">
-
-### Example: a website
-
-Dasha, Sui-Ching and Peter are working together on a website for their employer. They contribute text, photographs and videos to the website. In this example, the text will be protected as a literary work, the photographs will be protected as artistic works, and the videos will be protected as cinematograph films.
-
-</div>
-
-<div markdown="block" class="box tip">
-
-### Example: video production
-
-Kirra and Stephanie make a video to upload to YouTube. They write out a scene for the video and act in it themselves. As part of the scene, they perform an original song. Kirra writes and plays the song on her guitar, while Stephanie sings.
-
-In this example, there are a number of different types of copyright works. The script or scene directions for the video will be protected as a dramatic work. The music for the song (i.e. the musical notations) will be protected as a musical work, and the lyrics sung by Stephanie will be protected as a literary work. The overall video will be protected as a film.
-
-</div>
+{: .note }
+> **Example: video production**
+>
+> Kirra and Stephanie make a video to upload to YouTube. They write out a scene for the video and act in it themselves. As part of the scene, they perform an original song. Kirra writes and plays the song on her guitar, while Stephanie sings.
+>
+> In this example, there are a number of different types of copyright works. The script or scene directions for the video will be protected as a dramatic work. The music for the song (i.e. the musical notations) will be protected as a musical work, and the lyrics sung by Stephanie will be protected as a literary work. The overall video will be protected as a film.
 
 
 ## International and Historical Context
@@ -179,11 +170,11 @@ Below is a brief timeline of the developments of copyright law in Australia from
 | 1956| _Copyright Act 1956_ (UK) | This Act did not apply to Australia. |
 | 1968 | _Copyright Act 1968_ (Cth) | The _British Copyright Act 1911_ continued to apply in Australia until the _Copyright Act 1968_ (Cth) came into force on 1 May 1969.|
 | 1995 | _Trade-Related Aspects of Intellectual Property Rights_ (_TRIPS_) | The _TRIPS_ agreement entered into force on 1 January 1995, prescribing minimum standards for intellectual property, including copyright law. |  
-| 2004 | _Australia-United States Free Trade Agreement_ (_AUSFTA_) [[2005] ATS 1](https://www.dfat.gov.au/trade/agreements/in-force/ausfta/australia-united-states-fta) | Schedule 9 of the [_US Free Trade Agreement Implementation Act 2004_ (Cth)](https://www.legislation.gov.au/C2004A01355/asmade/text) (No 120 of 2004) implemented wide-ranging copyright reforms: it extended copyright terms from life plus 50 years to life plus 70 years, introduced performers' rights in sound recordings and performers' moral rights, expanded electronic rights management information, encoded broadcast, and criminal provisions, and added carriage service provider safe harbours.|  
+| 2004 | _Australia-United States Free Trade Agreement_ (_AUSFTA_) [[2005] ATS 1](https://www.dfat.gov.au/trade/agreements/in-force/ausfta/australia-united-states-fta) | Schedule 9 of the [_US Free Trade Agreement Implementation Act 2004_ (Cth)](https://www.legislation.gov.au/C2004A01355/asmade/text) (No 120 of 2004) implemented wide-ranging copyright reforms: it extended copyright terms from life plus 50 years to life plus 70 years, introduced performers' rights in sound recordings and performers' moral rights, expanded electronic rights management information, encoded broadcast, and criminal provisions, and added [carriage service provider safe harbours](/cyberlaw/intermediaries_safe_harbours/).|  
 | 2016 | _Marrakesh Treaty_ [2016] ATS 19 | Adopted 27 June 2013 and entered into force for Australia on 30 September 2016 (ratified 10 December 2015), facilitating accessible-format copies for persons with print or visual disabilities.|
 | 2017 | The _Copyright Amendment (Disability Access and Other Measures) Act 2017_ (Cth) | [Assented to on 22 June 2017](https://www.legislation.gov.au/C2017A00049/latest/details) (No 49 of 2017), streamlining disability access (s 113E fair dealing and s 113F disability organisations), consolidating library, archive, and key cultural institution exceptions (ss 113G–113M), replacing educational licences with s 113P, and harmonising unpublished and orphan-work copyright terms from 1 January 2019.|
 | 2020–2025 | Post-2019 Australian Free Trade Agreements | Australia brought into force IP chapters across [A-HKFTA](https://www.dfat.gov.au/trade/agreements/in-force/a-hkfta/a-hkfta-text/Pages/a-hkfta-chapter-14-intellectual-property) (2020), [PAFTA](https://www.dfat.gov.au/trade/agreements/in-force/pafta/full-text/Pages/chapter-17-intellectual-property) (2020), [RCEP](https://www.dfat.gov.au/trade/agreements/in-force/rcep/news) ([2022] ATS 1), [A-UKFTA](https://www.dfat.gov.au/trade/agreements/in-force/aukfta/official-text/australia-uk-fta-chapter-15-intellectual-property) ([2023] ATS 1), the [AANZFTA Second Protocol](https://www.dfat.gov.au/news/aanzfta-upgrade-enters-force) (2025), and [UAE-CEPA](https://www.dfat.gov.au/trade/agreements/in-force/australia-uae-comprehensive-economic-partnership-agreement-cepa) (2025), reaffirming TRIPS standards, life-plus-70 terms, resale royalty reciprocity, and First Nations cooperation.|
-| 2026 | [_Copyright Amendment Act 2026_ (Cth)](https://www.legislation.gov.au/C2026A00029/asmade/text) | No 29 of 2026 (commenced 2 April 2026), introducing Australia's prospective orphan works limited-remedies scheme (Part V Div 2AAA), extending s 28 to remote and hybrid educational instruction, and confirming across existing and future material that the 50-year Crown copyright duration in s 180 applies even where copyright is assigned or varied by a s 179 agreement.|
+| 2026 | [_Copyright Amendment Act 2026_ (Cth)](https://www.legislation.gov.au/C2026A00029/asmade/text) | No 29 of 2026 (commenced 2 April 2026), introducing Australia's prospective orphan works limited-remedies scheme (Part V Div 2AAA), extending s 28 to remote and hybrid educational instruction, and confirming across existing and future material that the [50-year Crown copyright duration](/ausip/copyrightduration/) in s 180 applies even where copyright is assigned or varied by a s 179 agreement.|
 
 ### International Neighbouring-Rights Treaties and AI Policy
 
@@ -204,16 +195,16 @@ In recent copyright policy debates, Australia has declined to adopt an open-ende
 
 There are six basic issues that must be considered in approaching copyright and related rights:
 
-1. **Subsistence** — Is the subject matter protected by copyright?
+1. **Subsistence** — Is the subject matter protected by copyright ([Part III works](/ausip/copyrightsubsp3/) and [Part IV subject matter other than works](/ausip/copyrightsubsp4/)), and does it remain within [copyright duration](/ausip/copyrightduration/)?
 
-2. **Ownership** — Who owns the copyright?
+2. **Ownership** — Who owns the copyright ([ownership](/ausip/copyrightownership/), [assignments and licences](/ausip/assignlicence/), and [Crown copyright](/ausip/crowncopyright/))?
 
-3. **Infringement** — Have any of the exclusive rights of the copyright owner been infringed?
+3. **[Infringement](/ausip/copyrightinfringement/)** — Have any of the exclusive rights of the copyright owner been infringed?
 
-4. **Defences** — Do any exceptions or defences apply to the alleged infringement?
+4. **[Defences](/ausip/copyrightdefences/)** — Do any exceptions or defences apply to the alleged infringement?
 
-5. **Remedies** — What remedies are available?
+5. **[Remedies](/ausip/copyrightremedies/)** — What remedies are available?
 
-6. **Related Rights** — Are there any related rights associated with the material, such as moral rights, anti-circumvention protections, or registered designs?
+6. **Related Rights** — Are there any related rights associated with the material, such as [moral rights](/ausip/moralrights/), anti-circumvention protections, or [registered designs](/ausip/registered-designs/)?
 
 Each of these issues will be discussed in detail in the following chapters.
