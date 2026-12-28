@@ -13,7 +13,7 @@ parent: Australian IP Law
 
 ## Designs in brief
 
-A design right protects the outward visual appearance of a product, covering its shape, configuration, pattern, and ornamentation. Registered designs differ from patents in that they protect how a product looks rather than how it works.
+A design right protects the outward visual appearance of a product, covering its shape, configuration, pattern, and ornamentation. Registered designs differ from patents in that they protect how a product looks rather than how it works (for an overview of how Australia's intellectual property regimes fit together, see [Introduction to Intellectual Property](/ausip/intro-ip/)).
 
 To qualify for enforceable protection, a design must be applied to a manufactured or handmade product and must be new and distinctive compared with the prior art base. Once registered and certified upon examination, the registered owner holds the exclusive right to commercially make, import, sell, use, license, or assign products embodying the design. Design registration lasts initially for 5 years from filing and may be renewed for a further 5 years (up to 10 years in total).
 
@@ -133,16 +133,6 @@ Under s 10(1), the registered owner has the exclusive right, during the term of 
 * keep such a product for the purpose of doing any of those things; and
 * authorise another person to do any of the above.
 
-### Embodies the design
-
-A product infringes if it "embodies a design that is identical to, or substantially similar in overall impression to, the registered design". Under s 71(3), the court applies the same s 19 substantial-similarity factors used in assessing registrability.[^AUTOREPLACEDDAs713ENDREPLACE]
-
-[^AUTOREPLACEDDAs713ENDREPLACE]: _DA_ s 71(3)
-
-In *Review Australia Pty Ltd v Innovative Lifestyle Investments Pty Ltd* [2008] FCA 74; (2008) 166 FCR 358; (2008) 246 ALR 119, the Federal Court held that the respondent's Lili dress was substantially similar in overall impression to Review's registered dress design, confirmed that "making" an infringing product includes procuring its manufacture through an independent contractor, and awarded damages reflecting dilution of brand exclusivity. Companion garment decisions illustrate how garment-category design freedom shapes overall impression: in *Review 2 Pty Ltd v Redberry Enterprise Pty Ltd* [2008] FCA 1588, differences in skirt shape, pattern, and colour defeated infringement of a valid cross-over dress design, whereas in *Review Australia Pty Ltd v New Cover Group Pty Ltd* [2008] FCA 1589, closer visual similarity established infringement.[^review_trilogy]
-
-[^review_trilogy]: _Review Australia Pty Ltd v Innovative Lifestyle Investments Pty Ltd_ [2008] FCA 74; (2008) 166 FCR 358; (2008) 246 ALR 119; _Review 2 Pty Ltd v Redberry Enterprise Pty Ltd_ [2008] FCA 1588; _Review Australia Pty Ltd v New Cover Group Pty Ltd_ [2008] FCA 1589.
-
 ## Infringement
 
 Infringement proceedings can be brought by the registered owner or an exclusive licensee (s 73(1)), once the design is examined and a certificate of examination is issued (s 73(3)), within six years of the infringing act (s 71(4)).[^da_infringe_standing] The onus is on the registered owner to show infringement. Infringement occurs when, without the licence or authority of the registered owner or an exclusive licensee, a person:[^AUTOREPLACEDDAs71ENDREPLACE]
@@ -155,6 +145,16 @@ Infringement proceedings can be brought by the registered owner or an exclusive 
 
 [^da_infringe_standing]: _DA_ ss 71(4), 73(1), (2A)–(2B), (3). If an exclusive licensee sues, the registered owner must be joined as co-plaintiff or defendant.
 [^AUTOREPLACEDDAs71ENDREPLACE]: _DA_ s 71
+
+### Embodies the design
+
+A product infringes if it "embodies a design that is identical to, or substantially similar in overall impression to, the registered design". Under s 71(3), the court applies the same s 19 substantial-similarity factors used in assessing registrability.[^AUTOREPLACEDDAs713ENDREPLACE]
+
+[^AUTOREPLACEDDAs713ENDREPLACE]: _DA_ s 71(3)
+
+In *Review Australia Pty Ltd v Innovative Lifestyle Investments Pty Ltd* [2008] FCA 74; (2008) 166 FCR 358; (2008) 246 ALR 119, the Federal Court held that the respondent's Lili dress was substantially similar in overall impression to Review's registered dress design, confirmed that "making" an infringing product includes procuring its manufacture through an independent contractor, and awarded damages reflecting dilution of brand exclusivity. Companion garment decisions illustrate how garment-category design freedom shapes overall impression: in *Review 2 Pty Ltd v Redberry Enterprise Pty Ltd* [2008] FCA 1588, differences in skirt shape, pattern, and colour defeated infringement of a valid cross-over dress design, whereas in *Review Australia Pty Ltd v New Cover Group Pty Ltd* [2008] FCA 1589, closer visual similarity established infringement.[^review_trilogy]
+
+[^review_trilogy]: _Review Australia Pty Ltd v Innovative Lifestyle Investments Pty Ltd_ [2008] FCA 74; (2008) 166 FCR 358; (2008) 246 ALR 119; _Review 2 Pty Ltd v Redberry Enterprise Pty Ltd_ [2008] FCA 1588; _Review Australia Pty Ltd v New Cover Group Pty Ltd_ [2008] FCA 1589.
 
 ## Defences and Exemptions
 
@@ -202,7 +202,7 @@ Accordingly, an artistic work may lose enforceable copyright protection against 
 
 ### Recap: Copyright Infringement
 
-Without the overlap provisions, reproducing an artistic work in a material form infringes copyright.[^AUTOREPLACEDCAs31ENDREPLACE] Under s 21(3) of the *Copyright Act 1968* (Cth) (_CA_), a two-dimensional artistic work is deemed to be reproduced if converted into a three-dimensional form (and vice versa).[^AUTOREPLACEDCAs21ENDREPLACE] "Artistic work" encompasses paintings, sculptures, drawings, engravings, and photographs, buildings and models of buildings, and works of artistic craftsmanship (for which three-dimensional-to-three-dimensional copying also constitutes reproduction):
+Without the overlap provisions, reproducing an artistic work in a material form infringes copyright.[^AUTOREPLACEDCAs31ENDREPLACE] Under s 21(3) of the *Copyright Act 1968* (Cth) (_CA_), a two-dimensional artistic work is deemed to be reproduced if converted into a three-dimensional form (and vice versa).[^AUTOREPLACEDCAs21ENDREPLACE] "Artistic work" encompasses paintings, sculptures, drawings, engravings, and photographs, buildings and models of buildings, and works of artistic craftsmanship (for which three-dimensional-to-three-dimensional copying also constitutes reproduction; see [Copyright Subsistence for Part III Works](/ausip/copyrightsubsp3/)):
 
 * **Application to a 3D object**: Embodying an artistic drawing in a three-dimensional manufactured product reproduces the artistic work (and, if registered as a design, embodies the design in a product).
 * **Plans and patterns**: Copying design drawings or garment patterns directly, or reverse-engineering a three-dimensional garment made from them, can otherwise constitute direct or indirect reproduction of the underlying two-dimensional artistic work.
@@ -210,8 +210,6 @@ Without the overlap provisions, reproducing an artistic work in a material form 
 
 [^AUTOREPLACEDCAs31ENDREPLACE]: _CA_ s 31
 [^AUTOREPLACEDCAs21ENDREPLACE]: _CA_ s 21(3)
-
-### Design/Copyright Overlap
 
 Copyright continues to subsist in an underlying artistic work even where a corresponding design is registrable, and flat two-dimensional surface designs remain enforceable under copyright. However, where a corresponding three-dimensional design is registered (s 75) or is applied industrially and commercialised without registration (s 77), the *Copyright Act 1968* (Cth) bars copyright infringement claims for embodying the corresponding design in products—requiring industrial shapes and configurations to rely on the 10-year registered designs regime (see, for example, *Digga Australia Pty Ltd v Norm Engineering Pty Ltd* [2008] FCAFC 33; (2008) 166 FCR 268 on industrial manufacture of machinery components from engineering drawings).[^digga_2008]
 

@@ -17,6 +17,12 @@ has_toc: false
 
 This chapter explores trade mark law including the origins of trade marks, the law in Australia and international trade mark law.
 
+{: .note }
+> **Trade Mark Module Roadmap**
+> This overview introduces the statutory definition, rationale, and types of trade marks under the *Trade Marks Act 1995* (Cth).
+> * **Registration & Validity**: See [Trade Mark Registration](/ausip/trade-mark-registration/) for application stages, ownership, distinctiveness, and opposition.
+> * **Infringement, Defences & Passing Off**: See [Trade Mark Infringement & Defences](/ausip/trade-mark-infringement/) and [Passing Off](/ausip/passing-off/) for enforcement, rectification, and common-law protection of unregistered goodwill.
+
 ## History and Source of Trade Mark Law
 
 The origins of trade mark law can be traced back to medieval times, when traders often used signs and symbols to direct customers to their goods within a marketplace. Some historians trace the use of marks in trade even further back to ancient civilisations, where marks were used to identify the origin of goods and indicate attributes such as quality and ownership.
@@ -26,7 +32,7 @@ In Australia, there are several sources of trade mark law, including:
 1. _[Trade Marks Act 1995](https://www.legislation.gov.au/C2004A04969/latest/text)_ (Cth);
 2. _[Trade Marks Regulations 1995](https://www.legislation.gov.au/F1996B00084/latest/text)_ (Cth);
 3. International law and treaties; and
-4. The common law tort of passing off.
+4. The common law tort of [passing off](/ausip/passing-off/).
 
 ## Introduction to Trade Marks
 
@@ -76,13 +82,13 @@ While there are significant differences between the 1955 Act and the _TMA_, many
 
 ## Why Have a Registered Trade Mark System?
 
-Continuing the federal registration system first introduced in Australia in 1905, registration under the _TMA_ helps overcome some of the limitations of passing-off law. In particular, the legislative regime for registration avoids the difficulty of having to prove reputation before an action can be brought against the misappropriation of a trade mark. It also provides a system of property rights in the mark itself, the infringement of which does not depend on establishing a misrepresentation.
+Continuing the federal registration system first introduced in Australia in 1905, registration under the _TMA_ helps overcome some of the limitations of [passing-off](/ausip/passing-off/) law. In particular, the legislative regime for registration avoids the difficulty of having to prove reputation before an action can be brought against the misappropriation of a trade mark. It also provides a system of property rights in the mark itself, the infringement of which does not depend on establishing a misrepresentation.
 
 The _TMA_ provides certainty by clearly defining the boundaries of a registered trade mark. Under s 21 _TMA_, a registered trade mark is personal property, and under s 106(3) _TMA_ it may be assigned with or without the goodwill of the business concerned, rather than existing solely through the goodwill protected by passing off.
 
 ## What Does Trade Mark Registration Give You?
 
-Registration gives the registered owner the exclusive right to use the trade mark or authorise another person to use the trade mark in relation to the goods and services for which it is registered.[^AUTOREPLACEDTMAs201ENDREPLACE] The trade mark owner also has the right to obtain relief if the trade mark is infringed.[^AUTOREPLACEDTMAs202ENDREPLACE] A trade mark is infringed if it is used in a manner specified in _TMA_ s 120.
+Registration gives the registered owner the exclusive right to use the trade mark or authorise another person to use the trade mark in relation to the goods and services for which it is registered.[^AUTOREPLACEDTMAs201ENDREPLACE] The trade mark owner also has the right to obtain relief if the trade mark is infringed.[^AUTOREPLACEDTMAs202ENDREPLACE] A trade mark is infringed if it is used in a manner specified in _TMA_ s 120 (see [Trade Mark Infringement & Defences](/ausip/trade-mark-infringement/)).
 
 [^AUTOREPLACEDTMAs201ENDREPLACE]: _TMA_ s 20(1)
 
@@ -128,7 +134,7 @@ Use of a trade mark in relation to goods or services means use of the trade mark
 
 ### Distinguishing Goods or Services in the Course of Trade
 
-There is no requirement that trade result in completed retail sales in Australia: it suffices if the goods or services are offered or advertised for sale or hire, or are the subject of commercial importation and preparatory trade steps in Australia.[^oakley_trade] Conversely, mere passive accessibility of an overseas website in Australia does not amount to trade mark use in Australia; the foreign trader must specifically target Australian consumers, for instance through country selectors, Australian dollar pricing, or local shipping options.[^ward_ihc]
+There is no requirement that trade result in completed retail sales in Australia: it suffices if the goods or services are offered or advertised for sale or hire, or are the subject of commercial importation and preparatory trade steps in Australia.[^oakley_trade] Conversely, mere passive accessibility of an overseas website in Australia does not amount to trade mark use in Australia; the foreign trader must specifically target Australian consumers, for instance through country selectors, Australian dollar pricing, or local shipping options (on cross-border online targeting and domain-name disputes, see [Jurisdiction](/cyberlaw/jurisdiction/) and [Regulating the Domain Name System](/cyberlaw/dns/)).[^ward_ihc]
 
 A trade mark must be registered with respect to one or more classes of goods or services under the Nice Classification.[^AUTOREPLACEDTMAs19ENDREPLACE] There are 34 classes of goods and 11 classes of services (Schedule 1 Pt 4 items 26–31 of the *Regulatory Reform Omnibus Act 2026* (Cth), which remain uncommenced until 18 March 2027, update ss 6(1), 19(3), 27(5), and 189A _TMA_ to incorporate dynamic references to the Nice Agreement and Madrid Protocol as in force for Australia from time to time). See IP Australia, Trade Marks Classification Search, [Classes of Goods and Services](https://tmgns.search.ipaustralia.gov.au/) and the [Trade Marks Manual of Practice and Procedure](https://manuals.ipaustralia.gov.au/trademark) (Part 14 and Annex A13 on classification and cross-search classes, updated November–December 2026).
 
@@ -169,7 +175,7 @@ An aspect of packaging or part of a product may constitute a trade mark. For exa
 
 [^AUTOREPLACED199813IPR69ENDREPLACE]:  (1988) 13 IPR 69
 
-A shape mark may also encompass the three-dimensional configuration of the goods themselves. Under s 41 _TMA_, registrability turns on whether the shape is capable of distinguishing the applicant's goods or services from those of other traders (rather than an automatic statutory exclusion for functional features), though shapes dictated primarily by technical function lack inherent adaptation to distinguish. Thus, in *[Koninklijke Philips Electronics NV v Remington Products Australia Pty Ltd](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1999/816.html)*,[^AUTOREPLACED1999FCA816ENDREPLACE] both the primary judge and the Full Federal Court held in infringement and passing-off proceedings that the equilateral triple-headed rotary shaver configuration was dictated by technical function rather than inherently adapted to distinguish, and that depicting or manufacturing that functional head configuration was not use as a trade mark. Similarly, a predominantly functional moulded chair shape lacked distinctiveness in *Sebel Furniture Ltd v Acoustic & Felts Pty Ltd*.[^sebel_2009]
+A shape mark may also encompass the three-dimensional configuration of the goods themselves. Under s 41 _TMA_, registrability turns on whether the shape is capable of distinguishing the applicant's goods or services from those of other traders (rather than an automatic statutory exclusion for functional features), though shapes dictated primarily by technical function lack inherent adaptation to distinguish. Thus, in *[Koninklijke Philips Electronics NV v Remington Products Australia Pty Ltd](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1999/816.html)*,[^AUTOREPLACED1999FCA816ENDREPLACE] both the primary judge and the Full Federal Court held in infringement and passing-off proceedings that the equilateral triple-headed rotary shaver configuration was dictated by technical function rather than inherently adapted to distinguish, and that depicting or manufacturing that functional head configuration was not use as a trade mark. Similarly, a predominantly functional moulded chair shape lacked distinctiveness in *Sebel Furniture Ltd v Acoustic & Felts Pty Ltd*.[^sebel_2009] (On statutory protection for three-dimensional product appearance, see [Registered Designs](/ausip/registered-designs/).)
 
 [^AUTOREPLACED1999FCA816ENDREPLACE]: *Koninklijke Philips Electronics NV v Remington Products Australia Pty Ltd* [1999] FCA 816, affirmed [2000] FCA 876; (2000) 100 FCR 90.
 

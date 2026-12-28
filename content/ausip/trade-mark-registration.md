@@ -16,7 +16,7 @@ grand_parent: Australian IP Law
 
 ## Registration Process
 
-Trade mark registration is a relatively simple process. Applications can be made online and do not always require legal assistance. The below video provides an overview of the registration process.
+Trade mark registration is a relatively simple process (for the statutory definition and types of trade marks, see [Trade Mark Overview](/ausip/trade-mark-overview/)). Applications can be made online and do not always require legal assistance. The below video provides an overview of the registration process.
 
 **Video overview by Dan Hunter on [Registration of Trade Marks](https://www.youtube.com/watch?v=NGTemMKgHaI&index=3&list=PLL6gyWv948RXOCr_kz-bb-fNBHGonz7Ty).**
 
@@ -59,7 +59,7 @@ Registered trade marks are registered for a period of 10 years initially and can
 [^AUTOREPLACEDTMAs723ENDREPLACE]: _TMA_ s 72(3)
 
 
-Trade marks are not domain names or business names or company names. They are signs that are applied to a product or service to distinguish a product or service from something else. The difference is that whilst names are significantly important, they are not trade marks. Unlike names, trade marks denote the origins of a product or service.  
+Trade marks are not [domain names](/cyberlaw/dns/) or business names or company names. They are signs that are applied to a product or service to distinguish a product or service from something else. The difference is that whilst names are significantly important, they are not trade marks. Unlike names, trade marks denote the origins of a product or service.  
 
 There are 45 goods and services classes used in trade mark registration systems. 
 
@@ -128,9 +128,12 @@ Under s 33 _TMA_, there is a statutory presumption of registrability: the Regist
 
 ### The Applicant is Not the Owner of the Trade Mark
 
-An application may be opposed (s 58 _TMA_)—or challenged after grant—on the basis that the applicant is not the owner of the trade mark.[^AUTOREPLACEDTMAs33s271ENDREPLACE] Ownership at common law and under the _TMA_ is assessed as at the filing date: a defect in ownership at filing (such as lodging the application in the name of a related company or individual who neither first used the mark nor authored it with the relevant intention to use) cannot be cured retrospectively by a post-filing assignment or merely by invoking corporate-group 'unity of purpose'.[^ownership_filing]
+An application may be opposed (s 58 _TMA_)—or challenged after grant—on the basis that the applicant is not the owner of the trade mark.[^AUTOREPLACEDTMAs33s271ENDREPLACE]
 
-Prior trade mark use in Australia by another trader in respect of the same goods or services (or 'the same kind of thing')—even where the word appears alongside other elements on product packaging—defeats a later applicant's claim to ownership,[^cantarella_lavazza] whereas foreign reputation alone does not displace prior Australian ownership, and trade mark use on physical goods (such as Class 25 clothing) is distinct from use in online retail services (Class 35).[^fanfirm_2025] Where two co-owners jointly devise and first use a mark, neither partner is entitled to register the mark in their sole name;[^black_star_2026] similarly, where an institution such as a university promotes and commercially deploys a research group's name as a badge of origin, ownership vests in the institution rather than an individual researcher.[^deakin_2026] Where a proprietor relies on use by an authorised user under ss 7(3) and 8 _TMA_, actual control may be inferred within an integrated corporate group sharing a unity of purpose or where an individual owner is the sole director and controlling mind of the operating company, whereas prolonged loss of quality or financial control over a mark can erode ownership.[^authorised_control_reg]
+* **Ownership assessed at the filing date**: Ownership at common law and under the _TMA_ is assessed as at the filing date: a defect in ownership at filing (such as lodging the application in the name of a related company or individual who neither first used the mark nor authored it with the relevant intention to use) cannot be cured retrospectively by a post-filing assignment or merely by invoking corporate-group 'unity of purpose'.[^ownership_filing]
+* **Prior Australian use for the same kind of goods or services**: Prior trade mark use in Australia by another trader in respect of the same goods or services (or 'the same kind of thing')—even where the word appears alongside other elements on product packaging—defeats a later applicant's claim to ownership,[^cantarella_lavazza] whereas foreign reputation alone does not displace prior Australian ownership, and trade mark use on physical goods (such as Class 25 clothing) is distinct from use in online retail services (Class 35).[^fanfirm_2025]
+* **Joint ownership and institutional marks**: Where two co-owners jointly devise and first use a mark, neither partner is entitled to register the mark in their sole name;[^black_star_2026] similarly, where an institution such as a university promotes and commercially deploys a research group's name as a badge of origin, ownership vests in the institution rather than an individual researcher.[^deakin_2026]
+* **Use by an authorised user**: Where a proprietor relies on use by an authorised user under ss 7(3) and 8 _TMA_, actual control may be inferred within an integrated corporate group sharing a unity of purpose or where an individual owner is the sole director and controlling mind of the operating company, whereas prolonged loss of quality or financial control over a mark can erode ownership.[^authorised_control_reg]
 
 
 [^AUTOREPLACEDTMAs33s271ENDREPLACE]: _TMA_ ss 27(1), 33, 58.
@@ -280,19 +283,18 @@ In *[Chocolaterie Guylian N.V. v Registrar of Trade Marks](https://www.austlii.e
 
 [^AUTOREPLACED2009FCA891ENDREPLACE]: [2009] FCA 891
 
-By contrast, in *[Kenman Kandy Australia Pty Ltd v Registrar of Trade Marks](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCAFC/2002/273.html)*,[^kenman_kandy] the three-dimensional shape of an imaginary six-legged spider-like confectionery ('millennium bug') was capable of registration because it had no functional significance, was not a natural bug shape, and was inherently distinctive of the applicant's product; non-functional decorative shoe-sole pattern elements were similarly protected in *Global Brand Marketing Inc v YD Pty Ltd*.[^global_brand_reg]
+By contrast, in *[Kenman Kandy Australia Pty Ltd v Registrar of Trade Marks](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCAFC/2002/273.html)*,[^kenman_kandy] the three-dimensional shape of an imaginary six-legged spider-like confectionery ('millennium bug') was capable of registration because it had no functional significance, was not a natural bug shape, and was inherently distinctive of the applicant's product; non-functional decorative shoe-sole pattern elements were similarly protected in *Global Brand Marketing Inc v YD Pty Ltd*.[^global_brand_reg] (On protection of three-dimensional product appearance, see also [Registered Designs](/ausip/registered-designs/).)
 
 [^kenman_kandy]: [2002] FCAFC 273
 
 [^global_brand_reg]: *Global Brand Marketing Inc v YD Pty Ltd* [2008] FCA 605.
 
 
-**Colour Trade Marks**[^philmac_fca]
-
-
-[^philmac_fca]: [2002] FCA 1551
+**Colour Trade Marks**
 
 In *Philmac Pty Limited v The Registrar of Trade Marks*,[^philmac_fca] a non-functional terracotta shade applied to plastic polypipe connecting inserts could be registered on proof of factual distinctiveness under s 41 _TMA_. In contrast, under the repealed _Trade Marks Act 1955_ (Cth), *Smith Kline and French Laboratories (Australia) Ltd v Registrar of Trade Marks*[^AUTOREPLACED1967HCA42ENDREPLACE] refused registration of a half-transparent pharmaceutical capsule revealing multi-coloured pellets because a mark then had to be distinct and separable from the goods (a limit removed by the 1995 Act's definition of 'sign').
+
+[^philmac_fca]: [2002] FCA 1551
 
 [^AUTOREPLACED1967HCA42ENDREPLACE]: [1967] HCA 42; (1967) 116 CLR 628.
 
@@ -305,6 +307,8 @@ Where a single colour is consistently used alongside prominent word or logo bran
 
 
 ### Contrary to Law and Scandalous Trade Marks
+
+#### Contrary to Law (s 42(b))
 
 A trade mark must be rejected as contrary to law if its use *would*—and not merely *could*—violate another law[^AUTOREPLACEDTMAs42bENDREPLACE] (such as defamation, copyright, or the Australian Consumer Law in Schedule 2 to the _[Competition and Consumer Act 2010](https://www.legislation.gov.au/C2004A00109/latest/text)_ (Cth)) or if the sign is protected from unauthorised commercial use by other Commonwealth legislation (such as the _[Olympic Insignia Protection Act 1987](https://www.legislation.gov.au/C2004A03436/latest/text)_ (Cth), s 19 of which deems unauthorised use of protected Olympic marks contrary to law for s 42(b) _TMA_, or the _[Major Sporting Events (Indicia and Images) Protection Act 2014](https://www.legislation.gov.au/C2014A00029/latest/text)_ (Cth)). See, for example, *[Advantage-Rent-A-Car Inc v Advantage Car Rental Pty Ltd](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2001/683.html)*,[^AUTOREPLACED2001FCA683ENDREPLACE] where the trade mark was refused because its use would infringe copyright in an artistic work under the *Copyright Act 1968* (Cth).
 
@@ -324,6 +328,7 @@ Beyond s 42(b) _TMA_, several Commonwealth statutes regulate commercial signs al
 
 [^accc_ctm_reg]: Australian Competition and Consumer Commission, [Certification trade marks](https://www.accc.gov.au/business/competition-and-exemptions/exemptions-from-competition-law/certification-trade-marks).
 
+#### Scandalous Trade Marks (s 42(a))
 
 A trade mark will be rejected under s 42(a) _TMA_ as containing or consisting of scandalous matter only if it crosses a high threshold of causing genuine, profound community disgrace, shame, or outrage, rather than merely exhibiting poor taste or colloquial drug-slang connotations.[^AUTOREPLACEDTMAs42aENDREPLACE][^AUTOREPLACEDSeeforexampleNuckinFutsTradeMarkApplicationNo140813424February2011andPommiebasherPeterHanlon2011ATMO45ENDREPLACE]
 
@@ -362,7 +367,7 @@ An application must be rejected if the trade mark is *substantially identical* w
 
 Even where a mark is substantially identical with or deceptively similar to an earlier mark under s 44(1) or (2), registration may still proceed under two statutory exceptions:
 
-* **Honest concurrent use or other circumstances (s 44(3))**: The Registrar may accept the application (subject to any conditions or geographical limitations) if satisfied that there has been honest concurrent use of the two marks (s 44(3)(a)), or that because of other circumstances it is proper to do so (s 44(3)(b)). In *Zip Co Limited v Firstmac Limited* (affirming *Firstmac Limited v Zip Co Limited*),[^zip_co] the High Court unanimously held (in the parallel context of the infringement defences incorporating s 44(3)) that 'honest' bears its ordinary meaning, judged objectively by the standards of ordinary, decent people rather than subjective good intentions, with the onus on the party asserting honest concurrent use; adopting a mark without honest inquiry or continuing use after ignoring adverse examination warnings defeats honesty.[^fanfirm_hcu] Following *Zip Co*, IP Australia's examination guidance confirms that an applicant bears the onus of establishing honesty objectively at the filing date before discretionary concurrency factors (such as degree of likely confusion, extent and duration of use, and relative inconvenience) are weighed.[^tmm_28]
+* **Honest concurrent use or other circumstances (s 44(3))**: The Registrar may accept the application (subject to any conditions or geographical limitations) if satisfied that there has been honest concurrent use of the two marks (s 44(3)(a)), or that because of other circumstances it is proper to do so (s 44(3)(b)). In *Zip Co Limited v Firstmac Limited* (affirming *Firstmac Limited v Zip Co Limited*),[^zip_co] the High Court unanimously held (in the parallel context of the infringement defences incorporating s 44(3); see [Defences to Trade Mark Infringement](/ausip/trade-mark-infringement/#defences-to-trade-mark-infringement)) that 'honest' bears its ordinary meaning, judged objectively by the standards of ordinary, decent people rather than subjective good intentions, with the onus on the party asserting honest concurrent use; adopting a mark without honest inquiry or continuing use after ignoring adverse examination warnings defeats honesty.[^fanfirm_hcu] Following *Zip Co*, IP Australia's examination guidance confirms that an applicant bears the onus of establishing honesty objectively at the filing date before discretionary concurrency factors (such as degree of likely confusion, extent and duration of use, and relative inconvenience) are weighed.[^tmm_28]
 * **Prior continuous use (s 44(4))**: An application must not be rejected if the applicant (or a predecessor in title) continuously used the mark in Australia in respect of the relevant goods or services from before the priority date of the cited mark up to the applicant's filing date (subject to opposition by an earlier user under s 58A). Under both s 44(3) and s 44(4), the applicant must establish genuine commercial use within the goods or services actually covered by the application (excluding expressly disclaimed or excluded goods) and actual authorised-use control over any third-party or overseas manufacturer use.[^tivo_caesarstone]
 
 [^zip_co]: *Zip Co Limited v Firstmac Limited* [[2026] HCA 16](https://www.hcourt.gov.au/sites/default/files/eresources/2026-05-13/HCA/Zip%20Co%20Ltd%20v%20Firstmac%20Ltd%20%28S140-2025%29%20%5B2026%5D%20HCA%2016.pdf) at [56]–[58] (affirming *Firstmac Limited v Zip Co Limited* [2025] FCAFC 30).
@@ -464,7 +469,7 @@ In *[Wingate Marketing Pty Ltd v Levi Strauss & Co](https://www.austlii.edu.au/c
 
 In *C A Henschke & Co v Rosemount Estates Pty Ltd*,[^henschke_hill] the Full Federal Court compared the applicant's trade mark 'Hill of Grace' with the respondent's 'Hill of Gold' and concluded that there was no infringement. The judgment applied the common law test for deceptive similarity by considering the impression an ordinary person with ordinary recollection would derive from the marks, turning on the distinct metaphorical connotations of the marks, and doubted that evidence of reputation is generally relevant to infringement under s 120(1).[^woolworths_allfect_dist]
 
-More recently, in *Self Care IP Holdings Pty Ltd v Allergan Australia Pty Ltd* (consistent with earlier Full Court scepticism in *Australian Meat Group Pty Ltd v JBS Australia Pty Ltd*),[^self_care_ds] the High Court unanimously rejected the 'reputation principle' in all its forms in infringement proceedings under s 120(1) _TMA_ (distinguishing registration inquiries from infringement and departing from *Crazy Ron's*). Applying *Self Care* without regard to reputation, 'BIG JACK' and 'MEGA JACK' were held not deceptively similar to 'BIG MAC' and 'MEGA MAC' under s 120(1) in *McD Asia Pacific LLC v Hungry Jack's Pty Ltd* (though comparative advertising statements breached the Australian Consumer Law).[^mcd_hj_reg] Reputation is instead addressed separately under statutory provisions that expressly invoke it, such as s 60 (opposition and rectification) and s 120(3) (well-known marks).
+More recently, in *Self Care IP Holdings Pty Ltd v Allergan Australia Pty Ltd* (consistent with earlier Full Court scepticism in *Australian Meat Group Pty Ltd v JBS Australia Pty Ltd*),[^self_care_ds] the High Court unanimously rejected the 'reputation principle' in all its forms in infringement proceedings under s 120(1) _TMA_ (distinguishing registration inquiries from infringement and departing from *Crazy Ron's*; see [Trade Mark Infringement & Defences](/ausip/trade-mark-infringement/)). Applying *Self Care* without regard to reputation, 'BIG JACK' and 'MEGA JACK' were held not deceptively similar to 'BIG MAC' and 'MEGA MAC' under s 120(1) in *McD Asia Pacific LLC v Hungry Jack's Pty Ltd* (though comparative advertising statements breached the Australian Consumer Law).[^mcd_hj_reg] Reputation is instead addressed separately under statutory provisions that expressly invoke it, such as s 60 (opposition and rectification) and s 120(3) (well-known marks), as well as the common-law tort of [passing off](/ausip/passing-off/).
 
 [^henschke_hill]: [2000] FCA 1539
 
