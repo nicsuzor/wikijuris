@@ -16,7 +16,7 @@ grand_parent: Australian IP Law
 1. Table of Contents
 {:toc}
 
-Video overview by Kylie Pappalardo on [crown copyright](https://www.youtube.com/watch?v=EqxyEZwLGUI).
+**Video overview by Kylie Pappalardo on [Crown Copyright](https://www.youtube.com/watch?v=EqxyEZwLGUI).**
 
 The term "Crown copyright" refers to copyright owned by the Commonwealth or a State (including the Australian Capital Territory and the Northern Territory). Under Part VII Division 1 of the _Copyright Act 1968_ (Cth) ('_CA_'), Crown copyright arises in:
 
@@ -30,7 +30,7 @@ Ownership under ss 176–178 may be modified by an agreement made with the autho
 
 ## Duration of Crown Copyright
 
-Under s 180 of the _Copyright Act_ (as replaced from 1 January 2019 and amended by Schedule 3 Part 4 of the [_Copyright Amendment Act 2026_](https://www.legislation.gov.au/C2026A00029/asmade/text) (Cth), commenced 2 April 2026), Crown copyright in a work, sound recording, or cinematograph film subsists until **50 years after the calendar year in which the material is made**.[^ca_s180_crown] Following the 2026 amendments (ss 33(1A), 93(1A), 96(1), 180(b)), this 50-year term applies even where the Commonwealth or a State has assigned the copyright or would have owned it but for a s 179 agreement. Unlike the general duration provisions in ss 33 and 93—which turn on when material is "made public" under s 29A and are accompanied by s 110(2) permitting public exhibition of out-of-copyright films without infringing underlying works, as explained in [Duration of Copyright](/ausip/copyrightduration/)—Crown copyright duration runs uniformly from the calendar year of making.
+Under s 180 of the _Copyright Act_ (as replaced from 1 January 2019 and amended by Schedule 3 Part 4 of the [_Copyright Amendment Act 2026_](https://www.legislation.gov.au/C2026A00029/asmade/text) (Cth), commenced 2 April 2026), Crown copyright in a work, sound recording, or cinematograph film subsists until **50 years after the calendar year in which the material is made**.[^ca_s180_crown] Following the 2026 amendments (ss 33(1A), 93(1A), 96(1), 180(b))—which apply to material made before, on, or after 2 April 2026 (subject to a constitutional compensation safeguard where s 51(xxxi) of the Constitution applies)—this 50-year term governs even where the Commonwealth or a State has assigned the copyright or would have owned it but for a s 179 agreement. Unlike the general duration provisions in ss 33 and 93—which turn on when material is "made public" under s 29A and are accompanied by s 110(2) permitting public exhibition of out-of-copyright films without infringing underlying works, as explained in [Duration of Copyright](/ausip/copyrightduration/)—Crown copyright duration runs uniformly from the calendar year of making.
 
 The Copyright Law Review Committee (CLRC) recommended the abolition of special privileges for the Crown in its report, *Crown Copyright* (2005), but the Australian Government did not implement those recommendations.
 
@@ -42,15 +42,15 @@ The Copyright Law Review Committee (CLRC) recommended the abolition of special p
 
 ## Use of Copyright Material for the Crown
 
-Part VII Division 2 of the _Copyright Act_ (ss 182B–183F) establishes a statutory licence allowing governments to use third-party copyright material. Under s 183(1), copyright in a work, published edition, sound recording, cinematograph film, or broadcast is not infringed by the Commonwealth or a State (including the Territories), or by a person authorised in writing by the Commonwealth or a State, doing any act comprised in the copyright **for the services of the Commonwealth or State** (excluding copying or communicating for government educational institutions under s 183(11), which is governed by Part IVA Division 4; see [Copyright Assignments and Licences](/ausip/assignlicence/)).
+Part VII Division 2 of the _Copyright Act_ (ss 182B–183F) establishes a statutory licence allowing governments to use third-party copyright material. Under s 183(1), copyright in a work, published edition, sound recording, cinematograph film, or broadcast is not infringed by the Commonwealth or a State (including the Territories), or by a person authorised in writing by the Commonwealth or a State, doing any act comprised in the copyright **for the services of the Commonwealth or State** (excluding copying or communicating for government educational institutions under s 183(11), which is governed by Part IVA Division 4; see [Copyright Assignments and Licences](/ausip/assignlicence/)). In _Australian News Channel Pty Ltd v Isentia Pty Ltd_ [2025] FCAFC 49, a unanimous Full Federal Court affirmed that s 183(1) covers third-party commercial media-monitoring providers acting under written government authorisation to copy and supply news content, including broadcasts, for the services of the Commonwealth or a State.
 
 Where a declared collecting society operates for government copies (s 182C, s 153F), ss 183(4) and (5) do not apply (s 183A(1)), and the government must pay the collecting society equitable remuneration calculated using an agreed or Copyright Tribunal-determined sampling method (ss 183A–183D). Where no declared collecting society applies, the government must notify the copyright owner (unless contrary to the public interest, s 183(4)) and either agree on terms or have terms fixed by the Copyright Tribunal (s 183(5)).
 
 ##### Copyright Agency Limited v State of NSW [[2007] FCAFC 80](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCAFC/2007/80.html)
 
-The Copyright Tribunal heard a claim by the Copyright Agency Limited (CAL), whose members include surveyors, for orders under ss 183(5) and 183A of the Copyright Act 1968 (Cth) in respect of a number of surveyors' plans and the State of New South Wales' 'dealings' in respect of them. Following the determination of the Tribunal, questions of law were referred to the Full Federal Court.
+The Copyright Tribunal heard a claim by Copyright Agency Limited (CAL), whose members include surveyors, for orders under ss 183(5) and 183A of the _Copyright Act 1968_ (Cth) in respect of registered surveyors' plans and the State of New South Wales' dealings with them. After conducting a hearing and making findings of fact (prior to final determination), the Tribunal stated a case under s 161 at the parties' request referring questions of law to the Full Federal Court.
 
-Held, that the New South Wales Government did not own copyright in the surveyors' plans.  The court stressed that, when considering the issue of Crown copyright, it is important to understand the relevant legislation under which the works are created and its history.
+Held, that the New South Wales Government did not own copyright in the surveyors' plans under s 176. The court stressed that, when considering the issue of Crown copyright, it is important to understand the relevant legislation under which the works are created and its history.
 
 Finkelstein J on Crown copyright:
 
