@@ -40,7 +40,7 @@ We are writing a collaborative textbook about IP and Internet Law.
 5. For any material not incorporated, save in `./incoming/working/$NAME-leftover.md` and, if necessary, raise a github issue to draw editor's attention to it.
 6. ALWAYS Git commit with descriptive message documenting your changes
 7. Archive original document by moving original file to `./processed`
-8. Create pull request if required
+8. Create a pull request (see Git Workflow below)
 
 ### B. Reviewing Pull Requests
 1. Review changed files for compliance with editorial guidelines
@@ -170,6 +170,10 @@ Quotes within examples should be nested in a separate IAL block:
   - `Fix: Update GDPR references to current regulation`
   - `Edit: Clarify copyright fair use examples (contributor: J.Smith)`
 
+### Working Write-ups
+
+No use saving markdown files in random places. Working write-ups, such as reviews, open points and notes on fixes, go on GitHub, either as issues or as comments on the pull request, not into saved markdown files.
+
 ### GitHub Issues
 
 Create issues for:
@@ -181,13 +185,26 @@ Create issues for:
 
 ### Pull Requests
 
-- **When**: For major changes affecting multiple files/chapters
+- **When**: For every change, however small. Everything goes through the full pull request process: commit to a branch, never directly to `main`, and do not merge a pull request without the repository owner's approval.
 - **Title**: Clear description of changes
-- **Body**: Include:
+- **Body**: Use [`.github/PULL_REQUEST_TEMPLATE.md`](../../.github/PULL_REQUEST_TEMPLATE.md) and include:
   - Summary of changes
   - Rationale
   - Any issues addressed
   - Required reviewer attention points
+
+### Branch Protection and Deployment
+
+- **`main` equals the live deployed textbook (`wikijuris.net`)**: Merging a pull request into `main` is the go-live decision and expects immediate live deployment (`bundle exec jekyll build && wrangler deploy -e wiki`). All editorial, citation, build, and review checks complete on a working or staging branch before merging to `main`. Branches may be previewed to `beta.wikijuris.net` with `wrangler deploy -e dev`.
+- **GitHub branch protection ruleset**: `main` is protected by the active repository ruleset `Protect main (require owner PR review)` (tracked in [`.github/rulesets/protect-main.json`](../../.github/rulesets/protect-main.json)):
+  - Blocks deletion of `main`, force-pushes (non-fast-forward updates), and direct pushes.
+  - Requires a pull request with at least one approving review.
+  - Requires Code Owner review via [`.github/CODEOWNERS`](../../.github/CODEOWNERS) (`* @nicsuzor`).
+  - Dismisses stale approving reviews when new commits are pushed.
+  - Requires extra approval for unattributed changes.
+  - Limits repository administrator bypass to pull requests only.
+- **Automated PR build check**: Pull requests run [`.github/workflows/jekyll-build.yml`](../../.github/workflows/jekyll-build.yml) (`Build Jekyll site`) to verify that `bundle exec jekyll build` succeeds before merge. Once merged to `main`, the repository owner can require the `Build Jekyll site` check in the `main` ruleset (for example by applying `.github/rulesets/protect-main.json`).
+- **Public repository hygiene**: Keep private paths, internal tracking or session identifiers, and AI co-author trailers out of public commits, issues, and pull requests.
 
 
 ## When in Doubt
