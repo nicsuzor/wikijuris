@@ -16,287 +16,290 @@ grand_parent: Australian IP Law
 
 ## Registration Process
 
-Trade mark registration is a relatively simple process (for the statutory definition and types of trade marks, see [Trade Mark Overview](/ausip/trade-mark-overview/)). Applications can be made online and do not always require legal assistance. The below video provides an overview of the registration process.
+Trade mark registration is a relatively simple process. Applications can be made online and do not always require legal assistance. This chapter covers the process and the grounds on which registration can be refused. For the statutory definition and types of trade marks, see [Trade Mark Overview](/ausip/trade-mark-overview/).
 
 **Video overview by Dan Hunter on [Registration of Trade Marks](https://www.youtube.com/watch?v=NGTemMKgHaI&index=3&list=PLL6gyWv948RXOCr_kz-bb-fNBHGonz7Ty).**
 
-There are five stages in the application process.
+An application passes through five stages before a trade mark is registered.
 
-The first stage is completing the application, which is filed with IP Australia in an approved form.[^AUTOREPLACEDTMAs27ENDREPLACE] In order to complete the application, the applicant needs to set out the sign, list the goods and/or services for which they are seeking registration, and nominate the relevant classes from the 45 classes of goods and services under the Nice Classification (s 19 _TMA_; Schedule 1 Pt 4 items 26–31 of the *Regulatory Reform Omnibus Act 2026* (Cth), which remain uncommenced until 18 March 2027, update ss 19(3) and 27(5) _TMA_ to refer dynamically to the Nice Agreement as in force for Australia from time to time; see also Part 14 and Annex A13 of IP Australia's [_Trade Marks Manual of Practice and Procedure_](https://manuals.ipaustralia.gov.au/trademark)). Once the application is complete, the applicant pays the required fee and attends to filing.
+1. **Application.** The applicant files an application with IP Australia in the approved form and pays a fee.[^AUTOREPLACEDTMAs27ENDREPLACE] It must set out the sign, list the goods or services for which registration is sought, and nominate the relevant classes. There are 45 classes, set by an international system called the Nice Classification.[^nice_classes]
 
-[^AUTOREPLACEDTMAs27ENDREPLACE]: _TMA_ s 27
+2. **Examination.** An examiner at the Trade Marks Office reviews the application and decides whether there is any ground for rejecting it. See [Grounds for Refusal](#registrability-grounds-for-refusal).
 
+3. **Acceptance or rejection.** The Registrar of Trade Marks must either accept or reject the application. An acceptance can be revoked before registration if the Registrar is satisfied that the application should not have been accepted and that revocation is reasonable in all the circumstances.[^tma_s38]
 
-The second stage of the process is examination. The examiner reviews the application and determines whether there are any grounds on which the trade mark should not be registered (if an applicant requests a hearing during examination, the Registrar may defer acceptance under reg 4.13(2)(ca) _TMR_ until the hearing request is withdrawn or the application is accepted or rejected under reg 4.14(3)(ga), with that deferment period excluded from the acceptance deadline under reg 4.12(2), as amended in 2025).[^tmr_2025] The substantive grounds on which a trade mark may be refused are discussed below in this chapter.
+4. **Opposition.** An accepted application is published in an online database so that other people can oppose it.[^publication] See [Grounds for Opposition](#grounds-for-opposition).
 
-The third stage is the examination decision: the application will be either accepted or rejected. If the application is accepted, the trade mark is published for opposition (though the Registrar retains a limited power under s 38 _TMA_ to revoke acceptance before registration if satisfied acceptance resulted from error or omission or special circumstances make registration inappropriate).
+5. **Registration.** If there is no opposition, or the opposition fails, the Registrar must register the trade mark.[^AUTOREPLACEDTMAs68ENDREPLACE]
 
-The fourth stage is opposition. Under s 34(b) _TMA_ and reg 4.11A _TMR_ (as amended from 17 May 2024), the accepted trade mark is published in a computer database maintained by the Trade Marks Office (replacing publication in the Official Journal) so that other traders and members of the public can oppose registration if grounds exist. Under regs 5.6 and 5.7 _TMR_, a person has two months from publication in the database to file a notice of intention to oppose, followed by one month to file a statement of grounds and particulars (with the applicant then having two months under reg 5.13 _TMR_ to file a notice of intention to defend, increased from one month by the 2025 Regulations).[^tmr_2025] If the trade mark is opposed, there is an opportunity for a hearing (with the Registrar's costs discretion clarified in s 221(1)–(1A) _TMA_ from 19 September 2026, alongside updated attorney re-registration rules in ss 228A and 231).[^rroa_2026] If there is no opposition at the end of the two-month period, or if an opposition is dismissed, registration proceeds.
+[^AUTOREPLACEDTMAs27ENDREPLACE]: _Trade Marks Act 1995_ (Cth) (_TMA_) s 27
 
-The final stage is registration. If there are no grounds for refusal or successful opposition, the Registrar must register the trade mark.[^AUTOREPLACEDTMAs68ENDREPLACE] Even after registration, the Registrar has a strictly circumscribed power under s 84A _TMA_ (within 12 months of registration) to revoke a registration that should not have been registered where it is reasonable in all the circumstances to do so.[^ncf_s84a] Merits review of specified administrative decisions of the Registrar lies to the Administrative Review Tribunal (from 14 October 2024), while appeals from acceptance, rejection, opposition, and non-use decisions lie to the Federal Court or the Federal Circuit and Family Court of Australia (Division 2). Once registered, the trade mark is afforded 10 years of protection from the filing date of the application, extendable indefinitely in further 10-year periods.
+[^nice_classes]: _TMA_ s 19; see also Part 14 and Annex A13 of IP Australia's [_Trade Marks Manual of Practice and Procedure_](https://manuals.ipaustralia.gov.au/trademark).
+
+[^tma_s38]: _TMA_ s 38(1).
+
+[^publication]: _TMA_ s 34(b); _Trade Marks Regulations 1995_ (Cth) (_TMR_) reg 4.11A.
 
 [^AUTOREPLACEDTMAs68ENDREPLACE]: _TMA_ s 68
 
-[^ncf_s84a]: *Registrar of Trade Marks v National Cancer Foundation Limited* [2026] FCAFC 95 (holding 'BROWN NOSE DAY' remained validly registered under s 84A because consumers understood its colloquial meaning rather than confusing it with Red Nose Day); see also IP Australia, [_Trade Marks Manual of Practice and Procedure_, Part 36](https://manuals.ipaustralia.gov.au/trademark/part-36.1-landing-page) (consolidating revocation of acceptance, revocation of registration, and cessation of protection guidance from October 2026).
+The *priority date* is the date used to decide which of two competing claims came first. It is normally the date the application was filed. An applicant who first applied in certain other countries can claim that earlier date instead, if they file in Australia within six months.[^priority_date]
 
-[^tmr_2025]: [*Trade Marks Amendment (International Registrations, Hearings and Oppositions) Regulations 2025* (Cth)](https://www.legislation.gov.au/F2025L01380/asmade/2025-11-18/text/original/pdf).
-
-[^rroa_2026]: [*Regulatory Reform Omnibus Act 2026* (Cth)](https://www.legislation.gov.au/C2026A00087/asmade/2026-09-18/text/original/pdf) Sch 1 Pts 1, 2, 4.
-
-
-
-
-The below video is a detailed overview of the mechanics of the trade mark registration process.
-
-
+[^priority_date]: _TMA_ ss 12, 29, 72(1)–(2).
 
 **Video overview by Dan Hunter on [The Trade Mark Registration Process](https://www.youtube.com/watch?v=RW0NjheL7bU)**
 
+### Reviewing the Registrar's Decisions
+
+Most important decisions of the Registrar can be appealed to the Federal Court or the Federal Circuit and Family Court of Australia (Division 2). An applicant may appeal if the application is rejected, or is accepted subject to conditions or limitations. Either side may appeal from the decision in an opposition.[^appeals] A smaller group of decisions, such as a refusal to extend time, is reviewed by the Administrative Review Tribunal instead.[^art_review]
+
+[^appeals]: _TMA_ ss 35, 56. Decisions on non-use applications can also be appealed: s 104.
+
+[^art_review]: For example, _TMA_ s 224(7). The Tribunal replaced the Administrative Appeals Tribunal on 14 October 2024.
+
+The Registrar also has a limited power to revoke a registration. The Registrar must be satisfied that the mark should not have been registered and that revocation is reasonable in all the circumstances, and must give notice of the proposed revocation within 12 months of registration.[^tma_s84a] In *Registrar of Trade Marks v National Cancer Foundation Limited*, this power was not available against 'BROWN NOSE DAY', registered for charitable fundraising. The mark was not deceptively similar to the earlier marks of Red Nose Limited, so there was no ground for revoking it.[^ncf_s84a]
+
+[^tma_s84a]: _TMA_ s 84A(1), (4). The Registrar has no duty to consider using the power: s 84A(6).
+
+[^ncf_s84a]: [2026] FCAFC 95. See also IP Australia, [_Trade Marks Manual of Practice and Procedure_, Part 36](https://manuals.ipaustralia.gov.au/trademark/part-36.1-landing-page).
+
 ## Benefits of Registration
 
-Registered trade marks are registered for a period of 10 years initially and can be renewed indefinitely after this time on request and payment of the renewal fee under ss 75 and 77 _TMA_ (including within a six-month post-expiry grace period under s 79 _TMA_), without any requirement to prove continuous use at renewal.[^AUTOREPLACEDTMAs723ENDREPLACE] However, if a registered mark is not used for a continuous period of three years, any person may apply to have it removed from the Register for non-use under Part 9 (ss 92–93 _TMA_, where the three-year period under s 93(2) runs from entry of the mark's particulars on the Register for applications filed from 24 February 2019).
+A trade mark is first registered for 10 years from the filing date. It can then be renewed for further 10-year periods, without limit, on request and payment of a fee.[^AUTOREPLACEDTMAs723ENDREPLACE] Proof of use is not required.
 
-[^AUTOREPLACEDTMAs723ENDREPLACE]: _TMA_ s 72(3)
+[^AUTOREPLACEDTMAs723ENDREPLACE]: _TMA_ ss 72(3), 75, 77. Late renewal is possible within six months of expiry: s 79.
 
+However, a mark that is not used can be lost. If a registered mark has not been used for a continuous period of three years, any person may apply to have it removed from the Register.[^non_use] Removal is not automatic: the mark may stay on the Register if that is reasonable.[^tma_s101]
 
-Trade marks are not [domain names](/cyberlaw/dns/) or business names or company names. They are signs that are applied to a product or service to distinguish a product or service from something else. The difference is that whilst names are significantly important, they are not trade marks. Unlike names, trade marks denote the origins of a product or service.  
+[^non_use]: _TMA_ s 92(4)(b). The three-year period ends one month before the non-use application is filed. For trade mark applications filed from 24 February 2019, a non-use application on this ground cannot be made until three years after the mark's particulars were entered on the Register: s 93(2).
 
-There are 45 goods and services classes used in trade mark registration systems. 
+[^tma_s101]: _TMA_ s 101(3).
 
-Trade marks are geographically bound. For example, trade marks registered in Australia apply only in Australia, while United States trade marks apply only in the United States. An illustration is Burger King and Hungry Jack's: although Burger King licensed its system in Australia, the trade mark 'Burger King' was already registered by another trader in Australia in relation to takeaway food, leading the Australian franchisee to adopt the 'Hungry Jack's' brand. Even after the 'Burger King' mark later became available, the established Australian reputation of Hungry Jack's led the business to retain that brand.
+Trade marks are not the same as [domain names](/cyberlaw/dns/), business names or company names. A trade mark shows the commercial source of goods or services. A business name identifies a business, and registering one gives no property in the name.[^business_names]
 
-Trade marks are also considered a form of personal property. This allows the owner to license the mark to other people and companies. This can be very effective when using one brand on another product such as using the Superman logos on bed sheets.
+[^business_names]: *[Business Names Registration Act 2011](https://www.legislation.gov.au/C2011A00126/latest/text)* (Cth) ss 17–18.
+
+A mark registered in Australia has effect only in Australia. When Burger King expanded here, another trader had already registered 'Burger King' in Australia for takeaway food. The Australian franchisee therefore traded as 'Hungry Jack's', and kept that name even after 'Burger King' became available.
+
+A registered trade mark is personal property. The owner can therefore license it to others, for example by allowing a manufacturer to use a Superman logo on bed sheets.
 
 **Video overview by Dan Hunter on [The Benefits and Requirements of Registration](https://www.youtube.com/watch?v=HHX3ul97eXU&index=4&list=PLL6gyWv948RXOCr_kz-bb-fNBHGonz7Ty)**
 
-
 ## Entitlement to Apply for Registration
 
-A person may apply for registration if the person claims to be the *owner* of the trade mark and is using, intends to use, has authorised or intends to authorise another person to use, or intends to assign the trade mark to a body corporate about to be constituted.[^tma_s27_1] A person may establish ownership by showing actual trade mark use in Australia before any other person, or—for an unused mark—by combining authorship of the mark, an intention to use it, and filing for registration before any other trader uses or applies for it.
+A person may apply for registration if they satisfy two requirements.[^tma_s27_1] First, they must claim to be the *owner* of the trade mark. Second, they must:
+
+* be using the mark, or intend to use it;
+* have authorised someone else to use it, or intend to do so; or
+* intend to assign it to a company that is about to be formed and will use it.
 
 [^tma_s27_1]: _TMA_ s 27(1)
 
+### Use and Intention to Use
 
-Under ss 17 and 27(1)(b) of the _TMA_, a trade mark does not need to have been used prior to filing; filing an application is itself prima facie evidence of an intention to use (or authorise use of) the mark in the course of trade, placing the legal onus in an opposition (and on appeal) on the opponent to prove a lack of intention or lack of ownership.[^food_channel_reg] Use is generally straightforward where a mark is applied directly to a product or service, though difficulty arises where consumers do not recognise the sign as an indication of commercial source.
+A mark does not need to have been used before the application is filed. Filing is ordinarily enough evidence that the applicant intends to use the mark. A person who opposes registration must prove otherwise.[^food_channel_reg]
 
 [^food_channel_reg]: *Food Channel Network Pty Ltd v Television Food Network GP* [2010] FCAFC 58.
 
-The key question to be considered is whether the mark, in the eyes of the consumer, denotes the source. The following video discusses this complexity of use in trade mark law.
-
+Whether a sign is being used as a trade mark depends on whether consumers would see it as showing the source of the goods or services. This is usually straightforward where a brand name appears on a product, but harder where consumers may see the sign as decoration or description.
 
 **Video overview by Dan Hunter on [The Use Requirements of Trade Mark Registration](https://www.youtube.com/watch?v=lXleqV_8ikM&list=PLL6gyWv948RXOCr_kz-bb-fNBHGonz7Ty&index=5)**
 
+### Ownership
+
+A person can become the owner of a trade mark in Australia in one of two ways:
+
+* by being the first to use it as a trade mark in Australia; or
+* if nobody has used it, by devising or adopting the mark, intending to use it, and applying to register it before anyone else uses it or applies for it.
+
+An application by someone who is not the owner can be opposed under s 58, and a court can cancel a registration on the same ground.[^s58_cancel] The following principles apply.
+
+[^s58_cancel]: _TMA_ ss 58, 88(1)(a), 88(2)(a).
+
+**Ownership is assessed at the filing date.** If the wrong person applies, a later assignment to the true owner does not cure the problem. In *Pham Global Pty Ltd v Insight Clinical Imaging Pty Ltd*, a director applied in his own name for a logo owned by his company, and the application failed for that reason.[^ownership_filing]
+
+[^ownership_filing]: [2017] FCAFC 83 at [14], [19], [31]–[32]. See also *PDP Capital Pty Ltd v Grasshopper Ventures Pty Ltd* [2020] FCA 1078 at [329].
+
+**Earlier use in Australia defeats a later claim.** The earlier use must be for the same goods or services, or for goods or services 'of the same kind'. This is a narrow test. In *Colorado Group Ltd v Strandbags Group Pty Ltd*, bags, wallets, purses and belts were not goods of the same kind as backpacks.[^colorado] In *Cantarella Bros Pty Ltd v Lavazza Australia Pty Ltd*, Cantarella lost its registrations for 'ORO' for coffee because another company had used the word as a trade mark for coffee in Australia first.[^cantarella_lavazza]
+
+[^colorado]: [2007] FCAFC 184 at [11].
+
+[^cantarella_lavazza]: [2025] FCAFC 12 (special leave refused, [2025] HCADisp 126).
+
+**Use overseas is not enough.** In *Fanatics, LLC v FanFirm Pty Limited*, a large United States retailer could not rely on its overseas reputation against an Australian business that had used 'FANATICS' here first. The Court also held that putting a mark on clothing is use for clothing. It is not, without more, use for the service of online retailing.[^fanfirm_2025]
+
+[^fanfirm_2025]: [2025] FCAFC 87 (special leave refused, [2025] HCADisp 298).
+
+**A co-owner cannot register alone.** Where two people jointly own a mark, neither may register it in their name only.[^black_star_2026]
+
+[^black_star_2026]: *Black Star Pastry Pty Ltd v Richards (No 2)* [2026] FCA 383 (special leave refused, *Richards v Black Star Pastry Pty Ltd* [2026] HCADisp 208). Joint owners may apply together: _TMA_ s 28.
+
+**An institution may own a mark used by its staff.** In *Deakin University v Macreadie*, a professor's company registered the logo of a research lab he had led at the University. The registration was cancelled because the University had been the first to use the logo as a trade mark.[^deakin_2026]
+
+[^deakin_2026]: [2026] FCA 481.
+
+**Use by someone else can count as the owner's use.** Use by an authorised user is treated as use by the owner, but only if the owner controls the use.[^authorised_use] Control can be inferred where companies in the same group operate with a 'unity of purpose', or where the owner is the sole director and guiding mind of the company using the mark.[^authorised_control_reg]
+
+[^authorised_use]: _TMA_ ss 7(3), 8.
+
+[^authorised_control_reg]: *Trident Seafoods Corp v Trident Foods Pty Ltd* [2019] FCAFC 100 at [45]–[47]; *Watson as Trustee for the Watson Family Trust v Cosmetic Warriors Ltd* [2022] FCA 700. Compare *Dunlop Aircraft Tyres Ltd v Goodyear Tire & Rubber Co* [2018] FCA 1014, where registrations were narrowed because the owner no longer had a sufficient connection with the goods sold under the mark and its use was likely to deceive.
 
 ## Registrability: Grounds for Refusal
 
-There are a number of grounds for refusal of a trade mark application.
-
-These include:
-
-  * The applicant is not the owner of the trade mark;[^tma_s27_1]
-
-  * The trade mark contains a prescribed sign;[^tma_s39]
-
-
-[^tma_s39]: _TMA_ s 39
-  * The trade mark cannot be represented graphically;[^tma_s40]
-
-
-[^tma_s40]: _TMA_ s 40
-  * The trade mark is not capable of distinguishing;[^AUTOREPLACEDTMAs41ENDREPLACE]
-
-
-[^AUTOREPLACEDTMAs41ENDREPLACE]: _TMA_ s 41
-  * The trade mark is scandalous or contrary to law;[^AUTOREPLACEDTMAs42ENDREPLACE]
-
-
-[^AUTOREPLACEDTMAs42ENDREPLACE]: _TMA_ s 42
-  * The trade mark is likely to deceive or cause confusion; and[^tma_s43]
-
-
-[^tma_s43]: _TMA_ s 43
-  * The trade mark is substantially identical with or deceptively similar to a registered trade mark or an earlier pending trade mark application.[^tma_s44]
-
-
-[^tma_s44]: _TMA_ s 44
-
-
-Under s 33 _TMA_, there is a statutory presumption of registrability: the Registrar must accept an application unless satisfied on the balance of probabilities that it has not been made in accordance with the Act or that there are grounds for rejecting it.[^AUTOREPLACEDTMAs33ENDREPLACE]
-
+The starting point favours the applicant. The Registrar must accept an application unless satisfied, on the balance of probabilities, that it was not made in accordance with the Act or that there is a ground for rejecting it.[^AUTOREPLACEDTMAs33ENDREPLACE] This is called the presumption of registrability.
 
 [^AUTOREPLACEDTMAs33ENDREPLACE]: _TMA_ s 33; *Blount Inc v Registrar of Trade Marks* [1998] FCA 440.
 
-### The Applicant is Not the Owner of the Trade Mark
+The grounds fall into two groups. Those in ss 39–44 are considered at examination. Those in ss 58–62A, such as lack of ownership and bad faith, arise only if someone [opposes registration](#grounds-for-opposition).
 
-An application may be opposed (s 58 _TMA_)—or challenged after grant—on the basis that the applicant is not the owner of the trade mark.[^AUTOREPLACEDTMAs33s271ENDREPLACE]
+The examination grounds are that the trade mark:
 
-* **Ownership assessed at the filing date**: Ownership at common law and under the _TMA_ is assessed as at the filing date: a defect in ownership at filing (such as lodging the application in the name of a related company or individual who neither first used the mark nor authored it with the relevant intention to use) cannot be cured retrospectively by a post-filing assignment or merely by invoking corporate-group 'unity of purpose'.[^ownership_filing]
-* **Prior Australian use for the same kind of goods or services**: Prior trade mark use in Australia by another trader in respect of the same goods or services (or 'the same kind of thing')—even where the word appears alongside other elements on product packaging—defeats a later applicant's claim to ownership,[^cantarella_lavazza] whereas foreign reputation alone does not displace prior Australian ownership, and trade mark use on physical goods (such as Class 25 clothing) is distinct from use in online retail services (Class 35).[^fanfirm_2025]
-* **Joint ownership and institutional marks**: Where two co-owners jointly devise and first use a mark, neither partner is entitled to register the mark in their sole name;[^black_star_2026] similarly, where an institution such as a university promotes and commercially deploys a research group's name as a badge of origin, ownership vests in the institution rather than an individual researcher.[^deakin_2026]
-* **Use by an authorised user**: Where a proprietor relies on use by an authorised user under ss 7(3) and 8 _TMA_, actual control may be inferred within an integrated corporate group sharing a unity of purpose or where an individual owner is the sole director and controlling mind of the operating company, whereas prolonged loss of quality or financial control over a mark can erode ownership.[^authorised_control_reg]
+* contains a prohibited or prescribed sign (s 39);
+* cannot be represented graphically (s 40);
+* is not capable of distinguishing the applicant's goods or services (s 41);
+* is scandalous, or its use would be contrary to law (s 42);
+* has a connotation that makes it likely to deceive or cause confusion (s 43); or
+* is substantially identical with or deceptively similar to an earlier trade mark on the Register, or in a pending application (s 44).
 
+Several provisions ask whether people are likely to be deceived or confused. They differ in where the confusion comes from.
 
-[^AUTOREPLACEDTMAs33s271ENDREPLACE]: _TMA_ ss 27(1), 33, 58.
-
-[^ownership_filing]: *Colorado Group Ltd v Strandbags Group Pty Ltd* [2007] FCAFC 184; *Pham Global Pty Ltd v Insight Clinical Imaging Pty Ltd* [2017] FCAFC 83; *PDP Capital Pty Ltd v Grasshopper Ventures Pty Ltd* [2020] FCA 1078, affirmed [2021] FCAFC 128.
-
-[^cantarella_lavazza]: *Cantarella Bros Pty Ltd v Lavazza Australia Pty Ltd* [2025] FCAFC 12 (special leave refused, *Cantarella Bros Pty Ltd v Lavazza Australia Pty Ltd* [2025] HCADisp 126).
-
-[^fanfirm_2025]: *FanFirm Pty Ltd v Fanatics, LLC* [2025] FCAFC 87.
-
-[^black_star_2026]: *Black Star Pastry Pty Ltd v Richards (No 2)* [2026] FCA 383 (special leave refused, *Richards v Black Star Pastry Pty Ltd* [2026] HCADisp 208).
-
-[^deakin_2026]: *Deakin University v Macreadie* [2026] FCA 481.
-
-[^authorised_control_reg]: *Trident Seafoods Corp v Trident Foods Pty Ltd* [2019] FCAFC 100; *Watson as Trustee for the Watson Family Trust v Cosmetic Warriors Ltd* [2022] FCA 700; cf *Dunlop Aircraft Tyres Ltd v Goodyear Tire & Rubber Co* [2018] FCA 1014.
+| Provision | Source of the confusion | Is reputation relevant? |
+|------|------|------|
+| s 43 (rejection or opposition) | A meaning within the applicant's own mark | Not the focus: the question is what the mark itself connotes |
+| s 44 (rejection or opposition) | Resemblance to an earlier registered or pending mark for similar or closely related goods or services | Not an element of the ground |
+| s 60 (opposition only) | The reputation another mark has acquired in Australia, whether or not it is registered | Yes, it is essential |
+| s 120(1) (infringement) | Resemblance to a registered mark | No[^self_care_ds] |
 
 ### Contains a Prescribed Sign
 
-Under s 39(1) _TMA_, an application must be rejected if the trade mark contains or consists of a sign prohibited from use under regulations made for s 18. Under s 39(2)(a) _TMA_, an application *may* be rejected if it contains or consists of a sign prescribed in reg 4.15 and Schedule 2 of the _[Trade Marks Regulations 1995](https://www.legislation.gov.au/F1996B00084/latest/text)_ (Cth) (or a sign so nearly resembling one).[^tma_s39] Prescribed signs under reg 4.15 include words and symbols such as '©', '®', 'Patent', 'Registered Design', national flags, Commonwealth or State/Territory Coats of Arms, and representations of the Arms or emblem (rather than the name) of an Australian city, town, public authority, or public institution.
+Some signs must be refused and others may be refused. An application *must* be rejected if the mark contains a sign that the regulations prohibit from use as a trade mark. It *may* be rejected if the mark contains a sign prescribed in the regulations, or one that closely resembles a prohibited or prescribed sign.[^tma_s39]
+
+Prescribed signs include '©', '®', 'Patent' and 'Registered Design', national flags, and the Commonwealth, State and Territory coats of arms. They also include the arms or emblem, but not the name, of an Australian city, town, public authority or public institution.[^reg_415]
+
+[^tma_s39]: _TMA_ ss 18, 39
+
+[^reg_415]: _[Trade Marks Regulations 1995](https://www.legislation.gov.au/F1996B00084/latest/text)_ (Cth) reg 4.15, Sch 2.
 
 ### Graphically Represented
 
-A trade mark cannot be registered where it cannot be described in writing and/or drawing. A trade mark must be capable of being graphically represented.[^tma_s40] See [Trade Marks Office Manual of Practice and Procedure, Representation of the Trade Mark](https://manuals.ipaustralia.gov.au/trademark/3.-representation-of-the-trade-mark---general).
+A trade mark must be capable of being represented graphically, such as in writing or a drawing.[^tma_s40] This allows others to see from the Register what has been claimed. See IP Australia's guidance on [Representation of the Trade Mark](https://manuals.ipaustralia.gov.au/trademark/3.-representation-of-the-trade-mark---general).
 
-
+[^tma_s40]: _TMA_ s 40
 
 **Video overview by Chris Ormandy on [Graphic Representation](https://www.youtube.com/watch?v=T08fQLbW45Q)**
 
-
 ### Not Capable of Distinguishing
 
-An application for registration must be rejected if the trade mark is not capable of distinguishing the applicant’s goods or services from the goods or services of other persons.[^AUTOREPLACEDTMAs411ENDREPLACE] Section 41 was replaced from 15 April 2013 by Schedule 6 item 113 of the *Intellectual Property Laws Amendment (Raising the Bar) Act 2012* (Cth), replacing former ss 41(5)–(6) with the current structure in ss 41(3)–(4) under the presumption of registrability in s 33.[^rtb_s41]
-
-
-[^AUTOREPLACEDTMAs411ENDREPLACE]: _TMA_ s 41(1)
-
-[^rtb_s41]: [*Intellectual Property Laws Amendment (Raising the Bar) Act 2012* (Cth)](https://www.legislation.gov.au/C2012A00035/latest/text) Sch 6 item 113.
+An application must be rejected if the trade mark is not capable of distinguishing the applicant's goods or services from those of other traders.[^AUTOREPLACEDTMAs411ENDREPLACE] This is the requirement of distinctiveness.
 
 **Video overview by Nic Suzor on [The Requirement of Distinctiveness](https://www.youtube.com/watch?v=emH1P49K0v0&list=PLa0bKPnUKQrzadmRvIQclmAWk9Wmg1a0P&index=5)**
 
-There are three categories of distinctiveness:
+[^AUTOREPLACEDTMAs411ENDREPLACE]: _TMA_ s 41(1)
 
-  - Inherently adapted to distinguish;
-  - Trade marks that in fact distinguish; and
-  - Trade marks adapted to distinguish to some extent.
+Section 41 asks two questions. First, how far is the mark *inherently adapted to distinguish*? That is, how suitable is the sign, by its own nature, to identify one trader? Second, if it is not suitable enough, has use (or something else) made up for the gap? The answer to the first question determines what the applicant needs for the second.
 
-A trade mark must be rejected if it meets the negative criteria set out in _TMA_ s 41.
+| Is the mark inherently adapted to distinguish? | What else is needed? | Provision |
+|------|------|------|
+| Yes, sufficiently | Nothing. The mark is registrable even if it has never been used. | Neither s 41(3) nor s 41(4) applies |
+| To some extent, but not sufficiently | The mark does or will distinguish the goods or services, taking together its inherent adaptation, its use or intended use, and any other circumstances. | s 41(4) |
+| Not at all | The mark must already distinguish the goods or services in fact, because of use before the filing date. | s 41(3) |
+
+A mark fails s 41 only if s 41(3) or s 41(4) applies to it.[^s41_2] The current wording dates from 2013. Cases decided before then refer to former s 41(5), which corresponds to s 41(4), and former s 41(6), which corresponds to s 41(3).[^rtb_s41]
+
+[^s41_2]: _TMA_ s 41(2).
+
+[^rtb_s41]: [*Intellectual Property Laws Amendment (Raising the Bar) Act 2012* (Cth)](https://www.legislation.gov.au/C2012A00035/latest/text) Sch 6 item 113, in force from 15 April 2013.
 
 #### Inherently Adapted to Distinguish
 
+The test is whether other honest traders are likely to want to use the same sign for its ordinary meaning. If they are, one trader should not be able to take it out of common use. The leading statement is by Kitto J in *[Clark Equipment Co v Registrar of Trade Marks](https://classic.austlii.edu.au/au/cases/cth/HCA/1964/55.html)*,[^AUTOREPLACED1964HCA55ENDREPLACE] where 'MICHIGAN' was refused for earthmoving equipment. His Honour said the question is to be tested:
 
-_TMA_ s 41 Note 1 deals with trade marks that are inherently adapted to distinguish. Trade marks that are not inherently adapted to distinguish goods or services are mostly trade marks that consist wholly of a sign that is ordinarily used to indicate:
-
-(a) The kind, quality, quantity, intended purpose, value, geographical origin, or some other characteristic, of the goods or services; or
-
-(b) The time of production of goods or of the rendering of services.
-
-
-Trade marks that are capable of distinguishing due to their *intrinsic characteristics* will be inherently distinctive, irrespective of use, intended use or other circumstances. Kitto J in  *[Clark Equipment Co v Registrar of Trade Marks](https://classic.austlii.edu.au/au/cases/cth/HCA/1964/55.html)*,[^AUTOREPLACED1964HCA55ENDREPLACE] outlined the test for inherent distinctiveness:
+>'by reference to the likelihood that other persons, trading in goods of the relevant kind and being actuated only by proper motives ... will think of the word and want to use it in connexion with similar goods in any manner which would infringe a registered trade mark granted in respect of it.'
 
 [^AUTOREPLACED1964HCA55ENDREPLACE]: [1964] HCA 55
 
+The mark was refused even though more than 20 years of use had made it distinctive in fact. Under s 41(3) of the current Act, distinctiveness in fact can be enough.
 
->‘The question whether a trade mark [MICHIGAN for earthmoving equipment] is adapted to distinguish [must] be tested by reference to the  likelihood that other persons, trading in goods of the relevant kind and being actuated by only proper motives ... will think of the word  and want to use it in connexion with similar goods in any manner which would infringe a registered trade mark granted in respect of it.’
+The Act notes that the marks that fall short are mostly signs ordinarily used to indicate:[^s41_note]
 
-In *Cantarella Bros Pty Ltd v Modena Trading Pty Ltd*,[^cantarella_hca] the High Court confirmed that inherent adaptation to distinguish under s 41 turns on the *ordinary signification* of the word (including foreign words such as *ORO* and *CINQUE STELLE* for coffee products) to the target Australian public, asking whether other honest traders would need to use the word in its ordinary meaning in connection with similar goods.
+* the kind, quality, quantity, intended purpose, value, geographical origin or some other characteristic of goods or services; or
+* the time when goods were produced or services were provided.
 
-[^cantarella_hca]: *Cantarella Bros Pty Ltd v Modena Trading Pty Ltd* [[2014] HCA 48](https://www.hcourt.gov.au/sites/default/files/eresources/2014/HCA/48.pdf); (2014) 254 CLR 337.
+[^s41_note]: _TMA_ s 41 Note 1.
 
-The following trade marks are not inherently adapted to distinguish:
+The High Court applied Kitto J's test to foreign words in *Cantarella Bros Pty Ltd v Modena Trading Pty Ltd*.[^cantarella_hca] There are two steps. First, ask what the word ordinarily signifies to people in Australia who will buy, consume or trade in the goods. Second, ask whether other traders might legitimately need the word for that meaning. 'ORO' and 'CINQUE STELLE' are Italian for 'gold' and 'five stars'. The Court held that they were inherently adapted to distinguish coffee, because they did not directly describe coffee to the relevant Australian public. At most they made an allusion to its quality. (The 'ORO' registrations were later cancelled because Cantarella was [not the first user](#ownership).)
 
+[^cantarella_hca]: [[2014] HCA 48](https://www.hcourt.gov.au/sites/default/files/eresources/2014/HCA/48.pdf) at [70]–[74]; (2014) 254 CLR 337.
 
-* The word 'Whopper': *[Burger King Corp v Registrar of Trade Marks](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/1973/15.html)*;[^AUTOREPLACED1973HCA15ENDREPLACE]
+By contrast, these words were found not to be inherently adapted to distinguish:
 
+* 'Whopper' for hamburgers, because it is an ordinary word for something unusually large;[^AUTOREPLACED1973HCA15ENDREPLACE]
+* 'Cranberry Classic' for cranberry drinks, because it meant little more than a quality cranberry product;[^ocean_spray]
+* 'APP STORE' for Apple's store, because it described the kind of service;[^apple_app] and
+* 'MOROCCANOIL' for hair products, because 'Moroccan oil' described an ingredient in such products.[^moroccanoil]
 
-[^AUTOREPLACED1973HCA15ENDREPLACE]: [1973] HCA 15
+[^AUTOREPLACED1973HCA15ENDREPLACE]: *[Burger King Corp v Registrar of Trade Marks](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/1973/15.html)* [1973] HCA 15.
 
+[^ocean_spray]: *[Ocean Spray Cranberries v Registrar of Trade Marks](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2000/177.html)* [2000] FCA 177 at [33], [36], [40]–[41].
 
-* The words 'Cranberry Classic': *[Ocean Spray Cranberries v Registrar of Trade Marks](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2000/177.html)*;[^ocean_spray]
+[^apple_app]: *Apple Inc v Registrar of Trade Marks* [2014] FCA 1304.
 
-
-[^ocean_spray]: [2000] FCA 177
-
-* The word 'Oregon' with device: *[Blount Inc v Registrar of Trade Marks](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1998/440.html)*;[^AUTOREPLACED1998FCA440ENDREPLACE]
-
-* Descriptive, laudatory, or geographically descriptive terms for the relevant goods or services, such as 'APP STORE' (*Apple Inc v Registrar of Trade Marks*), 'PRIMARY HEALTH CARE' (*Primary Health Care Ltd v Commonwealth*), 'BOHEMIA' and 'BOHEMIA CRYSTAL' (*Bohemia Crystal Pty Ltd v Host Corp Pty Ltd*), and 'MOROCCANOIL' (*Aldi Foods Pty Ltd v Moroccanoil Israel Ltd*).[^descriptive_s41]
-
-
-[^AUTOREPLACED1998FCA440ENDREPLACE]: [1998] FCA 440
-
-[^descriptive_s41]: *Apple Inc v Registrar of Trade Marks* [2014] FCA 1304; *Primary Health Care Ltd v Commonwealth* [2017] FCAFC 174; *Bohemia Crystal Pty Ltd v Host Corp Pty Ltd* [2018] FCA 235; *Aldi Foods Pty Ltd v Moroccanoil Israel Ltd* [2018] FCAFC 93.
-
+[^moroccanoil]: *Aldi Foods Pty Ltd v Moroccanoil Israel Ltd* [2018] FCAFC 93 at [16]–[17], [164]–[165], where about two years of use was also not enough to make the word distinctive. See also *Primary Health Care Ltd v Commonwealth* [2017] FCAFC 174 ('PRIMARY HEALTH CARE' for medical centre services) and *Bohemia Crystal Pty Ltd v Host Corp Pty Ltd* [2018] FCA 235 ('BOHEMIA' and 'BOHEMIA CRYSTAL' for glassware).
 
 #### Trade Marks that in Fact Distinguish
 
-_TMA_ s 41(3) applies where a trade mark is not to any extent inherently adapted to distinguish; and the applicant has not used the trade mark before the filing date to such an extent that it does in fact distinguish the goods/services as being those of the applicant.
+If a mark is not inherently adapted to distinguish to any extent, only s 41(3) can help the applicant. The applicant must have used the mark before the filing date to such an extent that it *does in fact* distinguish their goods or services. Intended use, or use after filing, does not count.
 
-Trade marks that are not at all adapted to distinguish should be dealt with exclusively under s 41(3) and will require a significant amount of pre-filing date use of the mark to show that it is factually distinctive at the time of filing. For example, in *Ocean Spray Cranberries v Registrar of Trade Marks*,[^ocean_spray] 2.5 years of pre-filing use was not enough to overcome the mark's lack of distinctiveness.
+Long use can be enough. In *Blount Inc v Registrar of Trade Marks*, 'OREGON' in an oval had no inherent adaptation to distinguish, because it is a place name. It was nevertheless registrable for some goods, because decades of use had made it distinctive of the applicant.[^AUTOREPLACED1998FCA440ENDREPLACE]
 
+[^AUTOREPLACED1998FCA440ENDREPLACE]: *[Blount Inc v Registrar of Trade Marks](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1998/440.html)* [1998] FCA 440.
 
+But the use must have taught the public to see the sign as a badge of origin. In *Ocean Spray*, 'Cranberry Classic' had been on the market for about two and a half years. The application failed because the words had not been used as a trade mark: they were displayed like the other descriptive product names in the range, and always under the 'Ocean Spray' brand. The short period of use was only one factor.[^ocean_spray]
 
 **Video overview by Patrick Johnson on [Distinctiveness](https://www.youtube.com/watch?v=xByiCLKTPAI)**
 
 #### Trade Marks Adapted to Distinguish to Some Extent
 
-_TMA_ s 41(4) applies where the trade mark is to some extent adapted to distinguish AND the trade mark does not and will not distinguish the designated goods/services having regard to the combined effect of the following:
+If a mark is inherently adapted to distinguish to some extent, but not sufficiently, s 41(4) applies. The mark is refused only if it *does not and will not* distinguish the applicant's goods or services, having regard to the combined effect of:
 
+* the extent to which the mark is inherently adapted to distinguish;
+* the applicant's use, or intended use, of the mark; and
+* any other circumstances.
 
-* (i) The extent to which the trade mark is inherently adapted to distinguish the goods/services from the goods/services of other persons;
-
-* (ii) The use, or intended use, of the trade mark by the applicant;
-
-* (iii) Any other circumstances.[^fine_lines]
-
+This is easier to satisfy than s 41(3), because the applicant can also rely on inherent adaptation and future use. In *Fine Lines Extraordinary Apparel Pty Ltd v Gazal Apparel Pty Ltd*,[^fine_lines] the word 'Fineform' for lingerie had some descriptive meaning, but was not the most natural way to describe the goods. Combined with evidence of sales and promotion, this was enough for registration.
 
 [^fine_lines]: [[1999] ATMO 96](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ATMO/1999/96.html)
-
-In *Fine Lines Extraordinary Apparel Pty Ltd v Gazal Apparel Pty Ltd*,[^fine_lines] it was held that the word combination 'Fineform' had some descriptive connotation, but it is not one most appropriate for normal description of the goods in question. When combined with the other relevant factors (evidence of sales, promotion, etc), the trade mark 'Fineform' for lingerie could be registered.
-
-
 
 {: .help }
 > Video unavailable. Please help by creating a new video on Distinctiveness.
 
-
 #### Distinctiveness of Non-Traditional Trade Marks
 
-Non-traditional trade marks include, among other things:
-
-  - Shape trade marks; and
-  - Colour trade marks.
-
-These two categories of non-traditional marks will be discussed below.
+The same test applies to [non-traditional trade marks](/ausip/trade-mark-overview/#non-traditional-trade-marks), such as shapes and colours.
 
 **Shape Trade Marks**
 
-Under s 41 _TMA_, registrability of a shape mark turns on capability to distinguish rather than a separate statutory bar on functional shapes, though assessing distinctiveness requires examining whether the shape is dictated by technical function.[^philips_fca]
+There is no separate rule against registering functional shapes. But if a shape has a function, other traders are likely to need it, so it will have difficulty meeting s 41. In the Full Federal Court's words in *Koninklijke Philips Electronics NV v Remington Products Australia Pty Ltd*, a mark 'remains something "extra" added to distinguish the products of one trader from those of another'.[^philips_fca]
 
+[^philips_fca]: [2000] FCA 876 at [17]; (2000) 100 FCR 90, affirming [1999] FCA 816. This was an infringement case about the three-headed shape of an electric shaver. Selling shavers with that functional shape was not use as a trade mark. Compare *Global Brand Marketing Inc v YD Pty Ltd* [2008] FCA 605, where shoe-sole marks survived a challenge under s 41 but were not infringed.
 
-[^philips_fca]: *Koninklijke Philips Electronics NV v Remington Products Australia Pty Ltd* [1999] FCA 816, affirmed [2000] FCA 876; (2000) 100 FCR 90.
+Two confectionery cases contrast an invented shape with one that other traders might want.
 
-In *Koninklijke Philips Electronics NV v Remington Products Australia Pty Ltd*,[^philips_fca] the trial judge and Full Federal Court confirmed that the equilateral triple-headed rotary shaver configuration was dictated by technical engineering function rather than inherently adapted to distinguish the product, and that a rival's functional configuration did not constitute trade mark use. Similarly, a predominantly functional moulded chair shape lacked distinctiveness in *Sebel Furniture Ltd v Acoustic & Felts Pty Ltd*.[^sebel_reg]
+* In *[Kenman Kandy Australia Pty Ltd v Registrar of Trade Marks](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCAFC/2002/273.html)*,[^kenman_kandy] a majority of the Full Federal Court allowed registration of a 'millennium bug', a made-up bug with six legs and two large eyes. The shape was entirely invented and had no function, so it was inherently adapted to distinguish.
+* In *[Chocolaterie Guylian N.V. v Registrar of Trade Marks](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2009/891.html)*,[^AUTOREPLACED2009FCA891ENDREPLACE] the seahorse shape of a chocolate was refused. Other traders might want to make seahorse chocolates, so the shape was inherently adapted to distinguish only to some extent. Use did not make up the difference. Many people associated the shape with Guylian, but it was the 'Guylian' name on the packaging that showed the source.
 
-[^sebel_reg]: *Sebel Furniture Ltd v Acoustic & Felts Pty Ltd* [2009] FCA 6.
+[^kenman_kandy]: [2002] FCAFC 273 (French and Stone JJ; Lindgren J dissenting).
 
-In *[Chocolaterie Guylian N.V. v Registrar of Trade Marks](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2009/891.html)*,[^AUTOREPLACED2009FCA891ENDREPLACE] the seahorse shape of Guylian chocolates could not be registered as a trade mark because consumers had not been educated to rely on the seahorse shape alone as a badge of origin independently of the prominent Guylian house mark.
+[^AUTOREPLACED2009FCA891ENDREPLACE]: [2009] FCA 891 at [82], [95]–[101].
 
-[^AUTOREPLACED2009FCA891ENDREPLACE]: [2009] FCA 891
-
-By contrast, in *[Kenman Kandy Australia Pty Ltd v Registrar of Trade Marks](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCAFC/2002/273.html)*,[^kenman_kandy] the three-dimensional shape of an imaginary six-legged spider-like confectionery ('millennium bug') was capable of registration because it had no functional significance, was not a natural bug shape, and was inherently distinctive of the applicant's product; non-functional decorative shoe-sole pattern elements were similarly protected in *Global Brand Marketing Inc v YD Pty Ltd*.[^global_brand_reg] (On protection of three-dimensional product appearance, see also [Registered Designs](/ausip/registered-designs/).)
-
-[^kenman_kandy]: [2002] FCAFC 273
-
-[^global_brand_reg]: *Global Brand Marketing Inc v YD Pty Ltd* [2008] FCA 605.
-
+The appearance of a product may also be protected as a [registered design](/ausip/registered-designs/).
 
 **Colour Trade Marks**
 
-In *Philmac Pty Limited v The Registrar of Trade Marks*,[^philmac_fca] a non-functional terracotta shade applied to plastic polypipe connecting inserts could be registered on proof of factual distinctiveness under s 41 _TMA_. In contrast, under the repealed _Trade Marks Act 1955_ (Cth), *Smith Kline and French Laboratories (Australia) Ltd v Registrar of Trade Marks*[^AUTOREPLACED1967HCA42ENDREPLACE] refused registration of a half-transparent pharmaceutical capsule revealing multi-coloured pellets because a mark then had to be distinct and separable from the goods (a limit removed by the 1995 Act's definition of 'sign').
+A single colour will rarely be inherently adapted to distinguish, because there are few colours and other traders need them. It can still be registered if use has made it distinctive in fact.[^AUTOREPLACED1967HCA42ENDREPLACE] In *Philmac Pty Limited v The Registrar of Trade Marks*,[^philmac_fca] terracotta was not inherently adapted to distinguish plastic pipe fittings. But dealers and customers had come to recognise Philmac's fittings by the terracotta insert, so the colour was registrable for that visible part. Registration did not extend to a part hidden inside the assembled fitting.
 
-[^philmac_fca]: [2002] FCA 1551
+[^philmac_fca]: [2002] FCA 1551 at [68], [72]–[78].
 
-[^AUTOREPLACED1967HCA42ENDREPLACE]: [1967] HCA 42; (1967) 116 CLR 628.
+[^AUTOREPLACED1967HCA42ENDREPLACE]: The position was stricter under the _Trade Marks Act 1955_ (Cth), when a mark had to be something distinct from the goods, and the coloured appearance of a drug capsule was refused: *Smith Kline and French Laboratories (Australia) Ltd v Registrar of Trade Marks* [1967] HCA 42; (1967) 116 CLR 628.
 
 Where a single colour is consistently used alongside prominent word or logo branding, establishing that the colour functions independently as a trade mark is difficult, as illustrated by the Full Federal Court's rejection of BP's green service-station colour claim in *Woolworths Ltd v BP plc (No 2)*.[^woolworths_bp_fcafc] In *Woolworths Limited v BP p.l.c.*,[^woolworths_bp_atmo] Woolworths successfully opposed BP's application to register a shade of green in respect of service stations. BP failed to show it used the colour as a trade mark, as the colour was always used in conjunction with the BP logo. The shade of green alone was not capable of distinguishing BP's goods.
 
@@ -304,236 +307,285 @@ Where a single colour is consistently used alongside prominent word or logo bran
 
 [^woolworths_bp_atmo]: [2013] ATMO 61
 
-
-
 ### Contrary to Law and Scandalous Trade Marks
 
 #### Contrary to Law (s 42(b))
 
-A trade mark must be rejected as contrary to law if its use *would*—and not merely *could*—violate another law[^AUTOREPLACEDTMAs42bENDREPLACE] (such as defamation, copyright, or the Australian Consumer Law in Schedule 2 to the _[Competition and Consumer Act 2010](https://www.legislation.gov.au/C2004A00109/latest/text)_ (Cth)) or if the sign is protected from unauthorised commercial use by other Commonwealth legislation (such as the _[Olympic Insignia Protection Act 1987](https://www.legislation.gov.au/C2004A03436/latest/text)_ (Cth), s 19 of which deems unauthorised use of protected Olympic marks contrary to law for s 42(b) _TMA_, or the _[Major Sporting Events (Indicia and Images) Protection Act 2014](https://www.legislation.gov.au/C2014A00029/latest/text)_ (Cth)). See, for example, *[Advantage-Rent-A-Car Inc v Advantage Car Rental Pty Ltd](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2001/683.html)*,[^AUTOREPLACED2001FCA683ENDREPLACE] where the trade mark was refused because its use would infringe copyright in an artistic work under the *Copyright Act 1968* (Cth).
+An application must be rejected if use of the trade mark *would* be contrary to law.[^AUTOREPLACEDTMAs42bENDREPLACE] It is not enough that the use *might* be unlawful. The relevant law could be copyright, defamation, or the Australian Consumer Law.[^acl] For example, in *[Advantage-Rent-A-Car Inc v Advantage Car Rental Pty Ltd](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2001/683.html)*,[^AUTOREPLACED2001FCA683ENDREPLACE] a logo was refused because using it would [infringe copyright](/ausip/copyrightinfringement/) in an artistic work.
 
-#### Other Commonwealth Legislation Protecting Signs
+[^AUTOREPLACEDTMAs42bENDREPLACE]: _TMA_ s 42(b); *Primary Health Care Ltd v Commonwealth* [2017] FCAFC 174 at [411].
 
-Beyond s 42(b) _TMA_, several Commonwealth statutes regulate commercial signs alongside the trade mark register:
-
-* **Business names**: Under ss 17–18 of the _[Business Names Registration Act 2011](https://www.legislation.gov.au/C2011A00126/latest/text)_ (Cth), registration of a business name does not confer any property or exclusive intellectual property rights in the name;
-* **Wine geographical indications**: Part VIB of the _[Wine Australia Act 2013](https://www.legislation.gov.au/C2004A02362/latest/text)_ (Cth) protects registered wine geographical indications and traditional expressions through civil and criminal prohibitions operating alongside ss 43 and 61 _TMA_;
-* **Certification rules and competition**: Under Part 16 _TMA_, the Australian Competition and Consumer Commission (ACCC) assesses certification trade mark rules against competition and public-benefit criteria (alongside general Part IV competition oversight following the 2019 repeal of s 51(3) of the _Competition and Consumer Act 2010_ (Cth));[^accc_ctm_reg] and
-* **Tobacco packaging**: Section 131 of the _[Public Health (Tobacco and Other Products) Act 2023](https://www.legislation.gov.au/C2023A00118/latest/text)_ (Cth) (replacing the repealed *Tobacco Plain Packaging Act 2011*) restricts trade mark display on tobacco products while preserving registered marks from non-use removal arising from compliance with plain-packaging rules (upheld against constitutional challenge in *JT International SA v Commonwealth* [[2012] HCA 43](https://www.hcourt.gov.au/sites/default/files/eresources/2012/HCA/43.pdf)).
-
-
-[^AUTOREPLACEDTMAs42bENDREPLACE]: _TMA_ s 42(b); *Primary Health Care Ltd v Commonwealth* [2017] FCAFC 174.
+[^acl]: _[Competition and Consumer Act 2010](https://www.legislation.gov.au/C2004A00109/latest/text)_ (Cth) Sch 2.
 
 [^AUTOREPLACED2001FCA683ENDREPLACE]: [2001] FCA 683
 
-[^accc_ctm_reg]: Australian Competition and Consumer Commission, [Certification trade marks](https://www.accc.gov.au/business/competition-and-exemptions/exemptions-from-competition-law/certification-trade-marks).
+Some statutes protect particular signs directly. For example, unauthorised use of protected Olympic marks is deemed to be contrary to law for the purposes of s 42(b).[^olympic]
+
+[^olympic]: _[Olympic Insignia Protection Act 1987](https://www.legislation.gov.au/C2004A03436/latest/text)_ (Cth) s 19; _[Major Sporting Events (Indicia and Images) Protection Act 2014](https://www.legislation.gov.au/C2014A00029/latest/text)_ (Cth).
+
+#### Other Commonwealth Legislation Protecting Signs
+
+Three other Commonwealth schemes operate alongside the trade mark register:
+
+* **Wine**: Registered geographical indications and traditional expressions for wine are protected by civil and criminal prohibitions in Part VIB of the _[Wine Australia Act 2013](https://www.legislation.gov.au/C2004A02362/latest/text)_ (Cth).
+* **Certification trade marks**: A certification trade mark shows that goods or services meet a particular standard. The Australian Competition and Consumer Commission must assess the rules for its use.[^accc_ctm_reg]
+* **Tobacco**: Plain packaging laws prevent most trade marks from appearing on tobacco products and their retail packaging. They do not make a tobacco trade mark unregistrable, and owners are protected from losing registration because the law stops them using the mark.[^tobacco]
+
+[^accc_ctm_reg]: _TMA_ Pt 16; Australian Competition and Consumer Commission, [Certification trade marks](https://www.accc.gov.au/business/competition-and-exemptions/exemptions-from-competition-law/certification-trade-marks).
+
+[^tobacco]: _[Public Health (Tobacco and Other Products) Act 2023](https://www.legislation.gov.au/C2023A00118/latest/text)_ (Cth) ss 77, 86, 121. The High Court upheld the earlier plain packaging legislation in *JT International SA v Commonwealth* [[2012] HCA 43](https://www.hcourt.gov.au/sites/default/files/eresources/2012/HCA/43.pdf).
 
 #### Scandalous Trade Marks (s 42(a))
 
-A trade mark will be rejected under s 42(a) _TMA_ as containing or consisting of scandalous matter only if it crosses a high threshold of causing genuine, profound community disgrace, shame, or outrage, rather than merely exhibiting poor taste or colloquial drug-slang connotations.[^AUTOREPLACEDTMAs42aENDREPLACE][^AUTOREPLACEDSeeforexampleNuckinFutsTradeMarkApplicationNo140813424February2011andPommiebasherPeterHanlon2011ATMO45ENDREPLACE]
+An application must be rejected if the trade mark contains or consists of scandalous matter.[^AUTOREPLACEDTMAs42aENDREPLACE] The threshold is high. The mark must be likely to cause real disgrace, shock or outrage, not merely be in poor taste. For example, 'PINGERS', a slang term for a drug, was not scandalous for alcoholic spirits.[^scandalous_examples]
 
+[^AUTOREPLACEDTMAs42aENDREPLACE]: _TMA_ s 42(a).
 
-[^AUTOREPLACEDTMAs42aENDREPLACE]: _TMA_ s 42(a); *Re Volstead Pty Ltd* [2025] ATMO 164 ('PINGERS' for alcoholic spirits held not scandalous).
-
-[^AUTOREPLACEDSeeforexampleNuckinFutsTradeMarkApplicationNo140813424February2011andPommiebasherPeterHanlon2011ATMO45ENDREPLACE]: See, for example, *Nuckin Futs* (Trade Mark Application No. 1408134, 24 February 2011) and *Pommiebasher* (*Peter Hanlon* [2011] ATMO 45).
+[^scandalous_examples]: *Re Volstead Pty Ltd* [2025] ATMO 164. See also *Nuckin Futs* (Trade Mark Application No. 1408134, 24 February 2011) and *Pommiebasher* (*Peter Hanlon* [2011] ATMO 45).
 
 **Video overview by Scott Thompson on [Scandalous Marks](https://www.youtube.com/watch?v=TBVNsQhdZeg)**
 
 ### Connotation Likely to Deceive or Cause Confusion
 
-An application for registration must be rejected if, because of some *connotation*  the trade mark (or a sign contained in the trade mark) has, the use of the trade mark in relation to the relevant goods or services would be *likely to deceive or cause confusion*.[^tma_s43] The connotation may exist because the mark falsely suggests some quality or connection to the goods or services that it does not have.
+An application must be rejected if, because of some *connotation* of the trade mark or of a sign within it, use of the mark for the relevant goods or services would be *likely to deceive or cause confusion*.[^tma_s43] The problem lies in the mark's own meaning. It may falsely suggest some quality of the goods or services, or a connection they do not have. Confusion is enough: the test is less demanding than whether use of the mark would be misleading or deceptive under consumer law.[^s43_phc]
+
+[^tma_s43]: _TMA_ s 43
+
+[^s43_phc]: *Primary Health Care Ltd v Commonwealth* [2017] FCAFC 174 at [403].
 
 In *[Scotch Whisky Association v De Witt](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2007/1649.html)*,[^scotch_whisky] an application for the trade mark 'Glen Oaks' for bourbon was refused on the basis the words 'Glen Oaks' (particularly 'Glen') conveyed a clear connotation of Scottish origin, and its use in relation to bourbon products was likely to deceive or cause confusion.
 
 [^scotch_whisky]: [2007] FCA 1649
 
-
-
 {: .help }
 > Video unavailable. Please help by creating a new video on Section 43 Deceptive and Confusing Marks.
 
-
-
-
 ### Substantially Identical/Deceptively Similar
 
-An application must be rejected if the trade mark is *substantially identical* with or *deceptively similar* to an existing registered trade mark or an earlier pending application.[^tma_s44] This applies (subject to honest concurrent use under s 44(3) and prior continuous use under s 44(4)):
+Section 44 protects earlier marks on the Register. An application must be rejected if all of the following are satisfied:[^tma_s44]
 
-* Where the application is for goods – the earlier trade mark is for similar goods or closely related services (s 44(1));
+1. there is another person's trade mark that is registered, or is the subject of a pending application;
+2. the applicant's mark is *substantially identical* with, or *deceptively similar* to, that mark;
+3. the two marks cover similar goods, similar services, or goods and services that are closely related; and
+4. the applicant's priority date is not earlier than the other mark's.
 
-* Where the application is for services – the earlier trade mark is for similar services or closely related goods (s 44(2)).
+[^tma_s44]: _TMA_ s 44(1) (applications for goods), s 44(2) (applications for services).
 
-#### Honest Concurrent Use and Prior Continuous Use
-
-Even where a mark is substantially identical with or deceptively similar to an earlier mark under s 44(1) or (2), registration may still proceed under two statutory exceptions:
-
-* **Honest concurrent use or other circumstances (s 44(3))**: The Registrar may accept the application (subject to any conditions or geographical limitations) if satisfied that there has been honest concurrent use of the two marks (s 44(3)(a)), or that because of other circumstances it is proper to do so (s 44(3)(b)). In *Zip Co Limited v Firstmac Limited* (affirming *Firstmac Limited v Zip Co Limited*),[^zip_co] the High Court unanimously held (in the parallel context of the infringement defences incorporating s 44(3); see [Defences to Trade Mark Infringement](/ausip/trade-mark-infringement/#defences-to-trade-mark-infringement)) that 'honest' bears its ordinary meaning, judged objectively by the standards of ordinary, decent people rather than subjective good intentions, with the onus on the party asserting honest concurrent use; adopting a mark without honest inquiry or continuing use after ignoring adverse examination warnings defeats honesty.[^fanfirm_hcu] Following *Zip Co*, IP Australia's examination guidance confirms that an applicant bears the onus of establishing honesty objectively at the filing date before discretionary concurrency factors (such as degree of likely confusion, extent and duration of use, and relative inconvenience) are weighed.[^tmm_28]
-* **Prior continuous use (s 44(4))**: An application must not be rejected if the applicant (or a predecessor in title) continuously used the mark in Australia in respect of the relevant goods or services from before the priority date of the cited mark up to the applicant's filing date (subject to opposition by an earlier user under s 58A). Under both s 44(3) and s 44(4), the applicant must establish genuine commercial use within the goods or services actually covered by the application (excluding expressly disclaimed or excluded goods) and actual authorised-use control over any third-party or overseas manufacturer use.[^tivo_caesarstone]
-
-[^zip_co]: *Zip Co Limited v Firstmac Limited* [[2026] HCA 16](https://www.hcourt.gov.au/sites/default/files/eresources/2026-05-13/HCA/Zip%20Co%20Ltd%20v%20Firstmac%20Ltd%20%28S140-2025%29%20%5B2026%5D%20HCA%2016.pdf) at [56]–[58] (affirming *Firstmac Limited v Zip Co Limited* [2025] FCAFC 30).
-
-[^fanfirm_hcu]: See also *FanFirm Pty Ltd v Fanatics, LLC* [2025] FCAFC 87.
-
-[^tmm_28]: IP Australia, *Trade Marks Manual of Practice and Procedure*, Part 28.2 ([Honest concurrent use — paragraph 44(3)(a)](https://manuals.ipaustralia.gov.au/trademark/2.-honest-concurrent-use---paragraph-443a), updated 17 June 2026).
-
-[^tivo_caesarstone]: *Tivo Inc v Vivo International Corp Pty Ltd* [2012] FCA 252, affirmed [2012] FCAFC 159; *Caesarstone Ltd v Ceramiche Caesar SpA (No 2)* [2018] FCA 1096; *Ceramiche Caesar SpA v Caesarstone Ltd* [2020] FCAFC 124; (2020) 381 ALR 631.
-
+There are two exceptions, discussed after the elements.
 
 #### Similar and Closely Related Goods and Services
 
-_TMA_ s 44 requires the goods or services to be either similar or closely related.
+Goods are *similar* to other goods if they are the same, or are 'of the same description'. The same rule applies to services.[^tma_s14] Goods can also be *closely related* to services. Repair services, for example, are likely to be closely related to the goods repaired.[^woolworths_38]
 
-_TMA_ s 14 defines 'similar' goods and services. Under _TMA_ s 14(1), goods are similar to other goods if they are the same as the other goods, or if they are of the same description as that of the other goods. Under _TMA_ s 14(2), services are similar to other services if they are the same as the other services, or if they are of the same description as that of the other services. Similarity of goods and whether goods and services are closely related are assessed by commercial market reality—such as shared trade channels, manufacturing origin, and consumer expectations—rather than formal Nice class boundaries alone.[^energy_bev_reg]
+[^tma_s14]: _TMA_ s 14.
 
-If the public would not expect the same business to supply both the goods and the services, then the two are unlikely to be considered closely related. In *[Registrar of Trade Marks v Woolworths Ltd](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1999/1020.html)*,[^AUTOREPLACED1999FCA1020ENDREPLACE] which established the modern framework under ss 33 and 44 _TMA_, retailing and wholesaling services in the nature of supermarkets, department stores, variety stores, boutiques, specialty products stores, liquor outlets, and discount stores were closely related to specified everyday consumer goods (including meat, confectionery, clothing excluding footwear, games and toys excluding bicycles, chairs, combs, and hairbrushes).
+[^woolworths_38]: *Registrar of Trade Marks v Woolworths Ltd* [1999] FCA 1020 at [38].
 
-[^energy_bev_reg]: *Energy Beverages LLC v Cantarella Bros Pty Ltd* [2023] FCAFC 44 (finding 'MOTHERSKY' deceptively similar to 'MOTHER').
+These questions turn on commercial reality, including the nature of the goods, how they are used and how they are sold. Class numbers are not decisive. It is helpful to ask whether the public would expect the same business to supply both. In *Energy Beverages LLC v Cantarella Bros Pty Ltd*, the owner of 'MOTHER' for energy drinks and other non-alcoholic drinks successfully opposed 'MOTHERSKY' for coffee. The Full Court held that coffee in drink form fell within, or was at least similar to, the 'non-alcoholic beverages' covered by the earlier registration.[^energy_bev_reg]
 
-[^AUTOREPLACED1999FCA1020ENDREPLACE]: [1999] FCA 1020
-
+[^energy_bev_reg]: [2023] FCAFC 44 at [152]–[153]. The marks were also deceptively similar: at [171].
 
 #### Substantially Identical
 
-Windeyer J in *[Shell Co (Aust) Ltd v Esso Standard Oil (Aust) Ltd](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/1963/66.html)*,[^shell_esso] observed that:
+Marks are compared *side by side* to decide whether they are substantially identical. In *[Shell Co (Aust) Ltd v Esso Standard Oil (Aust) Ltd](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/1963/66.html)*,[^shell_esso] Windeyer J said:
 
-[^shell_esso]: [1963] HCA 66
+[^shell_esso]: [1963] HCA 66; (1963) 109 CLR 407.
 
+>'In considering whether marks are substantially identical they should, I think, be compared side by side, their similarities and differences noted and the importance of these assessed having regard to the essential features of the registered mark and the total impression of resemblance or dissimilarity that emerges from the comparison.'
 
->‘In considering whether marks are *substantially identical* they should … be compared side by side, their similarities and differences noted and the importance of these assessed by having regard to the essential features of the registered mark and the total impression of resemblance or dissimilarity that emerges from the comparison.’
+Sound can matter as well as appearance.[^torpedoes_aural]
 
-Whether trade marks are substantially identical is a question of fact which requires a side-by-side comparison of the marks. Regard must be to the similarity and differences of the ‘essential features’ of the marks. However, the test is not purely visual – aural similarity will also be relevant. The totality of the characteristics of the trade mark will be taken into account.
+[^torpedoes_aural]: *Torpedoes Sportswear Pty Limited v Thorpedo Enterprises Pty Limited* [2003] FCA 901 at [58].
 
-Substantial identity cannot be established simply on the basis that one trade mark is contained within another trade mark. For example, 'St Agnes Liquor Store' was held not to be substantially identical to 'St Agnes'.[^AUTOREPLACEDAngovesPtyLtdvJohnson198243ALR349ENDREPLACE]
+Two cases show how strict the test is.
 
+* In *Coca-Cola Co v All-Fect Distributors Ltd*,[^coca_cola_allfect] cola lollies shaped like a bottle were compared with Coca-Cola's registered contour bottle. Both had fluting, but the lollies lacked the pronounced 'waist' of the registered shape and had a differently shaped label area. They were not substantially identical, although they were deceptively similar.
+* In *[Torpedoes Sportswear Pty Limited v Thorpedo Enterprises Pty Limited](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2003/901.html)*,[^AUTOREPLACED2003FCA901ENDREPLACE] the owner of a 'Torpedoes' logo opposed 'THORPEDO', a name based on the nickname of the swimmer Ian Thorpe. The marks looked and sounded different enough not to be substantially identical. Nor were they deceptively similar, partly because 'Thorpedo' brought Mr Thorpe to mind.
 
-[^AUTOREPLACEDAngovesPtyLtdvJohnson198243ALR349ENDREPLACE]: *Angoves Pty Ltd v Johnson* (1982) 43 ALR 349
+[^coca_cola_allfect]: [1999] FCA 1721 at [38]; (1999) 96 FCR 107. This was an infringement case.
 
-In *Coca-Cola Co v All-Fect Distributors Ltd*,[^coca_cola_allfect] the Full Court observed:
+[^AUTOREPLACED2003FCA901ENDREPLACE]: [2003] FCA 901 at [58]–[60], [84]–[94].
 
-[^coca_cola_allfect]: [1999] FCA 1721; (1999) 96 FCR 107
+Judges have differed on whether adding descriptive words to an earlier mark is enough to avoid substantial identity.[^AUTOREPLACEDAngovesPtyLtdvJohnson198243ALR349ENDREPLACE]
 
-
->'compared side by side, their similarities and differences noted and the importance of these assessed having regard to the essential features of the registered mark and the total impression of resemblance or dissimilarity that emerges from that comparison.'
-
-The case concerned cola-bottle lollies shaped similarly to Coca-Cola's registered contour-bottle shape trade mark. The Full Court held that even when the confectionery was laid out flat, it lacked the pronounced waisting effect of the bottom quarter of Coca-Cola's registered mark, and the label area was a different shape with 'Cola' written across it. Because the main visual correspondence on a side-by-side comparison was the fluting, a total impression of resemblance did not emerge and the confectionery was not substantially identical with the registered mark (though the Full Court went on to find trade mark use and deceptive similarity).
-
-
+[^AUTOREPLACEDAngovesPtyLtdvJohnson198243ALR349ENDREPLACE]: *Angoves Pty Ltd v Johnson* [1982] FCA 119; (1982) 43 ALR 349. The trial judge found that 'St Agnes Liquor Store' was not substantially identical with 'St Agnes'. On appeal Deane J saw considerable force in that view, Fitzgerald J considered that adding descriptive words does not necessarily prevent substantial identity, and the case was decided on other grounds.
 
 **Video overview by Laura O'Brien on the [Test of Substantial Identity](https://www.youtube.com/watch?v=KTluc6T23oY)**
 
-In *Registrar of Trade Marks v Woolworths Ltd*,[^AUTOREPLACED1999FCAFC1020ENDREPLACE] the 'Woolworths Metro' logo was held to be registrable despite an existing registration for the word 'metro', because when the composite logo (which included wavy lines) was compared as a whole against the word mark, they were not substantially identical or deceptively similar.
-
-[^AUTOREPLACED1999FCAFC1020ENDREPLACE]: [[1999] FCA 1020](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1999/1020.html)
-
-In *[Torpedoes Sportswear Pty Limited v Thorpedo Enterprises Pty Limited](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2003/901.html)*,[^AUTOREPLACED2003FCA901ENDREPLACE] Torpedoes Sportswear owned two trade marks—the words 'Paradise Legends Torpedoes' and a 'Torpedoes' logo—and opposed registration of 'Thorpedo' for sportswear.
-
-[^AUTOREPLACED2003FCA901ENDREPLACE]: [2003] FCA 901
-
-
-The court held that the respective wholes (and essential components) of the marks had to be compared. In relation to the 'Paradise Legends Torpedoes' mark, the opening two words formed an essential part of the mark, preventing substantial identity. In relation to the logo, its distinctive visual elements and the aural differences from the word 'Thorpedo' likewise created an overall impression of dissimilarity, so the marks were not substantially identical.
-
 #### Deceptively Similar
 
-A trade mark is taken to be deceptively similar to another trade mark if it so nearly resembles that other trade mark that it is *likely to deceive or cause confusion*.[^AUTOREPLACEDTMAs10ENDREPLACE] Windeyer J in *Shell Co (Aust) Ltd v Esso Standard Oil (Aust) Ltd*[^shell_esso] observed:
+A mark is deceptively similar to another if it so nearly resembles it that it is *likely to deceive or cause confusion*.[^AUTOREPLACEDTMAs10ENDREPLACE] Here the marks are *not* compared side by side. The comparison is between the impression of the earlier mark that an ordinary person would carry away in memory, and the impression they would get from the new mark. Windeyer J explained the difference in *Shell v Esso*:[^shell_esso]
 
 [^AUTOREPLACEDTMAs10ENDREPLACE]: _TMA_ s 10
 
+>'On the question of deceptive similarity a different comparison must be made from that which is necessary when substantial identity is in question. The marks are not now to be looked at side by side. The issue is not abstract similarity, but deceptive similarity.'
 
->‘On the question of *deceptive similarity* a different comparison must be made from that which is necessary when substantial identity is in question. The marks are not now to be looked at side by side. The issue is not abstract similarity, but deceptive similarity. Therefore the comparison is the familiar one of trade mark law. It is between, on the one hand, the impression based on recollection of the plaintiff's mark that persons of ordinary intelligence and memory would have; and, on the other hand, the impressions that such persons would get from the defendant’s television exhibition … An attempt should be made to estimate the effect or impression produced on the mind of potential customers by the mark or device for which the protection of an injunction is sought. The impression or recollection which is carried away and retained is necessarily the basis of any mistaken belief that the challenged mark or device is the same.'
+The following principles guide the comparison.
 
-The marks are not compared side by side; instead, both the visual and aural residual impressions left on consumers with imperfect recollection are considered. While common descriptive elements may carry less weight, shared descriptive or allusive prefixes (such as 'VAGISIL' and 'VAGISAN') cannot be wholly discounted where the overall net impression in market context creates a real risk of confusion,[^combe_2021] nor is there any rigid linguistic rule that English adjectives precede nouns ('MERCATO CENTRALE' was held deceptively similar to 'MERCATO').[^caporaso_2024] Ultimately, the mark must be evaluated as a whole: are consumers likely to be 'caused to wonder' whether the goods or services come from the same commercial source?[^southern_cross]
+* **The test is whether people would be 'caused to wonder'.** There must be a real risk that a number of people would wonder whether the two products come from the same source. A mere possibility is not enough, but actual deception need not be proved.[^wonder_test]
+* **Memory is imperfect.** People remember the general impression, or the most striking part, of a mark. In *Australian Woollen Mills Ltd v F S Walton & Co Ltd*, Dixon and McTiernan JJ said that the impression 'which is carried away and retained is necessarily the basis of any mistaken belief that the challenged mark or device is the same'.[^woollen_mills]
+* **Look, sound and meaning all matter.** Marks that look different may still sound alike.
+* **The whole mark counts.** Descriptive or common elements usually carry less weight, but cannot simply be ignored.
+* **All fair uses are considered.** The question is not limited to how the parties currently use their marks. It extends to any normal and fair use within the scope of the registration.[^notional_use]
 
-[^combe_2021]: *Combe International Ltd v Dr August Wolff GmbH & Co KG Arzneimittel* [2021] FCAFC 8.
+[^wonder_test]: *Registrar of Trade Marks v Woolworths Ltd* [1999] FCA 1020 at [43], [50], restating principles from *Southern Cross Refrigerating Co v Toowoomba Foundry Pty Ltd* [1954] HCA 82; (1954) 91 CLR 592.
 
-[^caporaso_2024]: *Caporaso Pty Ltd v Mercato Centrale Australia Pty Ltd* [2024] FCAFC 156.
+[^woollen_mills]: (1937) 58 CLR 641, 658, quoted by Windeyer J in *Shell v Esso* [1963] HCA 66.
 
-In *[Southern Cross Refrigerating Co v Toowoomba Foundry Pty Ltd](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/1954/82.html)*,[^southern_cross] the High Court approved the wonderment test: a trade mark is deceptively similar if a reasonable number of persons would be caused to wonder whether the two products might come from the same source. In that case, an application for 'Southern Cross' in respect of refrigerators was successfully opposed by Toowoomba Foundry, which owned 'Southern Cross' for well-drilling machinery, milking machines, engines, and windmills. Evidence of actual confusion and long-standing use of 'Southern Cross' across diverse hardware sold in country stores supported a finding of deceptive similarity.
+[^notional_use]: *Berlei Hestia Industries Ltd v Bali Co Inc* [1973] HCA 43; (1973) 129 CLR 353, 362.
 
-[^southern_cross]: [1954] HCA 82; (1954) 91 CLR 592.
+**Sound.** In *Berlei Hestia Industries Ltd v Bali Co Inc*, the High Court removed 'BALI-BRA' from the Register because it sounded too much like 'BERLEI'. The names were commonly pronounced 'Barley' and 'Burley' respectively.[^berlei_bali] In *Wingate Marketing Pty Ltd v Levi Strauss & Co*, 'REVISE' on altered second-hand jeans was deceptively similar to 'LEVI'S', because many people would pronounce the two words so that they rhymed.[^wingate_levi]
 
-In *Berlei Hestia Industries Ltd v Bali Co Inc*,[^berlei_bali] the aural similarities between 'Berlei' and 'Bali' made the marks deceptively similar by reason of phonetic confusion, causing consumers to wonder whether the brands were related.
+[^berlei_bali]: [1973] HCA 43 (decided under the _Trade Marks Act 1955_ (Cth)).
 
-[^berlei_bali]: [1973] HCA 43
+[^wingate_levi]: [1994] FCA 1001; (1994) 49 FCR 89.
 
-In *[Campomar Sociedad, Limitada v Nike International Limited](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/2000/12.html)*,[^campomar_nike] Campomar marketed a 'Nike Sports Fragrance' and applied for a trade mark in Class 3, where Nike held no registration. The court held there was no likelihood of confusion in 1986 when the first mark was applied for, but a likelihood of confusion arose from 1992 when the second mark was applied for following Nike's worldwide advertising campaigns.
+**Shared elements.** In *Combe International Ltd v Dr August Wolff GmbH & Co KG Arzneimittel*, 'VAGISAN' was deceptively similar to 'VAGISIL'. The shared opening letters hinted at what the products were for, but they were also the part consumers were most likely to remember.[^combe_2021] In *Caporaso Pty Ltd v Mercato Centrale Australia Pty Ltd*, the Full Court considered that 'MERCATO CENTRALE' was deceptively similar to 'MERCATO'. Consumers would see 'centrale' as a descriptive addition, suggesting a sub-brand.[^caporaso_2024]
 
-[^campomar_nike]: [2000] HCA 12
+[^combe_2021]: [2021] FCAFC 8 at [69]–[77], [85].
 
-*[Crazy Ron's Communications Pty Ltd v Mobileworld Communications Pty Ltd](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCAFC/2004/196.html)*[^crazy_rons] concerned 'Crazy John's' (operating since 1993) and 'Crazy Ron's' (operating since 1996). The Full Court held that the words 'CRAZY RON'S' did not infringe the 'Crazy John's' globe device mark because the words 'Crazy John's' were not an essential feature of that composite logo, though the Court suggested a different conclusion might have followed had a stronger reputation been proved.
+[^caporaso_2024]: [2024] FCAFC 156. There was no infringement, because the 'MERCATO' registration was cancelled under s 62(b).
 
-[^crazy_rons]: [2004] FCAFC 196
+**Dominant elements.** In *[Registrar of Trade Marks v Woolworths Ltd](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1999/1020.html)*,[^AUTOREPLACED1999FCA1020ENDREPLACE] a logo with the words 'WOOLWORTHS metro' was registrable for retail services, despite earlier registrations of 'metro'. A majority held that the marks were not deceptively similar, because the well-known word 'WOOLWORTHS' was the most striking part of the logo. In *[Crazy Ron's Communications Pty Ltd v Mobileworld Communications Pty Ltd](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCAFC/2004/196.html)*,[^crazy_rons] 'Crazy Ron's' was not deceptively similar to a logo of a cartoon figure astride a globe with the words 'Crazy John', because the words were only a subsidiary part of the logo. But it was deceptively similar to a mark consisting only of the words 'CRAZY JOHN'S'.[^crazy_1999]
 
-In *[Wingate Marketing Pty Ltd v Levi Strauss & Co](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1994/1001.html)*,[^wingate_levi] 'Revise' was held deceptively similar to 'Levi's', both aurally and visually, where 'Revise' was pronounced 'Ree-vise' on altered second-hand Levi's jeans.
+[^AUTOREPLACED1999FCA1020ENDREPLACE]: [1999] FCA 1020 at [56]–[61] (French J, Tamberlin J agreeing; Branson J dissenting).
 
-[^wingate_levi]: [1994] FCA 1001
+[^crazy_rons]: [2004] FCAFC 196 at [97]–[103].
 
-In *C A Henschke & Co v Rosemount Estates Pty Ltd*,[^henschke_hill] the Full Federal Court compared the applicant's trade mark 'Hill of Grace' with the respondent's 'Hill of Gold' and concluded that there was no infringement. The judgment applied the common law test for deceptive similarity by considering the impression an ordinary person with ordinary recollection would derive from the marks, turning on the distinct metaphorical connotations of the marks, and doubted that evidence of reputation is generally relevant to infringement under s 120(1).[^woolworths_allfect_dist]
+[^crazy_1999]: *Crazy Ron's* [2004] FCAFC 196 at [104]–[108]. The infringement claim on the word mark still failed, because its registration was cancelled for a defect in the application.
 
-More recently, in *Self Care IP Holdings Pty Ltd v Allergan Australia Pty Ltd* (consistent with earlier Full Court scepticism in *Australian Meat Group Pty Ltd v JBS Australia Pty Ltd*),[^self_care_ds] the High Court unanimously rejected the 'reputation principle' in all its forms in infringement proceedings under s 120(1) _TMA_ (distinguishing registration inquiries from infringement and departing from *Crazy Ron's*; see [Trade Mark Infringement & Defences](/ausip/trade-mark-infringement/)). Applying *Self Care* without regard to reputation, 'BIG JACK' and 'MEGA JACK' were held not deceptively similar to 'BIG MAC' and 'MEGA MAC' under s 120(1) in *McD Asia Pacific LLC v Hungry Jack's Pty Ltd* (though comparative advertising statements breached the Australian Consumer Law).[^mcd_hj_reg] Reputation is instead addressed separately under statutory provisions that expressly invoke it, such as s 60 (opposition and rectification) and s 120(3) (well-known marks), as well as the common-law tort of [passing off](/ausip/passing-off/).
+**Meaning.** In *C A Henschke & Co v Rosemount Estates Pty Ltd*, 'Hill of Gold' was not deceptively similar to 'Hill of Grace' for wine. Both used the unusual phrase 'Hill of', but the whole phrases conveyed different ideas.[^henschke_hill]
 
-[^henschke_hill]: [2000] FCA 1539
+[^henschke_hill]: [2000] FCA 1539 at [54]–[56].
 
-[^woolworths_allfect_dist]: Distinguishing *Registrar of Trade Marks v Woolworths Ltd* [[1999] FCA 1020](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/1999/1020.html) and *Coca-Cola Co v All-Fect Distributors Ltd* [1999] FCA 1721; (1999) 96 FCR 107.
+#### The Role of Reputation
 
-[^self_care_ds]: *Self Care IP Holdings Pty Ltd v Allergan Australia Pty Ltd* [[2023] HCA 8](https://www.hcourt.gov.au/sites/default/files/eresources/2023/HCA/8.pdf); (2023) 277 CLR 186; (2023) 171 IPR 120 at [47]–[50]; *Australian Meat Group Pty Ltd v JBS Australia Pty Ltd* [2018] FCAFC 207.
+In an infringement case, the court ignores the reputation of the registered mark when deciding whether two marks are deceptively similar. Earlier cases had suggested that a very famous mark might be easier to tell apart from an imitation, because people remember it well. In *Self Care IP Holdings Pty Ltd v Allergan Australia Pty Ltd*, the High Court rejected that idea in all its forms for infringement under s 120(1).[^self_care_ds] It noted that *Woolworths* was about registration, not infringement. On this basis, 'BIG JACK' and 'MEGA JACK' were later held not to be deceptively similar to 'BIG MAC' and 'MEGA MAC'.[^mcd_hj_reg]
 
-[^mcd_hj_reg]: *McD Asia Pacific LLC v Hungry Jack's Pty Ltd* [2023] FCA 1412.
+Reputation is instead dealt with by provisions that expressly refer to it. These include s 60 ([below](#reputation-of-another-mark-s-60)) and s 120(3), which protects [well-known marks](/ausip/trade-mark-infringement/). It is also central to [passing off](/ausip/passing-off/).
+
+[^self_care_ds]: [[2023] HCA 8](https://www.hcourt.gov.au/sites/default/files/eresources/2023/HCA/8.pdf); (2023) 277 CLR 186 at [36]–[50], departing from statements in cases including *Crazy Ron's* and *Australian Meat Group Pty Ltd v JBS Australia Pty Ltd* [2018] FCAFC 207.
+
+[^mcd_hj_reg]: *McD Asia Pacific LLC v Hungry Jack's Pty Ltd* [2023] FCA 1412 at [106], [126].
+
+#### Honest Concurrent Use and Prior Continuous Use
+
+A mark that conflicts with an earlier mark may still be registered under one of two exceptions.
+
+**Honest concurrent use or other circumstances (s 44(3)).** The Registrar *may* accept the application if there has been honest concurrent use of the two marks, or if other circumstances make it proper to do so. Conditions may be imposed, such as limiting the mark to the area where it has been used. The applicant must show use for goods or services that the application actually covers.[^caesarstone] The Registrar also weighs matters such as the degree of likely confusion, the extent of use, and the relative inconvenience to each party.[^tmm_28]
+
+[^caesarstone]: *Ceramiche Caesar SpA v Caesarstone Ltd* [2020] FCAFC 124 at [32]. Use by distributors or other third parties counts only if it is authorised use under the applicant's control. See also *Tivo Inc v Vivo International Corp Pty Ltd* [2012] FCA 252, affirmed [2012] FCAFC 159, where honest concurrent use was not established.
+
+[^tmm_28]: IP Australia, *Trade Marks Manual of Practice and Procedure*, Part 28.2 ([Honest concurrent use](https://manuals.ipaustralia.gov.au/trademark/2.-honest-concurrent-use---paragraph-443a), updated 17 June 2026).
+
+{: .example }
+> **Zip Co Limited v Firstmac Limited [2026] HCA 16**
+>
+> Firstmac had registered 'ZIP' for loans in 2004. In 2013 the founders of Zip Co chose the same name without knowing of Firstmac's mark. They applied for registration, gave only cursory attention to examination reports warning them of the mark, and launched the business anyway.
+>
+> Zip Co's [defence to infringement](/ausip/trade-mark-infringement/#defences-to-trade-mark-infringement) was that it would have been entitled to registration for honest concurrent use. The High Court unanimously rejected this. 'Honest' has its ordinary meaning. The court identifies the person's actual state of mind, then asks whether it was honest by the standards of ordinary, decent people. Knowing of the earlier mark does not rule out honesty. But the person relying on honest concurrent use must prove honesty, and Zip Co had not done so. In an infringement case honesty is assessed at the time of each alleged infringement. In a registration case it is assessed at the time of the application.[^zip_co]
+
+[^zip_co]: *Zip Co Limited v Firstmac Limited* [[2026] HCA 16](https://www.hcourt.gov.au/sites/default/files/eresources/2026-05-13/HCA/Zip%20Co%20Ltd%20v%20Firstmac%20Ltd%20%28S140-2025%29%20%5B2026%5D%20HCA%2016.pdf) at [5], [14]–[16], [56]–[63], [67]–[70] (affirming *Firstmac Limited v Zip Co Limited* [2025] FCAFC 30).
+
+**Prior continuous use (s 44(4)).** The Registrar *may not* reject the application because of the other mark if the applicant has used their own mark continuously since before the other mark's priority date. The use must continue until the applicant's own priority date. Use by the previous owner of the applicant's mark counts. The owner of the other mark can respond, in opposition, by proving that it was the first user (s 58A, below).
 
 ## Grounds for Opposition
 
-Under s 52(1) _TMA_, a person (any person) may oppose registration by filing a notice of intention to oppose within two months of the accepted application being published in the Trade Marks Office computer database (reg 5.6 _TMR_, amended 17 May 2024), followed by a statement of grounds and particulars within one month (reg 5.7 _TMR_).[^AUTOREPLACEDTMAs52ENDREPLACE] The grounds on which a trade mark can be opposed include:
+Any person may oppose the registration of an accepted trade mark.[^AUTOREPLACEDTMAs52ENDREPLACE] The opponent has two months from publication to file a notice of intention to oppose, and then one month to file a statement of grounds and particulars. The applicant has two months from receiving that statement to file a notice of intention to defend. If it does not, the application lapses. Otherwise the parties file evidence, and the Registrar decides the opposition after any hearing.[^opposition_steps]
 
-[^AUTOREPLACEDTMAs52ENDREPLACE]: _TMA_ s 52
+[^AUTOREPLACEDTMAs52ENDREPLACE]: _TMA_ s 52(1)
 
+[^opposition_steps]: _TMA_ s 54A; _TMR_ regs 5.6, 5.7, 5.13. The applicant's period was increased from one month by the [*Trade Marks Amendment (International Registrations, Hearings and Oppositions) Regulations 2025* (Cth)](https://www.legislation.gov.au/F2025L01380/asmade/2025-11-18/text/original/pdf).
 
-  * All grounds on which an application may be rejected, except graphical representation (s 57);[^AUTOREPLACEDTMAs57ENDREPLACE]
-
+An opponent can rely on any ground on which the application could have been rejected, except graphical representation.[^AUTOREPLACEDTMAs57ENDREPLACE] An opponent can also argue that the applicant is not the owner of the mark (s 58, discussed under [Ownership](#ownership)), or rely on one of the grounds below.
 
 [^AUTOREPLACEDTMAs57ENDREPLACE]: _TMA_ s 57
-  * The applicant is not the owner of the trade mark (s 58, assessed at the filing date by prior Australian use for the same kind of goods or services, or authorship plus intention to use);[^AUTOREPLACEDTMAs58ENDREPLACE]
 
+### Opponent's Earlier Use (s 58A)
 
-[^AUTOREPLACEDTMAs58ENDREPLACE]: _TMA_ s 58; *Cantarella Bros Pty Ltd v Lavazza Australia Pty Ltd* [2025] FCAFC 12; *Deakin University v Macreadie* [2026] FCA 481.
-  * Where the application was accepted under s 44(4) (or its Madrid equivalent), the opponent (or predecessor in title) first used the similar mark earlier than the applicant's continuous use and continued using it up to the priority date (s 58A);[^AUTOREPLACEDTMAss58A444ENDREPLACE]
+This ground applies only where the application was accepted because of prior continuous use under s 44(4). The owner of the other mark must show that it used its mark before the applicant first used the applicant's mark, and that it has used its mark continuously since then.[^AUTOREPLACEDTMAss58A444ENDREPLACE]
 
+[^AUTOREPLACEDTMAss58A444ENDREPLACE]: _TMA_ s 58A. Use by the previous owner of the mark counts.
 
-[^AUTOREPLACEDTMAss58A444ENDREPLACE]: _TMA_ ss 58A, 44(4); *Optical 88 Ltd v Optical 88 Pty Ltd (No 2)* [2010] FCA 1380; *Anchorage Capital Partners Pty Ltd v ACPA Pty Ltd* [2018] FCAFC 6; *Notaras v Barcelona Pty Ltd* [2019] FCA 4.
-  * The applicant is not intending to use or authorise use of the trade mark in Australia (s 59);[^AUTOREPLACEDTMAs59ENDREPLACE]
+### No Intention to Use (s 59)
 
+Registration may be opposed if the applicant does not intend to use the trade mark in Australia, to authorise its use, or to assign it to a company that will use it. The opponent must prove this.[^AUTOREPLACEDTMAs59ENDREPLACE]
 
 [^AUTOREPLACEDTMAs59ENDREPLACE]: _TMA_ s 59; *Food Channel Network Pty Ltd v Television Food Network GP* [2010] FCAFC 58.
-  * Another trade mark had acquired a reputation in Australia before the priority date, because of which use of the opposed mark would be likely to deceive or cause confusion (s 60, with no requirement since 2006 that the marks be substantially identical or deceptively similar; critically, s 60 presupposes reputation acquired by a trade mark in respect of particular goods or services rather than general personal or celebrity fame, though the two marks' goods or services need not be similar or closely related, so cross-goods or cross-services confusion under s 60(b) remains possible);[^AUTOREPLACEDTMAs60ENDREPLACE][^taylor_s60]
-
-
-[^AUTOREPLACEDTMAs60ENDREPLACE]: _TMA_ s 60
-
-[^taylor_s60]: *Taylor v Killer Queen LLC* [[2026] HCA 5](https://www.hcourt.gov.au/sites/default/files/eresources/2026-03-11/HCA/Taylor%20v%20Killer%20Queen%20LLC%20%28S49-2025%29%20%5B2026%5D%20HCA%205.pdf) at [6] (Gordon A-CJ and Beech-Jones J), [114] (Steward J), [178] (Gleeson J, concurring separately on s 60), and [215]–[220], [238]–[248] (Jagot J, setting out the four-Justice controlling statutory construction of ss 60, 88(2)(c) post-registration notional-use deception cancellation, and s 89 discretion, including [217], [239] on cross-goods and cross-services confusion under s 60(b)).
-  * The trade mark contains or consists of a false geographical indication (s 61, operating alongside *Wine Australia Act 2013* (Cth) Part VIB and bilateral wine agreements—including the 2008 Australia–European Community Wine Agreement ([2010] ATS 19) and the provisional [Australia–European Union Wine Agreement](https://www.agriculture.gov.au/agriculture-land/farm-food-drought/wine-policy/wineagreement), for which negotiations concluded on 24 March 2026 with provisional text published pending formal signature, parliamentary scrutiny, and entry into force);[^AUTOREPLACEDTMAs61ENDREPLACE]
-
-
-[^AUTOREPLACEDTMAs61ENDREPLACE]: _TMA_ s 61; *Bavaria NV v Bayerischer Brauerbund eV* [2009] FCA 428.
-  * The application was amended contrary to the Act (s 62(a)), or the Registrar accepted the application on the basis of evidence or representations false in material particulars (s 62(b), requiring a causal link to acceptance rather than intent to deceive);[^AUTOREPLACEDTMAs62ENDREPLACE] and
-
-
-[^AUTOREPLACEDTMAs62ENDREPLACE]: _TMA_ s 62; *Caporaso Pty Ltd v Mercato Centrale Australia Pty Ltd* [2024] FCAFC 156.
-  * The application was made in bad faith (s 62A, inserted in 2006 to catch conduct falling short of acceptable commercial behaviour observed by reasonable and experienced persons, including unexplained patterns of filing marks matching overseas brands sold on global e-commerce marketplaces, while excluding honest mistakes as to entitlement).[^AUTOREPLACEDTMAs62AENDREPLACE]
-
-
-[^AUTOREPLACEDTMAs62AENDREPLACE]: _TMA_ s 62A; *Fry Consulting Pty Ltd v Sports Warehouse Inc (No 2)* [2012] FCA 81; *Glittery Craft Limited v Xiang Chen* [2026] ATMO 8; *Deakin University v Macreadie* [2026] FCA 481.
-
-
-**Video overview by Lucy Jorgensen on [Opposing a Trade Mark Application](https://www.youtube.com/watch?v=pIoK2kPldBE)**
-
-**Video overview by Louis Jennings on [Opposition on Grounds of False Geographical Indication](https://www.youtube.com/watch?v=UGSDPbr3Ju8)**
 
 **Video overview by Reily B on [Opposition on Grounds that Applicant Has no Intention to Use](https://www.youtube.com/watch?v=k0tdCHq9ZcQ)**
 
 **Video overview by tcava3 on [Opposition on Grounds that Applicant Has no Intention to Use](https://www.youtube.com/watch?v=a4FP1A47MKs)**
 
+### Reputation of Another Mark (s 60)
+
+Registration may be opposed if:[^AUTOREPLACEDTMAs60ENDREPLACE]
+
+1. another trade mark had acquired a reputation in Australia before the applicant's priority date; and
+2. because of that reputation, use of the applicant's mark would be likely to deceive or cause confusion.
+
+[^AUTOREPLACEDTMAs60ENDREPLACE]: _TMA_ s 60. Since 2006 there has been no requirement that the marks be substantially identical or deceptively similar.
+
+The other mark need not be registered. Its reputation must be *as a trade mark* for particular goods or services: a celebrity's general fame is not enough. But the applicant's goods or services can be quite different from those for which the other mark is known.[^taylor_s60]
+
+{: .example }
+> **Taylor v Killer Queen LLC [2026] HCA 5**
+>
+> Katie Taylor, an Australian fashion designer born Katie Perry, applied in September 2008 to register 'KATIE PERRY' for clothing. The pop star Katy Perry later sought to have the registration cancelled under s 60. By September 2008 'KATY PERRY' had a reputation in Australia for music and entertainment, but not for clothing.
+>
+> By a 3:2 majority, the High Court held that the ground was not made out. A reputation for one kind of goods or services can cause confusion when a similar mark is used for another kind, but this is a question of fact in each case. Although shoppers would know that pop stars sell merchandise, confusion was not shown to be likely here.[^taylor_s60]
+
+[^taylor_s60]: *Taylor v Killer Queen LLC* [[2026] HCA 5](https://www.hcourt.gov.au/sites/default/files/eresources/2026-03-11/HCA/Taylor%20v%20Killer%20Queen%20LLC%20%28S49-2025%29%20%5B2026%5D%20HCA%205.pdf) at [114] (Steward J), [197]–[201] (Gleeson J), [215]–[217], [238]–[239], [286] (Jagot J); Gordon A-CJ and Beech-Jones J dissenting on the result but agreeing with Jagot J on the meaning of s 60: at [6]–[7]. The majority also rejected a claim under s 88(2)(c), which allows cancellation if use of a mark has become likely to deceive or cause confusion by the time the cancellation proceeding is filed.
+
+Two older cases show how use and reputation can block registration for different goods. Both were decided under earlier Acts that required the *applicant* to show that confusion was unlikely.
+
+In *[Campomar Sociedad, Limitada v Nike International Limited](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/2000/12.html)*,[^campomar_nike] a Spanish company had registered 'NIKE' for perfumes and related products, and sold a 'NIKE SPORT FRAGRANCE'. When it first applied, in 1986, there was no reasonable probability of confusion with the sportswear company, so that registration stood. By its second application, in 1992, the sportswear company's reputation had grown, and the High Court was not satisfied that confusion was unlikely. The second registration was cut back to soaps.
+
+In *[Southern Cross Refrigerating Co v Toowoomba Foundry Pty Ltd](https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/1954/82.html)*,[^southern_cross] 'Southern Cross' was refused for refrigerators. Toowoomba Foundry had long used the name for windmills, engines and milking machines. These were not goods of the same description, but country stores sold them side by side with refrigerators, and customers had actually been confused.
+
+[^campomar_nike]: [2000] HCA 12; (2000) 202 CLR 45. The Court used its discretion to allow the registration for soaps to remain.
+
+[^southern_cross]: [1954] HCA 82; (1954) 91 CLR 592.
+
+### False Geographical Indications (s 61)
+
+A *geographical indication* is a sign that identifies goods as coming from a place, where a quality, reputation or other characteristic of the goods is essentially due to that place.[^gi_definition] Registration may be opposed if the mark contains a geographical indication for goods from somewhere other than where the applicant's goods come from. The goods must be similar, or use of the mark must be likely to deceive or cause confusion. The applicant has several defences.[^AUTOREPLACEDTMAs61ENDREPLACE]
+
+The sign itself must be recognised as a geographical indication. In *Bavaria NV v Bayerischer Brauerbund eV*, a Dutch brewer could register a mark containing 'Bavaria' for beer. Germany recognised 'Bayerisches Bier' ('Bavarian beer'), but that was not the same sign.[^bavaria]
+
+Wine is also covered by separate legislation and international agreements.[^wine_agreements]
+
+[^gi_definition]: _TMA_ s 6(1).
+
+[^AUTOREPLACEDTMAs61ENDREPLACE]: _TMA_ s 61(1)–(4).
+
+[^bavaria]: [2009] FCA 428 at [161]–[163].
+
+[^wine_agreements]: The current agreement with the European Community is at [2010] ATS 19. Negotiations for a new [Australia–European Union Wine Agreement](https://www.agriculture.gov.au/agriculture-land/farm-food-drought/wine-policy/wineagreement) concluded on 24 March 2026. Its text is provisional until the agreement is signed and enters into force.
+
+**Video overview by Louis Jennings on [Opposition on Grounds of False Geographical Indication](https://www.youtube.com/watch?v=UGSDPbr3Ju8)**
+
+### Defective Applications (s 62)
+
+Registration may be opposed if the application was amended contrary to the Act. It may also be opposed if the Registrar accepted the application on the basis of evidence or representations that were false in material particulars. The falsehood must have been material to the decision to accept the application. It does not matter that the mark might have been registrable without it.[^AUTOREPLACEDTMAs62ENDREPLACE]
+
+[^AUTOREPLACEDTMAs62ENDREPLACE]: _TMA_ s 62; *Caporaso Pty Ltd v Mercato Centrale Australia Pty Ltd* [2024] FCAFC 156.
+
+### Bad Faith (s 62A)
+
+Registration may be opposed if the application was made in bad faith. Dishonesty is not required. The question is whether, given what the applicant knew, the decision to apply was conduct 'falling short of the standards of acceptable commercial behaviour observed by reasonable and experienced persons in a particular area'. Carelessness alone is not enough: the conduct must be 'of an unscrupulous, underhand or unconscientious character'.[^AUTOREPLACEDTMAs62AENDREPLACE] An honest but mistaken belief that one owns the mark is not in itself bad faith, which is why this ground failed in *Deakin University v Macreadie*.[^deakin_2026] A pattern of applications for other traders' overseas brands may be evidence of bad faith.[^glittery]
+
+[^AUTOREPLACEDTMAs62AENDREPLACE]: _TMA_ s 62A; *Fry Consulting Pty Ltd v Sports Warehouse Inc (No 2)* [2012] FCA 81 at [164]–[167].
+
+[^glittery]: *Glittery Craft Limited v Xiang Chen* [2026] ATMO 8.
+
+**Video overview by Lucy Jorgensen on [Opposing a Trade Mark Application](https://www.youtube.com/watch?v=pIoK2kPldBE)**
+
 ## International Applications and the Madrid Protocol
 
-Alongside domestic applications, Australia participates in the international trade mark registration system under the Madrid Protocol, implemented by Part 17A of the _TMA_ (s 189A) and Part 17A of the _TMR_.
+The Madrid Protocol is a treaty that makes it easier to seek protection in several countries at once.[^madrid] It works in two directions.
 
-* **Outgoing international applications**: An Australian applicant holding a basic national application or registration may file a single international application through IP Australia as the office of origin to WIPO's International Bureau, designating other Madrid Protocol Contracting Parties (subject to a five-year dependency period on the basic Australian mark).
-* **Incoming designations (IRDAs)**: Overseas applicants may designate Australia in an International Registration Designating Australia (IRDA). IP Australia examines IRDAs against the same registrability grounds as domestic applications (ss 39–44 _TMA_) within strict Madrid refusal time limits; once accepted and unopposed, an IRDA becomes a Protected International Trade Mark (PITM) in Australia.
-* **2025–2026 regulatory and statutory updates**: The 2025 amending Regulations doubled the period for filing a notice of intention to defend an IRDA opposition or non-use removal from one to two months (regs 17A.34H, 17A.48Q), enabled partial replacement of earlier national registrations by a PITM (regs 17A.54–17A.55), and introduced sanctions-based IRDA rejection and acceptance revocation powers.[^tmr_2025] Schedule 1 Pt 4 items 26–31 of the *Regulatory Reform Omnibus Act 2026* (Cth) (which remain uncommenced until 18 March 2027) update ss 6(1) and 189A _TMA_ to incorporate dynamic references to the Madrid Protocol and its Regulations as in force for Australia from time to time.[^rroa_2026]
+* **Australian applicants going overseas.** A person with an Australian application or registration can file a single international application through IP Australia. The application goes to the World Intellectual Property Organization and names the other member countries where protection is sought. For the first five years, the international registration depends on the Australian mark: to the extent that the Australian mark fails, so does the international one.
+* **Overseas applicants coming to Australia.** An overseas applicant can name Australia in an international registration. IP Australia examines it on the same grounds as a domestic application (ss 39–44). If it is accepted and not successfully opposed, it becomes a *protected international trade mark* in Australia.
+
+[^madrid]: _TMA_ Pt 17A (s 189A); _TMR_ Pt 17A. The time to file a notice of intention to defend is two months: regs 17A.34H, 17A.48Q.
