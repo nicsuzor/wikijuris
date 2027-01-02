@@ -6,250 +6,265 @@ parent: Patent
 grand_parent: Australian IP Law
 ---
 
-
-
 # Patent Ownership, Exploitation, and Infringement
 {: .no_toc }
 
 1. Table of Contents
 {:toc}
 
-For patentability requirements and the application process, see [Patent Overview](/ausip/patent-overview/) and [Patent Registration](/ausip/patent-registration/).
+This chapter covers who owns a patent, what infringes it, and the remedies available. For patentability requirements and the application process, see [Patent Overview](/ausip/patent-overview/) and [Patent Registration](/ausip/patent-registration/).
 
 ## Ownership and Exploitation
 
 ### Exclusive Rights of Patentee
-The patentee has the exclusive rights, during the term of the patent, to ‘exploit’ the invention and to authorise another person to exploit the invention, with effect throughout the patent area.[^pa-s13-1] 'Exploit' is defined in Schedule 1 to include:
 
-[^pa-s13-1]: *Patents Act 1990* (Cth) ss 13(1), 13(3).
+During the term of the patent, the patentee has the exclusive right to 'exploit' the invention, and to authorise others to exploit it, throughout the patent area.[^pa-s13-1] 'Exploit' is defined in Schedule 1 to include:
 
-* In relation to a product: ‘make, hire, sell or otherwise dispose of the product, offer to make, sell, hire or otherwise dispose of it, use or import it, or keep it for the purpose of doing any of those things’;
-* In relation to a method or process: ‘use the method or process or do any act mentioned in paragraph (a) in respect of a product resulting from such use’.
+* In relation to a product: 'make, hire, sell or otherwise dispose of the product, offer to make, sell, hire or otherwise dispose of it, use or import it, or keep it for the purpose of doing any of those things';
+* In relation to a method or process: 'use the method or process or do any act mentioned in paragraph (a) in respect of a product resulting from such use'.
 
-The exclusive rights granted to a patentee are personal property and are capable of assignment and devolution by law.[^pa-s13-2]
+[^pa-s13-1]: _Patents Act 1990_ (Cth) s 13, Sch 1 (definition of 'exploit').
 
-
-[^pa-s13-2]: *Patents Act 1990* (Cth) s 13(2).
+The exclusive rights are personal property. They can be assigned, and they can pass by operation of law.[^pa-s13-1]
 
 ### Ownership
 
-Ownership within s 6 of the _Statute of Monopolies_ traditionally referred to the 'true and first inventor', which historically included a person who first introduced a foreign invention into the realm.[^AUTOREPLACEDEdgeberryvStephens16932Salk447ENDREPLACE] That is no longer the position in modern Australian law. Under s 15(1) of the _Patents Act 1990_ (Cth), a patent for an invention may only be granted to the inventor or to a person who would, on grant, be entitled to have the patent assigned to them, or who derives title from the inventor or that person (for example, through employment or assignment).[^AUTOREPLACEDs15ENDREPLACE] Mere importation into Australia does not confer entitlement to apply for a patent.
+A patent may only be granted to:[^pa-s15]
 
-[^AUTOREPLACEDEdgeberryvStephens16932Salk447ENDREPLACE]: _Edgeberry v Stephens_ (1693) 2 Salk 447.
+* the inventor;
+* a person who would, on the grant of the patent, be entitled to have it assigned to them (for example, under a contract);
+* a person who derives title to the invention from the inventor or from a person in the second category; or
+* the legal representative of a deceased person in any of those categories.
 
-[^AUTOREPLACEDs15ENDREPLACE]: _Patents Act 1990_ (Cth) s 15(1).
+[^pa-s15]: _Patents Act 1990_ (Cth) s 15(1).
 
+Importing an invention into Australia does not, by itself, entitle a person to a patent. Historically it could: the 'true and first inventor' in the _Statute of Monopolies_ included a person who first introduced a foreign invention into the realm.[^edgeberry]
 
-There can be joint owners of a patent.[^AUTOREPLACEDs31ENDREPLACE] Joint owners hold an equal undivided share in the patent as tenants in common (subject to any agreement to the contrary).[^AUTOREPLACEDs161aENDREPLACE] Each co-owner is entitled to exploit the invention for their own benefit without accounting to the others.[^AUTOREPLACEDs161bENDREPLACE] However, a co-owner cannot grant a licence under the patent, or assign an interest in it, without the consent of the other co-owners (s 16(1)(c)).[^pa-s16-1c] The Commissioner of Patents may give directions to co-owners regarding dealing with the patent or granting licences where disputes arise.[^AUTOREPLACEDs17ENDREPLACE]
+[^edgeberry]: _Edgeberry v Stephens_ (1693) 2 Salk 447.
 
+A patent can have joint owners. Unless they agree otherwise:[^pa-s16]
 
-[^AUTOREPLACEDs31ENDREPLACE]: _Patents Act 1990_ (Cth) ss 16, 63.
+* they hold equal undivided shares as tenants in common;
+* each may exploit the invention for their own benefit without accounting to the others; and
+* none of them can grant a licence, or assign an interest in the patent, without the consent of the others.
 
-[^AUTOREPLACEDs161aENDREPLACE]: _Patents Act 1990_ (Cth) s 16(1)(a).
+If co-owners disagree, the Commissioner of Patents may, on the application of one of them, give directions about dealing with the patent or granting licences.[^pa-s17]
 
-[^AUTOREPLACEDs161bENDREPLACE]: _Patents Act 1990_ (Cth) s 16(1)(b).
+[^pa-s16]: _Patents Act 1990_ (Cth) ss 16, 63.
 
-[^pa-s16-1c]: _Patents Act 1990_ (Cth) s 16(1)(c).
-
-[^AUTOREPLACEDs17ENDREPLACE]: _Patents Act 1990_ (Cth) s 17.
-
-
+[^pa-s17]: _Patents Act 1990_ (Cth) s 17.
 
 ### Who owns inventions by employees?
 
 **Video overview by Taylor Lennox on [When the rights to an invention will be owned by an employer](https://www.youtube.com/watch?v=mF5DzTcqB4k).**
 
-Ownership of employee inventions vests in employers where there is an express term in the employment contract. Any express term should not be so wide as to constitute a restraint of trade.[^AUTOREPLACEDElectroluxLtdvHudson1977FSR312ENDREPLACE] For example, in _Electrolux_, an adaptor to fit a bag to a vacuum cleaner was invented by a storekeeper and the terms of his employment had nothing to do with inventing in relation to vacuum cleaners. The storekeeper's employment contract did contain a clause under which he agreed to assign his IP rights, but the provision was too broad to be enforceable as it constituted an unreasonable restraint of trade.
+An invention belongs to the employer if it is the product of what the employee was employed to do, unless they have agreed otherwise. The question is whether the employee was engaged to use their 'inventive faculty' for the employer's benefit. Where that is so, courts imply a term that the employer owns the resulting inventions.[^gray-rule]
 
-[^AUTOREPLACEDElectroluxLtdvHudson1977FSR312ENDREPLACE]: _Electrolux Ltd v Hudson_ [1977] FSR 312
+[^gray-rule]: _University of Western Australia v Gray_ [2009] FCAFC 116; (2009) 179 FCR 346, [152]–[153], [194]–[197].
 
+_University of Western Australia v Gray_ shows the limits of the implied term. Dr Gray was a professor of surgery whose contract required him to undertake, organise and stimulate research. The University claimed his inventions. The Full Federal Court held that he had a duty to research but no duty to invent, and refused to imply a term giving the University his inventions. He chose the subject and manner of his research, and an implied term would have been inconsistent with a researcher's freedom to share and publish results.[^gray-rule]
 
-Ownership can also vest in employers by way of implied terms. Where employees are engaged to use their inventive faculty, they will be considered to be doing work they are paid to do. In these instances, the benefits to the employer include the rights to invention.[^AUTOREPLACEDUWAvGray200982IPR206ENDREPLACE] In _UWA v Gray_, the University of WA claimed that there was an implied term in Gray's employment contract which gave the university proprietary rights in inventions created by Gray. Gray's express duties under the employment contract were to undertake, organise and stimulate research. The Court held that the contract did not contain an implied "duty to invent".
+An employment contract can also deal with inventions expressly. An express term must not be so wide that it is an unreasonable restraint of trade. In _Electrolux_, a senior storekeeper and his wife devised an adaptor for fitting bags to a vacuum cleaner. His standard conditions of employment gave the employer any invention relating to articles made by it or by any of its associated companies, in the United Kingdom or elsewhere. The clause was too broad to be enforced.[^electrolux]
 
-
-[^AUTOREPLACEDUWAvGray200982IPR206ENDREPLACE]: _University of Western Australia v Gray_ [2009] FCAFC 116; (2009) 179 FCR 346; (2009) 82 IPR 206.
+[^electrolux]: _Electrolux Ltd v Hudson_ [1977] FSR 312, discussed in _University of Western Australia v Gray (No 20)_ [2008] FCA 498, [125].
 
 ## Assignment, Licensing, and Exhaustion
 
 ### Assignment
-Patents are considered personal property.[^pa-s13-2-prop] The rights conferred to a patent owner/s are the exclusive rights to exploit the invention.[^AUTOREPLACEDs13ENDREPLACE] Patents can be bought, sold, traded, assigned or licensed. An assignment must be in writing signed by or on behalf of the assignor and assignee.[^AUTOREPLACEDs141ENDREPLACE] A patent may be assigned for a place in, or part of, the patent area.[^pa-s14-2] The patent right can be divided up geographically (e.g. in different states in Australia).
 
-[^pa-s13-2-prop]: *Patents Act 1990* (Cth) s 13(2).
+An assignment transfers ownership of the patent. Once it is complete, the assignee owns the patent and the assignor keeps no residual rights. An assignment must be in writing and signed by or on behalf of both the assignor and the assignee. A patent may also be assigned for a place in, or part of, the patent area, such as a single State.[^pa-s14]
 
-[^AUTOREPLACEDs13ENDREPLACE]: s 13
+[^pa-s14]: _Patents Act 1990_ (Cth) s 14.
 
-[^AUTOREPLACEDs141ENDREPLACE]: s 14(1)
+An assignee should have the assignment recorded on the Register of Patents.[^pa-s187] An unregistered document is generally not admissible to prove title to a patent or an interest in one, unless the court directs otherwise or the proceedings are to enforce equities.[^pa-s196] The registered patentee can also deal with the patent as its absolute owner, subject only to other rights that appear on the Register.[^pa-s189-1]
 
-[^pa-s14-2]: *Patents Act 1990* (Cth) s 14(2).
+[^pa-s187]: _Patents Act 1990_ (Cth) s 187. The Register is prima facie evidence of the particulars registered in it: s 195.
 
+[^pa-s196]: _Patents Act 1990_ (Cth) s 196(1). This rule does not apply to documents about a security interest under the _Personal Property Securities Act 2009_ (Cth): s 196(2).
 
-There is a possibility of unregistered equitable interests in a patent.[^stack-s189-s196] Pursuant to s 189(3), equities in relation to a patent may be enforced against the patentee except to the prejudice of a purchaser in good faith for value (though s 189(3) does not apply to a Personal Property Securities Act 2009 (Cth) (PPSA) security interest, and unregistered PPSA security interest documents are expressly exempt from the inadmissibility rule in s 196(1)).
+[^pa-s189-1]: _Patents Act 1990_ (Cth) s 189(1).
 
-[^stack-s189-s196]: _Stack v Brisbane City Council_ (1996) 35 IPR 297 at 299; *Patents Act 1990* (Cth) ss 189(3)–(4), 196(1)(b)(ii), 196(2).
+A person can have an equitable interest in a patent that is not registered, for example under an agreement to assign it. Equities can be enforced against the patentee, but not to the prejudice of a purchaser in good faith for value.[^pa-s189-3] An unregistered equitable owner cannot sue for infringement in their own name.[^stack]
 
+[^pa-s189-3]: _Patents Act 1990_ (Cth) s 189(3). Security interests under the _Personal Property Securities Act 2009_ (Cth) are excluded and have their own priority rules: s 189(4).
 
-An assignment transfers legal title in the patent to the assignee; once completed, the assignee owns the patent and the assignor retains no residual rights. Details of the assignment must be recorded on the Register of Patents.
+[^stack]: _Stack v Brisbane City Council_ [1996] FCA 579; (1996) 35 IPR 297 (Drummond J).
 
 ### Licences
 
-Licences grant permission for others to exploit a patented invention. For jointly owned patents, all co-owners must consent to the grant of a licence.[^AUTOREPLACEDs161cENDREPLACE] Licences do not need to be in writing (though written terms are advisable for evidentiary clarity), and particulars of a licence should be registered on the Register of Patents.[^AUTOREPLACEDss187195196ENDREPLACE] A licence may be supported by contractual consideration for a defined term, or may operate as a bare licence revocable at the will of the licensor.
+A licence gives permission to exploit the invention without transferring ownership. All co-owners must consent to a licence of a jointly owned patent, unless they have agreed otherwise. A licence does not need to be in writing, although writing makes its terms easier to prove, and its particulars should be registered.[^pa-s187] A licence may be granted by contract for a defined term, or may be a bare licence that the licensor can revoke at will.
 
-[^AUTOREPLACEDs161cENDREPLACE]: _Patents Act 1990_ (Cth) s 16(1)(c).
+Licences are commonly classified as exclusive, sole, or non-exclusive:
 
-[^AUTOREPLACEDss187195196ENDREPLACE]: _Patents Act 1990_ (Cth) ss 187, 195, 196.
-
-
-Either party may terminate a contract relating to the lease of, or a licence to exploit, a patented invention on giving 3 months' written notice at any time after the patent, or all patents protecting the invention when the contract was made, have ceased to be in force, despite anything to the contrary in the contract and without affecting independent termination rights.[^pa-s145] Patent licensing and assignment arrangements are also fully subject to ordinary Part IV competition prohibitions following the repeal of the former conditional intellectual property exemption in s 51(3) of the *Competition and Consumer Act 2010* (Cth).[^cca-s51-3-repeal]
-
-[^pa-s145]: *Patents Act 1990* (Cth) s 145(1)–(2), as amended by *Statute Law Amendment (Prescribed Forms and Other Updates) Act 2023* (Cth) Sch 5 items 13–15 (which also repealed the spent condition-avoidance provisions formerly in ss 144 and 146).
-
-[^cca-s51-3-repeal]: *Treasury Laws Amendment (2018 Measures No. 5) Act 2019* (Cth) Sch 4 (commenced 12 September 2019).
-
-
+* **Exclusive licence**: only the licensee (and persons it authorises) may exploit the invention. Even the patentee is excluded.
+* **Sole licence**: the patentee grants only one licence, but may continue to exploit the invention itself.
+* **Non-exclusive licence**: the patentee may grant licences to several licensees and continue to exploit the invention itself. These licences may be limited by geography, duration, purpose, scope, or field of industry.
 
 **Video overview by David Taylor on [Commercialisation and licensing of inventions](https://www.youtube.com/watch?v=EUUHq8PsKSQ).**
 
+#### Exclusive Licences
 
+The classification matters because an exclusive licensee can sue for infringement and other licensees cannot. The patentee must be joined as a defendant if it has not joined as a plaintiff, but a defendant patentee is not liable for costs unless it takes part.[^pa-s120-2]
+
+[^pa-s120-2]: _Patents Act 1990_ (Cth) s 120(1)–(3).
+
+The Act defines an exclusive licensee narrowly. The licence must be granted by the patentee, and must confer the right to exploit the invention throughout the patent area 'to the exclusion of the patentee and all other persons'.[^excl-def]
+
+[^excl-def]: _Patents Act 1990_ (Cth) Sch 1 (definition of 'exclusive licensee'). See also _Ex parte British Nylon Spinners_ (1963) 109 CLR 336 (on the definition in the _Patents Act 1952_ (Cth)).
+
+It follows that a patentee cannot grant several 'exclusive' licences for different acts or fields of use under the same patent.[^bms-trial] The right to exploit is a single, indivisible right. In _Bristol-Myers Squibb Company v Apotex Pty Ltd_, the licence reserved the right to manufacture to the patentee. The Full Federal Court held that it was not an exclusive licence, so the licensee had no standing to sue.[^bms-fcafc]
+
+[^bms-trial]: _Bristol-Myers Squibb Company v Apotex Pty Ltd (No 5)_ [2013] FCA 1114, [425]–[439] (Yates J).
+
+[^bms-fcafc]: _Bristol-Myers Squibb Company v Apotex Pty Ltd_ [2015] FCAFC 2, [83], [86], [103]–[105].
+
+#### Ending a Licence
+
+Once the patent has expired or otherwise ceased to be in force, either party may terminate a contract to lease or license the invention by giving three months' written notice. If more than one patent protected the invention when the contract was made, all of them must have ceased. This right applies despite anything in the contract, and does not affect any other right to terminate.[^pa-s145]
+
+[^pa-s145]: _Patents Act 1990_ (Cth) s 145(1)–(2).
 
 <div markdown="block" class="box  case">
 ##### _Regency Media Pty Ltd v MPEG LA, LLC_ [2014] FCAFC 183
 
-* **Facts:** The licensee held a single patent-pool licence agreement covering multiple patents and sought to invoke s 145 after some, but not all, of the licensed patents had expired.
-* **Held:** The Full Federal Court held that under s 145 a multi-patent licence agreement cannot be terminated while any patent protecting the licensed invention at the time the contract was made remains in force, and once triggered s 145 provides only for termination of the contract as a whole rather than selective termination of individual patent obligations.
+* **Facts:** The licensee held a single licence agreement covering a pool of patents. It sought to invoke s 145 after some, but not all, of those patents had expired.
+* **Held:** The contract could not be terminated under s 145 until all of the patents for all of the inventions licensed under it, as they stood when the contract was made, had ceased to be in force. It was not enough that the patents protecting one of the inventions had expired. When s 145 does apply, it allows termination of the contract as a whole, not of the obligations relating to individual patents.
 </div>
 
+Patent licences and assignments are also subject to the ordinary competition law prohibitions in Part IV of the _Competition and Consumer Act 2010_ (Cth). A former partial exemption for intellectual property conditions was repealed in 2019.[^cca-s51-3-repeal]
 
-Licences are commonly classified as exclusive, sole, or non-exclusive:
-
-* **Exclusive licence**: Confers on a single licensee (and persons authorised by it) the right to exploit the patented invention to the exclusion of all other persons, including the patentee.
-* **Sole licence**: Confers a licence on a single licensee to the exclusion of third parties, while permitting the patentee itself to continue exploiting the invention.
-* **Non-exclusive licence**: Permits the patentee to grant concurrent licences to multiple licensees while continuing to exploit the invention itself; non-exclusive licences may be limited by geography, duration, purpose, scope, or field of industry.
-
-**Exclusive Licences**
-
-An exclusive licensee may commence infringement proceedings.[^AUTOREPLACEDs1201ENDREPLACE] The licensee must join the patentee as a party as co-plaintiff (joint legal representation) or as a defendant.[^pa-s120-2]
-
-
-[^AUTOREPLACEDs1201ENDREPLACE]: s 120(1)
-
-[^pa-s120-2]: *Patents Act 1990* (Cth) s 120(2).
-
-
-An exclusive licensee means a licensee under a licence granted by the patentee and conferring on the licensee, or on the licensee and persons authorised by the licensee, the right to exploit the patented invention throughout the patent area to the exclusion of the patentee and all other persons.[^AUTOREPLACEDExparteBritishNylonSpinners1963109CLR336ENDREPLACE]
-
-
-[^AUTOREPLACEDExparteBritishNylonSpinners1963109CLR336ENDREPLACE]: Sch 1 (definition of 'exclusive licensee'). See also *Ex parte British Nylon Spinners* (1963) 109 CLR 336 (on the definition in the _Patents Act 1952_ (Cth))
-
-Multiple exclusive licences in respect of different acts or fields of exploitation under the same patent are not permitted.[^AUTOREPLACEDBristolMyersSquibbCompanyvApotexPtyLtdNo52013FCA1114425439perYatesJENDREPLACE] Affirming that principle on appeal in _Bristol-Myers Squibb Company v Apotex Pty Ltd_ [2015] FCAFC 2, the Full Federal Court held that the statutory right to exploit an invention is a single indivisible right: a licence that reserves any part of the right to exploit (such as reserving the right to manufacture to the patentee) is not an 'exclusive licence' within Schedule 1, depriving the licensee of statutory standing to sue for infringement under s 120(1).[^bms-fcafc-2015]
-
-
-[^AUTOREPLACEDBristolMyersSquibbCompanyvApotexPtyLtdNo52013FCA1114425439perYatesJENDREPLACE]: *Bristol-Myers Squibb Company v Apotex Pty Ltd (No 5)* [2013] FCA 1114, [425]-[439] per Yates J.
-[^bms-fcafc-2015]: *Bristol-Myers Squibb Company v Apotex Pty Ltd* [2015] FCAFC 2.
+[^cca-s51-3-repeal]: _Competition and Consumer Act 2010_ (Cth) s 51(3), repealed by _Treasury Laws Amendment (2018 Measures No. 5) Act 2019_ (Cth) Sch 4 (commenced 12 September 2019).
 
 ### Patent Exhaustion and Parallel Importation
 
-Under Australian law, an authorised first sale of a patented product exhausts the patentee's exclusive rights under s 13(1) to use, sell, or otherwise dispose of that particular product.[^calidad-2020] In *Calidad Pty Ltd v Seiko Epson Corporation* [2020] HCA 41, a 4:3 High Court majority expressly departed from the long-standing implied licence doctrine associated with *National Phonograph Co of Australia Ltd v Menck* (1911) 12 CLR 15.[^menck-1911] Under the exhaustion doctrine, once a patentee (or an authorised party) sells a patented article—whether in Australia or overseas—the purchaser and subsequent owners acquire full chattel rights to use, resell, or import that product (enabling parallel importation of genuinely marketed goods without patent infringement). Contractual restrictions on downstream use or resale may still bind immediate contracting parties as a matter of contract law, but they do not run with the chattel to turn subsequent dealings into patent infringement.
+Once a patentee sells a patented product, or authorises its sale, it can no longer use its patent rights to control how that particular product is used or resold.[^calidad-rule] Those rights are 'exhausted'. Later owners can use, resell, or import it without infringing. This applies whether the first sale was in Australia or overseas, and so allows parallel importation of genuine goods.
 
-Exhaustion applies to the rights of use and sale in respect of the sold article, not to the patentee's separate exclusive right to *make* a new embodiment of the claimed invention. Repair, refurbishment, or modification of a sold product to enable re-use does not infringe where the article retains its essential identity (as in *Calidad*, where spent printer ink cartridges were refilled and reset without recreating a new embodiment), whereas dismantling or reconstructing an article so as to make a new product taking all essential features of the claim remains an infringing making.
+[^calidad-rule]: _Calidad Pty Ltd v Seiko Epson Corporation_ [2020] HCA 41, [5], [75]–[76] (Kiefel CJ, Bell and Keane JJ).
 
-[^calidad-2020]: *Calidad Pty Ltd v Seiko Epson Corporation* [2020] HCA 41.
+The High Court adopted this rule by a 4:3 majority in _Calidad Pty Ltd v Seiko Epson Corporation_ [2020] HCA 41. It replaced the implied licence doctrine, which had applied since _National Phonograph Co of Australia Ltd v Menck_. Under the older doctrine, a patentee could impose conditions at the time of sale that bound later owners who had notice of them. Now a patentee who wants to restrict use or resale must rely on the law of contract or equity, not on patent infringement.[^menck-1911]
 
-[^menck-1911]: *National Phonograph Co of Australia Ltd v Menck* (1911) 12 CLR 15; [1911] UKPCHCA 1.
+[^menck-1911]: (1911) 12 CLR 15; [1911] UKPCHCA 1. See _Calidad_ [2020] HCA 41, [6], [76].
+
+Exhaustion ends the patentee's rights over use and sale of the product sold. It does not affect the separate exclusive right to *make* the invention. An owner can repair or modify a product so that it can be used again, but cannot rebuild it in a way that makes a new product with all the essential features of the claim. In _Calidad_, used printer cartridges were refilled and their memory chips reset or replaced. What remained were the original cartridges with some modifications, so nothing new had been made and there was no infringement.[^calidad-make]
+
+[^calidad-make]: _Calidad_ [2020] HCA 41, [69] (Kiefel CJ, Bell and Keane JJ).
+
+Compare exhaustion of [plant breeder's rights](/ausip/plant_breeders_rights/#exhaustion-and-reasonable-public-access) and [trade marks](/ausip/trade-mark-infringement/#exhaustion--consent).
 
 ### Compulsory Licences
 
-Compulsory licences are available by court order under Chapter 12 of the *Act*:
+A court can order a patentee to grant a licence in two situations, set out in Chapter 12 of the Act.
 
-* **General public-interest compulsory licences (s 133)**: Following amendments enacted in 2020 (which replaced the former "reasonable requirements of the public" test and repealed s 135), the Federal Court may order a compulsory licence where demand in Australia is not being met on reasonable terms, authorisation is essential to meet that demand, the applicant has tried for a reasonable period without success to obtain authority on reasonable terms, the patentee gives no satisfactory reason for non-exploitation, and granting the licence is in the **public interest** (having regard to public benefits, commercial costs and benefits to the patentee and applicant, competition, and impact on innovation), as well as additional requirements where exploitation is sought for a dependent invention.[^pa-s133]
-* **Patented pharmaceutical invention (PPI) export compulsory licences (ss 136B–136M)**: Under Part 3 of Chapter 12 (implementing the WTO TRIPS mechanism for export of medicines), a person may apply to the Federal Court for a PPI compulsory licence to manufacture a patented pharmaceutical product in Australia for export to an eligible importing country facing a public health problem in circumstances of emergency, extreme urgency, or public non-commercial use, subject to agreed or court-determined remuneration.[^pa-s136b-m]
+**General compulsory licences.** The Federal Court may order a licence if it is satisfied that:[^pa-s133]
 
-[^pa-s133]: *Patents Act 1990* (Cth) s 133(3), as amended by *Intellectual Property Laws Amendment (Productivity Commission Response Part 2 and Other Measures) Act 2020* (Cth) Sch 4.
+* demand for the invention in Australia is not being met on reasonable terms;
+* authorisation to exploit the invention is essential to meet that demand;
+* the applicant has tried for a reasonable period, without success, to obtain authority on reasonable terms;
+* the patentee has given no satisfactory reason for failing to exploit the patent enough to meet the demand; and
+* it is in the public interest to grant the licence, having regard to the benefit to the public, the commercial costs and benefits to both parties, and any other relevant matters, including competition and the impact on innovation.
 
-[^pa-s136b-m]: *Patents Act 1990* (Cth) ss 136B–136M, inserted by *Intellectual Property Laws Amendment Act 2015* (Cth) Sch 1.
+There are further requirements if the applicant needs the licence to exploit its own dependent invention. Alternatively, the court may order a licence if the patentee has contravened Part IV of the _Competition and Consumer Act 2010_ (Cth) in connection with the patent. The licence cannot be exclusive, and the patentee must be paid.
+
+[^pa-s133]: _Patents Act 1990_ (Cth) s 133(2), (3), (3B), (5), as amended by _Intellectual Property Laws Amendment (Productivity Commission Response Part 2 and Other Measures) Act 2020_ (Cth) Sch 4, which replaced the former 'reasonable requirements of the public' test.
+
+**Licences to export medicines.** A person may apply to the Federal Court for a licence to manufacture a patented pharmaceutical product in Australia for export to an eligible importing country. The country must need the product to address a public health problem in circumstances of emergency or extreme urgency, or for public non-commercial use. The patentee is paid an amount that is agreed or set by the court. These provisions implement a World Trade Organization mechanism.[^pa-s136b-m]
+
+[^pa-s136b-m]: _Patents Act 1990_ (Cth) ss 136B–136M, inserted by _Intellectual Property Laws Amendment Act 2015_ (Cth) Sch 1.
 
 ## Infringement
 
-Patent infringement proceedings are outlined in s 120 of the _Act_. Proceedings can be commenced by a patentee or exclusive licensee, although an exclusive licensee must join the patentee as a defendant or plaintiff.[^pa-s120-2-proc] 'Infringement' is not defined by the _Act_, however it occurs when a person exercises one of the exclusive rights of the patentee without their consent. The concepts of knowledge and intent are not elements of direct patent infringement. Infringement depends purely on whether a person other than the patentee, licensee or someone authorised is exploiting the exclusive rights of the patentee.
+A person infringes a patent if they exercise one of the patentee's exclusive rights without authority. The Act does not define 'infringement', but the exclusive rights are those of exploiting the invention, including by making, using, hiring, selling, or importing it. Direct infringement does not depend on knowledge or intention. A person can infringe a patent they have never heard of, although this may affect the [remedies](#remedies-for-infringement).
 
-[^pa-s120-2-proc]: *Patents Act 1990* (Cth) s 120(2).
+The patentee or an exclusive licensee can sue.[^pa-s120-inf] Proceedings must be started within three years of the grant of the patent or six years of the infringing act, whichever ends later.[^pa-s120-4]
 
-As noted previously, the exclusive rights of the patentee are to exploit the invention, including making, using, hiring, selling, or importing it.[^AUTOREPLACEDs13Sch1ENDREPLACE] For a standard patent, provisional rights to recover relief commence from the day the complete specification becomes open to public inspection,[^AUTOREPLACEDs571ENDREPLACE] though infringement proceedings can only be commenced once the patent is granted,[^AUTOREPLACEDs573ENDREPLACE] and a defendant in respect of pre-acceptance acts has a defence if a patent could not validly have been granted for the claims as framed when the act was done.[^pa-s57-4] For phased-out innovation patents (subject to the 26 August 2021 patent-date and claim-priority cutoffs in ss 52(3), 101B(2)(ha), and 101E(1)(a)(viiia)), infringement proceedings cannot be started unless the innovation patent has been substantively examined and certified,[^pa-s120-1a] and pecuniary remedies run only from the date the innovation patent was granted rather than from an earlier filing or publication date (_Coretell Pty Ltd v Australian Mud Company Pty Ltd_ [2017] FCAFC 54; (2017) 250 FCR 155).[^coretell-inf]
+[^pa-s120-inf]: _Patents Act 1990_ (Cth) s 120(1)–(2). See [Exclusive Licences](#exclusive-licences).
 
+[^pa-s120-4]: _Patents Act 1990_ (Cth) s 120(4).
 
-[^AUTOREPLACEDs13Sch1ENDREPLACE]: _Patents Act 1990_ (Cth) s 13, Sch 1.
+Protection for a standard patent reaches back to before the grant. The applicant has the rights of a patentee from the day the complete specification becomes open to public inspection, but can only sue once the patent is granted. For acts done before the application was accepted, it is a defence to prove that a patent could not validly have been granted for the claims as they were framed when the act was done.[^pa-s57]
 
-[^AUTOREPLACEDs571ENDREPLACE]: _Patents Act 1990_ (Cth) s 57(1).
+[^pa-s57]: _Patents Act 1990_ (Cth) s 57(1), (3)–(4).
 
-[^AUTOREPLACEDs573ENDREPLACE]: _Patents Act 1990_ (Cth) s 57(3).
+Different rules apply to innovation patents, which are being phased out.[^innovation-phaseout] Proceedings cannot be started until the innovation patent has been examined and certified, and damages or profits run only from the date the patent was granted.[^coretell-inf]
 
-[^pa-s57-4]: *Patents Act 1990* (Cth) s 57(4).
+[^innovation-phaseout]: An innovation patent must have a patent date, and claims with priority dates, before 26 August 2021: _Patents Act 1990_ (Cth) ss 52(3), 101B(2)(ha), 101E(1)(a)(viiia). On certification, see s 120(1A).
 
-[^pa-s120-1a]: *Patents Act 1990* (Cth) ss 52(3), 101B(2)(ha), 101E(1)(a)(viiia), 120(1A).
+[^coretell-inf]: _Coretell Pty Ltd v Australian Mud Company Pty Ltd_ [2017] FCAFC 54; (2017) 250 FCR 155, [77], [97]–[99].
 
-[^coretell-inf]: *Coretell Pty Ltd v Australian Mud Company Pty Ltd* [2017] FCAFC 54; (2017) 250 FCR 155.
+### Test for Infringement: Pith and Marrow
 
+A product or process infringes only if it takes every essential integer of a claim. An 'integer' is an element or feature of the claimed invention. If even one essential integer is missing, there is no infringement. Adding extra features does not necessarily avoid infringement if all the essential integers are still there.[^fresenius-test]
 
-Proceedings must be started within the later of 3 years of the patent being granted, or 6 years from the date of the infringing act.[^AUTOREPLACEDs1204ENDREPLACE]
+[^fresenius-test]: _Fresenius Medical Care Australia Pty Ltd v Gambro Pty Ltd_ [2005] FCAFC 220, [49], [70], citing _Populin v HB Nominees Pty Ltd_ (1982) 41 ALR 471 and _Rodi & Wienenberger AG v Henry Showell Ltd_ [1969] RPC 367.
 
+Courts do not read claims purely literally when deciding which integers are essential. They give them a 'purposive construction', asking what a person skilled in the field would understand the patentee to have meant (see [Claim Construction](/ausip/patent-registration/#claim-construction)). Older cases expressed a similar idea by asking whether the defendant had taken the 'pith and marrow', or substance, of the invention.[^clark-adie] A patentee is still held to the words it chose. There is no infringement where the claim leaves open what the defendant has done.
 
-[^AUTOREPLACEDs1204ENDREPLACE]: s 120(4)
-
-### Test for Infringement — Pith and Marrow
-
-A purely literal reading of patent claims does not govern infringement.[^AUTOREPLACEDPopulinvHBNomineesPtyLtdENDREPLACE] The test for infringement is whether the alleged infringer has taken each and every essential integer (element) of the claim—a question assessed through purposive construction.[^AUTOREPLACEDRodiWienenbergerAGvHenryShowellLtdENDREPLACE] Historically this was referred to as taking the 'pith and marrow' of the invention.
-
-[^AUTOREPLACEDPopulinvHBNomineesPtyLtdENDREPLACE]: *Populin v HB Nominees Pty Ltd* (1982) 41 ALR 471.
-
-[^AUTOREPLACEDRodiWienenbergerAGvHenryShowellLtdENDREPLACE]: *Rodi & Wienenberger AG v Henry Showell Ltd* [1969] RPC 367.
-
-The 'pith and marrow' denotes the essence and substance of the claimed invention.[^AUTOREPLACEDClarkvAdie187510ChApp667ENDREPLACE] Although the metaphor is less common in modern judgments, it reflects the principle that infringement turns on taking all features that, on a purposive reading of the claim language, are essential integers of the monopoly claimed.[^Catnic]
-
-[^AUTOREPLACEDClarkvAdie187510ChApp667ENDREPLACE]: _Clark v Adie_ (1875) 10 Ch App 667.
-
-[^Catnic]:  _Catnic Components Ltd v Hill & Smith Ltd_ [1982] RPC 183, 243; _Fresenius Medical Care Australia Pty Ltd v Gambro Pty Ltd_ (2005) 67 IPR 230, 245.
+[^clark-adie]: _Clark v Adie_ (1875) 10 Ch App 667.
 
 <div markdown="block" class="box  case">
-##### _Catnic Components Ltd v Hill & Smith Ltd_ (No 1) [1982] RPC 183
+##### _Catnic Components Ltd v Hill & Smith Ltd_ [1982] RPC 183
 
-**Facts:** Concerned a patent for steel lintels used to span spaces above window and door openings. Claim 1 required a rear support member to 'extend vertically'. The defendant manufactured a lintel operating in substantially the same way, except that its rear bar inclined 6 degrees (or 8 degrees) from true vertical, causing a negligible reduction in load-bearing strength.
+**Facts:** The patent was for steel lintels used to span the spaces above window and door openings. Claim 1 required a rear support member to 'extend vertically'. The defendant's lintel worked in substantially the same way, but its rear member was inclined 6 or 8 degrees from vertical. This caused a negligible reduction in strength.
 
-**Held:** The variant infringed under a purposive construction of the claim.
+**Held:** The variant infringed under a purposive construction of the claim. Lord Diplock said:
 
-> "[A] patent specification is a unilateral statement by the patentee, in words of his own choosing, … by which he informs them what he claims to be the essential features of the new product or process… that constitute the so-called “pith and marrow” of the claim. A patent specification should be given a purposive construction rather than a purely literal one… The question in each case is: whether persons with practical knowledge [in the relevant field] would understand that strict compliance with a particular descriptive word or phrase appearing in a claim was intended by the patentee to be an essential requirement of the invention so that any variant would fall outside the monopoly claimed, even though it could have no material effect upon the way the invention worked. The question, of course, does not arise where the variant would in fact have a material effect upon the way the invention worked."
+> "[A] patent specification is a unilateral statement by the patentee, in words of his own choosing, … by which he informs them what he claims to be the essential features of the new product or process for which the letters patent grant him a monopoly. It is those novel features only that he claims to be essential that constitute the so-called 'pith and marrow' of the claim. A patent specification should be given a purposive construction rather than a purely literal one … The question in each case is: whether persons with practical knowledge and experience of the kind of work in which the invention was intended to be used, would understand that strict compliance with a particular descriptive word or phrase appearing in a claim was intended by the patentee to be an essential requirement of the invention so that any variant would fall outside the monopoly claimed, even though it could have no material effect upon the way the invention worked. The question, of course, does not arise where the variant would in fact have a material effect upon the way the invention worked."
 
 </div>
 
 ### Process, Product-by-Process, and Swiss-Style Claims
 
-Direct infringement of a method, process, or product-by-process claim requires that the alleged infringer perform each essential process step of the claim (or deal in a product resulting directly from performance of that claimed process).[^fei-yu-2014]
+A method, process, or product-by-process claim is directly infringed by a person who performs every essential step of the process, or who deals in a product that results from it.[^process-exploit] If the defendant's product is identical to the product of a patented process, the defendant may have to prove that it used a different process. This applies if it is very likely that the patented process was used and the patentee could not find out by taking reasonable steps.[^pa-s121a]
 
-Where a patent contains a Swiss-style second medical use claim (typically framed as 'the use of compound X in the manufacture of a medicament for the therapeutic treatment of condition Y'), direct infringement under s 13(1) turns on an objective characterisation of whether the medicament, as manufactured and presented to the market, is 'for' the claimed therapeutic indication—having regard to physical packaging, approved product information, dosage form, and prescribing/market context—without requiring proof that the manufacturer subjectively intended to encourage use for that indication.[^swiss-claims-fcafc]
+[^process-exploit]: _Patents Act 1990_ (Cth) s 13(1), Sch 1 (definition of 'exploit', para (b)); _Northern Territory v Collins_ [2008] HCA 49, [124]–[127] (Crennan J).
 
-[^fei-yu-2014]: *Fei Yu (t/as Jewels 4 Pools) v Beadcrete Pty Ltd* [2014] FCAFC 117.
-[^swiss-claims-fcafc]: *Warner-Lambert Company LLC v Apotex Pty Ltd* [2017] FCAFC 58; *Mylan Health Pty Ltd v Sun Pharma ANZ Pty Ltd* [2020] FCAFC 116 (affirming *Mylan Health Pty Ltd v Sun Pharma ANZ Pty Ltd* [2019] FCA 28).
+[^pa-s121a]: _Patents Act 1990_ (Cth) s 121A.
+
+A 'Swiss-style' claim protects a new medical use of a known substance. It is typically framed as 'the use of compound X in the manufacture of a medicament for the therapeutic treatment of condition Y'. The claim is to a method of manufacture, limited by its purpose. The test for infringement is a single factual question: is the medicament, as the product of the claimed process, *for* the specified therapeutic purpose?[^mylan-test]
+
+[^mylan-test]: _Mylan Health Pty Ltd v Sun Pharma ANZ Pty Ltd_ [2020] FCAFC 116, [195]–[197], [222]–[225]. The Full Court disagreed with the trial judge, who had treated the manufacturer's intention as crucial ([2019] FCA 28).
+
+The court looks at all the circumstances. The characteristics of the medicament, including its formulation, dosage, packaging, labelling, and patient information, are most important. Evidence of what the manufacturer intended, or of how the medicament will foreseeably be used, is relevant but not decisive. It is not enough that the medicament is suitable for the claimed use. Importing and supplying a medicament made overseas can infringe.[^swiss-import]
+
+[^swiss-import]: _Warner-Lambert Company LLC v Apotex Pty Ltd (No 2)_ [2018] FCAFC 26, [167]–[168].
 
 ### Authorisation and Joint Tortfeasors
 
-In addition to direct exploitation, s 13(1) grants a patentee the exclusive right to *authorise* another person to exploit the invention (compare the statutory authorisation provisions discussed in [Copyright Infringement](/ausip/copyrightinfringement/)). A person—such as a company director or commercial collaborator—who does not personally perform every physical step of an infringing act may also incur liability under common-law joint tortfeasor principles where two or more persons act in concert pursuant to a common design toward an infringement (considered at first instance in *Jusand Nominees Pty Ltd v Rattlejack Innovations Pty Ltd* [2022] FCA 540, before the Full Court in [2023] FCAFC 178 invalidated the relevant claims on s 40 sufficiency and support grounds).[^jusand-2022-jt]
+A person can be liable for infringement without carrying out the infringing act. There are two main routes, apart from supply under [s 117](#contributory-infringement).
 
-[^jusand-2022-jt]: *Jusand Nominees Pty Ltd v Rattlejack Innovations Pty Ltd* [2022] FCA 540 (reversed on patent validity in *Jusand Nominees Pty Ltd v Rattlejack Innovations Pty Ltd* [2023] FCAFC 178).
+First, the patentee has the exclusive right to *authorise* others to exploit the invention. To authorise an infringement is to 'sanction, approve or countenance' it, as in [copyright law](/ausip/copyrightinfringement/). In _Neurim Pharmaceuticals (1991) Ltd v Generic Partners Pty Ltd (No 5)_, generic drug suppliers were found to have authorised infringing use of their product by doctors.[^neurim-auth]
+
+[^neurim-auth]: [2024] FCA 360, [300], [303].
+
+Second, under the general law, people who act together in a common design to infringe are liable as joint tortfeasors. They may include company directors and commercial collaborators. In _Coretell Pty Ltd v Australian Mud Company Pty Ltd_, a company was liable because it had taken part in a common design with other companies.[^coretell-jt]
+
+[^coretell-jt]: [2017] FCAFC 54; (2017) 250 FCR 155, [118].
 
 ## Contributory Infringement
 
-The doctrine of contributory infringement applies in patent law to allow a patentee to seek remedies from a person who has indirectly infringed the patent. This may occur in situations where a person has supplied another the ability to infringe the patent.
+A person who supplies a product can be liable if the customer's use of it would infringe a patent. This is often called contributory or indirect infringement, and is governed by s 117. It matters most for patented methods, where the direct infringers may be numerous customers, such as doctors or patients.
 
-Section 117 of the _Act_ outlines the doctrine of contributory infringement.
+<div markdown="block" class="box legislation">
+##### Section 117
 
+1. If the use of a product by a person would infringe a patent, the supply of that product by one person to another is an infringement of the patent by the supplier unless the supplier is the patentee or licensee of the patent.
 
-* Section 117(1)  If the use of a product by a person would infringe a patent, the supply of that product by one person to another is an infringement of the patent by the supplier unless the supplier is the patentee or licensee of the patent.
-
-* Section 117(2)  A reference in subsection (1) to the use of a product by a person is a reference to:
-
+2. A reference in subsection (1) to the use of a product by a person is a reference to:
   - a. if the product is capable of only one reasonable use, having regard to its nature or design—that use; or
-
   - b. if the product is not a staple commercial product—any use of the product, if the supplier had reason to believe that the person would put it to that use; or
-
   - c. in any case—the use of the product in accordance with any instructions for the use of the product, or any inducement to use the product, given to the person by the supplier or contained in an advertisement published by or with the authority of the supplier.
+
+</div>
+
+Section 117(2) therefore covers three kinds of use: the product's only reasonable use, a use the supplier had reason to expect, and a use the supplier instructed or encouraged. 'Supply' includes an offer to supply.[^pa-supply]
+
+[^pa-supply]: _Patents Act 1990_ (Cth) Sch 1 (definition of 'supply').
+
+Two limits apply to the second kind. It does not apply to a 'staple commercial product', which is one supplied commercially for a variety of uses.[^staple] The supplier must also have had reason to believe that the customer *would* put the product to the infringing use. Reason to believe that the customer *might* do so is not enough. In _Generic Health_, Bennett J said there must be a significant likelihood of that use.[^gh-would]
+
+[^staple]: _Northern Territory v Collins_ [2008] HCA 49, [41], [48], [50] (Hayne J), [145] (Crennan J).
+
+[^gh-would]: _Generic Health Pty Ltd v Otsuka Pharmaceutical Co Ltd_ [2013] FCAFC 17, [105]–[106] (Bennett J).
 
 The mere completion of supply of the product amounts to infringement. It is immaterial whether the product is put to an infringing use.[^AUTOREPLACEDCollinsvNorthernTerritory2007161FCR54961FrenchJGenericHealthPtyLtdvOtsukaPharmaceuticalCoLtd2013296ALR50140ENDREPLACE]
 
@@ -257,64 +272,89 @@ The mere completion of supply of the product amounts to infringement. It is imma
 
 Note that on appeal from *Collins v Northern Territory* (2007) 161 FCR 549, the High Court in *Northern Territory v Collins* [2008] HCA 49 set aside the Full Federal Court's orders, holding that cypress pine timber was a "staple commercial product" under s 117(2)(b) and that licensing its taking did not constitute infringing supply under s 117(1).[^nt-collins-2008]
 
-Section 117 creates a distinct statutory form of indirect infringement rather than a defence. In *Apotex Pty Ltd v Sanofi-Aventis Australia Pty Ltd* [2013] HCA 50, the High Court held that while methods of medical treatment can be patentable inventions, Apotex's supply of generic leflunomide registered on the Australian Register of Therapeutic Goods with approved product information indicating treatment of psoriatic and rheumatoid arthritis—and expressly excluding non-arthritic psoriasis—did not infringe Sanofi's method claim for treating psoriasis under s 117(1) or s 117(2)(c).[^apotex-sanofi-2013]
-
-Subsequent pharmaceutical decisions demonstrate, however, that 'skinny-label' carving out of a patented indication from generic product information does not automatically avoid s 117 liability where the medicine is not a staple commercial product and surrounding prescribing practices, bioequivalence positioning, or cross-referenced originator indications give the supplier reason to believe the product will be put to the patented therapeutic use under s 117(2)(b), or amount to instructions or inducement under s 117(2)(c).[^s117-pharma-line]
-
 [^nt-collins-2008]: *Northern Territory v Collins* [2008] HCA 49; (2008) 235 CLR 619.
 
-[^apotex-sanofi-2013]: *Apotex Pty Ltd v Sanofi-Aventis Australia Pty Ltd* [2013] HCA 50; (2013) 253 CLR 284 at [293]–[305].
+Many of the leading cases are about generic medicines with several uses, only some of them patented. A supplier may try to avoid infringement by leaving the patented use out of its product information, known as 'skinny labelling'.
 
-[^s117-pharma-line]: *Generic Health Pty Ltd v Otsuka Pharmaceutical Co Ltd* [2013] FCAFC 17; *Otsuka Pharmaceutical Co Ltd v Generic Health Pty Ltd (No 4)* [2015] FCA 634; *Neurim Pharmaceuticals (1991) Ltd v Generic Partners Pty Ltd (No 5)* [2024] FCA 360; *Actelion Pharmaceuticals Ltd v Nova Pharmaceuticals Australasia Pty Ltd* [2026] FCA 1870.
+In _Apotex Pty Ltd v Sanofi-Aventis Australia Pty Ltd_ [2013] HCA 50, Sanofi had a patent for a method of treating psoriasis with leflunomide. Apotex planned to supply generic leflunomide with approved product information that indicated it for psoriatic and rheumatoid arthritis, and expressly excluded psoriasis not associated with arthritis. The High Court held that methods of medical treatment can be patented, but that Apotex's supply would not infringe. The product information was an emphatic instruction to use the product only for non-patented uses, so neither s 117(2)(b) nor s 117(2)(c) applied.[^apotex-sanofi-2013]
+
+[^apotex-sanofi-2013]: _Apotex Pty Ltd v Sanofi-Aventis Australia Pty Ltd_ [2013] HCA 50; (2013) 253 CLR 284, [293]–[305] (Crennan and Kiefel JJ).
+
+Omitting the patented use does not always protect the supplier. Under s 117(2)(b), a court can look beyond the label to what the supplier had reason to believe:
+
+* In _Generic Health_, there was a prima facie case under s 117(2)(b), even though the supplier had not instructed the patented use.[^generic-health]
+* In _Mylan_, the trial judge found that s 117(2)(b) would have been satisfied if the method claims had been valid.[^mylan-117]
+* In _Neurim (No 5)_, the suppliers infringed under s 117(2)(b) because they had reason to believe that a 'not insignificant number' of psychiatrists would prescribe the product for the patented use. The product information was not itself an instruction to use it that way, so s 117(2)(c) did not apply.[^neurim-117]
+
+[^generic-health]: [2013] FCAFC 17, [99]–[107] (Bennett J). This was an interlocutory appeal. The claim was later held invalid: _Otsuka Pharmaceutical Co Ltd v Generic Health Pty Ltd (No 4)_ [2015] FCA 634.
+
+[^mylan-117]: See [2020] FCAFC 116, [183].
+
+[^neurim-117]: [2024] FCA 360, [258], [260], [289].
+
+A court may still refuse a broad injunction if much of the expected use would not infringe. In _Actelion Pharmaceuticals Ltd v Nova Pharmaceuticals Australasia Pty Ltd_ [2026] FCA 1870, the patent covered a medicine used in combination with other medicines. The Federal Court refused to stop a generic supplier from launching before trial, and accepted undertakings aimed at limiting its product to use on its own.
 
 ## Defences and Exemptions to Infringement
 
 ### Crown Exploitation
 
-Under Chapter 17 (rewritten in 2020), an invention may be exploited for "Crown purposes" without infringing a pending patent application or granted patent where exploitation is for the services of a relevant Commonwealth, State, or Territory authority and is necessary for the proper provision of those services within Australia.[^pa-s160a] Outside emergencies, the relevant Minister must be satisfied that the authority tried for a reasonable period without success to obtain authorisation on reasonable terms, approve the exploitation in writing, and provide the applicant/patentee with the approval and written reasons at least 14 days before exploitation begins (s 163). A streamlined emergency power applies under s 163A (including national emergencies). The authority must inform the patentee as soon as practicable (s 164) and pay agreed or court-determined just and reasonable remuneration (s 165), and a prescribed court may order exploitation to cease if no longer necessary (s 165A).
+Governments can exploit an invention for 'Crown purposes' without infringing a patent or pending application if they follow the process in Chapter 17. Exploitation is for Crown purposes if it is for the services of a Commonwealth, State, or Territory authority, and is necessary for the proper provision of those services within Australia.[^pa-s160a] The authority can do this itself or authorise someone else in writing to do it.
 
-[^pa-s160a]: *Patents Act 1990* (Cth) ss 160A, 163–170, as amended by *Intellectual Property Laws Amendment (Productivity Commission Response Part 2 and Other Measures) Act 2020* (Cth) Sch 2.
+[^pa-s160a]: _Patents Act 1990_ (Cth) s 160A. Chapter 17 was amended by _Intellectual Property Laws Amendment (Productivity Commission Response Part 2 and Other Measures) Act 2020_ (Cth) Sch 2.
+
+Unless there is an emergency:[^pa-s163]
+
+* the relevant Minister must consider that the authority has tried for a reasonable period, without success, to obtain authorisation on reasonable terms;
+* the Minister must approve the exploitation in writing; and
+* the authority must give the applicant or patentee the approval and written reasons at least 14 days before the exploitation starts.
+
+[^pa-s163]: _Patents Act 1990_ (Cth) s 163(3). A streamlined process applies in emergencies: s 163A.
+
+The authority must inform the patentee about the exploitation as soon as practicable, and pay remuneration that is agreed or that a court determines to be just and reasonable. A court can order the exploitation to stop if it is no longer necessary.[^pa-s164]
+
+[^pa-s164]: _Patents Act 1990_ (Cth) ss 164, 165, 165A.
 
 ### Foreign Vessels, Aircraft and Vehicles
 
-Under s 118, a patent is not infringed by using a patented invention on board a foreign vessel (exclusively for the vessel's needs) or in the construction, working, or accessories of a foreign aircraft or land vehicle, provided the vessel, aircraft, or vehicle enters the patent area only temporarily or accidentally.[^pa-s118]
+A patent is not infringed by using the invention on board a foreign vessel, exclusively for the vessel's needs, or in the construction, working, or accessories of a foreign aircraft or land vehicle. The vessel, aircraft, or vehicle must be in the patent area only temporarily or accidentally.[^pa-s118]
 
-[^pa-s118]: *Patents Act 1990* (Cth) s 118.
+[^pa-s118]: _Patents Act 1990_ (Cth) s 118.
 
 ### Prior Use Exemption
-Section 119 allows a person to continue to exploit a product, method or process without infringing if immediately before the priority date of the relevant claim the person was exploiting it in the patent area or had taken definite steps (contractually or otherwise) to do so, provided they had not stopped exploiting or abandoned those steps (except temporarily).[^pa-s119]
 
-This exemption does not apply where the person derived the product, method or process from the patentee or predecessor in title unless it was derived from information made publicly available by or with consent in the prescribed circumstances mentioned in s 24(1)(a) (s 119(3)). A prior user may dispose of the whole of their entitlement under s 119(1) to another person (s 119(4)).
+A person who was already exploiting a product, method, or process in the patent area immediately before the priority date of the claim can continue to do so. The same applies to a person who had taken definite steps, by contract or otherwise, to exploit it. The person must not have stopped or abandoned those steps before the priority date, except temporarily.
 
-[^pa-s119]: *Patents Act 1990* (Cth) s 119(1)–(4).
+[^pa-s119]: _Patents Act 1990_ (Cth) s 119. The information is that made available in the circumstances mentioned in s 24(1)(a).
 
-Because patent examination is susceptible to error, the _Act_ makes clear that the grant of a patent does not guarantee its validity. The prior use exemption is particularly relevant where a prior user seeks to continue its own pre-priority operations without challenging the validity of the patent.
+The exemption does not apply if the person derived the product, method, or process from the patentee or its predecessor in title, unless it came from certain information that had been made publicly available with their consent. A prior user may transfer the whole of their entitlement to another person.[^pa-s119]
+
+The exemption lets a prior user continue its own operations without having to challenge the validity of the patent.
 
 ### Exemptions for Obtaining Regulatory Approvals
 
-Pursuant to s 119A of the _Act_, a pharmaceutical patent is not infringed if a person exploits an invention solely for purposes connected with obtaining inclusion in the Australian Register of Therapeutic Goods of goods intended for therapeutic use (other than medical devices), or obtaining similar regulatory approval under a foreign law (though export from Australia for foreign approval is limited under s 119A(2) to pharmaceutical patents whose term has been extended under Chapter 6 Part 3).[^pa-s119a]
+These exemptions let competitors seek regulatory approval while the patent is in force, so that they can enter the market promptly when it expires.
 
-This exception enables generic manufacturers to obtain regulatory approval during the patent term so that products can enter the market promptly when the patent expires. It does not apply to medical devices.
+Section 119A applies to pharmaceutical patents. It allows exploitation solely for purposes connected with including goods for therapeutic use in the Australian Register of Therapeutic Goods, or obtaining similar approval overseas.[^pa-s119a] It does not cover medical devices.
 
-Section 119B applies to acts done solely for purposes connected with obtaining regulatory approval in Australia or overseas for non-pharmaceutical products, methods, or processes (such as agricultural chemicals and medical devices).[^pa-s119b]
+[^pa-s119a]: _Patents Act 1990_ (Cth) s 119A. Export of goods from Australia for the purpose of foreign approval is covered only if the term of the patent has been extended: s 119A(2).
 
-[^pa-s119a]: *Patents Act 1990* (Cth) s 119A.
+Section 119B is a similar exemption for non-pharmaceutical patents, including patents for agricultural chemicals and medical devices. It covers acts done solely for purposes connected with obtaining regulatory approval in Australia or overseas.[^pa-s119b]
 
-[^pa-s119b]: *Patents Act 1990* (Cth) s 119B.
+[^pa-s119b]: _Patents Act 1990_ (Cth) s 119B.
 
 ### Experimental Use Exemption
 
-Section 119C of the _Act_ was introduced by the _Raising the Bar_ amendments (commencing 15 April 2013) to create a statutory exemption for experimental use.
+Section 119C allows a person to experiment on a patented invention without infringing. It commenced on 15 April 2013 as part of the _Raising the Bar_ amendments.
 
 {: .help }
 > The legacy video overview by Sophie Williams on experimental use is no longer available. Please help by creating a new video on experimental use.
 
 <div markdown="block" class="box legislation">
-##### Section 119C
+##### Section 119C (summary)
 
-1. A person may do an act that would otherwise amount to an infringement of the patent, if the act is done for experimental purposes relating to the subject matter of the invention.
+1. A person may do an act that would otherwise infringe the patent if the act is done for experimental purposes relating to the subject matter of the invention.
 
-2. “Experimental purposes relating to the subject matter of the invention” include, but are not limited to:
+2. "Experimental purposes relating to the subject matter of the invention" include, but are not limited to:
   - a. determining the properties of the invention
   - b. determining the scope of a claim relating to the invention
   - c. improving or modifying the invention
@@ -323,109 +363,126 @@ Section 119C of the _Act_ was introduced by the _Raising the Bar_ amendments (co
 
 </div>
 
-The experimental use exemption in s 119C is confined to experimentation *relating to the subject matter of the invention* itself—it does not protect routine commercial testing or using a patented research tool merely as an instrument to investigate unrelated subject matter.[^s119c-jusand] For example, if a patent claims a new type of syringe, a researcher may use it without a licence to test how the syringe works or to investigate the validity of the patent, but cannot rely on s 119C simply to use the patented syringe to conduct experiments aimed at discovering an unrelated treatment for a disease.
+The experiment must relate to the subject matter of the invention itself. For example, if a patent claims a new type of syringe, a researcher may use it without a licence to test how the syringe works or to investigate the validity of the patent. The researcher cannot rely on s 119C simply to use the syringe in experiments aimed at discovering an unrelated treatment for a disease.[^s119c-text]
 
-[^s119c-jusand]: See *Jusand Nominees Pty Ltd v Rattlejack Innovations Pty Ltd* [2022] FCA 540.
+[^s119c-text]: This follows from the words 'relating to the subject matter of the invention' in s 119C(1).
+
+Ordinary commercial activity with little or no experimental purpose is not protected. In _Jusand Nominees Pty Ltd v Rattlejack Innovations Pty Ltd_, the trial judge said that the predominant purpose must be to gain new knowledge or test a supposition about the invention, although there may also be a commercial aim. Drop tests of a small number of prototype mine-safety devices would have been exempt. Supplying 200 production units at a commercial price for a 12-month 'trial' would not.[^s119c-jusand]
+
+[^s119c-jusand]: [2022] FCA 540, [288]–[290], [341]–[346]. These comments were not necessary to the result, because there was no infringement and the patent claims were invalid. An appeal was dismissed: _Jusand Nominees Pty Ltd v Rattlejack Innovations Pty Ltd_ [2023] FCAFC 178.
 
 ## Remedies
 
 ### Remedies for Infringement
-Remedies for infringement are contained in ss 122 and 123. Under s 122(1), a court may grant an injunction (subject to such terms, if any, as the court thinks fit) and, at the option of the plaintiff, either damages or an account of profits. In *Australian Mud Company Pty Ltd v Globaltech Corporation Pty Ltd (No 5)* [2024] FCA 58, the Federal Court held that s 122(1) permits a 'split election' across distinct infringing acts—allowing a patentee, for instance, to elect damages for domestic infringements while electing an account of profits for infringing exports.[^aus-mud-no5]
 
-Under s 122(1A), the court may also award additional damages having regard to the flagrancy of the infringement, the need to deter similar infringements, the infringer's conduct after the infringing act or after being informed of the alleged infringement, any benefit accrued to the infringer, and all other relevant matters. In *Oxworks Trading Pty Ltd v Gram Engineering Pty Ltd* [2019] FCAFC 240, the Full Federal Court set aside an additional damages award, holding that mere knowledge of a patent coupled with copying or an unsuccessful attempt to design around its claims is insufficient under s 122(1A) without flagrant or contumelious disregard of the patentee's rights.[^oxworks-2019]
+A court may grant an injunction and, at the plaintiff's option, either damages or an account of profits.[^pa-s122] Damages compensate the plaintiff for its loss. An account of profits requires the infringer to give up the profit it made from the infringement.[^account-profits]
 
-[^aus-mud-no5]: *Australian Mud Company Pty Ltd v Globaltech Corporation Pty Ltd (No 5)* [2024] FCA 58.
-[^oxworks-2019]: *Oxworks Trading Pty Ltd v Gram Engineering Pty Ltd* [2019] FCAFC 240.
+[^pa-s122]: _Patents Act 1990_ (Cth) s 122.
 
-The court may order infringing articles to be delivered up for destruction or issue search orders (to preserve evidence). The court may "refuse to award damages, or to make an order for an account of profits, in respect of an infringement of a patent" if the infringement is considered an innocent infringement.[^AUTOREPLACEDs1231ENDREPLACE]
+[^account-profits]: See _Aristocrat Technologies Australia Pty Ltd v Konami Australia Pty Ltd (No 3)_ [2022] FCA 1373, [142]. See also [Copyright Remedies](/ausip/copyrightremedies/).
 
-Where an interlocutory injunction is granted on the patentee's usual undertaking as to damages and the patent is subsequently held invalid or not infringed, a party claiming compensation (such as the Commonwealth seeking lost Pharmaceutical Benefits Scheme savings) must prove on the balance of probabilities what would have occurred on the counterfactual absent the injunction; in *Commonwealth of Australia v Sanofi* [2024] HCA 47, the High Court dismissed the Commonwealth's appeal and reaffirmed high deference to concurrent counterfactual findings of lower courts.[^cth-sanofi-2024]
+A plaintiff cannot have both remedies for the same infringement, but each infringing act is a separate cause of action. The plaintiff can therefore make a 'split election', choosing damages for some infringing acts and an account of profits for others.[^aus-mud-no5]
 
-[^AUTOREPLACEDs1231ENDREPLACE]: s 123(1)
+[^aus-mud-no5]: _Australian Mud Company Pty Ltd v Globaltech Corporation Pty Ltd (No 5)_ [2024] FCA 58, [30]–[37].
 
-[^cth-sanofi-2024]: *Commonwealth of Australia v Sanofi* [2024] HCA 47.
+**Additional damages.** The court may award an additional amount having regard to the flagrancy of the infringement, the need to deter similar infringements, the infringer's conduct after the infringement or after being told of it, any benefit to the infringer, and all other relevant matters.[^pa-s122] The patentee must show that the award is justified. Knowing about a patent and trying unsuccessfully to work around it is not enough. In _Oxworks Trading Pty Ltd v Gram Engineering Pty Ltd_, the Full Federal Court set aside an award. The trial judge had not considered that the infringer had a reasonably arguable case of non-infringement.[^oxworks-2019]
+
+[^oxworks-2019]: [2019] FCAFC 240, [72]–[80].
+
+**Innocent infringement.** The court may refuse to award damages or an account of profits if the defendant satisfies it that, at the date of the infringement, they were not aware, and had no reason to believe, that a patent for the invention existed. A defendant is taken to have been aware of the patent if patented products marked as patented in Australia were sold or used in the patent area to a substantial extent before the infringement, unless they prove otherwise. Innocence does not prevent an injunction.[^pa-s123]
+
+[^pa-s123]: _Patents Act 1990_ (Cth) s 123.
+
+**Other orders.** The court may order an inspection,[^pa-s122] order that infringing articles be delivered up for destruction, or make search orders to preserve evidence.
+
+**Interlocutory injunctions.** A patentee may ask for an injunction before trial. It must usually give an undertaking as to damages, which is a promise to compensate people harmed by the injunction if the patentee ultimately loses. A person claiming under the undertaking must prove, on the balance of probabilities, what would have happened without the injunction. In _Commonwealth of Australia v Sanofi_ [2024] HCA 47, the Commonwealth claimed the savings it said it would have made on the Pharmaceutical Benefits Scheme if a generic medicine had not been kept off the market. The High Court dismissed its appeal. It was reluctant to overturn findings on which the trial judge and the Full Court had agreed.
 
 ### Other Remedies
 
-A non-infringement declaration can be awarded.[^AUTOREPLACEDss125127ENDREPLACE] These remedies can only be sought in respect of specified granted standard patents or certified innovation patents, whether or not the patentee has asserted infringement.[^AUTOREPLACEDs1252ENDREPLACE] The patentee must be joined as a respondent to these proceedings.[^pa-s125-3] The applicant must first notify the patentee with full written particulars of the act done or proposed to be done and undertake to pay a reasonable sum for the patentee's expenses in obtaining advice, and the patentee must have refused or failed to make the admission before the court may grant a declaration.[^AUTOREPLACEDs126ENDREPLACE] A potential defendant can approach the court to seek a declaration if their actions don’t infringe a registered patent.
+A person can apply for a declaration that their conduct does not infringe a patent, whether or not the patentee has alleged infringement. The patent must have been granted and, if it is an innovation patent, certified. The patentee must be joined as a respondent.[^pa-s125]
 
-[^AUTOREPLACEDss125127ENDREPLACE]: ss 125-127
+[^pa-s125]: _Patents Act 1990_ (Cth) s 125.
 
-[^AUTOREPLACEDs1252ENDREPLACE]: s 125(2)
+The applicant must first ask the patentee in writing to admit that there is no infringement, give full written particulars of the act, and undertake to pay a reasonable sum for the patentee's expenses in obtaining advice. The court can make the declaration only if the patentee has refused or failed to make the admission.[^pa-s126]
 
-[^pa-s125-3]: *Patents Act 1990* (Cth) s 125(3).
-
-[^AUTOREPLACEDs126ENDREPLACE]: s 126
-
+[^pa-s126]: _Patents Act 1990_ (Cth) s 126(1).
 
 ### Revocation
 
-The Minister or any other person may apply to a prescribed court for an order revoking a patent under s 138 (though an innovation patent must first be certified under s 138(1A)), and a defendant in infringement proceedings may likewise counterclaim for revocation under s 121.[^AUTOREPLACEDs121ENDREPLACE] This reflects that grant of a patent is no guarantee of validity.[^AUTOREPLACEDs20ENDREPLACE] A patent may be revoked wholly or in respect of particular claims solely on the exhaustive grounds in s 138(3): that the patentee is not entitled to the patent (provided the court considers revocation just and equitable under s 138(4)); that the invention is not a patentable invention; that the patent or an amendment of the patent request or complete specification was obtained by fraud, false suggestion, or misrepresentation; or that the specification fails to comply with s 40(2), (3), or (3A).[^pa-s138] A patentee whose claims survive a validity challenge may apply for a certificate of validity pursuant to s 19, which can support an enhanced costs order in subsequent proceedings. (On the substantive requirements of patentability and specification compliance under s 40, see [Patent Registration](/ausip/patent-registration/).)
+The grant of a patent does not guarantee that it is valid.[^pa-s20] The Minister or any other person may apply to a prescribed court to revoke a patent, and a defendant in infringement proceedings may counterclaim for revocation. An innovation patent must be certified first.[^pa-s138-1]
 
+[^pa-s20]: _Patents Act 1990_ (Cth) s 20.
 
-[^AUTOREPLACEDs121ENDREPLACE]: s 121
+[^pa-s138-1]: _Patents Act 1990_ (Cth) ss 121, 138(1)–(1A).
 
-[^AUTOREPLACEDs20ENDREPLACE]: s 20
+The court may revoke the whole patent or particular claims, but only on these grounds:[^pa-s138]
 
-[^pa-s138]: *Patents Act 1990* (Cth) s 138(1)–(4).
+* the patentee is not entitled to the patent (and the court considers that revocation is just and equitable);
+* the invention is not a patentable invention;
+* the patent, or an amendment of the patent request or complete specification, was obtained by fraud, false suggestion, or misrepresentation; or
+* the specification does not comply with s 40(2), (3), or (3A).
+
+[^pa-s138]: _Patents Act 1990_ (Cth) s 138(3)–(4).
+
+For the requirements of patentability and s 40, see [Patent Registration](/ausip/patent-registration/). If a claim's validity is questioned in proceedings, the court may certify that fact. A patentee who successfully relies on that claim in later proceedings is then generally entitled to costs on a more generous basis.[^pa-s19]
+
+[^pa-s19]: _Patents Act 1990_ (Cth) s 19.
 
 ## Unjustified Threats
-The provisions dealing with unjustified threats are contained in Part 3, Chapter 11 of the _Act_. Section 128 allows a person aggrieved to apply to a court for:
+
+The law discourages rights holders from using baseless threats to deter legitimate competition. A person aggrieved by a threat of infringement proceedings can apply to a court for:[^pa-s128]
 
 * (a) a declaration that the threats are unjustifiable;
-* (b) an injunction against the continuance of the threats;
-* (c) the recovery of any damages sustained by the applicant as a result of the threats.
+* (b) an injunction against the continuance of the threats; and
+* (c) the recovery of any damages sustained as a result of the threats.
 
-The court may also include an additional amount in an assessment of damages under s 128(1A) having regard to flagrancy, deterrence, the threat-maker's post-threat conduct, and accrued benefit, and threats concerning an undetermined innovation patent application or an uncertified innovation patent are always unjustifiable under s 129A. Enforcement correspondence sent to third-party customers or distributors asserting patent infringement over non-infringing goods can simultaneously constitute unjustified threats under s 128 and misleading or deceptive conduct under s 18 of the *Australian Consumer Law*, as the Full Federal Court confirmed in *Rakman International Pty Limited v Boss Fire & Safety Pty Ltd* [2023] FCAFC 202.[^rakman-2023] However, mere notification of the existence of a patent or a patent application is not a threat for the purposes of s 128.[^pa-s131]
+[^pa-s128]: _Patents Act 1990_ (Cth) s 128(1).
 
-[^rakman-2023]: *Rakman International Pty Limited v Boss Fire & Safety Pty Ltd* [2023] FCAFC 202.
-[^pa-s131]: *Patents Act 1990* (Cth) s 131.
+The person who made the threat bears the onus of justifying it. For a standard patent, they must satisfy the court that the acts they complained about infringed, or would infringe, a claim that the applicant has not shown to be invalid. They may also counterclaim for infringement. A threat based on an innovation patent that has not been certified, or on an undetermined application for one, is always unjustifiable. The court may award additional damages, as it can for infringement.[^pa-s129]
 
-The objective of these provisions is to prevent rights holders from chilling legitimate competition through baseless threats where no patent infringement has occurred. A threat of proceedings may be conveyed explicitly or implicitly through letters, oral statements, circulars, advertisements, or other communications.
+[^pa-s129]: _Patents Act 1990_ (Cth) ss 128(1A), 129, 129A, 130.
+
+A threat can be express or implied, and can be made by letter, circular, advertisement, oral statement, or otherwise. Merely notifying someone that a patent or patent application exists is not a threat. A lawyer or registered patent attorney is not liable for threats made in a professional capacity on behalf of a client.[^pa-s132]
+
+[^pa-s132]: _Patents Act 1990_ (Cth) ss 131, 132.
 
 <div markdown="block" class="box  case">
-##### _U & I Global Trading (Australia) Pty Ltd v Tasman-Warajay Pty Ltd_ (1995) 32 IPR 494 (Cooper J)
+##### _U & I Global Trading (Australia) Pty Ltd v Tasman-Warajay Pty Ltd_ [1995] FCA 794; (1995) 32 IPR 494 (Cooper J)
 
-* The test is whether the language used would convey to a reasonable recipient that the author intended to bring patent infringement proceedings against the person said to be threatened; express words threatening litigation are not required.
-* A threat of infringement proceedings may be implied from the surrounding context and terms of the communication.
+* The test is whether the language used would convey to a reasonable person that the author intended to bring patent infringement proceedings against the person said to be threatened. Express words threatening litigation are not required.
+* A threat of infringement proceedings may be implied from the context and terms of the communication.
 </div>
 
-To reduce the risk of liability in unjustified threats proceedings:
+The threat must be one to bring proceedings against the person who is threatened. In _Rakman International Pty Limited v Boss Fire & Safety Pty Ltd_, a letter was sent to a competitor's customers. It was 'undoubtedly a threat', but not a threat to sue those customers for infringement, so s 128 did not apply. The letter was, however, misleading or deceptive conduct under s 18 of the _Australian Consumer Law_.[^rakman-2023]
 
-* Only assert claims of infringement that can be substantiated.
-* Only assert multiple IP rights if infringement can be established for each right invoked.
-* Only threaten proceedings if the rights holder is prepared to institute infringement proceedings promptly.
-* Commence infringement proceedings without undue delay if the alleged infringing conduct continues.
+[^rakman-2023]: [2023] FCAFC 202, [31], [101].
+
+To reduce the risk of liability, a rights holder should assert only infringements that it can substantiate, and threaten proceedings only if it is prepared to start them promptly.
 
 ## International agreements on patent law
 
+The _Patent Co-operation Treaty_ of 1970 (_PCT_) makes it easier to apply for patents in multiple countries and has helped to harmonise patent procedures. It was drafted within the framework of the Paris Convention, which has 181 contracting parties.[^wipo-paris] See [International Patents](/ausip/patent-registration/#international-patents).
 
-In 1970 the _Patent Co-operation Treaty_ (_PCT_) was drafted within the existing framework of the Paris Convention. There are 181 contracting parties to the Paris Convention.[^wipo-paris] The _PCT_ is a comprehensive framework for international patent filing standards that makes it easier for applicants to file applications in multiple countries while assisting international harmonisation of patent procedures.
+[^wipo-paris]: World Intellectual Property Organization, _Contracting Parties to the Paris Convention_ (as at January 2027).
 
-_The Agreement on Trade-Related Aspects of Intellectual Property Rights_ (_TRIPS_), administered by the World Trade Organization (WTO), sets minimum international standards for intellectual property to facilitate trade and reduce national divergence. For instance in Australia, as a result of TRIPS, the standard patent term was increased from 16 years to the international minimum of 20 years from filing.[^trips-art33]
-
-
-[^wipo-paris]: World Intellectual Property Organization, *Contracting Parties to the Paris Convention* (181 contracting parties).
+The _Agreement on Trade-Related Aspects of Intellectual Property Rights_ (_TRIPS_), administered by the World Trade Organization (WTO), sets minimum standards for intellectual property. One is a patent term of at least 20 years from filing.[^trips-art33] Australia increased the term of standard patents from 16 to 20 years as a result.[^wto-act] TRIPS also sets out basic criteria for patentability. Article 27 requires patents to be available for:
 
 [^trips-art33]: Agreement on Trade-Related Aspects of Intellectual Property Rights (TRIPS), art 33.
 
-TRIPS also set out the basic criteria for patentability. Pursuant to Article 27 Patentable subject matter is considered to be:
+[^wto-act]: _Patents (World Trade Organization Amendments) Act 1994_ (Cth). See _Alphapharm Pty Ltd v H Lundbeck A/S_ [2014] HCA 42.
 
 <div markdown="block" class="box quote">
-“…Products or processes, in all fields of technology, provided that they are new, involve an inventive step and are capable of industrial application.”
+"any inventions, whether products or processes, in all fields of technology, provided that they are new, involve an inventive step and are capable of industrial application."
 </div>
 
-Australia signed the bilateral _Australia–United States Free Trade Agreement_ (_AUSFTA_) on 18 May 2004, and it entered into force on 1 January 2005, requiring significant amendments to Australian intellectual property law including patent legislation.[^AUTOREPLACEDTheUSFreeTradeAgreementImplementationAct2004CthSch8ENDREPLACE]
+The _Australia–United States Free Trade Agreement_ (_AUSFTA_) was signed on 18 May 2004 and entered into force on 1 January 2005. It required significant amendments to Australian intellectual property law, including patent law.[^usfta-act] Parliament has amended the _Patents Act 1990_ (Cth) several times since then, both to meet international obligations and to reform domestic policy.[^pa-amendments-post2004]
 
+[^usfta-act]: _US Free Trade Agreement Implementation Act 2004_ (Cth) Sch 8.
 
-[^AUTOREPLACEDTheUSFreeTradeAgreementImplementationAct2004CthSch8ENDREPLACE]: The _US Free Trade Agreement Implementation Act 2004_ (Cth) Sch 8.
-
-Since 2004, Parliament has repeatedly amended the _Patents Act 1990_ (Cth) to align Australian patent law with international obligations and domestic policy reforms—including the *Intellectual Property Laws Amendment Act 2006* (Cth), the *Intellectual Property Laws Amendment (Raising the Bar) Act 2012* (Cth), the *Intellectual Property Laws Amendment Act 2015* (Cth) (TRIPS pharmaceutical export compulsory licences), the *Treasury Laws Amendment (2018 Measures No. 5) Act 2019* (Cth) Sch 4 (repealing *Competition and Consumer Act 2010* (Cth) s 51(3)), the *Intellectual Property Laws Amendment (Productivity Commission Response Part 2 and Other Measures) Act 2020* (Cth) (enacting s 2A, phasing out innovation patents, and rewriting Crown exploitation and compulsory licensing), the *Statute Law Amendment (Prescribed Forms and Other Updates) Act 2023* (Cth) Sch 5 (repealing ss 144 and 146 and substituting s 145(2)), and the *Regulatory Reform Omnibus Act 2026* (Cth) Sch 1 Pt 2 (closing the attorney re-registration loophole).[^pa-amendments-post2004]
-
-
-[^pa-amendments-post2004]: See *Intellectual Property Laws Amendment Act 2006* (Cth); *Intellectual Property Laws Amendment (Raising the Bar) Act 2012* (Cth); *Intellectual Property Laws Amendment Act 2015* (Cth); *Treasury Laws Amendment (2018 Measures No. 5) Act 2019* (Cth) Sch 4; *Intellectual Property Laws Amendment (Productivity Commission Response Part 2 and Other Measures) Act 2020* (Cth); *Statute Law Amendment (Prescribed Forms and Other Updates) Act 2023* (Cth) Sch 5; *Regulatory Reform Omnibus Act 2026* (Cth) Sch 1 Pt 2.
-
+[^pa-amendments-post2004]: These include the _Intellectual Property Laws Amendment (Raising the Bar) Act 2012_ (Cth) and the _Intellectual Property Laws Amendment (Productivity Commission Response Part 2 and Other Measures) Act 2020_ (Cth) (phasing out innovation patents and rewriting the Crown exploitation and compulsory licensing provisions).
 
 ### Access to Medicine
+
+See also [compulsory licences](#compulsory-licences) to export medicines.
 
 **Video overview by Tess Van Geelen on [The Doha Declaration and global access to medicines](https://www.youtube.com/watch?v=1niAYHEPmmY).**
