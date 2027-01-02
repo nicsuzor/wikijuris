@@ -15,132 +15,185 @@ grand_parent: Australian IP Law
 1. Table of Contents
 {:toc}
 
-Unlike other IP rights, copyright protection lasts for an exceptionally long period. Once a work comes into existence, copyright protection begins automatically. For most types of works, copyright lasts throughout the lifetime of the creator **plus** an additional 70 years.
+Copyright lasts much longer than most other intellectual property rights. It arises automatically when material is made, and for most works it lasts for the life of the author **plus** 70 years.
 
-| Type of copyright material | Length of copyright protection |
-|-------|------|
-| Literary, dramatic, musical or artistic works where the author is known | 70 years after the calendar year of the author's death (subject to a pre-2019 posthumous publication exception) |
-| Works where the author is unknown (anonymous or pseudonymous works) | 70 years after the calendar year first made public (if made public before 1 January 2019, or within 50 years after the calendar year made, provided the author's identity remains not generally known within that 70-year period); otherwise 70 years after the calendar year made |
-| Works of joint authorship | 70 years after the calendar year in which the last surviving author dies (where authors' identities are known) |
-| Sound recordings and cinematograph films | 70 years after the calendar year first made public (if made public before 1 January 2019, or within 50 years after the calendar year made); otherwise 70 years after the calendar year made |
-| TV and radio broadcasts | 50 years after the calendar year in which the broadcast is made (repetitions expire with the original broadcast) |
-| Published editions of works | 25 years after the calendar year in which the edition is first published |
-| Crown copyright (works, sound recordings and films) | 50 years after the calendar year in which the material is made |
+Every term in this chapter is counted in calendar years: it runs to the end of 31 December in the final year. Copyright in a work by an author who died on any day in 1960, for example, lasts until the end of 2030.
 
-For a summary reference, see the Attorney-General's Department [copyright basics](https://www.ag.gov.au/rights-and-protections/copyright/copyright-basics) and [duration of copyright table](https://www.ag.gov.au/rights-and-protections/publications/duration-copyright-table), as well as the historical May 2018 [guide to copyright duration](materials/duration-provisions-table-may-2018-1.pdf) (PDF).[^durationguide]
+| Type of copyright material | Term | Counted from the end of the calendar year in which: |
+|-------|------|------|
+| Literary, dramatic, musical or artistic works | 70 years | the author died (with an exception for some works first made public after the author's death but before 2019) |
+| Works of joint authorship | 70 years | the last surviving author died |
+| Works where the author's identity is not generally known | 70 years | the work was first made public, if that was before 1 January 2019 or within 50 years after it was made; otherwise, it was made |
+| Sound recordings and cinematograph films | 70 years | the material was first made public, if that was before 1 January 2019 or within 50 years after it was made; otherwise, it was made |
+| Television and sound broadcasts | 50 years | the broadcast was made |
+| Published editions of works | 25 years | the edition was first published |
+| Crown copyright in works, sound recordings and films | 50 years | the material was made |
+
+For a summary reference, see the Attorney-General's Department [copyright basics](https://www.ag.gov.au/rights-and-protections/copyright/copyright-basics) and [duration of copyright table](https://www.ag.gov.au/rights-and-protections/publications/duration-copyright-table). The Department's earlier [guide to copyright duration](materials/duration-provisions-table-may-2018-1.pdf) (PDF, April 2018) also sets out which material had already expired.[^durationguide]
 
 [^durationguide]: Attorney-General's Department, [Duration of Copyright table](https://www.ag.gov.au/rights-and-protections/publications/duration-copyright-table) and [Copyright basics](https://www.ag.gov.au/rights-and-protections/copyright/copyright-basics), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Extension of the copyright term
 
-The duration of copyright is a contentious topic in Australia. Prior to 2005, the general duration of protection for literary, dramatic, musical, and artistic works was the life of the author plus 50 years. From 1 January 2005, that term was extended by 20 years under the _Australia–United States Free Trade Agreement_ (_AUSFTA_), which required Australia to align its copyright terms more closely with those of the United States. Parliament enacted a prospective term extension, meaning that the extended duration applied only to material in which copyright still subsisted at the commencement date; works whose copyright had already expired before 1 January 2005 were not revived.[^ausftaapp] Similarly, the duration of protection for photographs—previously 50 years—was extended in line with other artistic works.
+The duration of copyright is a contentious topic in Australia. Before 2005, the general term for literary, dramatic, musical and artistic works was the life of the author plus 50 years. The _Australia–United States Free Trade Agreement_ (_AUSFTA_) required Australia to extend it by 20 years, bringing it more closely into line with the United States. The longer term took effect on 1 January 2005.[^ausftaapp]
 
-Transitional provisions protected parties who had already committed to exploiting material in expectation that copyright would expire under the pre-2005 term. Where a person had entered into a written and lawful agreement with a third party before 16 August 2004 (the date the _US Free Trade Agreement Implementation Act 2004_ (Cth) received Royal Assent) to do an act in reliance on copyright having ceased to subsist under the old term, the copyright owner could notify the person in writing of an objection and pay reasonable compensation (as agreed or determined by the Copyright Tribunal); if the owner did not object or did not pay the compensation, the person could do the act at any time after the copyright would otherwise have expired without infringing.[^ausftatrans] Debate has continued ever since over what duration of copyright protection best serves the public interest.
+The extension was prospective. It applied only to material in which copyright still subsisted on 1 January 2005, so copyright that had already expired was not revived. Photographs were also brought into line with other artistic works. Before 2005, copyright in a photograph generally lasted 50 years after it was first published or, for a photograph taken before 1 May 1969, 50 years after it was taken. Photographs taken before 1955 are therefore out of copyright.[^photos]
 
-[^ausftaapp]: [_US Free Trade Agreement Implementation Act 2004_](https://www.legislation.gov.au/C2004A01355/asmade/text) (Cth) sch 9 items 117 (photographs), 131 (works and other subject matter).
+Transitional provisions protected people who had already made plans in reliance on the old term. They applied where a person had made a written and lawful agreement with a third party before 16 August 2004, relying on copyright expiring. The copyright owner could notify an objection and pay reasonable compensation. If the owner did not do both, the person could go ahead without infringing.[^ausftatrans]
 
-[^ausftatrans]: _US Free Trade Agreement Implementation Act 2004_ (Cth) sch 9 items 118(6) (photographs), 132(6) (works and other subject matter).
+[^ausftaapp]: _AUSFTA_ art 17.4.4; [_US Free Trade Agreement Implementation Act 2004_](https://www.legislation.gov.au/C2004A01355/asmade/text) (Cth) sch 9 items 117 (photographs), 131 (works and other subject matter).
+
+[^photos]: _Copyright Act 1968_ (Cth) ss 33(6), 212, as in force before 1 January 2005; repealed by _US Free Trade Agreement Implementation Act 2004_ (Cth) sch 9 items 108, 116.
+
+[^ausftatrans]: _US Free Trade Agreement Implementation Act 2004_ (Cth) sch 9 items 118 (photographs), 132 (works and other subject matter). Compensation was as agreed or as determined by the Copyright Tribunal.
 
 ## Current Provisions
 
-Under current Australian law, the general duration of copyright for [literary, dramatic, musical, and artistic works](/ausip/copyrightsubsp3/) (whether published or unpublished) is 70 years after the calendar year in which the author dies, or in which the last surviving author dies for a work of joint authorship.[^ca_s33][^ca_s80] One result of the 20-year AUSFTA extension was a two-decade pause during which no previously published Australian works by known authors entered the public domain; that freeze ended on Public Domain Day 2026 (1 January 2026), when works by authors who died in 1955 entered the public domain.[^pdd2026]
+### Works
 
-Sound recordings and cinematograph films are protected for 70 years after the calendar year in which the material is first made public (provided it was first made public before 1 January 2019 or within 50 years after the calendar year of making), or otherwise 70 years after the calendar year of making.[^ca_s93] Once copyright in a cinematograph film expires, causing the film to be seen or heard in public does not infringe copyright in any underlying literary, dramatic, musical, or artistic work.[^ca_s110_2]
+The general term for [literary, dramatic, musical and artistic works](/ausip/copyrightsubsp3/) is 70 years after the calendar year in which the author dies. For a work of joint authorship, it is counted from the death of the last surviving author.[^ca_s33][^ca_s80] A special rule applies to joint works published under pseudonyms.[^ca_s81]
 
-Shorter terms apply to other material: [Crown copyright](/ausip/crowncopyright/) in works, sound recordings, and films lasts 50 years after the calendar year in which the material is made—applicable across material made before, on, or after 2 April 2026 even where copyright has been [assigned](/ausip/assignlicence/) or displaced by a s 179 agreement[^cas180]—television and sound broadcasts last 50 years after the calendar year in which the broadcast is made (with repetitions expiring alongside the original broadcast),[^ca_s95] and published editions of works last 25 years after the calendar year of first publication (see also [Moral Rights and Performers Rights](/ausip/moralrights/)).[^ca_s96]
+One effect of the 20-year extension was that, from 2005 to 2025, no previously published works by known authors entered the public domain. That pause ended on 1 January 2026, when copyright expired in works by authors who died in 1955.[^pdd2026] On 1 January 2027, works by authors who died in 1956 followed. As a general rule, then, a work by an author who died before 1957 is now out of copyright. The main exception is a work first made public after the author's death but before 2019 (see [Unpublished Works](#unpublished-works)).
+
+The term of [moral rights](/ausip/moralrights/) generally follows the copyright term. The exception is the author's right of integrity in a cinematograph film, which ends when the author dies.[^ca_s195am]
 
 [^ca_s33]: [_Copyright Act 1968_](https://www.legislation.gov.au/C1968A00063/latest/text) (Cth) ('_CA_') s 33.
 
 [^ca_s80]: _CA_ s 80.
 
+[^ca_s81]: _CA_ s 81. Where the identity of only some of the authors has been disclosed, the term is counted from the death of the disclosed author, or the last of the disclosed authors to die.
+
 [^pdd2026]: National Library of Australia, [Public Domain Day 2026](https://www.library.gov.au/news-media/public-domain-day-2026) (2 January 2026).
+
+[^ca_s195am]: _CA_ s 195AM.
+
+### Sound recordings and films
+
+Copyright in a sound recording or cinematograph film lasts for 70 years after:[^ca_s93]
+
+* the calendar year in which it was first made public, if that was before 1 January 2019;
+* the calendar year in which it was first made public, if that was on or after 1 January 2019 but no later than 50 years after the calendar year in which it was made;
+* otherwise, the calendar year in which it was made. This covers material that is not made public within that 50-year period, including material never made public.
+
+Part IV copyright does not subsist at all in a film made before 1 May 1969, although the film may be protected as a dramatic work or as a series of photographs.[^ca_s221]
+
+Once copyright in a film has expired, causing the film to be seen or heard in public does not infringe copyright in any underlying literary, dramatic, musical or artistic work.[^ca_s110_2]
 
 [^ca_s93]: _CA_ s 93.
 
+[^ca_s221]: _CA_ ss 221–222.
+
 [^ca_s110_2]: _CA_ s 110(2).
+
+### Broadcasts, published editions and government material
+
+* **Television and sound broadcasts:** 50 years after the calendar year in which the broadcast was made. A repeat broadcast made from a recording does not get a fresh term: its copyright expires with that of the original broadcast.[^ca_s95]
+* **Published editions of works:** 25 years after the calendar year of first publication.[^ca_s96]
+* **[Crown copyright](/ausip/crowncopyright/#duration-of-crown-copyright)** in works, sound recordings and films: 50 years after the calendar year in which the material was made. This applies even where the government has assigned the copyright, or would have owned it but for an agreement under s 179.[^cas180]
+* **Copyright of international organisations** that arises only under ss 187 or 188: generally 70 years after the material was first made public or made, on the same pattern as for sound recordings and films. The term for their published editions is 25 years.[^ca_s188a]
 
 [^ca_s95]: _CA_ s 95.
 
 [^ca_s96]: _CA_ s 96(2).
 
-## Copyright in Unpublished Works and Works of Unknown Authorship
-
-From 1 January 2019, the _Copyright Amendment (Disability Access and Other Measures) Act 2017_ (Cth) ended perpetual copyright in unpublished works and other subject matter.[^ca_2017] Instead of turning on "publication", the duration rules in ss 33 and 93 now turn on when material is "made public" under s 29A—which covers publication, public performance, broadcasting, communication to the public, public exhibition of an artistic work, screening a film in public, construction of a building, or offering or exposing records or copies to the public.[^ca_s29a] Works that have not been made public and works where the identity of the author is not generally known now have fixed copyright terms.[^ca_s33]
-
-[^ca_2017]: [_Copyright Amendment (Disability Access and Other Measures) Act 2017_](https://www.legislation.gov.au/C2017A00049/latest/details) (Cth) sch 2.
-
-[^ca_s29a]: _CA_ s 29A.
-
-### Unpublished Works
-
-Under s 33(3) item 1, unpublished works are generally protected for the same period as works that have been made public: 70 years after the calendar year in which the author dies. When this rule commenced on 1 January 2019, unpublished works of authors who died before 1 January 1949 immediately entered the public domain, and that cut-off advances by one calendar year on each 1 January (so unpublished works of authors who died in 1955 expired at the end of 2025). However, an exception applies under s 33(2) item 2 where a literary work (other than a computer program), dramatic work, musical work, or engraving was first made public before 1 January 2019 and the author had already died before it was first made public: in that case, copyright continues for 70 years after the calendar year in which the work was first made public.
-
-The 2019 reforms also set fixed terms for sound recordings, cinematograph films, Crown material, and copyright material of international organisations.[^cas180][^ca_s93][^ca_s188a] Unpublished material is no longer in perpetual copyright.
-
-[^cas180]: _CA_ ss 33(1A), 93(1A), 96(1), [180](https://www.legislation.gov.au/C1968A00063/latest/text); [_Copyright Amendment Act 2026_](https://www.legislation.gov.au/C2026A00029/asmade/text) (Cth) sch 3 pt 4 items 32–38 (applying to material made before, on, or after 2 April 2026, subject to a constitutional s 51(xxxi) compensation safeguard in item 38).
+[^cas180]: _CA_ ss 33(1A), 93(1A), 96(1), 180, as amended by the [_Copyright Amendment Act 2026_](https://www.legislation.gov.au/C2026A00029/asmade/text) (Cth) sch 3 pt 4 (items 32–38). The amendments apply to material made before, on or after 2 April 2026. Item 38 requires the Commonwealth to pay compensation if they would otherwise effect an invalid acquisition of property under s 51(xxxi) of the Constitution.
 
 [^ca_s188a]: _CA_ s 188A.
 
-For sound recordings and cinematograph films first made public before 1 January 2019, copyright continues until 70 years after the calendar year in which the material was first made public.
+## Copyright in Unpublished Works and Works of Unknown Authorship
 
-For sound recordings and cinematograph films never made public, and those first made public on or after 1 January 2019, the duration rules under s 93(3) are:
+Before 2019, copyright in much unpublished material could last forever, because the term did not start until publication. The _Copyright Amendment (Disability Access and Other Measures) Act 2017_ (Cth) ended this from 1 January 2019.[^ca_2017]
 
-  * If the recording or film is first made public before the end of 50 years after the calendar year in which it was made, copyright continues until 70 years after the calendar year in which it was first made public.[^ca_s93_3]
+The dividing line is now whether material was first "made public" before 1 January 2019. This is wider than [publication](/ausip/copyrightsubsp3/#published-works). A work is made public when, for example, it is published, performed in public, broadcast or otherwise communicated to the public; when an artistic work is exhibited in public; when a building is constructed; or when records of the work are offered to the public (whether or not for sale) or exposed for sale to the public. Unauthorised acts are disregarded.[^ca_s29a]
 
-  * If the recording or film is not made public before the end of 50 years after the calendar year in which it was made, copyright subsists for 70 years after the calendar year in which it was made.[^ca_s93_3]
+[^ca_2017]: [_Copyright Amendment (Disability Access and Other Measures) Act 2017_](https://www.legislation.gov.au/C2017A00049/latest/details) (Cth) sch 2.
 
-[^ca_s93_3]: _CA_ s 93(3).
+[^ca_s29a]: _CA_ s 29A, applying ss 29(4)–(7). Section 29A(2) deals separately with when sound recordings, films and other material that is not a work are made public.
+
+### Unpublished Works
+
+The rules for works (other than Crown and international organisation material) can be compared as follows.[^ca_s33]
+
+| | First made public before 1 January 2019 | Not first made public before 1 January 2019 |
+|---|---|---|
+| Ordinary rule | 70 years after the author died | 70 years after the author died |
+| First made public after the author died (literary works other than computer programs, dramatic and musical works, engravings) | 70 years after it was first made public | 70 years after the author died |
+| Author's identity not generally known | 70 years after it was first made public | 70 years after it was first made public, if that was within 50 years after it was made; otherwise 70 years after it was made |
+
+An unpublished work by a known author therefore gets the same life-plus-70 term as a published one. When this rule started on 1 January 2019, unpublished works of authors who died before 1949 immediately entered the public domain. Works of authors who died in 1956 did so on 1 January 2027.[^ca_2017_item30]
+
+The posthumous rule in the second row still matters. A poem by an author who died in 1940, first published in 1970, remains in copyright until the end of 2040.
+
+{: .example }
+> **Working out a term**
+>
+> * A novel was published in 1975 and its author died in 1980. Copyright lasts until the end of 2050.
+> * A diary was never made public and its author died in 1945. It entered the public domain on 1 January 2019.
+> * A film was made in 2020 and first shown in public in 2040. Copyright lasts until the end of 2110 (70 years after 2040). If the film were not made public by the end of 2070, copyright would instead end with 2090 (70 years after 2020).
+
+[^ca_2017_item30]: _CA_ s 33(3); _Copyright Amendment (Disability Access and Other Measures) Act 2017_ (Cth) sch 2 items 29–30.
 
 ### Works of Unknown Authorship and the Orphan Works Scheme
 
-In copyright policy, the term "orphan works" refers broadly to any copyright-protected material whose owner cannot be identified or located, not solely works of unknown authorship. Australian copyright law addresses these two situations separately: first, through specific duration rules for works of unknown authorship under s 33; and second, through the statutory orphan works remedies scheme inserted by Schedule 1 of the [_Copyright Amendment Act 2026_](https://www.legislation.gov.au/C2026A00029/asmade/text) (Cth) (commenced 2 April 2026).[^ca_2026_ow]
+"Orphan works" usually means any copyright material whose owner cannot be identified or located. Australian law deals with two related problems separately: duration where the author is unknown, and remedies where the owner cannot be found.
 
-For works where the identity of the author is not generally known and the work was not first made public before 1 January 2019:
+For duration, the question is whether the author's identity is "generally known", which includes being able to ascertain it by reasonable enquiry.[^ca_s10gk] The unknown-author rule applies only if the identity does not become generally known before the 70-year term would end. If it does, the ordinary rules for known authors apply instead. For joint works, the rule applies only if none of the authors' identities is generally known.[^ca_s79a]
 
-  * if the work is first made public before the end of 50 years after the calendar year in which it was made (and the author's identity remains not generally known within 70 years after that making-public year), copyright lasts for 70 years after the calendar year in which the work was first made public;
-  * if the work is not first made public within that 50-year window (and the author's identity remains not generally known within 70 years after the year of making), copyright lasts for 70 years after the calendar year in which the work was made.
+[^ca_s10gk]: _CA_ s 10(1) (definition of 'generally known').
 
-By contrast, if an unknown-author work was first made public before 1 January 2019 and the identity of the author is not generally known at any time before the end of 70 years after the calendar year in which it was first made public, copyright expires at the end of that 70-year period.
+[^ca_s79a]: _CA_ s 79A.
 
 ### The 2026 Orphan Works Scheme (Part V Div 2AAA)
 
-Separately from duration, Part V Division 2AAA of the _Copyright Act_ (ss 116AAB–116AAG)—applying prospectively to infringing uses that occur, or begin to occur, on or after 2 April 2026—limits the remedies available for infringement of any copyright material where the copyright owner could not be identified and located at the time of the use.[^ca_div2aaa]
+The [_Copyright Amendment Act 2026_](https://www.legislation.gov.au/C2026A00029/asmade/text) (Cth) added a scheme that limits remedies for infringement where the copyright owner could not be identified and located.[^ca_2026_ow] It covers all copyright material, and applies to uses that occur, or begin to occur, on or after 2 April 2026. It is not an exception: the use is still an infringement. What changes is the relief a court can grant.
 
-Division 2AAA does not create an exception to infringement; instead, a defendant who proves (s 116AAD(5)) that four conditions in s 116AAE were satisfied cannot be ordered to pay damages, an account of profits, additional damages, or other monetary relief (s 116AAD(2)). Those conditions are that:
+The defendant must prove that:[^ca_116aae]
 
 1. a reasonably diligent search for the owner was conducted;
-2. the search occurred within a reasonable period before the infringing use;
-3. a record of the search was maintained for a reasonable period; and
-4. the owner could not be identified and located at the time of use, and clear, reasonably prominent notice was given stating that the owner could not be identified and located for the purposes of Division 2AAA.
+2. the search was conducted within a reasonable period before the use;
+3. a record of the search was maintained for a reasonable period;
+4. at the time of the use, the defendant could not identify and locate the owner; and
+5. a clear and reasonably prominent notice was given, stating that the owner could not be identified and located and that the notice was given for the purposes of the scheme.
 
-A court may still order reasonable payment (s 116AAD(3)), except where the use was solely private and domestic and the user promptly ceased or agreed on continuing terms (s 116AAD(4)). If the copyright owner later emerges and agreement cannot be reached on continuing use, either party may apply to the court to fix reasonable terms or grant an appropriate injunction (s 116AAF, subject to a constitutional s 51(xxxi) compensation safeguard in s 116AAG). Copying or communicating covered by an orphan-works notice is also excluded from educational statutory remuneration under s 113Q(2A)–(2D). For further discussion of remedies, statutory licences, and exceptions, see [Copyright Remedies](/ausip/copyrightremedies/), [Copyright Assignments and Licences](/ausip/assignlicence/), and [Limitations and Exceptions](/ausip/copyrightdefences/).
+If these conditions are met:[^ca_div2aaa]
 
-[^ca_2026_ow]: _Copyright Amendment Act 2026_ (Cth) (No 29 of 2026) sch 1 item 2.
+* the court must not award damages, an account of profits, additional damages or other monetary relief for the use;
+* the court may still order the defendant to make a reasonable payment to the owner. It cannot do so if the use was solely private and domestic and the defendant either promptly stopped or has agreed terms with the owner for continuing use;
+* if the use continues after the infringement action, the defendant and owner may agree terms. Failing agreement, either may ask the court to fix reasonable terms or grant an injunction. A defendant who complies with agreed or fixed terms does not infringe.
 
-[^ca_div2aaa]: _CA_ pt V div 2AAA (ss 116AAB–116AAG), s 113Q(2A)–(2D); _Copyright Amendment Act 2026_ (Cth) sch 1 items 1–2.
+Copying or communicating covered by an orphan works notice is also not licensed (and remunerated) copying or communicating under the educational statutory licence.[^ca_113q] For remedies, licences and exceptions generally, see [Copyright Remedies](/ausip/copyrightremedies/), [Copyright Assignments and Licences](/ausip/assignlicence/) and [Limitations and Exceptions](/ausip/copyrightdefences/).
 
+[^ca_2026_ow]: _Copyright Amendment Act 2026_ (Cth) (No 29 of 2026) sch 1. The Act commenced on 2 April 2026.
+
+[^ca_116aae]: _CA_ ss 116AAD(5), 116AAE. Section 116AAE(8) lists matters relevant to the search, including the nature of the material, the purpose of the use, whether the owner is likely to be overseas and any relevant industry guidelines.
+
+[^ca_div2aaa]: _CA_ ss 116AAD(2)–(4), 116AAF. Section 116AAG provides for compensation from the Commonwealth if the Division would otherwise effect an invalid acquisition of property under s 51(xxxi) of the Constitution.
+
+[^ca_113q]: _CA_ s 113Q(2A)–(2D).
 
 ## Finding the Balance
 
-Governments, academics, and advocacy groups both domestically and internationally have explored what balance is most appropriate with respect to the duration of copyright. Some copyright works continue to be commercially exploited for many decades after their creation, yet a great deal of material remains under copyright long after it ceases to be economically valuable. Many commercial productions have an active shelf life of only a few years. Because copyright arises automatically, it also covers vast quantities of material never created for commercial licensing—such as personal letters and emails. Designing simple rules that protect the legitimate interests of creators and producers without imposing undue burdens on public access to knowledge and culture—or on the ability of future creators to learn from, adapt, and build upon existing works—remains a central policy challenge.
+Governments, academics and advocacy groups in Australia and overseas have asked what term strikes the right balance. Some works are commercially exploited for many decades, but much material remains in copyright long after it has ceased to have economic value. Many commercial productions have an active shelf life of only a few years. Because copyright arises automatically, it also covers vast quantities of material never created for commercial licensing, such as personal letters and emails. The challenge is to design simple rules that protect the legitimate interests of creators and producers without unduly burdening public access to knowledge and culture, or the ability of later creators to learn from and build on existing works.
 
-An economic study of copyright found that a term of approximately 25 years was likely to be appropriate to provide rights holders the opportunity to "generate revenue comparable to what they would receive in perpetuity…without imposing onerous costs on consumers". The suggested term of 25 years was considered to be "sufficient to incentivise creative effort" in most cases.[^LandesPosnerIndefinitelyRenewableCopyright] Another study used data from the US copyright register to measure the costs paid by the public when copyright protection is extended.[^AUTOREPLACEDPollockR2007ForeverMinusaDaySomeTheoryandEmpiricsofOptimalCopyright24SeptemberMPRAPaperNo5024MunichPersonalResearchPapersinEconomicsArchiveMunichENDREPLACE] This study suggested that a copyright term of approximately 15 years after the creation of the work was sufficient once the benefits of copyright for rights holders were weighed against the costs of the system on the public.
+In 2016, the Productivity Commission reviewed this question in its inquiry into Australia's intellectual property arrangements. It referred to two economic studies:[^pc_ip_2016]
 
-[^LandesPosnerIndefinitelyRenewableCopyright]: Landes, W. and Posner, R. 2002, _Indefinitely Renewable Copyright_, John M Olin Law & Economics Working Paper No 154, University of Chicago, Chicago.
+* Landes and Posner (2002) argued that a term of around 25 years would let rights holders earn revenue comparable to what they would receive from a perpetual right, and would be enough to encourage creative effort.[^LandesPosnerIndefinitelyRenewableCopyright]
+* Pollock (2007), using data from the US copyright register to compare the additional works produced with the costs to the public, suggested a term of around 15 years after creation.[^PollockForever]
 
+The Commission concluded that "[w]hile a single optimal copyright term is arguably elusive, it is likely to be considerably less than 70 years after death".[^pc_ip_2016] It did not recommend a shorter term, because Australia cannot change it alone.
 
-[^AUTOREPLACEDPollockR2007ForeverMinusaDaySomeTheoryandEmpiricsofOptimalCopyright24SeptemberMPRAPaperNo5024MunichPersonalResearchPapersinEconomicsArchiveMunichENDREPLACE]: Pollock, R. 2007, _Forever Minus a Day? Some Theory and Empirics of Optimal Copyright_, 24 September, MPRA Paper No 5024, Munich Personal Research Papers in Economics Archive, Munich.
+[^LandesPosnerIndefinitelyRenewableCopyright]: William M Landes and Richard A Posner, 'Indefinitely Renewable Copyright' (John M Olin Law and Economics Working Paper No 154, University of Chicago, 2002).
 
+[^PollockForever]: Rufus Pollock, 'Forever Minus a Day? Some Theory and Empirics of Optimal Copyright' (MPRA Paper No 5024, 2007).
 
-In 2016, the Australian Productivity Commission undertook an inquiry into Australia’s Intellectual Property Arrangements. Its final report reviewed Australia's copyright duration provisions and concluded that "[w]hile a single optimal copyright term is arguably elusive, it is likely to be considerably less than 70 years after death".[^pc_ip_2016]
-
-
-[^pc_ip_2016]: Australian Productivity Commission, _Intellectual Property Arrangements_, Inquiry Report No 78 (23 September 2016).
-
-While empirical estimates vary, concerns have persisted regarding the effect of overly long copyright terms on community welfare, public access to culture, and the problem of orphan works. Rather than shortening the copyright term, Australian reform has focused on fixing duration for unpublished works from 1 January 2019, confirming a 50-year duration for Crown copyright material even after assignment or s 179 agreements, and introducing the Part V Division 2AAA limited-remedies scheme for orphan works in 2026.
+[^pc_ip_2016]: Productivity Commission, [_Intellectual Property Arrangements_](https://assets.pc.gov.au/inquiries/completed/intellectual-property/report/intellectual-property.pdf) (Inquiry Report No 78, 23 September 2016) 131.
 
 ## The Future: Limited Scope for Change Under International Law
 
-These studies and inquiries indicate that Australia's copyright terms may not be economically optimal, yet Australia does not have the unilateral ability to shorten them below international baselines. In addition to the _AUSFTA_, bilateral and regional trade agreements concluded since 2018—including the _Comprehensive and Progressive Agreement for Trans-Pacific Partnership_ (_CPTPP_) and the _Australia–United Kingdom Free Trade Agreement_ (_A-UKFTA_, Chapter 15, art 15.64)—commit Australia to maintaining at least life-plus-70-year terms for works.[^aukfta_15_64] As a result, domestic reform continues to address access barriers through statutory exceptions and remedy limitations rather than reducing the general duration of protection (see also [Artificial Intelligence](/cyberlaw/artificial_intelligence/)).
+These studies suggest that Australia's terms may not be economically optimal, but Australia cannot simply shorten them. The Berne Convention and the TRIPS Agreement set minimum terms, generally life plus 50 years for works. _AUSFTA_ and the _Australia–United Kingdom Free Trade Agreement_ go further and require life plus 70 years.[^aukfta_15_64] The _Comprehensive and Progressive Agreement for Trans-Pacific Partnership_ does not add to this obligation: the provision of the original Trans-Pacific Partnership that would have required longer terms is suspended.[^cptpp]
 
-[^aukfta_15_64]: [_Australia–United Kingdom Free Trade Agreement_](https://www.dfat.gov.au/trade/agreements/in-force/aukfta/official-text/australia-uk-fta-chapter-15-intellectual-property), [2023] ATS 1 (entered into force 31 May 2023), ch 15 art 15.64.
+Australian reform has instead addressed access problems in other ways: by ending perpetual copyright in unpublished material, fixing a 50-year Crown term, limiting remedies for orphan works, and providing statutory exceptions (see also [Artificial Intelligence](/cyberlaw/artificial_intelligence/)).
+
+[^aukfta_15_64]: _AUSFTA_ art 17.4.4; [_Australia–United Kingdom Free Trade Agreement_](https://www.dfat.gov.au/trade/agreements/in-force/aukfta/official-text/australia-uk-fta-chapter-15-intellectual-property), [2023] ATS 1 (entered into force 31 May 2023) art 15.64.
+
+[^cptpp]: _Comprehensive and Progressive Agreement for Trans-Pacific Partnership_, signed 8 March 2018, annex (list of suspended provisions), suspending art 18.63 of the Trans-Pacific Partnership.
