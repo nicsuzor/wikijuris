@@ -30,13 +30,13 @@ The textbook market is flawed - students are paying too much, and do not have ch
 
 ## How Do We Achieve This?
 
-This is achieved through collaborating with leading academics in the field of Australian Intellectual Property Law, curating and creating a textbook which is accessible. The open textbook is free to access and use and the content is provided in a variety of formats- written in plain english, detailed case notes, information tables, infographics and video explainers.
+This is achieved through collaborating with leading academics in the field of Australian Intellectual Property Law, curating and creating a textbook which is accessible. The open textbook is free to access and use and the content is provided in a variety of formats- written in plain English, detailed case notes, information tables, infographics and video explainers.
 
 ### Content and Collaboration
 
-This open textbook has been created through collaboration. The open textbook was curated and edited by Associate Professor Nicolas Suzor, Dr Kylie Pappalardo and Jessica Stevens. There is a full list of collaborators at the bottom of this page -without the collaborators this open textbook would not have been possible.
+This open textbook has been created through collaboration. The open textbook was curated and edited by Associate Professor Nicolas Suzor, Dr Kylie Pappalardo and Jessica Stevens. There is a [full list of collaborators](/ausip/credits/); without them this open textbook would not have been possible.
 
-### License and Attribution
+### Licence and Attribution
 
 This open textbook is published under a Creative Commons BY-SA license (CC BY-SA) version 4.0. This means that this book can be reused, remixed, retained, revised and redistributed (including commercially) as long as appropriate credit is given to the authors. If you remix, or modify the original version of this open textbook, you must redistribute all versions of this open textbook under the same license - CC BY-SA.
 
@@ -74,4 +74,4 @@ This book is designed to be:
 * easy to understand; we use simple, clear language.
 * concise: we aim to keep this book short and to the point.
 * practical: we provide examples and context to make this applicable.
-* rich: we integrate free videos, quizzes, and other materials into this book to make it a complete research for learning Australian Intellectual Property law.
+* rich: we integrate free videos, quizzes, and other materials into this book to make it a complete resource for learning Australian Intellectual Property law.
