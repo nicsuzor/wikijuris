@@ -17,46 +17,49 @@ parent: Australian IP Law
 
 ## Overview
 
-Broadly stated, genetic resources comprise biological materials containing functional units of heredity, such as plants, animals, and microbes. The World Intellectual Property Organization (WIPO) defines genetic resources as:
+Genetic resources are biological materials, such as plants, animals and microbes, that contain "functional units of heredity" (genes and other material that passes on traits) and that have actual or potential value. The _Convention on Biological Diversity_ (_CBD_) defines the two building blocks:[^cbd_art2]
 
-> ‘… genetic material of actual or potential value. Genetic material is any material of plant, animal, microbial or other origin containing functional units of heredity. Examples include material of plant, animal, or microbial origin, such as medicinal plants, agricultural crops and animal breeds.’[^wipo_gr_def]
+> '"Genetic material" means any material of plant, animal, microbial or other origin containing functional units of heredity.'
 
+> '"Genetic resources" means genetic material of actual or potential value.'
 
-[^wipo_gr_def]: [Genetic Resources](https://www.wipo.int/en/web/traditional-knowledge/genetic-resources), WIPO.
+[^cbd_art2]: [_Convention on Biological Diversity_](https://www.cbd.int/convention/articles?a=cbd-02) art 2.
 
-For millennia, genetic resources were the ‘common heritage of mankind’[^AUTOREPLACEDSeeforexampleJamesOdekBiopiracycreatingproprietaryrightsinplantgeneticresourcesJIntellPropL21994141PaulGeptsWhoownsbiodiversityandhowshouldtheownersbecompensatedPlantphysiology1344200412951307ENDREPLACE].  This meant that discoveries and innovations based on genetic resources often did not result in benefits returning to those communities or countries providing the material. Instead, genetic resources have regularly been a source of research and development in pharmaceutical, agricultural, cosmetic and food industries. For example, the wild rosy periwinkle from Madagascar has been used in (patented) cancer treating drugs, and the 1990s are known, in IP circles, for the neem and turmeric patent ‘controversies’ in both Europe and the United States[^AUTOREPLACEDForexampleapatentgrantedfortheuseofturmericforwoundhealingwaswithdrawnbytheUnitedStatesPatentandTrademarkOfficein1997andtheEuropeanPatentOfficewithdrewapatentforanantifungalproductderivedfromneemin2000ENDREPLACE].
+For millennia, genetic resources were treated as the 'common heritage of mankind'.[^common_heritage] Anyone could use them, so discoveries and innovations based on them often returned no benefit to the communities or countries that provided the material. The pharmaceutical, agricultural, cosmetic and food industries all draw on these resources. For example, the wild rosy periwinkle from Madagascar has been used in (patented) cancer-treating drugs. In the 1990s, patents relating to neem and turmeric caused controversy in Europe and the United States.[^neem_turmeric]
 
+[^common_heritage]: See, for example, James Odek, 'Bio-Piracy: Creating Proprietary Rights in Plant Genetic Resources' (1994) 2 _Journal of Intellectual Property Law_ 141; Paul Gepts, 'Who Owns Biodiversity, and How Should the Owners Be Compensated?' (2004) 134 _Plant Physiology_ 1295.
 
-[^AUTOREPLACEDSeeforexampleJamesOdekBiopiracycreatingproprietaryrightsinplantgeneticresourcesJIntellPropL21994141PaulGeptsWhoownsbiodiversityandhowshouldtheownersbecompensatedPlantphysiology1344200412951307ENDREPLACE]: See, for example, James Odek, ‘Bio-piracy: creating proprietary rights in plant genetic resources’ J. Intell. Prop. L. 2 (1994): 141; Paul Gepts, ‘Who owns biodiversity, and how should the owners be compensated?’ Plant physiology 134.4 (2004): 1295-1307
+[^neem_turmeric]: The United States Patent and Trademark Office withdrew a patent for the use of turmeric in wound healing in 1997. The European Patent Office revoked a patent on a neem-based fungicide in 2000, a decision confirmed on appeal in 2005: [CORDIS, 'EPO Accepts Biopiracy Argument and Revokes Patent'](https://cordis.europa.eu/article/id/23505-epo-accepts-biopiracy-argument-and-revokes-patent) (2005).
 
-[^AUTOREPLACEDForexampleapatentgrantedfortheuseofturmericforwoundhealingwaswithdrawnbytheUnitedStatesPatentandTrademarkOfficein1997andtheEuropeanPatentOfficewithdrewapatentforanantifungalproductderivedfromneemin2000ENDREPLACE]: For example, a patent granted for the use of turmeric for wound healing was withdrawn by the United States Patent and Trademark Office in 1997, and the European Patent Office withdrew a patent for an anti-fungal product derived from neem in 2000
+These controversies raise two different problems. A patent may be granted in error because examiners missed existing traditional knowledge, so that the claimed invention was never new or inventive. Or a patent may be perfectly valid, because research produced something new and inventive, yet nothing is shared with those who supplied the resource or the knowledge. Better prior-art searching helps with the first problem. The second calls for rules on access and benefit-sharing.
 
-Perhaps the best way to illustrate some of the ways in which genetic resources and intellectual property interact is through examples:
+Genetic resources and intellectual property interact in several ways:
 
-  * Plants may attract PBR or patent protection if the relevant criteria are satisfied (see [Plant Breeders’ Rights](/ausip/plant_breeders_rights/));
-  * Biological or natural ingredients can be the subject of patent protection; for example, the pharmaceutical, agriculture, cosmetics and food industries have all made use of biological and natural ingredients (see [Patents](/ausip/patent-overview/), [Patent Registration](/ausip/patent-registration/), and [Patent Ownership, Exploitation, and Infringement](/ausip/patent-infringement/)). A good example of this is the use of Aloe Vera and Jojoba in the health and beauty industry;
-  * [Trade marks](/ausip/trade-mark-overview/), certification and geographical indications (GIs) can also be used on genetic resources. For example, cheese and alcohol (e.g. Agave) often have IP protection related to GIs and marks.
+  * Plants may attract plant breeder's rights (PBR) or patent protection if the relevant criteria are satisfied (see [Plant Breeders’ Rights](/ausip/plant_breeders_rights/));
+  * Biological or natural ingredients, such as aloe vera and jojoba in health and beauty products, can be the subject of patents (see [Patents](/ausip/patent-overview/), [Patent Registration](/ausip/patent-registration/), and [Patent Ownership, Exploitation, and Infringement](/ausip/patent-infringement/));
+  * [Trade marks](/ausip/trade-mark-overview/), certification marks and geographical indications (GIs) can protect products made from genetic resources, such as cheese and alcohol (for example, spirits made from agave).
 
-When considering the relationship between intellectual property and genetic resources, key areas of focus include access to biological diversity, plant genetic resources for food and agriculture, traditional knowledge, and farmers’ rights. Many of these issues are addressed in international intellectual-property and biodiversity conventions and treaties.
-
-A useful starting point for examining the relationship between intellectual property and genetic resources is the _Convention on Biological Diversity_ (_CBD_) and the _International Treaty on Plant Genetic Resources for Food and Agriculture_ (_ITPGR_).
+The key issues are access to biological diversity, plant genetic resources for food and agriculture, traditional knowledge and farmers’ rights. The two central treaties are the _CBD_ and the _International Treaty on Plant Genetic Resources for Food and Agriculture_ (_ITPGR_).
 
 ## The Convention on Biological Diversity (CBD) and its Nagoya Protocol
 
-Acknowledging the importance of biological resources, in 1988 the United Nations Environment Programme (UNEP) explored the possibility of an international convention on biological diversity. Following multilateral negotiations, an agreed text was adopted in 1992 and opened for signature on 5 June 1992.
+The United Nations Environment Programme (UNEP) began exploring an international convention on biological diversity in 1988. The text was adopted in 1992, opened for signature on 5 June 1992 and entered into force in 1993.
 
-Entering into force in 1993, the _CBD_ (Art. 1) has three objectives:
+Article 1 of the _CBD_ sets three objectives:
 
   - Conservation of biological diversity;
   - Sustainable use of its components; and
   - Fair and equitable sharing of the benefits arising from the utilisation of genetic resources.
 
-There are 196 parties to the _CBD_ (including Australia, which ratified the Convention on 18 June 1993).[^AUTOREPLACEDForaListofPartiesseehttpswwwcbdintinformationpartiesshtmlENDREPLACE]
+The _CBD_ replaced open access with national control. It recognises that states have sovereign rights over their natural resources, so each national government decides, under its own law, who may access its genetic resources. Access requires the providing country's prior informed consent (unless that country decides otherwise) and is on mutually agreed terms.[^cbd_art15]
 
+There are 196 parties to the _CBD_, including Australia, which ratified it on 18 June 1993.[^cbd_parties]
 
-[^AUTOREPLACEDForaListofPartiesseehttpswwwcbdintinformationpartiesshtmlENDREPLACE]: For a List of Parties see https://www.cbd.int/information/parties.shtml
+[^cbd_art15]: [_Convention on Biological Diversity_](https://www.cbd.int/convention/articles?a=cbd-15) art 15(1), (4), (5).
 
-In addition to the Convention itself, supplementary protocols and guidelines support the implementation of the _CBD_.
+[^cbd_parties]: [List of Parties](https://www.cbd.int/information/parties.shtml), CBD Secretariat.
+
+Supplementary protocols and guidelines support the implementation of the _CBD_.
 
 ### The Cartagena Protocol on Biosafety
 
@@ -64,206 +67,208 @@ The Cartagena Protocol is an international treaty governing the transboundary mo
 
 [^cartagena_parties]: [Cartagena Protocol Parties and Non-Parties](https://bch.cbd.int/protocol/parties), Biosafety Clearing-House.
 
-Adopted on 29 January 2000 and entering into force on 11 September 2003, Article 1 sets out the Cartagena Protocol’s objective:
+It was adopted on 29 January 2000 and entered into force on 11 September 2003. Article 1 sets out its objective:
 
 > ‘In accordance with the precautionary approach contained in Principle 15 of the Rio Declaration on Environment and Development, the objective of this Protocol is to contribute to ensuring an adequate level of protection in the field of the safe transfer, handling and use of living modified organisms resulting from modern biotechnology that may have adverse effects on the conservation and sustainable use of biological diversity, taking also into account risks to human health, and specifically focusing on transboundary movements.’
 
 ### The Bonn Guidelines on Access and Benefit-Sharing as Related to Genetic Resources
 
-In 2002, the voluntary Bonn Guidelines were adopted to set out best-practice principles for access and benefit-sharing in biodiscovery. The Bonn Guidelines have informed national and sub-national biodiscovery frameworks.
-
-In Australia, for example, the Commonwealth and several states and territories have implemented access and benefit-sharing frameworks aligned with a nationally agreed approach. For an overview of approaches across Australian jurisdictions, see the Department of Climate Change, Energy, the Environment and Water (DCCEEW) resource, _Access to biological resources in States and Territories_.[^dcceew_states]
-
-
-[^dcceew_states]: [Access to biological resources in States and Territories](https://www.dcceew.gov.au/science-research/australias-biological-resources/access-biological-resources-states-territories), DCCEEW.
+The voluntary Bonn Guidelines, adopted in 2002, set out best practice for access and benefit-sharing. They have informed national and sub-national biodiscovery frameworks (biodiscovery being research on biological material in search of commercially valuable compounds or genes).
 
 ### The Nagoya Protocol
 
-The Nagoya Protocol establishes a binding legal framework for implementing the third objective of the _CBD_: the fair and equitable sharing of benefits arising from the utilisation of genetic resources. The Nagoya Protocol was adopted in October 2010 and entered into force on 12 October 2014. Australia signed the Nagoya Protocol on 20 January 2012, but has not ratified it and is therefore not a party.[^nagoya_signatories]
+The Nagoya Protocol creates binding rules to implement the third objective of the _CBD_: fair and equitable sharing of the benefits from using genetic resources. It was adopted in October 2010 and entered into force on 12 October 2014. Australia signed it on 20 January 2012 but has not ratified it, and so is not a party.[^nagoya_signatories]
 
 [^nagoya_signatories]: [Parties to the Nagoya Protocol](https://www.cbd.int/abs/nagoya-protocol/signatories/default.shtml), CBD Secretariat.
 
-Importantly, the Nagoya Protocol addresses one of the major criticisms of the _CBD_—namely, limited domestic implementation and compliance mechanisms. To strengthen implementation, the Nagoya Protocol provides mechanisms including:
+The Protocol responds to a major criticism of the _CBD_: weak domestic implementation and compliance. Its mechanisms include:
 
-  * Designating national focal points and competent national authorities to provide information, grant access, and cooperate on compliance;
-  * Establishing an Access and Benefit-Sharing Clearing-House to share information, such as domestic regulatory requirements and internationally recognised certificates of compliance;
-  * Supporting capacity-building in developing countries;
-  * Developing domestic access and benefit-sharing legislation and user-country compliance measures; and
-  * Promoting awareness-raising and technology transfer.
+  * national focal points and competent national authorities to provide information, grant access and cooperate on compliance;
+  * an Access and Benefit-Sharing Clearing-House to share information, such as domestic requirements and internationally recognised certificates of compliance;
+  * capacity-building in developing countries;
+  * domestic access and benefit-sharing laws, including measures to ensure that users within a country comply with provider countries' rules; and
+  * awareness-raising and technology transfer.
 
-## The International Treaty on Plant Genetic Resources for Food and Agriculture (ITPGR) of the United Nations Food and Agriculture Organization (FAO)
+## The International Treaty on Plant Genetic Resources for Food and Agriculture (ITPGR)
 
-The _International Treaty on Plant Genetic Resources for Food and Agriculture_ (_ITPGR_, or _Plant Treaty_) was adopted on 3 November 2001 and entered into force on 29 June 2004. As of 1 September 2026, the _ITPGR_ has 156 Contracting Parties (including Australia); see the [FAO Contracting Parties list](https://www.fao.org/plant-treaty/countries/en/).
+The _ITPGR_, also called the _Plant Treaty_, was made under the Food and Agriculture Organization of the United Nations (FAO). It was adopted on 3 November 2001 and entered into force on 29 June 2004. As at 1 September 2026 it had 156 Contracting Parties, including Australia.[^itpgr_parties]
 
-The _ITPGR_’s objectives are:
+[^itpgr_parties]: [FAO Contracting Parties list](https://www.fao.org/plant-treaty/countries/en/).
 
-  * recognising the contribution of farmers to the diversity of food crops;
-  * establishing a global system to provide facilitated access to plant genetic materials; and
-  * ensuring that benefits derived by recipients of plant genetic material are shared equitably, particularly with developing countries where crop diversity originated.
+Its objectives are the conservation and sustainable use of plant genetic resources for food and agriculture, and the fair and equitable sharing of the benefits from their use, in harmony with the _CBD_, for sustainable agriculture and food security.[^itpgr_art1]
 
-To achieve its objectives, the _ITPGR_ established a Multilateral System that:
+[^itpgr_art1]: [_ITPGR_](https://www.fao.org/3/i0510e/i0510e.pdf) art 1.1.
 
-> ‘… puts 64 of our most important crops – crops that together account for 80 percent of the food we derive from plants – into an easily accessible global pool of genetic resources that is freely available to potential users in the Treaty’s ratifying nations for some uses.’[^itpgr_mls]
+To achieve them, the _ITPGR_ established a Multilateral System: a shared pool of genetic resources for 64 of the world's most important crops, which together account for 80 per cent of human consumption derived from plants.[^itpgr_mls] Parties and their users get facilitated access without negotiating bilaterally each time.
 
+[^itpgr_mls]: [The Multilateral System](https://www.fao.org/plant-treaty/areas-of-work/the-multilateral-system/overview/en/), FAO.
 
-[^itpgr_mls]: [What is the Multilateral System](https://www.fao.org/plant-treaty/areas-of-work/the-multilateral-system/overview/en/), FAO.
+Access is only for research, breeding and training for food and agriculture. It does not extend to chemical, pharmaceutical or other non-food, non-feed industrial uses. Recipients must not claim intellectual property or other rights that limit facilitated access to the material, or its genetic parts or components, ‘in the form received’. Access to material already protected by intellectual property rights must be consistent with relevant international agreements and national laws.[^itpgr_art12]
 
-The 64 crops and forages covered by the Multilateral System are shared specifically for research, breeding, and training for food and agriculture. The _ITPGR_ bars recipients from claiming intellectual property rights that limit facilitated access to those resources (or their genetic parts or components) ‘in the form received’, while confirming that access to genetic resources already protected by intellectual property rights remains consistent with applicable international and national laws.
+[^itpgr_art12]: [_ITPGR_](https://www.fao.org/3/i0510e/i0510e.pdf) art 12.3(a), (d), (f).
 
-In addition, the _ITPGR_ recognises the contribution that farmers have made to conserving and developing plant genetic resources. It is the first binding international instrument to give formal treaty recognition to farmers’ rights, discussed further in the Farmers’ Rights section below.
+The _ITPGR_ also recognises farmers’ contribution to conserving and developing plant genetic resources. It was the first binding international instrument to recognise farmers’ rights, discussed in the Farmers’ Rights section below.
 
 ### Standard Material Transfer Agreement (SMTA)
 
-A central operational feature of the Multilateral System is the Standard Material Transfer Agreement (_SMTA_). Transfers of material from the Multilateral System are governed by an _SMTA_ concluded between the provider and the recipient of the plant material.
+Material in the Multilateral System is transferred under a Standard Material Transfer Agreement (_SMTA_) between the provider and the recipient. It sets standard terms on access, permitted use, benefit-sharing and intellectual property, and binds both sides. Broadly, it distinguishes three stages of plant material:[^smta]
 
-The _SMTA_ sets out standardised contractual terms and conditions of access, permitted use, and benefit-sharing, and addresses related intellectual property obligations. Broadly, the _SMTA_ distinguishes three stages of plant material:
+  * material ‘in the form received’ from the Multilateral System;
+  * material ‘under Development’, which is derived from the material received (and so distinct from it) but not yet ready for commercialisation; and
+  * a ‘Product’: material ready for commercialisation that incorporates the material received, or any of its genetic parts or components (excluding commodities and other products used for food, feed and processing).
 
-  * Plant material ‘in the form received’ from the Multilateral System;
-  * Plant material ‘under Development’, derived from the material received while being bred or improved prior to commercialisation; and
-  * A commercialised ‘Product’ incorporating the plant material received, or any of its genetic parts or components, ready for commercialisation (excluding commodities and other products sold for food, feed, and processing).
-
-An _SMTA_ places binding obligations on both the provider and the recipient of the plant material.
+[^smta]: FAO, [Standard Material Transfer Agreement](https://www.fao.org/3/bc083e/bc083e.pdf) art 2.
 
 ### Intellectual property protection and the ITPGR
 
-The _ITPGR_ (and the _SMTA_) restrict recipients from claiming intellectual property rights that limit facilitated access to plant genetic resources (and their genetic parts or components) ‘in the form received’ from the Multilateral System for research, breeding, and training for food and agriculture.[^AUTOREPLACEDArt123dENDREPLACE]
+The restriction on intellectual property attaches to material ‘in the form received’. For example, a recipient cannot claim rights that tie up a genebank seed sample as supplied, but may be able to protect a distinct new variety bred from it.
 
+Benefit-sharing follows commercialisation. A recipient who commercialises a product incorporating material from the Multilateral System must pay an equitable share of the benefits, unless the product remains available without restriction to others for further research and breeding. In that case, payment is encouraged but not required.[^itpgr_art13]
 
-[^AUTOREPLACEDArt123dENDREPLACE]: Art. 12.3(d)
-
-Intellectual property may therefore be claimed over material derived from the Multilateral System only in defined circumstances, such as:
-  * Material over which rights do not restrict facilitated access to the underlying resource in the form received (for example, where research and breeding access remains available, or where mandatory benefit-sharing payments are made upon restricting access to a commercialised product); and
-  * Subsequent innovations or derived varieties developed from the plant material received.
-
-Recipients of plant materials that are already protected by intellectual property rights must continue to respect those existing rights.[^itpgr_art12_3f]
-
-
-[^itpgr_art12_3f]: [Art. 12.3(f)](https://www.fao.org/3/i0510e/i0510e.pdf), _ITPGR_.
+[^itpgr_art13]: [_ITPGR_](https://www.fao.org/3/i0510e/i0510e.pdf) art 13.2(d)(ii).
 
 ## Key Issues Around Genetic Resources and Intellectual Property
 
-Having outlined the principal international treaties governing genetic resources, we turn to recurring legal and policy issues at the intersection of genetic resources and intellectual property.
-
-These debates highlight the complex relationship between biodiversity conservation, commercial research and development, and the rights of Indigenous peoples, local communities, and farmers. At its starkest, the relationship is sometimes framed as a zero-sum conflict in which intellectual property protects commercial innovators at the expense of provider communities and farmers; in practice, however, international and domestic frameworks seek more nuanced accommodations.
-
-Three recurring issues are considered below: traditional knowledge, patent disclosure requirements, and farmers’ rights.
+These debates concern the relationship between biodiversity conservation, commercial research and the rights of Indigenous peoples, local communities and farmers. At its starkest, the relationship is sometimes framed as a zero-sum conflict, in which intellectual property protects commercial innovators at the expense of provider communities and farmers. International and domestic frameworks attempt more nuanced accommodations. Three recurring issues are traditional knowledge, patent disclosure requirements and farmers’ rights.
 
 ### Traditional Knowledge
 
-Traditional knowledge (TK) held by Indigenous peoples and local communities carries deep cultural, spiritual, and social significance, and often informs scientific and commercial research involving biological resources (such as therapeutic, agricultural, or cosmetic properties of native plants).
+Traditional knowledge (TK) held by Indigenous peoples and local communities carries deep cultural, spiritual and social significance. It often informs research involving biological resources, such as the therapeutic, agricultural or cosmetic properties of native plants.
 
-International negotiations over the legal protection of TK have long proved contentious, particularly regarding definitions, scope of rights, and enforcement across borders. Within the World Intellectual Property Organization, the Intergovernmental Committee on Intellectual Property and Genetic Resources, Traditional Knowledge and Folklore (IGC) continues text-based negotiations on international legal instruments for traditional knowledge and traditional cultural expressions (TCEs),[^wipo_igc] while its negotiations on genetic resources and associated traditional knowledge culminated in a landmark treaty adopted in May 2024. (For Australian domestic context on Indigenous Cultural and Intellectual Property and communal moral rights, see [Introduction to Intellectual Property](/ausip/intro-ip/#indigenous-cultural-and-intellectual-property-icip) and [Moral Rights and Performers' Rights](/ausip/moralrights/#indigenous-communal-moral-rights-and-first-nations-cultural-rights).)
-
-#### The WIPO GRATK Treaty (2024)
-
-On 24 May 2024, WIPO Member States adopted the _WIPO Treaty on Intellectual Property, Genetic Resources and Associated Traditional Knowledge_ (_GRATK Treaty_, [2024] ATNIF 46).[^wipo_gratk] Australia signed the _GRATK Treaty_ on 12 December 2024 and tabled it in the Australian Parliament in May 2026 accompanied by a National Interest Analysis ([2026] ATNIA 4). In September 2026, Parliament's Joint Standing Committee on Treaties (Report No. 234) recommended that Australia take binding treaty action to ratify the _GRATK Treaty_ while continuing close consultations with First Nations peoples and stakeholders during domestic patent-law implementation.[^gratk_aus_2026] Internationally, the Treaty enters into force three months after 15 eligible parties deposit instruments of ratification or accession.
-
-The _GRATK Treaty_ aims to enhance the transparency, efficacy, and quality of the patent system and prevent erroneous patent grants over non-novel or non-inventive inventions involving genetic resources and associated TK. Its core mechanism requires Contracting Parties to mandate that patent applicants disclose the country of origin of genetic resources and the Indigenous Peoples or local community providing associated TK where a claimed invention is ‘based on’ them (or, if unknown, the source of the genetic resources or associated TK, or a declaration that neither is known). Contracting Parties must provide an opportunity to rectify non-fraudulent omissions, and—absent fraudulent conduct or intent—may not revoke, invalidate, or render a patent unenforceable solely for failure to disclose the required information. The Treaty operates non-retroactively and encourages the establishment of accessible information systems or databases in consultation with Indigenous Peoples and local communities.
+International negotiations over the legal protection of TK have long been contentious, particularly about definitions, the scope of rights and cross-border enforcement. At the World Intellectual Property Organization (WIPO), the Intergovernmental Committee on Intellectual Property and Genetic Resources, Traditional Knowledge and Folklore (IGC) continues to negotiate instruments on traditional knowledge and traditional cultural expressions.[^wipo_igc] Its work on genetic resources and associated TK produced a treaty in 2024, discussed below. (For Australian context on Indigenous Cultural and Intellectual Property and communal moral rights, see [Introduction to Intellectual Property](/ausip/intro-ip/#indigenous-cultural-and-intellectual-property-icip) and [Moral Rights and Performers' Rights](/ausip/moralrights/#indigenous-communal-moral-rights-and-first-nations-cultural-rights).)
 
 [^wipo_igc]: See [WIPO Intergovernmental Committee (IGC)](https://www.wipo.int/en/web/igc).
-[^wipo_gratk]: [Summary of the WIPO Treaty on Intellectual Property, Genetic Resources and Associated Traditional Knowledge (2024)](https://www.wipo.int/en/web/treaties/ip/gratk/summary_gratk), WIPO; signatory and ratification status recorded at [WIPO Lex Treaty Record](https://www.wipo.int/wipolex/en/treaties/ShowResults?search_what=C&treaty_id=19830).
-[^gratk_aus_2026]: _WIPO Treaty on Intellectual Property, Genetic Resources and Associated Traditional Knowledge_, National Interest Analysis [2026] ATNIA 4; Joint Standing Committee on Treaties, Parliament of Australia, _Report 234: WIPO Treaty on Intellectual Property, Genetic Resources and Associated Traditional Knowledge_ (September 2026); IP Australia, [JSCOT recommends Australia ratify the GRATK Treaty](https://www.ipaustralia.gov.au/news-and-community/news/jscot-recommends-australia-ratify-the-gratk-treaty) (2026).
 
-In terms of the biodiversity and agricultural treaties discussed above, several provisions address TK expressly or implicitly:
+Several treaties address TK expressly or by implication. Two terms recur: prior informed consent (permission given in advance, with knowledge of what is proposed) and mutually agreed terms (the negotiated conditions of access and benefit-sharing).
 
 | Treaty | Treatment of Traditional Knowledge |
 | --- | --- |
-| _CBD_ | Most notably, Art. 8(j) of the _CBD_ requires each Contracting Party, ‘[s]ubject to its national legislation, [to] respect, preserve and maintain knowledge, innovations and practices of indigenous and local communities embodying traditional lifestyles relevant for the conservation and sustainable use of biological diversity and promote their wider application with the approval and involvement of the holders of such knowledge, innovations and practices and encourage the equitable sharing of the benefits arising from the utilization of such knowledge, innovations and practices’. Other relevant provisions include Arts. 10(c), 15.5, 17.2, and 18.4. |
-| _Nagoya Protocol_ | The preamble to the Nagoya Protocol refers to Article 8(j) of the _CBD_, the interrelationship between genetic resources and TK, the diverse circumstances in which TK is held, and the _United Nations Declaration on the Rights of Indigenous Peoples_. Substantively, the Protocol requires Parties to take measures aiming to ensure the prior informed consent or approval and involvement of Indigenous and local communities for access to genetic resources (where communities have the established right to grant access) and associated TK.[^nagoya_pic] It also provides for fair and equitable sharing of benefits arising from the utilisation of genetic resources and associated TK held by Indigenous and local communities, taking into consideration customary laws and community protocols.[^nagoya_bs] |
-| _ITPGR_ | The _ITPGR_ calls for the protection of TK relevant to plant genetic resources for food and agriculture, alongside farmers' participation in national decision-making and equitable sharing of benefits arising from the use of those resources.[^AUTOREPLACEDPreambleArts5691213ENDREPLACE] |
-| 2024 _WIPO GRATK Treaty_ | Adopted on 24 May 2024 (not yet in force internationally; requires 15 ratifications or accessions; signed by Australia on 12 December 2024, with JSCOT recommending ratification in September 2026).[^wipo_gratk][^gratk_aus_2026] Requires Contracting Parties to mandate patent applicant disclosure of the country of origin of genetic resources and the Indigenous Peoples or local community providing associated TK where a claimed invention is ‘based on’ them (or, if unknown, the source or a declaration that neither is known), with an opportunity to rectify non-fraudulent omissions and no revocation, invalidation, or unenforceability solely for non-fraudulent failure to disclose. Also encourages accessible information systems or databases developed in consultation with Indigenous Peoples and local communities. |
+| _CBD_ | Art 8(j) requires each Contracting Party, ‘[s]ubject to its national legislation, [to] respect, preserve and maintain knowledge, innovations and practices of indigenous and local communities embodying traditional lifestyles relevant for the conservation and sustainable use of biological diversity and promote their wider application with the approval and involvement of the holders of such knowledge, innovations and practices and encourage the equitable sharing of the benefits arising from the utilization of such knowledge, innovations and practices’. See also arts 10(c), 15.5, 17.2 and 18.4. |
+| _Nagoya Protocol_ | The preamble refers to art 8(j), the link between genetic resources and TK, the diverse circumstances in which TK is held, and the _United Nations Declaration on the Rights of Indigenous Peoples_. Parties must take measures, as appropriate and in accordance with domestic law, aiming to ensure prior informed consent or approval and involvement of Indigenous and local communities for access to associated TK, and to genetic resources where communities have the established right to grant access.[^nagoya_pic] It also requires measures for fair and equitable sharing of benefits with those communities, and for taking their customary laws and community protocols into consideration.[^nagoya_bs] |
+| _ITPGR_ | Art 9.2 calls on national governments, as appropriate and subject to national legislation, to protect TK relevant to plant genetic resources for food and agriculture, alongside farmers' rights to share in benefits and to participate in national decision-making.[^itpgr_art9] |
+| _WIPO GRATK Treaty_ (not yet in force) | Requires patent applicants to disclose the Indigenous Peoples or local community that provided TK associated with genetic resources, or else the source of that TK (see below). |
 
+[^nagoya_pic]: _Nagoya Protocol_ [art 6(2)](https://www.cbd.int/abs/text/articles?sec=abs-06) and [art 7](https://www.cbd.int/abs/text/articles?sec=abs-07).
 
-[^nagoya_pic]: [Arts. 6(2), 7](https://www.cbd.int/abs/text/articles?sec=abs-06), _Nagoya Protocol_ (see also [Art. 7](https://www.cbd.int/abs/text/articles?sec=abs-07)).
-[^nagoya_bs]: [Arts. 5(2), 5(5)](https://www.cbd.int/abs/text/articles?sec=abs-05) and [Art. 12](https://www.cbd.int/abs/text/articles?sec=abs-12), _Nagoya Protocol_.
-[^AUTOREPLACEDPreambleArts5691213ENDREPLACE]: Preamble, Arts. 5, 6, 9, 12, 13
+[^nagoya_bs]: _Nagoya Protocol_ [art 5(2), (5)](https://www.cbd.int/abs/text/articles?sec=abs-05) and [art 12](https://www.cbd.int/abs/text/articles?sec=abs-12).
+
+[^itpgr_art9]: [_ITPGR_](https://www.fao.org/3/i0510e/i0510e.pdf) art 9.2.
 
 ### Disclosure Requirements
 
-When an invention makes use of, or incorporates, genetic resources or TK, questions arise as to whether and how the origins of that material should be disclosed in patent applications. Disclosure requirements can serve multiple purposes, including supporting compliance with access and benefit-sharing laws, helping patent examiners identify relevant prior art, and improving transparency for provider countries and communities. Disclosure of origin is also linked to the compliance architecture of the _CBD_, the Bonn Guidelines, and the Nagoya Protocol.
+A disclosure requirement asks a patent applicant to state where the genetic resources or TK used in an invention came from. It can support compliance with access and benefit-sharing laws, help examiners find relevant prior art, and make use more transparent to provider countries and communities.
 
-For example:
+International instruments first encouraged disclosure without requiring it. Paragraph 16(d)(ii) of the Bonn Guidelines lists, among possible measures for countries where users are based, ‘measures to encourage the disclosure of the country of origin of the genetic resources and of the origin of traditional knowledge, innovations and practices of indigenous and local communities in applications for intellectual property rights’. It also lists measures to prevent the use of genetic resources obtained without prior informed consent.[^bonn_guidelines]
 
-  * Paragraph 16(d)(ii) of the **Bonn Guidelines** identifies user-country measures to support compliance with access and benefit-sharing conditions, including ‘measures to encourage the disclosure of the country of origin of the genetic resources and of the origin of traditional knowledge, innovations and practices of indigenous and local communities in applications for intellectual property rights’, measures preventing the use of genetic resources obtained without prior informed consent, and measures discouraging unfair trade practices.[^bonn_guidelines]
+[^bonn_guidelines]: CBD Secretariat, [Bonn Guidelines on Access to Genetic Resources and Fair and Equitable Sharing of the Benefits Arising Out of Their Utilization](https://www.cbd.int/doc/publications/cbd-bonn-gdls-en.pdf) (2002) para 16(d)(ii).
 
-Prior to the adoption of the 2024 WIPO _GRATK Treaty_, disclosure of origin had been introduced into domestic laws in a piecemeal manner across national and regional regimes. For example, Belgium, Brazil, India, and Peru enacted statutory disclosure rules, while New Zealand established a Māori Advisory Committee under ss 225–228 of the _Patents Act 2013_ (NZ) to advise the Commissioner on whether claimed inventions are derived from Māori traditional knowledge or indigenous plants or animals and whether commercial exploitation would be contrary to Māori values.[^nz_patents]
+Before 2024, disclosure rules were adopted piecemeal. Belgium, Brazil, India and Peru, for example, have statutory rules of this kind.[^wipo_table] Their content varies. A regime may require the country of origin or source, evidence of prior informed consent, or evidence of mutually agreed terms. New Zealand takes a different approach: a Māori advisory committee advises the Commissioner of Patents, on request, whether a claimed invention is derived from Māori traditional knowledge or from indigenous plants or animals and, if so, whether commercial exploitation is likely to be contrary to Māori values. The Commissioner must consider the advice but is not bound by it.[^nz_patents]
 
-[^bonn_guidelines]: CBD Secretariat, [Bonn Guidelines on Access to Genetic Resources and Fair and Equitable Sharing of the Benefits Arising Out of Their Utilization](https://www.cbd.int/doc/publications/cbd-bonn-gdls-en.pdf) (2002), para 16(d)(ii); see also [CBD Bonn Guidelines](https://www.cbd.int/abs/bonn/).
-[^nz_patents]: [_Patents Act 2013_](https://www.legislation.govt.nz/act/public/2013/0068/latest/whole.html) (NZ) ss 225–228.
+[^wipo_table]: WIPO, [Disclosure Requirements Table](https://www.wipo.int/documents/d/traditional-knowledge/docs-en-genetic_resources_disclosure.pdf).
 
-Domestic disclosure regimes vary in scope and may require one or more of the following:
-  * the country of origin or source of genetic resources and/or associated TK;
-  * evidence of prior informed consent for access and research from the provider country (and, where required by domestic law, from Indigenous peoples and local communities); and
-  * evidence of mutually agreed terms for fair and equitable benefit-sharing where required by the provider jurisdiction's legislation.
+[^nz_patents]: [_Patents Act 2013_](https://www.legislation.govt.nz/act/public/2013/0068/latest/whole.html) (NZ) ss 225–227.
+
+#### The WIPO GRATK Treaty (2024)
+
+WIPO Member States adopted the _WIPO Treaty on Intellectual Property, Genetic Resources and Associated Traditional Knowledge_ (_GRATK Treaty_, [2024] ATNIF 46) on 24 May 2024.[^wipo_gratk] Its aims are to make the patent system more effective, transparent and reliable, and to prevent patents being granted in error for inventions that are not new or inventive.
+
+The core obligation is disclosure (art 3):
+
+  * If a claimed invention is ‘based on’ genetic resources, the applicant must disclose their country of origin or, if that is unknown or does not apply, their source.
+  * If it is based on associated TK, the applicant must disclose the Indigenous Peoples or local community that provided the knowledge or, if that is unknown or does not apply, its source.
+  * If none of this is known, the applicant must make a declaration to that effect.
+
+‘Based on’ is a demanding test. The resource or knowledge must have been necessary for the claimed invention, and the invention must depend on its specific properties or on the knowledge (art 2). Patent offices are not obliged to verify what is disclosed.
+
+Sanctions are limited (art 5). Applicants must ordinarily have a chance to correct a failure to disclose before any sanction, although a country may deny that chance in cases of fraud. A patent must not be revoked, invalidated or made unenforceable solely because of non-disclosure. Countries may, however, provide post-grant sanctions or remedies where there was fraudulent intent.
+
+The obligations do not apply to applications filed before the Treaty enters into force for the country concerned, although existing national disclosure laws are unaffected (art 4). The Treaty also allows countries to establish databases of genetic resources and associated TK, in consultation with Indigenous Peoples and local communities where applicable (art 6).
+
+Australia signed the Treaty on 12 December 2024. It was tabled in Parliament in May 2026 with a National Interest Analysis. In September 2026 the Joint Standing Committee on Treaties recommended that Australia ratify it, with continuing consultation with First Nations peoples and other stakeholders during implementation.[^gratk_aus_2026] Australian patent law does not yet impose the disclosure requirement: implementation would require amendments to the _Patents Act 1990_ (Cth) and the _Patents Regulations 1991_ (Cth).[^artslaw] The Treaty enters into force three months after 15 eligible parties have deposited instruments of ratification or accession. As at January 2027, WIPO records four.[^wipo_gratk]
+
+[^wipo_gratk]: [Summary of the WIPO Treaty on Intellectual Property, Genetic Resources and Associated Traditional Knowledge (2024)](https://www.wipo.int/en/web/treaties/ip/gratk/summary_gratk), WIPO; [text of the Treaty](https://www.wipo.int/wipolex/en/text/593055); signatory and ratification status at [WIPO Lex](https://www.wipo.int/wipolex/en/treaties/ShowResults?search_what=C&treaty_id=19830).
+
+[^gratk_aus_2026]: National Interest Analysis [2026] ATNIA 4; Joint Standing Committee on Treaties, Parliament of Australia, _Report 234_ (2026); IP Australia, [JSCOT recommends Australia ratify the GRATK Treaty](https://www.ipaustralia.gov.au/news-and-community/news/jscot-recommends-australia-ratify-the-gratk-treaty) (2026).
+
+[^artslaw]: Arts Law Centre of Australia, [Update on WIPO Treaty on Intellectual Property, Genetic Resources and Associated Traditional Knowledge](https://www.artslaw.com.au/update-on-wipo-treaty-on-intellectual-property-genetic-resources-and-associated-traditional-knowledge/) (2026).
 
 ### Farmers’ Rights
 
-Originally articulated in the 1980s in response to expanding plant breeder’s rights and patent claims over agricultural germplasm, farmers’ rights are addressed across several instruments governing genetic resources and TK. Farmers’ rights are formally recognised in the _ITPGR_ and implemented in a number of national statutes, particularly in countries with large smallholder farming populations such as India and Thailand.
+Farmers’ rights were first articulated in the 1980s, in response to expanding plant breeder’s rights and patent claims over agricultural germplasm. They are recognised in the _ITPGR_ and implemented in some national statutes, particularly in countries with many smallholder farmers, such as India and Thailand.
 
-As noted above, the _ITPGR_ is the first binding multilateral treaty to give formal recognition to farmers’ rights. Article 9(1) of the _ITPGR_ recognises:
+Article 9.1 of the _ITPGR_ records that the Contracting Parties recognise:
 
 > ‘… the enormous contribution that the local and indigenous communities and farmers of all regions of the world, particularly those in the centres of origin and crop diversity, have made and will continue to make for the conservation and development of plant genetic resources which constitute the basis of food and agriculture production throughout the world.’
 
-Articles 9, 12, and 13 of the _ITPGR_ call for protecting traditional knowledge relevant to plant genetic resources, safeguarding farmers' right to participate in national decision-making, and ensuring equitable sharing of benefits arising from the use of plant genetic resources. Under Art. 9(2), however, responsibility for realising farmers’ rights rests with national governments in accordance with their needs and priorities, and domestic implementation remains uneven.
+Article 9.2 leaves responsibility for realising farmers’ rights with national governments, according to their needs and priorities. It names protection of relevant TK, equitable sharing of benefits and participation in national decision-making. Domestic implementation remains uneven.
 
 #### The UPOV Convention and Farmers’ Rights
 
 An important intersection between farmers’ rights and intellectual property is plant breeder’s rights, governed internationally by the _International Convention for the Protection of New Varieties of Plants_ (_UPOV_). As discussed in the [Plant Breeders’ Rights chapter](/ausip/plant_breeders_rights/), successive Acts of the UPOV Convention treat farm-saved seed differently:
 
-  * _UPOV_ 1978 recognised a ‘farmers’ privilege’ allowing farmers to reuse propagating material harvested from a previous crop; under _UPOV_ 1991, that privilege is no longer automatic, and unauthorised multiplication of propagating material of a protected variety is prima facie an infringement;
+  * _UPOV_ 1978 did not mention farmers, but its narrow scope is generally understood to have left them free to reuse seed from a previous crop (the so-called ‘farmers’ privilege’); under _UPOV_ 1991, that freedom is no longer automatic, and unauthorised multiplication of propagating material of a protected variety is prima facie an infringement;
   * _UPOV_ 1991 instead permits Contracting Parties to enact an optional exception allowing farmers, within reasonable limits and subject to safeguarding the legitimate interests of the breeder, to use farm-saved seed for propagating purposes on their own holdings (excluding commercial sale or exchange with other farmers).
+
+Australia has such an exception for farm-saved seed in s 17 of the _Plant Breeder’s Rights Act 1994_ (Cth). Regulations may exclude particular plants from it.
 
 ## Australian Biodiscovery Laws
 
-While the _CBD_ (together with the Bonn Guidelines and Nagoya Protocol) establishes international principles for biodiversity conservation, sustainable use, and fair and equitable benefit-sharing, those obligations take practical effect through domestic legislation.
+The obligations in the _CBD_ take practical effect through domestic law. In 2002, Australian governments endorsed the _Nationally Consistent Approach for Access to and the Utilisation of Australia’s Native Genetic and Biochemical Resources_. The Commonwealth, states and territories have since regulated biodiscovery in their own ways. Queensland and the Northern Territory have dedicated statutes. The Northern Territory’s _Biological Resources Act 2006_ (NT) requires a bioprospector to make a benefit-sharing agreement with each resource access provider.[^nt_act] For an overview of each jurisdiction, see the Department of Climate Change, Energy, the Environment and Water (DCCEEW) resource, _Access to biological resources in States and Territories_.[^dcceew_states]
 
-Australia signed the _CBD_ in 1992 and ratified it in 1993, and Commonwealth, state, and territory governments have adopted distinct legislative and administrative frameworks to regulate biodiscovery. In 2002, Australian governments endorsed the _Nationally Consistent Approach for Access to and the Utilisation of Australia’s Native Genetic and Biochemical Resources_. Overview guidance is maintained on [DCCEEW’s biological resources portal](https://www.dcceew.gov.au/science-research/australias-biological-resources).
+[^nt_act]: [_Biological Resources Act 2006_](https://legislation.nt.gov.au/en/Legislation/BIOLOGICAL-RESOURCES-ACT-2006) (NT) s 27.
+
+[^dcceew_states]: [Access to biological resources in States and Territories](https://www.dcceew.gov.au/science-research/australias-biological-resources/access-biological-resources-states-territories), DCCEEW.
 
 ### Commonwealth Regime: EPBC Act 1999 and EPBC Regulations 2025
 
-At the Commonwealth level, s 301 of the _Environment Protection and Biodiversity Conservation Act 1999_ (Cth) (_EPBC Act_) empowers regulations controlling access to biological resources in Commonwealth areas, including equitable benefit-sharing, facilitation or refusal of access, and permit conditions.[^epbc_act] Those controls are implemented by **Part 8A** (regs 8A.01–8A.20) of the _Environment Protection and Biodiversity Conservation Regulations 2025_ (Cth) (commencing on 18 December 2025 and replacing the former 2000 Regulations).[^epbc_regs]
+At the Commonwealth level, s 301 of the _Environment Protection and Biodiversity Conservation Act 1999_ (Cth) (_EPBC Act_) allows regulations to control access to biological resources in Commonwealth areas, including equitable benefit-sharing, refusal of access and conditions of access.[^epbc_act] The controls are in **Part 8A** (regs 8A.01–8A.20) of the _Environment Protection and Biodiversity Conservation Regulations 2025_ (Cth), which commenced on 18 December 2025 and replaced the 2000 Regulations.[^epbc_regs]
 
-Subject to declared exemptions (reg 8A.05) and acts by an access provider in its own Commonwealth area (reg 8A.06(2)), a person may access native biological resources in a Commonwealth area only under a Part 17 permit (reg 8A.06):
+‘Access’ means taking biological resources of native species for research and development on their genetic resources or biochemical compounds. It does not include, for example, taking by Indigenous persons in the exercise of native title rights (reg 8A.03). Subject to declared exemptions (reg 8A.05) and to access providers using resources in their own areas (reg 8A.06(2)), access requires a permit (reg 8A.06; penalty 50 penalty units). Further requirements depend on the purpose:
 
-  * **Commercial or potential commercial purposes** (Div 8A.2, regs 8A.07–8A.11): the applicant must enter into a benefit-sharing agreement with each access provider providing reasonable benefit-sharing arrangements—expressly including protection, recognition, and valuing of any Indigenous people’s knowledge to be used (reg 8A.08)—after consulting owners of leased land (reg 8A.09) and obtaining informed consent where the resources are on Indigenous people’s land or subject to native title (reg 8A.10).
-  * **Non-commercial purposes** (Div 8A.3, regs 8A.12–8A.14): the applicant must obtain written permission from each access provider and provide a statutory declaration undertaking to report research results, offer taxonomic duplicates to an Australian public repository, refrain from transferring samples without permission, and refrain from commercial research or development without entering a Division 8A.2 benefit-sharing agreement.
+  * **Commercial or potential commercial purposes** (regs 8A.07–8A.11): the applicant must make a benefit-sharing agreement with each access provider. It must provide for reasonable benefit-sharing, including protection, recognition and valuing of any Indigenous people’s knowledge to be used (reg 8A.08). Where the Commonwealth or a Commonwealth agency leases the land, each access provider must consult the owner before agreeing (reg 8A.09). Where the area is Indigenous people’s land and an access provider is its owner or a native title holder, that person must give informed consent to the agreement (reg 8A.10).
+  * **Non-commercial purposes** (regs 8A.12–8A.14): the applicant needs written permission from each access provider. The applicant must also make a statutory declaration disclaiming commercial intent and undertaking to report research results, offer taxonomic duplicates to an Australian public repository, not pass on samples without permission, and not carry out commercial research or development without first making a benefit-sharing agreement.
 
-Divisions 8A.4–8A.6 (regs 8A.15–8A.20) govern ministerial assessment, public-notice environmental impact assessment where more than negligible environmental impact is likely, the public permit register, and sample record-keeping and disposal obligations.
+The remaining provisions (regs 8A.15–8A.20) deal with ministerial assessment (including public notice where environmental impact is likely to be more than negligible), a public register of permits, record-keeping and disposal of samples.
 
-[^epbc_act]: [_Environment Protection and Biodiversity Conservation Act 1999_](https://www.legislation.gov.au/C2004A00485/2026-12-01/2026-12-01/text/original/word/2) (Cth) s 301.
-[^epbc_regs]: [_Environment Protection and Biodiversity Conservation Regulations 2025_](https://www.legislation.gov.au/F2025L01584/2026-12-01/2026-12-01/text/original/pdf) (Cth) Part 8A (regs 8A.01–8A.20).
+[^epbc_act]: [_Environment Protection and Biodiversity Conservation Act 1999_](https://www.legislation.gov.au/C2004A00485/latest/text) (Cth) s 301.
+
+[^epbc_regs]: [_Environment Protection and Biodiversity Conservation Regulations 2025_](https://www.legislation.gov.au/F2025L01584/latest/text) (Cth) Part 8A.
 
 ### Queensland Biodiscovery Regime and Traditional Knowledge Obligation
 
-In Queensland, the _Biodiscovery Act 2004_ (Qld) was enacted to:
+The purposes of Queensland’s _Biodiscovery Act 2004_ (Qld) are to:[^qld_biodiscovery]
 
-  * Ensure biodiscovery entities act appropriately when accessing or using traditional knowledge for biodiscovery;
-  * Facilitate access by biodiscovery entities to minimal quantities of native biological material for biodiscovery on or in State land or Queensland waters;
-  * Encourage the development, in the State, of value-added biodiscovery;
-  * Ensure the State, for the benefit of all persons in the State, obtains a fair and equitable share in the benefits of biodiscovery; and
-  * Ensure biodiscovery enhances knowledge of the State’s biological diversity, promoting conservation and sustainable use of native biological resources.[^qld_biodiscovery]
+  * ensure biodiscovery entities act appropriately when accessing or using traditional knowledge for biodiscovery;
+  * facilitate access by biodiscovery entities to minimal quantities of native biological material on or in State land or Queensland waters;
+  * encourage value-added biodiscovery in the State;
+  * ensure the State, for the benefit of all its people, obtains a fair and equitable share in the benefits of biodiscovery; and
+  * ensure biodiscovery enhances knowledge of the State’s biological diversity, promoting conservation and sustainable use of native biological resources.
 
-Complementing the _Biodiscovery Act 2004_ (Qld), the _Queensland Biotechnology Code of Ethics_ sets ethical standards for organisations undertaking biotechnology activities in Queensland across health care, agriculture, food, and environmental research.
+The main features are:
 
-Key features of state biodiscovery regulation under the _Biodiscovery Act 2004_ (Qld) include:
+  * **Collection authorities**: a person must not take native biological material for biodiscovery from State land or Queensland waters without one (ss 10, 50).
+  * **Benefit sharing agreements**: using material from State land or Queensland waters for biodiscovery ordinarily requires a benefit sharing agreement or a subsequent use agreement (s 54). Under s 33, the Minister may agree that an entity may use the material in return for benefits to the State. The Minister must not do so unless satisfied that the entity has not accessed, and will not access, traditional knowledge for the biodiscovery, or has complied, and will continue to comply, with its traditional knowledge obligation (s 33(2)).
+  * **Traditional knowledge obligation**: Part 2A, inserted in 2020, applies whether or not material comes from State land or Queensland waters (s 9A).[^qld_tk] A person who accesses traditional knowledge when engaging in, or preparing to engage in, biodiscovery must take all reasonable and practical measures to ensure they do not use it for biodiscovery other than under an agreement with its custodians (s 9B; maximum penalty 5,000 penalty units). Compliance with the Traditional Knowledge Code of Practice is taken to satisfy the obligation (ss 9B(4), 9C).[^qld_tk_code] The Code commenced on 27 August 2021; no one could be prosecuted for breaching the obligation before it was approved (s 138).[^qld_tk_start]
 
-  * **Collection authorities (Part 3)**: Taking minimal quantities of native biological material from State land or Queensland waters for biodiscovery requires a collection authority issued under Part 3 (s 10).
-  * **Benefit sharing agreements (Part 5)**: Under s 33, the Minister may enter into a benefit sharing agreement granting a biodiscovery entity the right to use native biological material from State land or Queensland waters in exchange for monetary or non-monetary benefits to the State. Crucially, under s 33(2), the Minister must not enter into a benefit sharing agreement unless satisfied that the entity has not accessed (and will not access) traditional knowledge for the biodiscovery, or has complied (and will continue to comply) with its traditional knowledge obligation.
-  * **Traditional knowledge obligation (Part 2A)**: Enacted by the _Biodiscovery and Other Legislation Amendment Act 2020_ (Qld) (Act No. 27 of 2020, commencing 30 September 2020), Part 2A (ss 9A–9D) imposes a state-wide statutory traditional knowledge obligation regardless of whether native biological material is taken from State land or Queensland waters (s 9A).[^qld_tk] Under s 9B, a person who accesses traditional knowledge when engaging in or preparing for biodiscovery must take all reasonable and practical measures to ensure the traditional knowledge is not used for biodiscovery other than under an agreement with its custodians (maximum penalty: 5,000 penalty units). Under ss 9B(4) and 9C, compliance with the statutory **Traditional Knowledge Code of Practice**—approved by s 2 of the _Biodiscovery Regulation 2021_ (Qld)—is taken to satisfy the traditional knowledge obligation.[^qld_tk_code]
+The _Queensland Biotechnology Code of Ethics_ separately sets ethical standards for organisations undertaking biotechnology in Queensland, including in health care, agriculture, food and environmental research.
 
 [^qld_biodiscovery]: [_Biodiscovery Act 2004_](https://www.legislation.qld.gov.au/view/pdf/inforce/current/act-2004-019) (Qld) s 3.
-[^qld_tk]: [_Biodiscovery Act 2004_](https://www.legislation.qld.gov.au/view/pdf/inforce/current/act-2004-019) (Qld) Part 2A (ss 9A–9D), inserted by _Biodiscovery and Other Legislation Amendment Act 2020_ (Qld) No. 27 of 2020.
-[^qld_tk_code]: [_Biodiscovery Regulation 2021_](https://www.legislation.qld.gov.au/view/pdf/inforce/current/sl-2021-0131) (Qld) s 2 (approving the Traditional Knowledge Code of Practice made under s 9C of the Act).
+
+[^qld_tk]: Inserted by _Biodiscovery and Other Legislation Amendment Act 2020_ (Qld), which commenced on 30 September 2020.
+
+[^qld_tk_code]: The Code is approved by [_Biodiscovery Regulation 2021_](https://www.legislation.qld.gov.au/view/pdf/inforce/current/sl-2021-0131) (Qld) s 2.
+
+[^qld_tk_start]: Queensland Government, [Traditional knowledge and biodiscovery](https://www.business.qld.gov.au/industries/science-it-professional/science/biodiscovery/traditional-knowledge).
 
 ### Research Ethics Governance: The AIATSIS Code (2020)
 
-Beyond statutory permit schemes, publicly funded research in Australia involving Aboriginal and Torres Strait Islander peoples or traditional knowledge is governed by the _AIATSIS Code of Ethics for Aboriginal and Torres Strait Islander Research_ (2020), which superseded the 2012 AIATSIS Guidelines (_GERAIS_).[^aiatsis_code] The AIATSIS Code requires free, prior, and informed consent, agreements protecting Indigenous Cultural and Intellectual Property (ICIP), and fair sharing of benefits arising from research involving genetic resources and Indigenous knowledge.
+Research ethics rules apply alongside the permit schemes. The _AIATSIS Code of Ethics for Aboriginal and Torres Strait Islander Research_ (2020) replaced the 2012 AIATSIS Guidelines (_GERAIS_). Compliance is required for research funded by or undertaken under the auspices of AIATSIS, the Australian Research Council, the National Health and Medical Research Council, and other bodies that have adopted the Code.[^aiatsis_code] Research plans must show evidence of free, prior and informed consent of the relevant Indigenous peoples. Wherever practical, a written agreement should record the arrangements, including how Indigenous knowledge and intellectual property will be managed. Benefit and reciprocity are also matters the Code asks researchers to address.
 
 [^aiatsis_code]: AIATSIS, [Code of Ethics for Aboriginal and Torres Strait Islander Research](https://aiatsis.gov.au/research/ethical-research/code-ethics) (2020).
 
 ## Consumerism, Genetic Resources and BioTrade
 
-So far, this chapter has focused on treaties and statutory access-and-benefit-sharing schemes. Not all conservation and benefit-sharing initiatives, however, rely exclusively on public law. Commentators have noted that the politicised nature of multilateral negotiations often yields qualified treaty commitments and uneven domestic enforcement, prompting criticism that formal legal bureaucracy alone does not always advance the _CBD_’s goals effectively. Complementary market-based and voluntary governance mechanisms therefore play a supporting role.
+Not all conservation and benefit-sharing initiatives rely on public law. Commentators have noted that the politics of multilateral negotiation often produce qualified treaty commitments and uneven domestic enforcement, and argue that formal legal processes alone do not always advance the _CBD_’s goals. Market-based and voluntary mechanisms therefore play a supporting role.
 
 For example, in 1996 the United Nations Conference on Trade and Development (UNCTAD) launched the BioTrade Initiative to promote sustainable trade in biodiversity-based products and services in line with the objectives of the _CBD_. BioTrade encompasses activities of collection, production, transformation, and commercialisation of goods and services derived from native biodiversity under criteria of environmental, social, and economic sustainability.[^unctad_biotrade]
 
